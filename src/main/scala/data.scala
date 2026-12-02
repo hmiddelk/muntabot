@@ -26,8 +26,7 @@ lazy val terms = Seq[(Week, Concepts | Contrasts | Code)](
     "while" -> "for-do",
     "type" -> "value",
     "compilation error" -> "runtime error",
-    "Char" -> "String",
-    "source code" -> "machine code"
+    "source code" -> "machine code",
   ),
   Week(1) -> Contrasts.forScala(
     "map" -> "foreach",
@@ -35,7 +34,13 @@ lazy val terms = Seq[(Week, Concepts | Contrasts | Code)](
     "Vector" -> "Array",
     "if-expression" -> "if-statement",
     "def" -> "val",
-    "var" -> "val"
+    "var" -> "val",
+    "Char" -> "String"
+  ),
+  Week(1) -> Contrasts.forJava(
+    "int" -> "Integer",
+    "char" -> "Character",
+    "Character" -> "String"
   ),
   Week(1) -> Code(
     "an expression that calculates the area of a circle given the radius of r" -> "https://hmiddelk.github.io/muntabot/compendium.pdf#nameddest=Define%20name%20for%20expressions",
@@ -129,11 +134,13 @@ lazy val terms = Seq[(Week, Concepts | Contrasts | Code)](
   ),
   Week(5) -> Concepts.forJava(
     "static member",
-    "Record"
+    "record",
+    "data accessed via methods principle"
   ),
   Week(5) -> Contrasts(
     "getter" -> "setter",
-    "referential equality" -> "value or structural equality"
+    "referential equality" -> "value or structural equality",
+    "data accessed via methods principle" -> "uniform access principle"
   ),
   Week(5) -> Contrasts.forScala(
     "function" -> "method",
@@ -253,7 +260,8 @@ lazy val terms = Seq[(Week, Concepts | Contrasts | Code)](
     "subtype" -> "supertype",
     "inheritance" -> "composition",
     "abstract member" -> "concrete member",
-    "static type" -> "dynamic type"
+    "static type" -> "dynamic type",
+    "inheritance" -> "delegation"
   ),
   Week(10) -> Contrasts.forScala(
     "class" -> "trait"
@@ -268,10 +276,11 @@ lazy val comparisons: Seq[Comparison] = Seq(
   Comparison(Week(1),  "procedure",        "void method"),
   Comparison(Week(4),  "singleton object",  "singleton pattern"),
   Comparison(Week(5),  "companion object",  "static member"),
-  Comparison(Week(5),  "case class",        "Record"),
+  Comparison(Week(5),  "case class",        "record"),
   Comparison(Week(6),  "Option",            "Optional"),
   Comparison(Week(6),  "match expression",  "switch expression"),
   Comparison(Week(7),  "ArrayBuffer",       "ArrayList"),
   Comparison(Week(10), "trait",             "interface"),
   Comparison(Week(10), "mixin composition", "multiple interface inheritance"),
+  Comparison(Week(10), "uniform access principle", "data accessed via methods principle")
 )
