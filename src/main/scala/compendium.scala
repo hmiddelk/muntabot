@@ -28,8 +28,8 @@ object Compendium:
     * browser saves the file and the `#page=` jump is lost. Pages serves application/pdf
     * inline. These copies must carry the same pagination as `headings` and `headingsEn`
     * (introprog publish.sh copies the PDFs, syncMuntabot the tables). */
-  val baseSv = "https://lunduniversity.github.io/pgk/compendium.pdf"
-  val baseEn = "https://lunduniversity.github.io/pgk/compendium-en.pdf"
+  val baseSv = "https://hmiddelk.github.io/muntabot/compendium.pdf"
+  val baseEn = "https://hmiddelk.github.io/muntabot/compendium-en.pdf"
 
   val svRows: Vector[(String, String, Int, Int)] = headings.toVector
   val enRows: Vector[(String, String, Int, Int)] = headingsEn.toVector
