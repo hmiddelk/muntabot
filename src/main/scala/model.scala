@@ -135,6 +135,7 @@ case class Concepts(lang: QuestionLang, cs: Seq[String]) extends Question(cs.toV
       question: String | (String, String)
   ): String | (String, String) =
     Concepts.getShortQuestion(question)
+    
 object Concepts extends Questions:
   val title = "Explain concepts"
   val questionToAsk = "What is meant by"
@@ -154,6 +155,7 @@ case class Contrasts(lang: QuestionLang, cs: Seq[(String, String)]) extends Ques
       question: String | (String, String)
   ): String | (String, String) =
     Contrasts.getShortQuestion(question)
+
 object Contrasts extends Questions:
   val title = "Compare concepts"
   val questionToAsk = "What are the differences and similarities between"
@@ -173,6 +175,7 @@ case class Code(lang: QuestionLang, cs: Seq[(String, String)]) extends Question(
       question: String | (String, String)
   ): String | (String, String) =
     Code.getShortQuestion(question)
+
 object Code extends Questions:
   val title = "Write code"
   val questionToAsk: String =
