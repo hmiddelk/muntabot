@@ -9,7 +9,8 @@ import muntabot.Muntabot
 object Rehearsal extends App:
   type Subpage = "week" | "category"
   val page = "#rehearsal"
-  val title = "Alla frågor från muntabot"
+  // The tab title follows the language ("Alla frågor från muntabot" / "All questions from muntabot").
+  def title = Texts.current.allQuestions
   var containerElement: dom.Node = null
   var searchTerm = ""
   val searchables = collection.mutable.Buffer[String]()
@@ -23,6 +24,8 @@ object Rehearsal extends App:
     _currentSubpage = subpage
 
   def setupUI(): Unit =
+    // setupUI also runs after a language switch (not only via run), so refresh the tab title here
+    document.title = title
     try {
       _currentSubpage =
         document.location.hash.split("/")(1).asInstanceOf[Subpage]

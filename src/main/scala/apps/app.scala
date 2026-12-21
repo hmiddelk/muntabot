@@ -10,7 +10,7 @@ abstract class App:
   val page: String
   def currentSubpage: String = ""
   def link = s"$page/$currentSubpage"
-  val title: String
+  def title: String // a def, so a title can follow the current language
   def setupUI(): Unit
   def run: Unit =
     document.title = title
