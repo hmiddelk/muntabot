@@ -8,13 +8,27 @@ enum Lang:
 
 object Lang:
   /** The choice is remembered in the browser (localStorage), so English stays selected after a
-    * reload. Storage can be unavailable (some privacy modes throw on access): then we fall back
-    * to Swedish and simply do not remember. */
+    * reload. With nothing saved, the browser's language decides: Swedish if it starts with "sv",
+    * otherwise English. Storage can be unavailable (some privacy modes throw on access): then the
+    * browser language decides every time and the choice is not remembered. */
   private val storageKey = "muntabot.lang"
 
-  private def load(): Lang =
-    try if dom.window.localStorage.getItem(storageKey) == "En" then En else Sv
+  /** Swedish if the browser's preferred language is Swedish, otherwise English. */
+  private def browserDefault(): Lang =
+    try
+      val langs = dom.window.navigator.languages
+      val first =
+        if langs != null && langs.length > 0 then langs(0) else dom.window.navigator.language
+      if first != null && first.toLowerCase.startsWith("sv") then Sv else En
     catch case _: Throwable => Sv
+
+  private def load(): Lang =
+    try
+      dom.window.localStorage.getItem(storageKey) match
+        case "En" => En
+        case "Sv" => Sv
+        case _    => browserDefault()
+    catch case _: Throwable => browserDefault()
 
   private def save(l: Lang): Unit =
     try dom.window.localStorage.setItem(storageKey, l.toString)

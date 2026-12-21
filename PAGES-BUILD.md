@@ -33,11 +33,14 @@ val baseEn = "https://hmiddelk.github.io/muntabot/compendium-en.pdf"
 2026-12-21 it also carries an English landing-page fix in `texts.scala` (the "read about the oral exam"
 link goes to section -1.7 of my `compendium-en.pdf`), a remembered language choice in `lang.scala` and
 `apps/muntabot.scala` (stored in the browser's localStorage under `muntabot.lang`; the page also sets
-`<html lang="en">`/`"sv"` so Chrome does not offer to machine-translate it), and this file.
+`<html lang="en">`/`"sv"`), a default from the browser language when nothing is saved (Swedish if the
+browser's language starts with "sv", otherwise English; BR's default is always Swedish), an English tab
+title on the All questions page (`apps/app.scala`, `apps/rehearsal.scala`), `translate="no"` plus
+`<meta name="google" content="notranslate">` in `public/index.html`, and this file.
 
-Note: muntabot starts in Swedish unless English was chosen before in that browser. A Swedish page
+Why the translation block: muntabot has its own Swedish and English versions. A Swedish page
 machine-translated by Chrome looks like broken English (Swedish function names, "whether" for "if",
-missing spaces next to code). That is Chrome, not muntabot: choose "Show original" and pick English.
+missing spaces next to code, "mutabote" in the tab). That was Chrome, not muntabot.
 
 ## What triggers what
 
@@ -153,9 +156,10 @@ tables, the two URLs and all texts.
 | `~/introprog2026/cons/compendium/compendium.pdf` | `compendium.pdf` |
 | `~/introprog2026/cons/compendium-en/compendium-en.pdf` | `compendium-en.pdf` |
 
-`index.html` and `style.css` come from muntabot's `public/` folder: compare them with BR's current
-versions (`cmp`) and copy only if he changed them. Keep the empty `.nojekyll` file; it makes Pages serve
-the files as they are.
+`index.html` and `style.css` come from the `public/` folder of my `pages-src-*` branch. `index.html` is
+MY version (BR's plus the translation block above): if BR changed his, merge his change into mine, then
+copy mine. Copy `style.css` if BR changed it (`cmp`). Keep the empty `.nojekyll` file; it makes Pages
+serve the files as they are.
 
 Checks before committing:
 
