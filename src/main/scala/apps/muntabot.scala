@@ -34,7 +34,7 @@ object Muntabot extends App:
         option.selected = l == Lang.current
         sel.appendChild(option)
       sel.onchange = (e: dom.Event) =>
-        Lang.current = if sel.value == "En" then Lang.En else Lang.Sv
+        Lang.set(if sel.value == "En" then Lang.En else Lang.Sv)
         reRender
       slot.appendChild(sel)
 

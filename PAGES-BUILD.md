@@ -31,7 +31,13 @@ val baseEn = "https://hmiddelk.github.io/muntabot/compendium-en.pdf"
 
 (BR's version points at `lunduniversity.github.io/pgk/...`), plus the four generated tables below. Since
 2026-12-21 it also carries an English landing-page fix in `texts.scala` (the "read about the oral exam"
-link goes to section -1.7 of my `compendium-en.pdf`) and this file.
+link goes to section -1.7 of my `compendium-en.pdf`), a remembered language choice in `lang.scala` and
+`apps/muntabot.scala` (stored in the browser's localStorage under `muntabot.lang`; the page also sets
+`<html lang="en">`/`"sv"` so Chrome does not offer to machine-translate it), and this file.
+
+Note: muntabot starts in Swedish unless English was chosen before in that browser. A Swedish page
+machine-translated by Chrome looks like broken English (Swedish function names, "whether" for "if",
+missing spaces next to code). That is Chrome, not muntabot: choose "Show original" and pick English.
 
 ## What triggers what
 
@@ -89,7 +95,7 @@ sbt gen
 
 Start the source branch from BR's current `master` and bring my commits along. Either merge BR's
 `master` into the previous `pages-src-*` branch, or start fresh and cherry-pick my commits (URLs,
-`texts.scala`, this file):
+`texts.scala`, the language memory, this file):
 
 ```
 cd ~/muntabot-pages
