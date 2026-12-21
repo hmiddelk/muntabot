@@ -21,7 +21,7 @@ package shared
     ("Group lab assignment", "-1.1.2", 9, 38),
     ("Lectures", "-1.2", 10, 39),
     ("Exercises", "-1.3", 10, 39),
-    ("Tutorials", "-1.4", 12, 41),
+    ("Help Sessions", "-1.4", 12, 41),
     ("Labs", "-1.5", 12, 41),
     ("Project assignment", "-1.6", 14, 43),
     ("Oral exam", "-1.7", 15, 44),

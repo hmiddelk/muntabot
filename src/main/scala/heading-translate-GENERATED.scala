@@ -582,7 +582,7 @@ package shared
     "Repetition: Vad är en sekvens?" -> "Revisiting: What is a sequence?",
     "Repetition: default-argument" -> "Revisiting: default argument",
     "Repetition: uppdelade parameterlistor" -> "Revisiting: split parameter lists",
-    "Resurstider" -> "Tutorials",
+    "Resurstider" -> "Help Sessions",
     "Rubriker" -> "Headings",
     "Samarbetsgrupper" -> "Collaboration Groups",
     "Samarbetskontrakt" -> "Collaboration Contract",
