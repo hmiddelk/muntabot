@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="sv" translate="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>God Jul! – Merry Christmas!</title>
+<style>
+  body { margin: 0; background: #0b1630; display: flex; flex-direction: column; align-items: center;
+         font-family: Georgia, "Times New Roman", serif; color: #f4efe2; }
+  .card { width: min(900px, 100vw); }
+  svg { display: block; width: 100%; height: auto; }
+  .greeting { text-align: center; padding: 0.4em 1em 1.6em; }
+  .greeting h1 { margin: 0.2em 0 0.1em; font-size: 2.2em; color: #ffd36b; letter-spacing: 0.02em; }
+  .greeting p { margin: 0.35em 0; font-size: 1.1em; line-height: 1.45; }
+  .greeting a { color: #9fd7ff; }
+  .flake { animation: fall linear infinite; }
+  @keyframes fall { from { transform: translateY(-40px); } to { transform: translateY(620px); } }
+</style>
+</head>
+<body>
+<div class="card">
+<svg viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" role="img"
+     aria-label="A Swedish elk in a snowy forest at night, carrying a wooden sign with a Scala Christmas program">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#07112a"/>
+      <stop offset="0.7" stop-color="#1d3566"/>
+      <stop offset="1" stop-color="#3c5a8c"/>
+    </linearGradient>
+    <radialGradient id="moonglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff6d8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fff6d8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9a6a3c"/>
+      <stop offset="1" stop-color="#6e4724"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a3c27"/>
+      <stop offset="1" stop-color="#3a2618"/>
+    </linearGradient>
+    <g id="pine">
+      <polygon points="0,-120 -34,-50 -18,-50 -46,10 -26,10 -58,70 58,70 26,10 46,10 18,-50 34,-50" fill="#173d2c"/>
+      <polygon points="0,-120 -22,-75 22,-75" fill="#eef4ff" opacity="0.85"/>
+      <polygon points="-34,-50 -20,-58 0,-52 20,-58 34,-50 18,-50 0,-46 -18,-50" fill="#eef4ff" opacity="0.7"/>
+      <polygon points="-46,10 -28,2 0,8 28,2 46,10 26,10 0,14 -26,10" fill="#eef4ff" opacity="0.7"/>
+      <rect x="-7" y="70" width="14" height="22" fill="#3b2a1c"/>
+    </g>
+  </defs>
+
+  <!-- sky, moon, stars -->
+  <rect width="900" height="600" fill="url(#sky)"/>
+  <circle cx="735" cy="95" r="110" fill="url(#moonglow)"/>
+  <circle cx="735" cy="95" r="42" fill="#fff4cf"/>
+  <circle cx="722" cy="86" r="7" fill="#ebdcae" opacity="0.6"/>
+  <circle cx="748" cy="108" r="5" fill="#ebdcae" opacity="0.6"/>
+  <g fill="#ffffff">
+    <circle cx="60" cy="40" r="1.6"/><circle cx="140" cy="90" r="1.2"/><circle cx="230" cy="30" r="1.8"/>
+    <circle cx="330" cy="70" r="1.1"/><circle cx="420" cy="25" r="1.5"/><circle cx="510" cy="80" r="1.2"/>
+    <circle cx="600" cy="35" r="1.7"/><circle cx="850" cy="40" r="1.3"/><circle cx="880" cy="150" r="1.1"/>
+    <circle cx="35" cy="150" r="1.2"/><circle cx="560" cy="150" r="1"/><circle cx="270" cy="140" r="1"/>
+  </g>
+  <!-- the Christmas star -->
+  <polygon points="450,40 456,58 475,58 460,69 466,87 450,76 434,87 440,69 425,58 444,58" fill="#ffd36b"/>
+
+  <!-- distant hills and forest -->
+  <path d="M0 400 C150 340 280 380 420 350 C560 320 700 370 900 335 L900 600 L0 600 Z" fill="#9db3d6" opacity="0.55"/>
+  <g opacity="0.75" transform="translate(0,-20)">
+    <use href="#pine" transform="translate(60,370) scale(0.55)"/>
+    <use href="#pine" transform="translate(120,385) scale(0.45)"/>
+    <use href="#pine" transform="translate(640,365) scale(0.5)"/>
+    <use href="#pine" transform="translate(700,380) scale(0.42)"/>
+    <use href="#pine" transform="translate(860,360) scale(0.55)"/>
+  </g>
+
+  <!-- snowy ground -->
+  <path d="M0 470 C180 440 360 485 540 462 C700 442 800 470 900 455 L900 600 L0 600 Z" fill="#eaf1fb"/>
+  <path d="M0 520 C200 500 420 530 640 510 C760 500 840 515 900 508 L900 600 L0 600 Z" fill="#dbe6f5"/>
+
+  <!-- foreground pines -->
+  <use href="#pine" transform="translate(800,420) scale(1.15)"/>
+  <use href="#pine" transform="translate(865,455) scale(0.8)"/>
+  <use href="#pine" transform="translate(30,440) scale(0.95)"/>
+
+  <!-- the elk (älg), facing left -->
+  <g id="elk">
+    <!-- far legs (slightly darker) -->
+    <path d="M372 392 L366 478 L377 478 L386 392 Z" fill="#2c1c12"/>
+    <path d="M548 390 L556 440 L550 478 L561 478 L569 438 L563 390 Z" fill="#2c1c12"/>
+    <!-- body with shoulder hump -->
+    <path d="M330 318 C350 282 400 284 440 298 C490 312 545 305 578 325
+             C600 340 600 380 580 398 C560 410 520 404 490 402 L400 404
+             C360 404 330 392 322 366 C318 350 320 332 330 318 Z" fill="url(#fur)"/>
+    <!-- tail -->
+    <path d="M585 338 C594 340 596 352 589 358" stroke="#3a2618" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <!-- near legs -->
+    <path d="M345 390 L340 480 L353 480 L361 392 Z" fill="#3a2618"/>
+    <path d="M525 392 L534 440 L527 480 L540 480 L549 438 L543 392 Z" fill="#3a2618"/>
+    <!-- light lower legs, typical of an elk -->
+    <path d="M341 455 L340 480 L353 480 L355 455 Z" fill="#b9a78c"/>
+    <path d="M528 455 L527 480 L540 480 L542 455 Z" fill="#b9a78c"/>
+    <path d="M367 455 L366 478 L377 478 L379 455 Z" fill="#9c8b72"/>
+    <path d="M552 455 L550 478 L561 478 L564 455 Z" fill="#9c8b72"/>
+    <!-- hooves in the snow -->
+    <ellipse cx="347" cy="481" rx="11" ry="4" fill="#1d130c"/>
+    <ellipse cx="533" cy="481" rx="11" ry="4" fill="#1d130c"/>
+    <ellipse cx="371" cy="479" rx="10" ry="3.5" fill="#1d130c"/>
+    <ellipse cx="556" cy="479" rx="10" ry="3.5" fill="#1d130c"/>
+    <!-- neck -->
+    <path d="M338 312 C318 300 292 302 276 314 L296 372 C314 368 330 360 338 346 Z" fill="url(#fur)"/>
+    <!-- head: long face and the drooping muzzle -->
+    <path d="M286 306 C262 300 238 314 222 336 C210 352 206 372 216 380
+             C226 388 246 380 262 368 C280 356 300 350 302 336 C304 322 298 310 286 306 Z" fill="#4a3120"/>
+    <path d="M214 352 C204 360 202 376 214 382 C224 386 232 378 232 368 Z" fill="#3a2618"/>
+    <circle cx="212" cy="368" r="2.4" fill="#120b06"/>
+    <!-- eye -->
+    <circle cx="262" cy="326" r="3.6" fill="#120b06"/>
+    <circle cx="263.2" cy="324.8" r="1.1" fill="#ffffff"/>
+    <!-- bell (dewlap) -->
+    <path d="M262 368 C258 382 254 396 258 408 C264 400 268 384 270 366 Z" fill="#3a2618"/>
+    <!-- ear -->
+    <path d="M292 306 C300 290 312 286 318 290 C312 298 304 306 296 312 Z" fill="#4a3120"/>
+    <!-- antlers: broad palmate shovels -->
+    <path d="M280 304 C268 290 248 284 226 288 L214 270 L228 276 L226 254 L240 270 L244 246 L254 266
+             L262 244 L268 266 L280 250 L282 274 C288 282 290 294 286 304 Z" fill="#d9c49c" stroke="#a8936b" stroke-width="1.5"/>
+    <path d="M292 302 C300 286 318 276 342 276 L352 258 L350 274 L364 256 L362 276 L378 262 L374 282
+             L390 274 L382 292 C366 298 340 296 320 300 C308 302 300 306 296 310 Z" fill="#e3d0a8" stroke="#a8936b" stroke-width="1.5"/>
+    <!-- snow on the back -->
+    <path d="M350 290 C380 282 420 290 440 298 C470 306 520 306 560 316 C540 310 500 312 470 308
+             C430 302 395 290 350 296 Z" fill="#ffffff" opacity="0.85"/>
+  </g>
+
+  <!-- ropes from the antlers to the sign -->
+  <path d="M232 282 C200 320 160 360 120 398" stroke="#c9a46b" stroke-width="3" fill="none"/>
+  <path d="M356 268 C350 320 330 360 318 398" stroke="#c9a46b" stroke-width="3" fill="none"/>
+
+  <!-- the wooden sign with the Scala message (the whole sign is the link) -->
+  <a href="https://hmiddelk.github.io/muntabot/" target="_blank">
+    <g transform="rotate(-2 220 440)">
+      <rect x="70" y="396" width="300" height="96" rx="8" fill="url(#wood)" stroke="#4b2f17" stroke-width="3"/>
+      <path d="M80 416 H360 M80 446 H360 M80 474 H360" stroke="#5d3c1e" stroke-width="1" opacity="0.5"/>
+      <circle cx="120" cy="402" r="4" fill="#3b2412"/>
+      <circle cx="318" cy="402" r="4" fill="#3b2412"/>
+      <path d="M82 398 C120 390 170 398 210 393 C260 388 320 396 358 392" stroke="#ffffff" stroke-width="6"
+            fill="none" stroke-linecap="round" opacity="0.9"/>
+      <text x="86" y="428" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#fff8e6">
+        <tspan fill="#ff9e7a">@main</tspan> <tspan fill="#ffd36b">def</tspan> godJul() =
+      </text>
+      <text x="86" y="452" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#fff8e6">
+        &#160;&#160;println(<tspan fill="#a9f5a0">"God Jul! 🎄"</tspan>)
+      </text>
+      <text x="86" y="478" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#9fd7ff">
+        // → hmiddelk.github.io/muntabot
+      </text>
+    </g>
+  </a>
+
+  <!-- falling snow -->
+  <g fill="#ffffff" opacity="0.9">
+    <circle class="flake" cx="40" cy="0" r="2.4" style="animation-duration:11s"/>
+    <circle class="flake" cx="110" cy="-60" r="1.8" style="animation-duration:14s;animation-delay:-3s"/>
+    <circle class="flake" cx="190" cy="-20" r="2.6" style="animation-duration:12s;animation-delay:-7s"/>
+    <circle class="flake" cx="260" cy="-90" r="1.6" style="animation-duration:16s;animation-delay:-2s"/>
+    <circle class="flake" cx="340" cy="-40" r="2.2" style="animation-duration:13s;animation-delay:-9s"/>
+    <circle class="flake" cx="410" cy="-10" r="1.9" style="animation-duration:15s;animation-delay:-5s"/>
+    <circle class="flake" cx="480" cy="-70" r="2.5" style="animation-duration:11s;animation-delay:-8s"/>
+    <circle class="flake" cx="560" cy="-30" r="1.7" style="animation-duration:17s;animation-delay:-1s"/>
+    <circle class="flake" cx="630" cy="-80" r="2.3" style="animation-duration:12s;animation-delay:-6s"/>
+    <circle class="flake" cx="700" cy="-15" r="1.8" style="animation-duration:14s;animation-delay:-10s"/>
+    <circle class="flake" cx="770" cy="-55" r="2.6" style="animation-duration:13s;animation-delay:-4s"/>
+    <circle class="flake" cx="840" cy="-25" r="2" style="animation-duration:16s;animation-delay:-11s"/>
+    <circle class="flake" cx="880" cy="-95" r="1.6" style="animation-duration:12s;animation-delay:-2.5s"/>
+    <circle class="flake" cx="160" cy="-120" r="2" style="animation-duration:15s;animation-delay:-12s"/>
+    <circle class="flake" cx="600" cy="-110" r="2.1" style="animation-duration:14s;animation-delay:-6.5s"/>
+  </g>
+</svg>
+
+<div class="greeting">
+  <h1>God Jul &amp; Gott Nytt År!</h1>
+  <p>Merry Christmas and a Happy New Year!</p>
+  <p>Älgen bär ett Scala-program genom skogen – och vägen till
+     <a href="https://hmiddelk.github.io/muntabot/" target="_blank">muntabot</a>,
+     där du kan öva inför muntan, nu även på engelska.</p>
+  <p><em>The elk carries a Scala program through the woods – and the way to
+     <a href="https://hmiddelk.github.io/muntabot/" target="_blank">muntabot</a>,
+     for oral-exam practice, now in English too.</em></p>
+  <p>/ Hans</p>
+</div>
+</div>
+</body>
+</html>
