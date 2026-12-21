@@ -9222,11 +9222,37 @@ function $m_s_util_Random$() {
   }
   return $n_s_util_Random$;
 }
-function $p_Lshared_Lang$__load__Lshared_Lang($thiz) {
+function $p_Lshared_Lang$__browserDefault__Lshared_Lang($thiz) {
   try {
-    return ((window.localStorage.getItem($thiz.ju) === "En") ? $s_Lshared_Lang$__En__Lshared_Lang() : $s_Lshared_Lang$__Sv__Lshared_Lang());
+    var langs = window.navigator.languages;
+    var first = (((langs !== null) && ((langs.length | 0) > 0)) ? langs[0] : window.navigator.language);
+    if ((first !== null)) {
+      var this$1 = first.toLowerCase();
+      var $x_1 = (!(!this$1.startsWith("sv")));
+    } else {
+      var $x_1 = false;
+    }
+    if ($x_1) {
+      return $s_Lshared_Lang$__Sv__Lshared_Lang();
+    } else {
+      return $s_Lshared_Lang$__En__Lshared_Lang();
+    }
   } catch (e) {
     return $s_Lshared_Lang$__Sv__Lshared_Lang();
+  }
+}
+function $p_Lshared_Lang$__load__Lshared_Lang($thiz) {
+  try {
+    var x2 = window.localStorage.getItem($thiz.ju);
+    if ((x2 === "En")) {
+      return $s_Lshared_Lang$__En__Lshared_Lang();
+    }
+    if ((x2 === "Sv")) {
+      return $s_Lshared_Lang$__Sv__Lshared_Lang();
+    }
+    return $p_Lshared_Lang$__browserDefault__Lshared_Lang($thiz);
+  } catch (e) {
+    return $p_Lshared_Lang$__browserDefault__Lshared_Lang($thiz);
   }
 }
 function $p_Lshared_Lang$__save__Lshared_Lang__V($thiz, l) {
