@@ -49,6 +49,13 @@ object Texts:
   // Plain links (no #page jump), so the latest introprog release works; fileadmin is VPN-only.
   val base = "https://github.com/lunduniversity/introprog/releases/latest/download"
 
+  // English "read about the oral exam" link: the same English PDF as the deep links (Compendium.baseEn),
+  // jumping to section -1.7 "Muntligt prov" / "Oral exam" by the physical page in the generated table,
+  // so it stays right after a rebuild. Compendium's vals do not touch Texts, so no init cycle.
+  lazy val oralExamEnHref: String =
+    Compendium.rowOf.get("Muntligt prov").filter(_ < Compendium.enRows.size)
+      .fold(Compendium.baseEn)(i => s"${Compendium.baseEn}#page=${Compendium.enRows(i)._4}")
+
   val sv = Texts(
     pickFromWeek = "Slumpa en fråga i taget från läsvecka ",
     toWeek = " till och med läsvecka ",
@@ -116,9 +123,9 @@ object Texts:
     revealAll = "Reveal all questions",
     readAboutExamHtml =
       "Read about the oral exam in " +
-        s"""<a href="$base/compendium-en.pdf">the compendium;-1.7:instructions;oral exam</a>""" +
-        " AND " +
-        s"""<a href="$base/lect-w12-en.pdf">lecture w12</a>""",
+        s"""<a href="$oralExamEnHref">the study guide, section -1.7 (Instructions: Oral exam)</a>""" +
+        " and in " +
+        s"""<a href="$base/lect-w12-en.pdf">lecture w12</a>.""",
     aidsHtml =
       "Aids during the real oral exam: paper, pen, " +
         s"""<a href="$base/quickref.pdf">the quick reference</a>.""",
