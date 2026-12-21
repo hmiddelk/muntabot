@@ -125,7 +125,7 @@ function $objectClassName(arg0) {
       } else if ((!(!(arg0 && arg0.$classData)))) {
         return arg0.$classData.N;
       } else {
-        return null.r9();
+        return null.rb();
       }
     }
   }
@@ -134,7 +134,7 @@ function $dp_codePointAt__I__I(instance, x0) {
   if (((typeof instance) === "string")) {
     return $f_T__codePointAt__I__I(instance, x0);
   } else {
-    return instance.r7(x0);
+    return instance.r9(x0);
   }
 }
 function $dp_equals__O__Z(instance, x0) {
@@ -195,28 +195,28 @@ function $dp_indexOf__I__I(instance, x0) {
   if (((typeof instance) === "string")) {
     return $f_T__indexOf__I__I(instance, x0);
   } else {
-    return instance.ra(x0);
+    return instance.rc(x0);
   }
 }
 function $dp_repeat__I__T(instance, x0) {
   if (((typeof instance) === "string")) {
     return $f_T__repeat__I__T(instance, x0);
   } else {
-    return instance.rc(x0);
+    return instance.re(x0);
   }
 }
 function $dp_split__T__I__AT(instance, x0, x1) {
   if (((typeof instance) === "string")) {
     return $f_T__split__T__I__AT(instance, x0, x1);
   } else {
-    return instance.re(x0, x1);
+    return instance.rg(x0, x1);
   }
 }
 function $dp_subSequence__I__I__jl_CharSequence(instance, x0, x1) {
   if (((typeof instance) === "string")) {
     return $f_T__subSequence__I__I__jl_CharSequence(instance, x0, x1);
   } else {
-    return instance.o5(x0, x1);
+    return instance.o6(x0, x1);
   }
 }
 function $dp_toString__T(instance) {
@@ -226,7 +226,7 @@ function $dp_trim__T(instance) {
   if (((typeof instance) === "string")) {
     return $f_T__trim__T(instance);
   } else {
-    return instance.rf();
+    return instance.rh();
   }
 }
 function $checkIntDivisor(arg0) {
@@ -908,7 +908,7 @@ $p.constructor = $c_jl_BoundsChecks$;
 function $h_jl_BoundsChecks$() {
 }
 $h_jl_BoundsChecks$.prototype = $p;
-$p.q3 = (function(index, length) {
+$p.q4 = (function(index, length) {
   throw $ct_jl_IndexOutOfBoundsException__T__(new $c_jl_IndexOutOfBoundsException(), (((("Index " + index) + " out of bounds [0, ") + length) + "]"));
 });
 var $d_jl_BoundsChecks$ = new $TypeData().i($c_jl_BoundsChecks$, "java.lang.BoundsChecks$", ({
@@ -923,11 +923,11 @@ function $m_jl_BoundsChecks$() {
 }
 /** @constructor */
 function $c_jl_System$Streams$() {
-  this.kr = null;
-  this.of = null;
+  this.ks = null;
+  this.og = null;
   $n_jl_System$Streams$ = this;
-  this.kr = new $c_jl_JSConsoleBasedPrintStream(false);
-  this.of = new $c_jl_JSConsoleBasedPrintStream(true);
+  this.ks = new $c_jl_JSConsoleBasedPrintStream(false);
+  this.og = new $c_jl_JSConsoleBasedPrintStream(true);
 }
 $p = $c_jl_System$Streams$.prototype = new $h_O();
 $p.constructor = $c_jl_System$Streams$;
@@ -964,10 +964,10 @@ function $p_jl_System$SystemProperties$__loadSystemProperties__O($thiz) {
 /** @constructor */
 function $c_jl_System$SystemProperties$() {
   this.iH = null;
-  this.ks = null;
+  this.kt = null;
   $n_jl_System$SystemProperties$ = this;
   this.iH = $p_jl_System$SystemProperties$__loadSystemProperties__O(this);
-  this.ks = null;
+  this.kt = null;
 }
 $p = $c_jl_System$SystemProperties$.prototype = new $h_O();
 $p.constructor = $c_jl_System$SystemProperties$;
@@ -975,12 +975,12 @@ $p.constructor = $c_jl_System$SystemProperties$;
 function $h_jl_System$SystemProperties$() {
 }
 $h_jl_System$SystemProperties$.prototype = $p;
-$p.jZ = (function(key, default$1) {
+$p.k0 = (function(key, default$1) {
   if ((this.iH !== null)) {
     var dict = this.iH;
     return ((!(!$m_jl_Utils$Cache$().fS.call(dict, key))) ? dict[key] : default$1);
   } else {
-    return this.ks.jZ(key, default$1);
+    return this.kt.k0(key, default$1);
   }
 });
 var $d_jl_System$SystemProperties$ = new $TypeData().i($c_jl_System$SystemProperties$, "java.lang.System$SystemProperties$", ({
@@ -1085,7 +1085,7 @@ $p.constructor = $c_ju_Arrays$;
 function $h_ju_Arrays$() {
 }
 $h_ju_Arrays$.prototype = $p;
-$p.p9 = (function(a, key) {
+$p.pa = (function(a, key) {
   var startIndex = 0;
   var endIndex = a.a.length;
   while (true) {
@@ -1107,7 +1107,7 @@ $p.p9 = (function(a, key) {
     }
   }
 });
-$p.n8 = (function(a, b) {
+$p.n9 = (function(a, b) {
   if ((a === b)) {
     return true;
   }
@@ -1160,7 +1160,30 @@ $p.ii = (function(a, b) {
   }
   return true;
 });
-$p.n9 = (function(a, b) {
+$p.na = (function(a, b) {
+  if ((a === b)) {
+    return true;
+  }
+  if (((a === null) || (b === null))) {
+    return false;
+  }
+  var len = a.a.length;
+  if ((b.a.length !== len)) {
+    return false;
+  }
+  var i = 0;
+  while ((i !== len)) {
+    var i$1 = i;
+    var $x_1 = a.a[i$1];
+    var i$2 = i;
+    if ((!($x_1 === b.a[i$2]))) {
+      return false;
+    }
+    i = ((1 + i) | 0);
+  }
+  return true;
+});
+$p.n8 = (function(a, b) {
   if ((a === b)) {
     return true;
   }
@@ -1206,7 +1229,7 @@ $p.n7 = (function(a, b) {
   }
   return true;
 });
-$p.n6 = (function(a, b) {
+$p.nb = (function(a, b) {
   if ((a === b)) {
     return true;
   }
@@ -1229,30 +1252,7 @@ $p.n6 = (function(a, b) {
   }
   return true;
 });
-$p.na = (function(a, b) {
-  if ((a === b)) {
-    return true;
-  }
-  if (((a === null) || (b === null))) {
-    return false;
-  }
-  var len = a.a.length;
-  if ((b.a.length !== len)) {
-    return false;
-  }
-  var i = 0;
-  while ((i !== len)) {
-    var i$1 = i;
-    var $x_1 = a.a[i$1];
-    var i$2 = i;
-    if ((!($x_1 === b.a[i$2]))) {
-      return false;
-    }
-    i = ((1 + i) | 0);
-  }
-  return true;
-});
-$p.px = (function(a, fromIndex, toIndex, value) {
+$p.py = (function(a, fromIndex, toIndex, value) {
   if ((fromIndex > toIndex)) {
     throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), (((("fromIndex(" + fromIndex) + ") > toIndex(") + toIndex) + ")"));
   }
@@ -1300,11 +1300,11 @@ function $isArrayOf_ju_Formattable(obj, depth) {
 }
 /** @constructor */
 function $c_ju_Formatter$() {
+  this.kA = null;
   this.kz = null;
-  this.ky = null;
   $n_ju_Formatter$ = this;
-  this.kz = new RegExp("(?:(\\d+)\\$)?([-#+ 0,\\(<]*)(\\d+)?(?:\\.(\\d+))?[%A-Za-z]", "g");
-  this.ky = $constArrSVals_I(26, "3]3{0C{0H_1]8]_3{||||||0I]|||3y||||0A]||");
+  this.kA = new RegExp("(?:(\\d+)\\$)?([-#+ 0,\\(<]*)(\\d+)?(?:\\.(\\d+))?[%A-Za-z]", "g");
+  this.kz = $constArrSVals_I(26, "3]3{0C{0H_1]8]_3{||||||0I]|||3y||||0A]||");
 }
 $p = $c_ju_Formatter$.prototype = new $h_O();
 $p.constructor = $c_ju_Formatter$;
@@ -1312,7 +1312,7 @@ $p.constructor = $c_ju_Formatter$;
 function $h_ju_Formatter$() {
 }
 $h_ju_Formatter$.prototype = $p;
-$p.k4 = (function(count) {
+$p.k5 = (function(count) {
   if ((count <= 20)) {
     return "00000000000000000000".substring(0, count);
   } else {
@@ -1327,7 +1327,7 @@ $p.k4 = (function(count) {
     return (("" + $x_1) + "00000000000000000000".substring(0, endIndex));
   }
 });
-$p.q6 = (function(x) {
+$p.q7 = (function(x) {
   if ((x === 0.0)) {
     return new $c_ju_Formatter$Decimal(((1.0 / x) < 0.0), "0", 0);
   } else {
@@ -1361,13 +1361,13 @@ $p.q6 = (function(x) {
     }
   }
 });
-$p.q5 = (function(x) {
-  var unscaledValueWithSign = x.ri().u();
+$p.q6 = (function(x) {
+  var unscaledValueWithSign = x.rk().u();
   if ((unscaledValueWithSign === "0")) {
     return new $c_ju_Formatter$Decimal(false, "0", 0);
   } else {
     var negative = (unscaledValueWithSign.charCodeAt(0) === 45);
-    return new $c_ju_Formatter$Decimal(negative, (negative ? unscaledValueWithSign.substring(1) : unscaledValueWithSign), x.rd());
+    return new $c_ju_Formatter$Decimal(negative, (negative ? unscaledValueWithSign.substring(1) : unscaledValueWithSign), x.rf());
   }
 });
 var $d_ju_Formatter$ = new $TypeData().i($c_ju_Formatter$, "java.util.Formatter$", ({
@@ -1420,24 +1420,24 @@ $p.constructor = $c_ju_Formatter$Decimal;
 function $h_ju_Formatter$Decimal() {
 }
 $h_ju_Formatter$Decimal.prototype = $p;
-$p.nw = (function() {
+$p.nx = (function() {
   return (this.dd === "0");
 });
-$p.nS = (function(precision) {
+$p.nT = (function(precision) {
   $m_ju_Formatter$();
   if ((!(precision > 0))) {
     throw new $c_jl_AssertionError("Decimal.round() called with non-positive precision");
   }
   return $p_ju_Formatter$Decimal__roundAtPos__I__ju_Formatter$Decimal(this, precision);
 });
-$p.qQ = (function(newScale) {
+$p.qS = (function(newScale) {
   var roundingPos = ((((this.dd.length + newScale) | 0) - this.cN) | 0);
   var rounded = $p_ju_Formatter$Decimal__roundAtPos__I__ju_Formatter$Decimal(this, roundingPos);
   $m_ju_Formatter$();
-  if ((!(rounded.nw() || (rounded.cN <= newScale)))) {
+  if ((!(rounded.nx() || (rounded.cN <= newScale)))) {
     throw new $c_jl_AssertionError("roundAtPos returned a non-zero value with a scale too large");
   }
-  return ((rounded.nw() || (rounded.cN === newScale)) ? rounded : new $c_ju_Formatter$Decimal(this.dc, (("" + rounded.dd) + $m_ju_Formatter$().k4(((newScale - rounded.cN) | 0))), newScale));
+  return ((rounded.nx() || (rounded.cN === newScale)) ? rounded : new $c_ju_Formatter$Decimal(this.dc, (("" + rounded.dd) + $m_ju_Formatter$().k5(((newScale - rounded.cN) | 0))), newScale));
 });
 $p.u = (function() {
   return (((((("Decimal(" + this.dc) + ", ") + this.dd) + ", ") + this.cN) + ")");
@@ -1456,18 +1456,18 @@ function $h_ju_Formatter$LocaleInfo() {
 $h_ju_Formatter$LocaleInfo.prototype = $p;
 /** @constructor */
 function $c_ju_regex_IndicesBuilder(pattern, flags, node, groupCount, jsRegExpForFind, jsRegExpForMatches) {
+  this.kQ = null;
+  this.kL = null;
   this.kP = null;
-  this.kK = null;
-  this.kO = null;
-  this.kL = 0;
-  this.kM = null;
+  this.kM = 0;
   this.kN = null;
-  this.kP = pattern;
-  this.kK = flags;
-  this.kO = node;
-  this.kL = groupCount;
-  this.kM = jsRegExpForFind;
-  this.kN = jsRegExpForMatches;
+  this.kO = null;
+  this.kQ = pattern;
+  this.kL = flags;
+  this.kP = node;
+  this.kM = groupCount;
+  this.kN = jsRegExpForFind;
+  this.kO = jsRegExpForMatches;
 }
 $p = $c_ju_regex_IndicesBuilder.prototype = new $h_O();
 $p.constructor = $c_ju_regex_IndicesBuilder;
@@ -1475,15 +1475,15 @@ $p.constructor = $c_ju_regex_IndicesBuilder;
 function $h_ju_regex_IndicesBuilder() {
 }
 $h_ju_regex_IndicesBuilder.prototype = $p;
-$p.p4 = (function(forMatches, string, index) {
-  var regExp = (forMatches ? this.kN : this.kM);
+$p.p5 = (function(forMatches, string, index) {
+  var regExp = (forMatches ? this.kO : this.kN);
   regExp.lastIndex = index;
   var allMatchResult = regExp.exec(string);
   if (((allMatchResult === null) || ((allMatchResult.index | 0) !== index))) {
-    throw new $c_jl_AssertionError((((((("[Internal error] Executed '" + regExp) + "' on ") + ((("'" + string) + "' at position ") + index)) + ", got an error.\n") + ((("Original pattern '" + this.kP) + "' with flags '") + this.kK)) + "' did match however."));
+    throw new $c_jl_AssertionError((((((("[Internal error] Executed '" + regExp) + "' on ") + ((("'" + string) + "' at position ") + index)) + ", got an error.\n") + ((("Original pattern '" + this.kQ) + "' with flags '") + this.kL)) + "' did match however."));
   }
   var end = ((index + allMatchResult[0].length) | 0);
-  var len = ((1 + this.kL) | 0);
+  var len = ((1 + this.kM) | 0);
   var indices = new Array(len);
   indices[0] = [index, end];
   var i = 1;
@@ -1491,7 +1491,7 @@ $p.p4 = (function(forMatches, string, index) {
     indices[i] = (void 0);
     i = ((1 + i) | 0);
   }
-  this.kO.cJ(allMatchResult, indices, index, end);
+  this.kP.cJ(allMatchResult, indices, index, end);
   return indices;
 });
 var $d_ju_regex_IndicesBuilder = new $TypeData().i($c_ju_regex_IndicesBuilder, "java.util.regex.IndicesBuilder", ({
@@ -1506,14 +1506,14 @@ $p.constructor = $c_ju_regex_IndicesBuilder$;
 function $h_ju_regex_IndicesBuilder$() {
 }
 $h_ju_regex_IndicesBuilder$.prototype = $p;
-$p.p6 = (function(pattern, flags) {
+$p.p7 = (function(pattern, flags) {
   var parser = new $c_ju_regex_IndicesBuilder$Parser(pattern);
   var node = $p_ju_regex_IndicesBuilder$Parser__parseInsideParensAndClosingParen__ju_regex_IndicesBuilder$Node(parser);
   node.bv(1);
   var allMatchingPattern = node.cr(parser.eT);
   var jsRegExpForFind = new RegExp(allMatchingPattern, (flags + "g"));
   var jsRegExpForMatches = new RegExp((("^(?:" + allMatchingPattern) + ")$"), flags);
-  return new $c_ju_regex_IndicesBuilder(pattern, flags, node, parser.qx(), jsRegExpForFind, jsRegExpForMatches);
+  return new $c_ju_regex_IndicesBuilder(pattern, flags, node, parser.qy(), jsRegExpForFind, jsRegExpForMatches);
 });
 var $d_ju_regex_IndicesBuilder$ = new $TypeData().i($c_ju_regex_IndicesBuilder$, "java.util.regex.IndicesBuilder$", ({
   dk: 1
@@ -1539,11 +1539,11 @@ $p.bv = (function(newGroupIndex) {
   this.c9 = newGroupIndex;
   return ((1 + newGroupIndex) | 0);
 });
-$p.nM = (function(matchResult, indices, end) {
+$p.nN = (function(matchResult, indices, end) {
   var x = matchResult[this.c9];
   this.cJ(matchResult, indices, ((x !== (void 0)) ? ((end - x.length) | 0) : (-1)), end);
 });
-$p.nN = (function(matchResult, indices, start) {
+$p.nO = (function(matchResult, indices, start) {
   var x = matchResult[this.c9];
   var end = ((x !== (void 0)) ? ((start + x.length) | 0) : (-1));
   this.cJ(matchResult, indices, start, end);
@@ -1719,7 +1719,7 @@ $p.constructor = $c_ju_regex_IndicesBuilder$Parser;
 function $h_ju_regex_IndicesBuilder$Parser() {
 }
 $h_ju_regex_IndicesBuilder$Parser.prototype = $p;
-$p.qx = (function() {
+$p.qy = (function() {
   return (((this.eT.length | 0) - 1) | 0);
 });
 var $d_ju_regex_IndicesBuilder$Parser = new $TypeData().i($c_ju_regex_IndicesBuilder$Parser, "java.util.regex.IndicesBuilder$Parser", ({
@@ -1729,7 +1729,7 @@ function $p_ju_regex_PatternCompiler__parseError__T__E($thiz, desc) {
   throw new $c_ju_regex_PatternSyntaxException(desc, $thiz.aO, $thiz.b);
 }
 function $p_ju_regex_PatternCompiler__processLeadingEmbeddedFlags__V($thiz) {
-  var m = $m_ju_regex_PatternCompiler$().l2.exec($thiz.aO);
+  var m = $m_ju_regex_PatternCompiler$().l3.exec($thiz.aO);
   if ((m !== null)) {
     var x = m[1];
     if ((x !== (void 0))) {
@@ -1737,7 +1737,7 @@ function $p_ju_regex_PatternCompiler__processLeadingEmbeddedFlags__V($thiz) {
       var i = 0;
       while ((i < end)) {
         var value = i;
-        $thiz.Q = ($thiz.Q | $m_ju_regex_PatternCompiler$().nA(x.charCodeAt(value)));
+        $thiz.Q = ($thiz.Q | $m_ju_regex_PatternCompiler$().nB(x.charCodeAt(value)));
         i = ((1 + i) | 0);
       }
     }
@@ -1750,7 +1750,7 @@ function $p_ju_regex_PatternCompiler__processLeadingEmbeddedFlags__V($thiz) {
       var i$1 = 0;
       while ((i$1 < end$1)) {
         var value$1 = i$1;
-        $thiz.Q = ($thiz.Q & (~$m_ju_regex_PatternCompiler$().nA(x$1.charCodeAt(value$1))));
+        $thiz.Q = ($thiz.Q & (~$m_ju_regex_PatternCompiler$().nB(x$1.charCodeAt(value$1))));
         i$1 = ((1 + i$1) | 0);
       }
     }
@@ -1814,7 +1814,7 @@ function $p_ju_regex_PatternCompiler__skipComments__V($thiz) {
           break;
         }
         case 35: {
-          $thiz.k6();
+          $thiz.k7();
           continue;
           break;
         }
@@ -1912,7 +1912,7 @@ function $p_ju_regex_PatternCompiler__buildPossessiveQuantifier__I__T__T__T($thi
     }
     i = ((1 + i) | 0);
   }
-  var amendedToken = compiledToken.replace($m_ju_regex_PatternCompiler$().l3, ((arg1$2, arg2$2, arg3$2) => {
+  var amendedToken = compiledToken.replace($m_ju_regex_PatternCompiler$().l4, ((arg1$2, arg2$2, arg3$2) => {
     var num = arg2$2.length;
     var t = ((num >>> 31) | 0);
     if (((((1 & ((num + t) | 0)) - t) | 0) === 0)) {
@@ -2254,27 +2254,27 @@ function $p_ju_regex_PatternCompiler__parsePredefinedCharacterClass__C__ju_regex
   switch (dispatchChar) {
     case 100:
     case 68: {
-      var positive = $m_ju_regex_PatternCompiler$().kW;
+      var positive = $m_ju_regex_PatternCompiler$().kX;
       break;
     }
     case 104:
     case 72: {
-      var positive = $m_ju_regex_PatternCompiler$().kZ;
+      var positive = $m_ju_regex_PatternCompiler$().l0;
       break;
     }
     case 115:
     case 83: {
-      var positive = $m_ju_regex_PatternCompiler$().kX;
+      var positive = $m_ju_regex_PatternCompiler$().kY;
       break;
     }
     case 118:
     case 86: {
-      var positive = $m_ju_regex_PatternCompiler$().l0;
+      var positive = $m_ju_regex_PatternCompiler$().l1;
       break;
     }
     case 119:
     case 87: {
-      var positive = $m_ju_regex_PatternCompiler$().kY;
+      var positive = $m_ju_regex_PatternCompiler$().kZ;
       break;
     }
     case 112:
@@ -2287,7 +2287,7 @@ function $p_ju_regex_PatternCompiler__parsePredefinedCharacterClass__C__ju_regex
       throw new $c_jl_AssertionError($bC(dispatchChar));
     }
   }
-  return ((dispatchChar >= 97) ? positive : positive.qm());
+  return ((dispatchChar >= 97) ? positive : positive.qn());
 }
 function $p_ju_regex_PatternCompiler__parsePCharacterClass__ju_regex_PatternCompiler$CompiledCharClass($thiz) {
   var pattern = $thiz.aO;
@@ -2331,14 +2331,14 @@ function $p_ju_regex_PatternCompiler__compileCharacterClass__T($thiz) {
       switch (x1) {
         case 93: {
           $thiz.b = ((1 + $thiz.b) | 0);
-          return builder.pC();
+          return builder.pD();
           break;
         }
         case 38: {
           $thiz.b = ((1 + $thiz.b) | 0);
           if ((($thiz.b !== len) && (pattern.charCodeAt($thiz.b) === 38))) {
             $thiz.b = ((1 + $thiz.b) | 0);
-            builder.qU();
+            builder.qW();
             break matchResult;
           } else {
             $p_ju_regex_PatternCompiler__processRangeOrSingleCodePoint$1__I__I__T__ju_regex_PatternCompiler$CharacterClassBuilder__V($thiz, 38, len, pattern, builder);
@@ -2371,7 +2371,7 @@ function $p_ju_regex_PatternCompiler__compileCharacterClass__T($thiz) {
             case 87:
             case 112:
             case 80: {
-              builder.oM($p_ju_regex_PatternCompiler__parsePredefinedCharacterClass__C__ju_regex_PatternCompiler$CompiledCharClass($thiz, c2));
+              builder.oN($p_ju_regex_PatternCompiler__parsePredefinedCharacterClass__C__ju_regex_PatternCompiler$CompiledCharClass($thiz, c2));
               break matchResult;
               break;
             }
@@ -2382,7 +2382,7 @@ function $p_ju_regex_PatternCompiler__compileCharacterClass__T($thiz) {
               if ((end < 0)) {
                 $p_ju_regex_PatternCompiler__parseError__T__E($thiz, "Unclosed character class");
               }
-              builder.oO(pattern, $thiz.b, end);
+              builder.oP(pattern, $thiz.b, end);
               $thiz.b = ((2 + end) | 0);
               break matchResult;
               break;
@@ -2408,7 +2408,7 @@ function $p_ju_regex_PatternCompiler__compileCharacterClass__T($thiz) {
         }
         case 35: {
           if (((4 & $thiz.Q) !== 0)) {
-            $thiz.k6();
+            $thiz.k7();
             break matchResult;
           }
           break;
@@ -2519,7 +2519,7 @@ function $p_ju_regex_PatternCompiler__processRangeOrSingleCodePoint$1__I__I__T__
       if ((endCodePoint < startCodePoint)) {
         $p_ju_regex_PatternCompiler__parseError__T__E($thiz, "Illegal character range");
       }
-      builder$1.oN(startCodePoint, endCodePoint);
+      builder$1.oO(startCodePoint, endCodePoint);
     }
   } else {
     builder$1.ic(startCodePoint);
@@ -2548,7 +2548,7 @@ $p.constructor = $c_ju_regex_PatternCompiler;
 function $h_ju_regex_PatternCompiler() {
 }
 $h_ju_regex_PatternCompiler.prototype = $p;
-$p.pf = (function() {
+$p.pg = (function() {
   if (((256 & this.Q) !== 0)) {
     this.Q = (64 | this.Q);
   }
@@ -2620,7 +2620,7 @@ $p.hk = (function(insideGroup) {
         }
         case 35: {
           if (((4 & this.Q) !== 0)) {
-            this.k6();
+            this.k7();
             break matchResult;
           }
           break;
@@ -2676,7 +2676,7 @@ $p.hk = (function(insideGroup) {
   }
   return result;
 });
-$p.k6 = (function() {
+$p.k7 = (function() {
   var pattern = this.aO;
   var len = pattern.length;
   while (true) {
@@ -2707,37 +2707,37 @@ function $p_ju_regex_PatternCompiler$__featureTest__T__Z($thiz, flags) {
 }
 /** @constructor */
 function $c_ju_regex_PatternCompiler$() {
-  this.l2 = null;
   this.l3 = null;
+  this.l4 = null;
+  this.ol = false;
   this.ok = false;
-  this.oj = false;
   this.iR = false;
-  this.l1 = false;
-  this.kW = null;
-  this.og = null;
-  this.kZ = null;
+  this.l2 = false;
   this.kX = null;
   this.oh = null;
   this.l0 = null;
   this.kY = null;
   this.oi = null;
+  this.l1 = null;
+  this.kZ = null;
+  this.oj = null;
   this.iS = null;
-  this.ol = null;
+  this.om = null;
   $n_ju_regex_PatternCompiler$ = this;
-  this.l2 = new RegExp("^\\(\\?([idmsuxU]*)(?:-([idmsuxU]*))?\\)");
-  this.l3 = new RegExp("(\\\\+)(\\d+)", "g");
+  this.l3 = new RegExp("^\\(\\?([idmsuxU]*)(?:-([idmsuxU]*))?\\)");
+  this.l4 = new RegExp("(\\\\+)(\\d+)", "g");
+  this.ol = true;
   this.ok = true;
-  this.oj = true;
   this.iR = $p_ju_regex_PatternCompiler$__featureTest__T__Z(this, "us");
-  this.l1 = $p_ju_regex_PatternCompiler$__featureTest__T__Z(this, "d");
-  this.kW = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "0-9");
-  this.og = new $c_ju_regex_PatternCompiler$CompiledCharClass(0, "Nd");
-  this.kZ = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "\t \u00a0\u1680\u180e\u2000-\u200a\u202f\u205f\u3000");
-  this.kX = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "\t-\r ");
-  this.oh = new $c_ju_regex_PatternCompiler$CompiledCharClass(0, "White_Space");
-  this.l0 = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "\n-\r\u0085\u2028\u2029");
-  this.kY = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "a-zA-Z_0-9");
-  this.oi = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "\\p{Alphabetic}\\p{Mn}\\p{Me}\\p{Mc}\\p{Nd}\\p{Pc}\\p{Join_Control}");
+  this.l2 = $p_ju_regex_PatternCompiler$__featureTest__T__Z(this, "d");
+  this.kX = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "0-9");
+  this.oh = new $c_ju_regex_PatternCompiler$CompiledCharClass(0, "Nd");
+  this.l0 = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "\t \u00a0\u1680\u180e\u2000-\u200a\u202f\u205f\u3000");
+  this.kY = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "\t-\r ");
+  this.oi = new $c_ju_regex_PatternCompiler$CompiledCharClass(0, "White_Space");
+  this.l1 = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "\n-\r\u0085\u2028\u2029");
+  this.kZ = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "a-zA-Z_0-9");
+  this.oj = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "\\p{Alphabetic}\\p{Mn}\\p{Me}\\p{Mc}\\p{Nd}\\p{Pc}\\p{Join_Control}");
   var r = ({});
   var value = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "a-z");
   r.Lower = value;
@@ -2766,7 +2766,7 @@ function $c_ju_regex_PatternCompiler$() {
   var value$12 = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "\t-\r ");
   r.Space = value$12;
   this.iS = r;
-  this.ol = new RegExp("(?:^|_)[a-z]", "g");
+  this.om = new RegExp("(?:^|_)[a-z]", "g");
 }
 $p = $c_ju_regex_PatternCompiler$.prototype = new $h_O();
 $p.constructor = $c_ju_regex_PatternCompiler$;
@@ -2774,10 +2774,10 @@ $p.constructor = $c_ju_regex_PatternCompiler$;
 function $h_ju_regex_PatternCompiler$() {
 }
 $h_ju_regex_PatternCompiler$.prototype = $p;
-$p.mY = (function(regex, flags) {
-  return new $c_ju_regex_PatternCompiler(regex, flags).pf();
+$p.mZ = (function(regex, flags) {
+  return new $c_ju_regex_PatternCompiler(regex, flags).pg();
 });
-$p.nA = (function(c) {
+$p.nB = (function(c) {
   switch (c) {
     case 105: {
       return 2;
@@ -2866,17 +2866,17 @@ $p.constructor = $c_ju_regex_PatternCompiler$CharacterClassBuilder;
 function $h_ju_regex_PatternCompiler$CharacterClassBuilder() {
 }
 $h_ju_regex_PatternCompiler$CharacterClassBuilder.prototype = $p;
-$p.pC = (function() {
+$p.pD = (function() {
   var conjunct = $p_ju_regex_PatternCompiler$CharacterClassBuilder__conjunctResult__T(this);
   return ((this.fY === "") ? conjunct : ((("(?:" + this.fY) + conjunct) + ")"));
 });
-$p.qU = (function() {
+$p.qW = (function() {
   var conjunct = $p_ju_regex_PatternCompiler$CharacterClassBuilder__conjunctResult__T(this);
   this.fY = (this.fY + (this.iU ? (conjunct + "|") : (("(?=" + conjunct) + ")")));
   this.ca = "";
   this.Y = "";
 });
-$p.oM = (function(cls) {
+$p.oN = (function(cls) {
   var x1 = cls.hG;
   switch (x1) {
     case 0: {
@@ -2900,7 +2900,7 @@ $p.oM = (function(cls) {
     }
   }
 });
-$p.oO = (function(str, start, end) {
+$p.oP = (function(str, start, end) {
   var i = start;
   while ((i !== end)) {
     var codePoint = $f_T__codePointAt__I__I(str, i);
@@ -2923,7 +2923,7 @@ $p.ic = (function(codePoint) {
     }
   }
 });
-$p.oN = (function(startCodePoint, endCodePoint) {
+$p.oO = (function(startCodePoint, endCodePoint) {
   var s = (($p_ju_regex_PatternCompiler$CharacterClassBuilder__literalCodePoint__I__T(this, startCodePoint) + "-") + $p_ju_regex_PatternCompiler$CharacterClassBuilder__literalCodePoint__I__T(this, endCodePoint));
   if ((((-1024) & startCodePoint) === 56320)) {
     this.Y = (s + this.Y);
@@ -2974,7 +2974,7 @@ $p.constructor = $c_ju_regex_PatternCompiler$CompiledCharClass;
 function $h_ju_regex_PatternCompiler$CompiledCharClass() {
 }
 $h_ju_regex_PatternCompiler$CompiledCharClass.prototype = $p;
-$p.qm = (function() {
+$p.qn = (function() {
   return ((!this.iV) ? $p_ju_regex_PatternCompiler$CompiledCharClass__negated$lzycompute__ju_regex_PatternCompiler$CompiledCharClass(this) : this.iW);
 });
 var $d_ju_regex_PatternCompiler$CompiledCharClass = new $TypeData().i($c_ju_regex_PatternCompiler$CompiledCharClass, "java.util.regex.PatternCompiler$CompiledCharClass", ({
@@ -2989,14 +2989,14 @@ $p.constructor = $c_Lmain$package$;
 function $h_Lmain$package$() {
 }
 $h_Lmain$package$.prototype = $p;
-$p.ki = (function() {
+$p.kj = (function() {
   document.addEventListener("DOMContentLoaded", ((e$2) => {
     if ((document.location.hash === "")) {
       document.location.hash = "#muntabot";
     }
-    $m_Lshared_App$().nU($m_sc_ArrayOps$().nt($f_T__split__T__I__AT(document.location.hash, "/", 0)));
+    $m_Lshared_App$().nV($m_sc_ArrayOps$().nu($f_T__split__T__I__AT(document.location.hash, "/", 0)));
     window.onhashchange = ((e$2$1) => {
-      $m_Lshared_App$().nU($m_sc_ArrayOps$().nt($f_T__split__T__I__AT(document.location.hash, "/", 0)));
+      $m_Lshared_App$().nV($m_sc_ArrayOps$().nu($f_T__split__T__I__AT(document.location.hash, "/", 0)));
     });
   }));
 });
@@ -3011,16 +3011,16 @@ function $m_Lmain$package$() {
   return $n_Lmain$package$;
 }
 function $s_RTLong__remainderUnsigned__I__I__I__I__J(alo, ahi, blo, bhi) {
-  return $m_RTLong$().qE(alo, ahi, blo, bhi);
+  return $m_RTLong$().qF(alo, ahi, blo, bhi);
 }
 function $s_RTLong__remainder__I__I__I__I__J(alo, ahi, blo, bhi) {
-  return $m_RTLong$().qD(alo, ahi, blo, bhi);
+  return $m_RTLong$().qE(alo, ahi, blo, bhi);
 }
 function $s_RTLong__divideUnsigned__I__I__I__I__J(alo, ahi, blo, bhi) {
-  return $m_RTLong$().pr(alo, ahi, blo, bhi);
+  return $m_RTLong$().ps(alo, ahi, blo, bhi);
 }
 function $s_RTLong__divide__I__I__I__I__J(alo, ahi, blo, bhi) {
-  return $m_RTLong$().pq(alo, ahi, blo, bhi);
+  return $m_RTLong$().pr(alo, ahi, blo, bhi);
 }
 function $s_RTLong__fromDoubleBits__D__O__J(value, fpBitsDataView) {
   fpBitsDataView.setFloat64(0, value, true);
@@ -3029,7 +3029,7 @@ function $s_RTLong__fromDoubleBits__D__O__J(value, fpBitsDataView) {
   return $bL(lo, hi);
 }
 function $s_RTLong__fromDouble__D__J(value) {
-  return $m_RTLong$().nn(value);
+  return $m_RTLong$().no(value);
 }
 function $s_RTLong__fromUnsignedInt__I__J(value) {
   return $bL(value, 0);
@@ -3051,7 +3051,7 @@ function $s_RTLong__toInt__I__I__I(lo, hi) {
   return lo;
 }
 function $s_RTLong__toString__I__I__T(lo, hi) {
-  return $m_RTLong$().kn(lo, hi);
+  return $m_RTLong$().ko(lo, hi);
 }
 function $s_RTLong__bitsToDouble__I__I__O__D(lo, hi, fpBitsDataView) {
   fpBitsDataView.setInt32(0, lo, true);
@@ -3150,7 +3150,7 @@ $p.constructor = $c_RTLong$;
 function $h_RTLong$() {
 }
 $h_RTLong$.prototype = $p;
-$p.kn = (function(lo, hi) {
+$p.ko = (function(lo, hi) {
   if ((hi === (lo >> 31))) {
     return ("" + lo);
   } else if ((((-2097152) & (hi ^ (hi >> 10))) === 0)) {
@@ -3175,7 +3175,7 @@ $p.kn = (function(lo, hi) {
     return ((hi < 0) ? ("-" + s) : s);
   }
 });
-$p.nn = (function(value) {
+$p.no = (function(value) {
   if ((value < (-9.223372036854776E18))) {
     return $bL(0, (-2147483648));
   } else if ((value >= 9.223372036854776E18)) {
@@ -3187,7 +3187,7 @@ $p.nn = (function(value) {
     return $bL(rawLo, hi);
   }
 });
-$p.pq = (function(alo, ahi, blo, bhi) {
+$p.pr = (function(alo, ahi, blo, bhi) {
   var sign = (ahi >> 31);
   var xlo = (alo ^ sign);
   var rlo = ((xlo - sign) | 0);
@@ -3235,7 +3235,7 @@ $p.pq = (function(alo, ahi, blo, bhi) {
     return $bL(lo$4, hi$4);
   }
 });
-$p.pr = (function(alo, ahi, blo, bhi) {
+$p.ps = (function(alo, ahi, blo, bhi) {
   if (((bhi | ((-2097152) & blo)) === 0)) {
     var quotHi = (((ahi >>> 0) / ($checkIntDivisor(blo) >>> 0)) | 0);
     var k = ((ahi - Math.imul(blo, quotHi)) | 0);
@@ -3269,7 +3269,7 @@ $p.pr = (function(alo, ahi, blo, bhi) {
     return $bL(1, 0);
   }
 });
-$p.qD = (function(alo, ahi, blo, bhi) {
+$p.qE = (function(alo, ahi, blo, bhi) {
   var sign = (ahi >> 31);
   var xlo = (alo ^ sign);
   var rlo = ((xlo - sign) | 0);
@@ -3320,7 +3320,7 @@ $p.qD = (function(alo, ahi, blo, bhi) {
     return $bL(absR_$_lo, absR_$_hi);
   }
 });
-$p.qE = (function(alo, ahi, blo, bhi) {
+$p.qF = (function(alo, ahi, blo, bhi) {
   if (((bhi | ((-2097152) & blo)) === 0)) {
     var k$2 = (((ahi >>> 0) % ($checkIntDivisor(blo) >>> 0)) | 0);
     var quotLo$2 = ((((4.294967296E9 * k$2) + (alo >>> 0.0)) / blo) | 0.0);
@@ -3371,10 +3371,10 @@ function $m_RTLong$() {
 }
 function $s_Lrun__main__AT__V(args) {
   try {
-    $m_Lmain$package$().ki();
+    $m_Lmain$package$().kj();
   } catch (e) {
     if (false) {
-      $m_s_util_CommandLineParser$().qT(e);
+      $m_s_util_CommandLineParser$().qV(e);
     } else {
       throw e;
     }
@@ -3421,7 +3421,7 @@ $p.constructor = $c_s_Array$;
 function $h_s_Array$() {
 }
 $h_s_Array$.prototype = $p;
-$p.nh = (function(it, evidence$1) {
+$p.ni = (function(it, evidence$1) {
   var n = it.o();
   if ((n > (-1))) {
     var elements = evidence$1.bu(n);
@@ -3458,7 +3458,7 @@ $p.hc = (function(src, srcPos, dest, destPos, length) {
     $p_s_Array$__slowcopy__O__I__O__I__I__V(this, src, srcPos, dest, destPos, length);
   }
 });
-$p.nb = (function(xs, ys) {
+$p.nc = (function(xs, ys) {
   if ((xs === ys)) {
     return true;
   }
@@ -3520,13 +3520,13 @@ function $h_s_LowPriorityImplicits2() {
 $h_s_LowPriorityImplicits2.prototype = $p;
 /** @constructor */
 function $c_s_PartialFunction$() {
+  this.lf = null;
+  this.op = null;
   this.le = null;
-  this.oo = null;
-  this.ld = null;
   $n_s_PartialFunction$ = this;
-  this.le = new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((_$2$2) => this.le));
-  this.oo = new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((_$3$2) => false));
-  this.ld = new $c_s_PartialFunction$$anon$1();
+  this.lf = new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((_$2$2) => this.lf));
+  this.op = new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((_$3$2) => false));
+  this.le = new $c_s_PartialFunction$$anon$1();
 }
 $p = $c_s_PartialFunction$.prototype = new $h_O();
 $p.constructor = $c_s_PartialFunction$;
@@ -3546,9 +3546,9 @@ function $m_s_PartialFunction$() {
 }
 /** @constructor */
 function $c_sc_ArrayOps$() {
-  this.lh = null;
+  this.li = null;
   $n_sc_ArrayOps$ = this;
-  this.lh = new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$1$2$2) => $m_sc_ArrayOps$().lh));
+  this.li = new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$1$2$2) => $m_sc_ArrayOps$().li));
 }
 $p = $c_sc_ArrayOps$.prototype = new $h_O();
 $p.constructor = $c_sc_ArrayOps$;
@@ -3556,14 +3556,14 @@ $p.constructor = $c_sc_ArrayOps$;
 function $h_sc_ArrayOps$() {
 }
 $h_sc_ArrayOps$.prototype = $p;
-$p.nt = (function(this$) {
+$p.nu = (function(this$) {
   if (($m_jl_reflect_Array$().bt(this$) !== 0)) {
     return $m_sr_ScalaRunTime$().d2(this$, 0);
   } else {
     throw $ct_ju_NoSuchElementException__T__(new $c_ju_NoSuchElementException(), "head of empty array");
   }
 });
-$p.r4 = (function(this$) {
+$p.r6 = (function(this$) {
   var b = new ($d_T2.r().C)($m_jl_reflect_Array$().bt(this$));
   var i = 0;
   while ((i < $m_jl_reflect_Array$().bt(this$))) {
@@ -3782,9 +3782,9 @@ function $p_sc_IterableOnceOps__loop$1__F2__sc_IndexedSeq__I__I__O__O($thiz, op$
 }
 /** @constructor */
 function $c_sc_Iterator$ConcatIteratorCell(head, tail) {
-  this.lt = null;
+  this.lu = null;
   this.g9 = null;
-  this.lt = head;
+  this.lu = head;
   this.g9 = tail;
 }
 $p = $c_sc_Iterator$ConcatIteratorCell.prototype = new $h_O();
@@ -3793,17 +3793,17 @@ $p.constructor = $c_sc_Iterator$ConcatIteratorCell;
 function $h_sc_Iterator$ConcatIteratorCell() {
 }
 $h_sc_Iterator$ConcatIteratorCell.prototype = $p;
-$p.pV = (function() {
-  return this.lt.an().d();
+$p.pW = (function() {
+  return this.lu.an().d();
 });
 var $d_sc_Iterator$ConcatIteratorCell = new $TypeData().i($c_sc_Iterator$ConcatIteratorCell, "scala.collection.Iterator$ConcatIteratorCell", ({
   eg: 1
 }));
 /** @constructor */
 function $c_sc_StringOps$() {
-  this.lw = null;
+  this.lx = null;
   $n_sc_StringOps$ = this;
-  this.lw = new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((_$1$2) => this.lw));
+  this.lx = new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((_$1$2) => this.lx));
 }
 $p = $c_sc_StringOps$.prototype = new $h_O();
 $p.constructor = $c_sc_StringOps$;
@@ -3811,14 +3811,14 @@ $p.constructor = $c_sc_StringOps$;
 function $h_sc_StringOps$() {
 }
 $h_sc_StringOps$.prototype = $p;
-$p.qA = (function(this$) {
+$p.qB = (function(this$) {
   return $ct_s_util_matching_Regex__T__sci_Seq__(new $c_s_util_matching_Regex(), this$, new $c_sjsr_WrappedVarArgs([]));
 });
-$p.qJ = (function(this$, arg) {
-  return (false ? arg.rg() : arg);
+$p.qK = (function(this$, arg) {
+  return (false ? arg.ri() : arg);
 });
-$p.pJ = (function(this$, args) {
-  return $m_jl_String$().pH(this$, $m_sr_Arrays$().qP(args.x(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((arg$2) => this.qJ(this$, arg$2)))), $d_O.l()));
+$p.pK = (function(this$, args) {
+  return $m_jl_String$().pI(this$, $m_sr_Arrays$().qQ(args.x(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((arg$2) => this.qK(this$, arg$2)))), $d_O.l()));
 });
 var $d_sc_StringOps$ = new $TypeData().i($c_sc_StringOps$, "scala.collection.StringOps$", ({
   el: 1
@@ -3839,7 +3839,7 @@ function $p_sc_StringParsers$__step$1__I__T__I__I__Z__s_Option($thiz, len$2, fro
     } else if ((agg$tailLocal2 < (-214748364))) {
       return $m_s_None$();
     } else {
-      var digit = $m_jl_Character$().jM(from$2.charCodeAt(i$tailLocal2), 10);
+      var digit = $m_jl_Character$().jN(from$2.charCodeAt(i$tailLocal2), 10);
       if (((digit === (-1)) || ((((-214748364) ^ agg$tailLocal2) | (9 ^ digit)) === 0))) {
         return $m_s_None$();
       } else {
@@ -3860,13 +3860,13 @@ $p.constructor = $c_sc_StringParsers$;
 function $h_sc_StringParsers$() {
 }
 $h_sc_StringParsers$.prototype = $p;
-$p.nI = (function(from) {
+$p.nJ = (function(from) {
   var len = from.length;
   if ((len === 0)) {
     return $m_s_None$();
   } else {
     var first = from.charCodeAt(0);
-    var v = $m_jl_Character$().jM(first, 10);
+    var v = $m_jl_Character$().jN(first, 10);
     return ((len === 1) ? ((v > (-1)) ? new $c_s_Some(v) : $m_s_None$()) : ((v > (-1)) ? $p_sc_StringParsers$__step$1__I__T__I__I__Z__s_Option(this, len, from, 1, ((-v) | 0), true) : ((first === 43) ? $p_sc_StringParsers$__step$1__I__T__I__I__Z__s_Option(this, len, from, 1, 0, true) : ((first === 45) ? $p_sc_StringParsers$__step$1__I__T__I__I__Z__s_Option(this, len, from, 1, 0, false) : $m_s_None$()))));
   }
 });
@@ -3889,7 +3889,7 @@ $p.constructor = $c_scg_CommonErrors$;
 function $h_scg_CommonErrors$() {
 }
 $h_scg_CommonErrors$.prototype = $p;
-$p.k1 = (function(index, max) {
+$p.k2 = (function(index, max) {
   return $ct_jl_IndexOutOfBoundsException__T__(new $c_jl_IndexOutOfBoundsException(), (((index + " is out of bounds (min 0, max ") + max) + ")"));
 });
 var $d_scg_CommonErrors$ = new $TypeData().i($c_scg_CommonErrors$, "scala.collection.generic.CommonErrors$", ({
@@ -3904,11 +3904,11 @@ function $m_scg_CommonErrors$() {
 }
 /** @constructor */
 function $c_sci_IndexedSeqDefaults$() {
-  this.lF = 0;
+  this.lG = 0;
   $n_sci_IndexedSeqDefaults$ = this;
   try {
     $m_sc_StringOps$();
-    var $x_1 = $m_jl_Integer$().is($m_jl_System$SystemProperties$().jZ("scala.collection.immutable.IndexedSeq.defaultApplyPreferredMaxLength", "64"), 10, 214748364);
+    var $x_1 = $m_jl_Integer$().is($m_jl_System$SystemProperties$().k0("scala.collection.immutable.IndexedSeq.defaultApplyPreferredMaxLength", "64"), 10, 214748364);
   } catch (e) {
     if (false) {
       var $x_1 = 64;
@@ -3917,7 +3917,7 @@ function $c_sci_IndexedSeqDefaults$() {
       throw e;
     }
   }
-  this.lF = $x_1;
+  this.lG = $x_1;
 }
 $p = $c_sci_IndexedSeqDefaults$.prototype = new $h_O();
 $p.constructor = $c_sci_IndexedSeqDefaults$;
@@ -3964,14 +3964,14 @@ $p.constructor = $c_sci_LazyList$LazyBuilder$DeferredState;
 function $h_sci_LazyList$LazyBuilder$DeferredState() {
 }
 $h_sci_LazyList$LazyBuilder$DeferredState.prototype = $p;
-$p.jP = (function() {
+$p.jQ = (function() {
   var state = this.j8;
   if ((state === null)) {
     throw $ct_jl_IllegalStateException__T__(new $c_jl_IllegalStateException(), "uninitialized");
   }
   return state.an();
 });
-$p.k2 = (function(state) {
+$p.k3 = (function(state) {
   if ((this.j8 !== null)) {
     throw $ct_jl_IllegalStateException__T__(new $c_jl_IllegalStateException(), "already initialized");
   }
@@ -4001,10 +4001,10 @@ function $m_sci_LazyList$MidEvaluation$() {
 }
 /** @constructor */
 function $c_sci_MapNode$() {
-  this.lK = null;
+  this.lL = null;
   $n_sci_MapNode$ = this;
   $m_s_reflect_ManifestFactory$IntManifest$();
-  this.lK = new $c_sci_BitmapIndexedMapNode(0, 0, new $ac_O(0), new $ac_I(0), 0, 0);
+  this.lL = new $c_sci_BitmapIndexedMapNode(0, 0, new $ac_O(0), new $ac_I(0), 0, 0);
 }
 $p = $c_sci_MapNode$.prototype = new $h_O();
 $p.constructor = $c_sci_MapNode$;
@@ -4048,7 +4048,7 @@ $p.iz = (function(as, ix) {
   as.q(srcPos, result, ix, length);
   return result;
 });
-$p.nv = (function(as, ix, elem) {
+$p.nw = (function(as, ix, elem) {
   if ((ix < 0)) {
     throw $p_sci_Node__arrayIndexOutOfBounds__O__I__jl_ArrayIndexOutOfBoundsException(this, as, ix);
   }
@@ -4102,10 +4102,10 @@ function $m_sci_Node$() {
 }
 /** @constructor */
 function $c_sci_SetNode$() {
-  this.lP = null;
+  this.lQ = null;
   $n_sci_SetNode$ = this;
   $m_s_reflect_ManifestFactory$IntManifest$();
-  this.lP = new $c_sci_BitmapIndexedSetNode(0, 0, new $ac_O(0), new $ac_I(0), 0, 0);
+  this.lQ = new $c_sci_BitmapIndexedSetNode(0, 0, new $ac_O(0), new $ac_I(0), 0, 0);
 }
 $p = $c_sci_SetNode$.prototype = new $h_O();
 $p.constructor = $c_sci_SetNode$;
@@ -4130,14 +4130,14 @@ function $c_sci_VectorStatics$() {
   this.cX = null;
   this.fg = null;
   this.je = null;
-  this.lS = null;
+  this.lT = null;
   $n_sci_VectorStatics$ = this;
   this.jd = new $ac_O(0);
   this.bE = new ($d_O.r().r().C)(0);
   this.cX = new ($d_O.r().r().r().C)(0);
   this.fg = new ($d_O.r().r().r().r().C)(0);
   this.je = new ($d_O.r().r().r().r().r().C)(0);
-  this.lS = new ($d_O.r().r().r().r().r().r().C)(0);
+  this.lT = new ($d_O.r().r().r().r().r().r().C)(0);
 }
 $p = $c_sci_VectorStatics$.prototype = new $h_O();
 $p.constructor = $c_sci_VectorStatics$;
@@ -4186,13 +4186,13 @@ $p.cu = (function(a, f) {
     var v1 = a.a[i];
     var v2 = f.f(v1);
     if ((!Object.is(v1, v2))) {
-      return this.qh(a, f, i, v2);
+      return this.qi(a, f, i, v2);
     }
     i = ((1 + i) | 0);
   }
   return a;
 });
-$p.qh = (function(a, f, at, v2) {
+$p.qi = (function(a, f, at, v2) {
   var ac = new $ac_O(a.a.length);
   if ((at > 0)) {
     a.q(0, ac, 0, at);
@@ -4214,14 +4214,14 @@ $p.a9 = (function(n, a, f) {
       var v1 = a.a[i];
       var v2 = this.a9(((n - 1) | 0), v1, f);
       if ((v1 !== v2)) {
-        return this.qi(n, a, f, i, v2);
+        return this.qj(n, a, f, i, v2);
       }
       i = ((1 + i) | 0);
     }
     return a;
   }
 });
-$p.qi = (function(n, a, f, at, v2) {
+$p.qj = (function(n, a, f, at, v2) {
   var ac = $objectGetClass(a).ac.Q().ac.U(a.a.length);
   if ((at > 0)) {
     a.q(0, ac, 0, at);
@@ -4347,7 +4347,7 @@ $p.constructor = $c_scm_HashSet$Node;
 function $h_scm_HashSet$Node() {
 }
 $h_scm_HashSet$Node.prototype = $p;
-$p.pB = (function(k, h) {
+$p.pC = (function(k, h) {
   var \u03b4this$tailLocal1 = this;
   while (true) {
     if (((h === \u03b4this$tailLocal1.dt) && $m_sr_BoxesRunTime$().i(k, \u03b4this$tailLocal1.fj))) {
@@ -4374,7 +4374,7 @@ $p.constructor = $c_scm_MutationTracker$;
 function $h_scm_MutationTracker$() {
 }
 $h_scm_MutationTracker$.prototype = $p;
-$p.mX = (function(expectedCount, actualCount, message) {
+$p.mY = (function(expectedCount, actualCount, message) {
   if ((actualCount !== expectedCount)) {
     throw new $c_ju_ConcurrentModificationException(message);
   }
@@ -4391,33 +4391,33 @@ function $m_scm_MutationTracker$() {
 }
 /** @constructor */
 function $c_s_reflect_ClassTag$() {
-  this.ov = null;
-  this.oE = null;
   this.ow = null;
-  this.oz = null;
-  this.oA = null;
-  this.oy = null;
-  this.ox = null;
-  this.ou = null;
   this.oF = null;
-  this.ot = null;
-  this.oD = null;
+  this.ox = null;
+  this.oA = null;
   this.oB = null;
+  this.oz = null;
+  this.oy = null;
+  this.ov = null;
+  this.oG = null;
+  this.ou = null;
+  this.oE = null;
   this.oC = null;
+  this.oD = null;
   $n_s_reflect_ClassTag$ = this;
-  this.ov = $m_s_reflect_ManifestFactory$ByteManifest$();
-  this.oE = $m_s_reflect_ManifestFactory$ShortManifest$();
-  this.ow = $m_s_reflect_ManifestFactory$CharManifest$();
-  this.oz = $m_s_reflect_ManifestFactory$IntManifest$();
-  this.oA = $m_s_reflect_ManifestFactory$LongManifest$();
-  this.oy = $m_s_reflect_ManifestFactory$FloatManifest$();
-  this.ox = $m_s_reflect_ManifestFactory$DoubleManifest$();
-  this.ou = $m_s_reflect_ManifestFactory$BooleanManifest$();
-  this.oF = $m_s_reflect_ManifestFactory$UnitManifest$();
-  this.ot = $m_s_reflect_ManifestFactory$AnyManifest$();
-  this.oD = $m_s_reflect_ManifestFactory$ObjectManifest$();
-  this.oB = $m_s_reflect_ManifestFactory$NothingManifest$();
-  this.oC = $m_s_reflect_ManifestFactory$NullManifest$();
+  this.ow = $m_s_reflect_ManifestFactory$ByteManifest$();
+  this.oF = $m_s_reflect_ManifestFactory$ShortManifest$();
+  this.ox = $m_s_reflect_ManifestFactory$CharManifest$();
+  this.oA = $m_s_reflect_ManifestFactory$IntManifest$();
+  this.oB = $m_s_reflect_ManifestFactory$LongManifest$();
+  this.oz = $m_s_reflect_ManifestFactory$FloatManifest$();
+  this.oy = $m_s_reflect_ManifestFactory$DoubleManifest$();
+  this.ov = $m_s_reflect_ManifestFactory$BooleanManifest$();
+  this.oG = $m_s_reflect_ManifestFactory$UnitManifest$();
+  this.ou = $m_s_reflect_ManifestFactory$AnyManifest$();
+  this.oE = $m_s_reflect_ManifestFactory$ObjectManifest$();
+  this.oC = $m_s_reflect_ManifestFactory$NothingManifest$();
+  this.oD = $m_s_reflect_ManifestFactory$NullManifest$();
 }
 $p = $c_s_reflect_ClassTag$.prototype = new $h_O();
 $p.constructor = $c_s_reflect_ClassTag$;
@@ -4425,7 +4425,7 @@ $p.constructor = $c_s_reflect_ClassTag$;
 function $h_s_reflect_ClassTag$() {
 }
 $h_s_reflect_ClassTag$.prototype = $p;
-$p.jH = (function(runtimeClass1) {
+$p.jI = (function(runtimeClass1) {
   return ((runtimeClass1 === $d_B.l()) ? $m_s_reflect_ManifestFactory$ByteManifest$() : ((runtimeClass1 === $d_S.l()) ? $m_s_reflect_ManifestFactory$ShortManifest$() : ((runtimeClass1 === $d_C.l()) ? $m_s_reflect_ManifestFactory$CharManifest$() : ((runtimeClass1 === $d_I.l()) ? $m_s_reflect_ManifestFactory$IntManifest$() : ((runtimeClass1 === $d_J.l()) ? $m_s_reflect_ManifestFactory$LongManifest$() : ((runtimeClass1 === $d_F.l()) ? $m_s_reflect_ManifestFactory$FloatManifest$() : ((runtimeClass1 === $d_D.l()) ? $m_s_reflect_ManifestFactory$DoubleManifest$() : ((runtimeClass1 === $d_Z.l()) ? $m_s_reflect_ManifestFactory$BooleanManifest$() : ((runtimeClass1 === $d_V.l()) ? $m_s_reflect_ManifestFactory$UnitManifest$() : ((runtimeClass1 === $d_O.l()) ? $m_s_reflect_ManifestFactory$ObjectManifest$() : ((runtimeClass1 === $d_sr_Nothing$.l()) ? $m_s_reflect_ManifestFactory$NothingManifest$() : ((runtimeClass1 === $d_sr_Null$.l()) ? $m_s_reflect_ManifestFactory$NullManifest$() : new $c_s_reflect_ClassTag$GenericClassTag(runtimeClass1)))))))))))));
 });
 var $d_s_reflect_ClassTag$ = new $TypeData().i($c_s_reflect_ClassTag$, "scala.reflect.ClassTag$", ({
@@ -4447,7 +4447,7 @@ $p.constructor = $c_sr_Arrays$;
 function $h_sr_Arrays$() {
 }
 $h_sr_Arrays$.prototype = $p;
-$p.qP = (function(xs, clazz) {
+$p.qQ = (function(xs, clazz) {
   var length = xs.j();
   var arr = clazz.ac.U(length);
   xs.bR(arr, 0, 2147483647);
@@ -4473,11 +4473,11 @@ function $h_sr_BoxesRunTime$() {
 }
 $h_sr_BoxesRunTime$.prototype = $p;
 $p.i = (function(x, y) {
-  return ((x === y) || ($is_jl_Number(x) ? this.pw(x, y) : ((x instanceof $Char) ? this.pu(x, y) : ((x === null) ? (y === null) : $dp_equals__O__Z(x, y)))));
+  return ((x === y) || ($is_jl_Number(x) ? this.px(x, y) : ((x instanceof $Char) ? this.pv(x, y) : ((x === null) ? (y === null) : $dp_equals__O__Z(x, y)))));
 });
-$p.pw = (function(xn, y) {
+$p.px = (function(xn, y) {
   if ($is_jl_Number(y)) {
-    return this.pv(xn, y);
+    return this.pw(xn, y);
   } else if ((y instanceof $Char)) {
     if (((typeof xn) === "number")) {
       return ((+xn) === y.c);
@@ -4495,7 +4495,7 @@ $p.pw = (function(xn, y) {
     return ((xn === null) ? (y === null) : $dp_equals__O__Z(xn, y));
   }
 });
-$p.pv = (function(xn, yn) {
+$p.pw = (function(xn, yn) {
   if (((typeof xn) === "number")) {
     var x2 = (+xn);
     if (((typeof yn) === "number")) {
@@ -4527,7 +4527,7 @@ $p.pv = (function(xn, yn) {
     return ((xn === null) ? (yn === null) : $dp_equals__O__Z(xn, yn));
   }
 });
-$p.pu = (function(xc, y) {
+$p.pv = (function(xc, y) {
   if ((y instanceof $Char)) {
     return (xc.c === y.c);
   } else if ($is_jl_Number(y)) {
@@ -4675,7 +4675,7 @@ $p.bQ = (function(xs, idx, value) {
 $p.fy = (function(x) {
   return $f_sc_IterableOnceOps__mkString__T__T__T__T(x.cv(), (x.bI() + "("), ",", ")");
 });
-$p.pR = (function(xs) {
+$p.pS = (function(xs) {
   return ((xs === null) ? null : $m_sci_ArraySeq$().hu(xs));
 });
 var $d_sr_ScalaRunTime$ = new $TypeData().i($c_sr_ScalaRunTime$, "scala.runtime.ScalaRunTime$", ({
@@ -4712,9 +4712,9 @@ $p.dE = (function(hash, data) {
   return (hash ^ k);
 });
 $p.b3 = (function(hash, length) {
-  return this.p7((hash ^ length));
+  return this.p8((hash ^ length));
 });
-$p.p7 = (function(h0) {
+$p.p8 = (function(h0) {
   var h = h0;
   h = (h ^ ((h >>> 16) | 0));
   h = Math.imul((-2048144789), h);
@@ -4723,15 +4723,15 @@ $p.p7 = (function(h0) {
   h = (h ^ ((h >>> 16) | 0));
   return h;
 });
-$p.qe = (function(lv_$_lo, lv_$_hi) {
+$p.qf = (function(lv_$_lo, lv_$_hi) {
   return ((lv_$_hi === (lv_$_lo >> 31)) ? lv_$_lo : (lv_$_lo ^ lv_$_hi));
 });
-$p.ps = (function(dv) {
+$p.pt = (function(dv) {
   var iv = $doubleToInt(dv);
   if ((iv === dv)) {
     return iv;
   } else {
-    var $x_1 = $m_RTLong$().nn(dv);
+    var $x_1 = $m_RTLong$().no(dv);
     var lv_$_lo = $x_1.l;
     var lv_$_hi = $x_1.h;
     if ((((4.294967296E9 * lv_$_hi) + (lv_$_lo >>> 0.0)) === dv)) {
@@ -4754,10 +4754,10 @@ $p.C = (function(x) {
   if ((x === null)) {
     return 0;
   } else if (((typeof x) === "number")) {
-    return this.ps((+x));
+    return this.pt((+x));
   } else if ((x instanceof $Long)) {
     var $x_1 = $uJ(x);
-    return this.qe($x_1.l, $x_1.h);
+    return this.qf($x_1.l, $x_1.h);
   } else {
     return $dp_hashCode__I(x);
   }
@@ -4830,10 +4830,10 @@ $p.constructor = $c_s_util_CommandLineParser$;
 function $h_s_util_CommandLineParser$() {
 }
 $h_s_util_CommandLineParser$.prototype = $p;
-$p.qT = (function(err) {
-  var where = ((err.nu() === 0) ? "" : ((err.nu() === 1) ? " after first argument" : ((" after " + err.nu()) + " arguments")));
-  var x = ((("Illegal command line" + where) + ": ") + err.rb());
-  $m_s_Console$().qv().ny((x + "\n"));
+$p.qV = (function(err) {
+  var where = ((err.nv() === 0) ? "" : ((err.nv() === 1) ? " after first argument" : ((" after " + err.nv()) + " arguments")));
+  var x = ((("Illegal command line" + where) + ": ") + err.rd());
+  $m_s_Console$().qw().nz((x + "\n"));
 });
 var $d_s_util_CommandLineParser$ = new $TypeData().i($c_s_util_CommandLineParser$, "scala.util.CommandLineParser$", ({
   h9: 1
@@ -4897,7 +4897,7 @@ $p.hr = (function(hash) {
   h = (h ^ ((h >>> 16) | 0));
   return h;
 });
-$p.o8 = (function(x, y, seed) {
+$p.o9 = (function(x, y, seed) {
   var h = seed;
   h = this.A(h, $f_T__hashCode__I("Tuple2"));
   h = this.A(h, x);
@@ -4941,7 +4941,7 @@ $p.fO = (function(xs, seed) {
   h$2 = this.dE(h$2, c);
   return this.b3(h$2, n);
 });
-$p.qu = (function(xs, seed) {
+$p.qv = (function(xs, seed) {
   var it = xs.d();
   var h = seed;
   if ((!it.e())) {
@@ -5013,10 +5013,10 @@ $p.b2 = (function(a, seed) {
     }
   }
 });
-$p.qB = (function(start, step, last, seed) {
+$p.qC = (function(start, step, last, seed) {
   return this.hr(this.A(this.A(this.A(seed, start), step), last));
 });
-$p.pZ = (function(a, seed) {
+$p.q0 = (function(a, seed) {
   var h = seed;
   var l = a.j();
   switch (l) {
@@ -5054,7 +5054,7 @@ $p.pZ = (function(a, seed) {
     }
   }
 });
-$p.qd = (function(xs, seed) {
+$p.qe = (function(xs, seed) {
   var n = 0;
   var h = seed;
   var rangeState = 0;
@@ -5089,13 +5089,13 @@ $p.qd = (function(xs, seed) {
     n = ((1 + n) | 0);
     elems = tail;
   }
-  return ((rangeState === 2) ? this.qB(initial, rangeDiff, prev, seed) : this.b3(h, n));
+  return ((rangeState === 2) ? this.qC(initial, rangeDiff, prev, seed) : this.b3(h, n));
 });
 function $f_s_util_matching_Regex$MatchData__matched__T($thiz) {
-  return (($thiz.dF() >= 0) ? $dp_toString__T($dp_subSequence__I__I__jl_CharSequence($thiz.kk(), $thiz.dF(), $thiz.ek())) : null);
+  return (($thiz.dF() >= 0) ? $dp_toString__T($dp_subSequence__I__I__jl_CharSequence($thiz.kl(), $thiz.dF(), $thiz.ek())) : null);
 }
 function $f_s_util_matching_Regex$MatchData__group__I__T($thiz, i) {
-  return (($thiz.fM(i) >= 0) ? $dp_toString__T($dp_subSequence__I__I__jl_CharSequence($thiz.kk(), $thiz.fM(i), $thiz.he(i))) : null);
+  return (($thiz.fM(i) >= 0) ? $dp_toString__T($dp_subSequence__I__I__jl_CharSequence($thiz.kl(), $thiz.fM(i), $thiz.he(i))) : null);
 }
 function $f_s_util_matching_Regex$MatchData__toString__T($thiz) {
   var x$proxy2 = $f_s_util_matching_Regex$MatchData__matched__T($thiz);
@@ -5105,7 +5105,7 @@ function $f_s_util_matching_Regex$MatchData__toString__T($thiz) {
   return x$proxy2;
 }
 function $f_s_util_matching_Regex$Replacement__replaced__T($thiz) {
-  $thiz.k9().p3($thiz.i5);
+  $thiz.ka().p4($thiz.i5);
   return $thiz.i5.n;
 }
 /** @constructor */
@@ -5117,13 +5117,13 @@ $p.constructor = $c_Lshared_App;
 function $h_Lshared_App() {
 }
 $h_Lshared_App.prototype = $p;
-$p.n3 = (function() {
+$p.n4 = (function() {
   return "";
 });
-$p.qb = (function() {
-  return ((this.ke() + "/") + this.n3());
+$p.qc = (function() {
+  return ((this.kf() + "/") + this.n4());
 });
-$p.ki = (function() {
+$p.kj = (function() {
   document.title = this.cw();
   this.iE();
 });
@@ -5139,13 +5139,13 @@ $p.constructor = $c_Lshared_App$;
 function $h_Lshared_App$() {
 }
 $h_Lshared_App$.prototype = $p;
-$p.nU = (function(page) {
+$p.nV = (function(page) {
   var notFound = new $c_sr_BooleanRef(true);
-  var xs = $m_Lshared_app$package$().mu;
+  var xs = $m_Lshared_app$package$().mv;
   var f = ((app$3) => {
-    if ((page === app$3.ke())) {
+    if ((page === app$3.kf())) {
       notFound.hY = false;
-      app$3.ki();
+      app$3.kj();
     }
   });
   var len = xs.a.length;
@@ -5211,7 +5211,7 @@ $p.nU = (function(page) {
     throw new $c_s_MatchError(xs);
   }
   if (notFound.hY) {
-    $m_Lshared_Document$().qw();
+    $m_Lshared_Document$().qx();
   }
 });
 var $d_Lshared_App$ = new $TypeData().i($c_Lshared_App$, "shared.App$", ({
@@ -5226,19 +5226,19 @@ function $m_Lshared_App$() {
 }
 /** @constructor */
 function $c_Lshared_Compendium$() {
-  this.mk = null;
+  this.ml = null;
   this.i6 = null;
   this.i7 = null;
   this.gA = null;
-  this.ml = false;
-  this.mm = null;
-  this.mn = false;
+  this.mm = false;
+  this.mn = null;
+  this.mo = false;
   $n_Lshared_Compendium$ = this;
-  this.mk = "https://hmiddelk.github.io/muntabot/compendium.pdf";
+  this.ml = "https://hmiddelk.github.io/muntabot/compendium.pdf";
   this.i6 = "https://hmiddelk.github.io/muntabot/compendium-en.pdf";
-  this.i7 = $m_Lshared_headings$minusGENERATED$package$().pX().eQ();
-  this.gA = $m_Lshared_headings$minusEn$minusGENERATED$package$().pY().eQ();
-  this.ml = (this.gA.j() === this.i7.j());
+  this.i7 = $m_Lshared_headings$minusGENERATED$package$().pY().eQ();
+  this.gA = $m_Lshared_headings$minusEn$minusGENERATED$package$().pZ().eQ();
+  this.mm = (this.gA.j() === this.i7.j());
 }
 $p = $c_Lshared_Compendium$.prototype = new $h_O();
 $p.constructor = $c_Lshared_Compendium$;
@@ -5246,25 +5246,25 @@ $p.constructor = $c_Lshared_Compendium$;
 function $h_Lshared_Compendium$() {
 }
 $h_Lshared_Compendium$.prototype = $p;
-$p.oe = (function() {
-  return ($m_Lshared_Lang$().iq() && this.ml);
+$p.of = (function() {
+  return ($m_Lshared_Lang$().iq() && this.mm);
 });
-$p.p8 = (function() {
-  return (this.oe() ? this.i6 : this.mk);
+$p.p9 = (function() {
+  return (this.of() ? this.i6 : this.ml);
 });
-$p.nT = (function() {
-  if ((!this.mn)) {
-    this.mm = $f_sc_StrictOptimizedIterableOps__zipWithIndex__O(this.i7).c8().x(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$1$2) => {
+$p.nU = (function() {
+  if ((!this.mo)) {
+    this.mn = $f_sc_StrictOptimizedIterableOps__zipWithIndex__O(this.i7).c8().x(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$1$2) => {
       var row = x$1$2.H;
       var i = (x$1$2.y | 0);
       return new $c_T2(row.f1, i);
     }))).iF($m_s_$less$colon$less$().eX);
-    this.mn = true;
+    this.mo = true;
   }
-  return this.mm;
+  return this.mn;
 });
-$p.q0 = (function(svHeading) {
-  var this$1 = this.nT().bS(svHeading);
+$p.q1 = (function(svHeading) {
+  var this$1 = this.nU().bS(svHeading);
   if (this$1.m()) {
     return $m_s_None$();
   } else {
@@ -5282,7 +5282,7 @@ $p.q0 = (function(svHeading) {
     var svNumber$2 = \u03b42$.er;
     var svPrinted$2 = (\u03b42$.es | 0);
     var svPhysical$2 = (\u03b42$.dK | 0);
-    if ((!this.oe())) {
+    if ((!this.of())) {
       var $x_1 = new $c_T3(svNumber$2, svPrinted$2, svPhysical$2);
     } else {
       matchResult2: {
@@ -5302,11 +5302,11 @@ $p.q0 = (function(svHeading) {
     return new $c_s_Some($x_1);
   }
 });
-$p.o4 = (function(svHeading) {
-  return ($m_Lshared_Lang$().iq() ? $m_Lshared_heading$minustranslate$minusGENERATED$package$().pW().ct(svHeading, new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => svHeading))) : svHeading);
+$p.o5 = (function(svHeading) {
+  return ($m_Lshared_Lang$().iq() ? $m_Lshared_heading$minustranslate$minusGENERATED$package$().pX().ct(svHeading, new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => svHeading))) : svHeading);
 });
-$p.nC = (function(svHeading) {
-  var this$1 = this.q0(svHeading);
+$p.nD = (function(svHeading) {
+  var this$1 = this.q1(svHeading);
   if (this$1.m()) {
     return $m_s_None$();
   } else {
@@ -5315,10 +5315,10 @@ $p.nC = (function(svHeading) {
     var printed = (x0.eZ | 0);
     var physical = (x0.f0 | 0);
     var numberPrefix = (($m_sc_StringOps$(), (number !== "")) ? (number + " ") : "");
-    return new $c_s_Some(new $c_T2(((this.p8() + "#page=") + physical), ((((((numberPrefix + this.o4(svHeading)) + " (") + $m_Lshared_Texts$().aa($m_Lshared_Lang$().T).gL) + " ") + printed) + ")")));
+    return new $c_s_Some(new $c_T2(((this.p9() + "#page=") + physical), ((((((numberPrefix + this.o5(svHeading)) + " (") + $m_Lshared_Texts$().aa($m_Lshared_Lang$().T).gL) + " ") + printed) + ")")));
   }
 });
-$p.qa = (function(nameddestUrl) {
+$p.qb = (function(nameddestUrl) {
   var i = (nameddestUrl.indexOf("#nameddest=") | 0);
   if ((i < 0)) {
     return new $c_T2(nameddestUrl, $m_Lshared_Texts$().aa($m_Lshared_Lang$().T).gV);
@@ -5327,11 +5327,11 @@ $p.qa = (function(nameddestUrl) {
     var beginIndex = ((11 + i) | 0);
     var $x_1 = $x_2(nameddestUrl.substring(beginIndex));
     var heading = $x_1;
-    var this$5 = this.nC(heading);
-    return (this$5.m() ? new $c_T2(nameddestUrl, (("" + this.o4(heading)) + $m_Lshared_Texts$().aa($m_Lshared_Lang$().T).gU)) : this$5.cs());
+    var this$5 = this.nD(heading);
+    return (this$5.m() ? new $c_T2(nameddestUrl, (("" + this.o5(heading)) + $m_Lshared_Texts$().aa($m_Lshared_Lang$().T).gU)) : this$5.cs());
   }
 });
-$p.pi = (function(q) {
+$p.pj = (function(q) {
   if ((q instanceof $c_T2)) {
     var a = q.H;
     var b = q.y;
@@ -5342,10 +5342,10 @@ $p.pi = (function(q) {
   }
   throw new $c_s_MatchError(q);
 });
-$p.qc = (function(q) {
-  var map = ($m_Lshared_Lang$().iq() ? $m_Lshared_concept$minusheadings$minusEn$minusGENERATED$package$().ph() : $m_Lshared_concept$minusheadings$minusGENERATED$package$().pg());
-  var this$1 = map.bS(this.pi(q));
-  return (this$1.m() ? $m_s_None$() : this.nC(this$1.cs()));
+$p.qd = (function(q) {
+  var map = ($m_Lshared_Lang$().iq() ? $m_Lshared_concept$minusheadings$minusEn$minusGENERATED$package$().pi() : $m_Lshared_concept$minusheadings$minusGENERATED$package$().ph());
+  var this$1 = map.bS(this.pj(q));
+  return (this$1.m() ? $m_s_None$() : this.nD(this$1.cs()));
 });
 var $d_Lshared_Compendium$ = new $TypeData().i($c_Lshared_Compendium$, "shared.Compendium$", ({
   ho: 1
@@ -5366,7 +5366,7 @@ $p.constructor = $c_Lshared_Document$;
 function $h_Lshared_Document$() {
 }
 $h_Lshared_Document$.prototype = $p;
-$p.jE = (function(targetNode, text, disabled, action) {
+$p.jF = (function(targetNode, text, disabled, action) {
   var button = document.createElement("button");
   button.classList.add("button");
   button.appendChild(document.createTextNode(text));
@@ -5377,7 +5377,7 @@ $p.jE = (function(targetNode, text, disabled, action) {
   targetNode.appendChild(button);
   return button;
 });
-$p.p1 = (function(targetNode, placeholder, id, disabled, onChange) {
+$p.p2 = (function(targetNode, placeholder, id, disabled, onChange) {
   var input = document.createElement("input");
   input.classList.add("input");
   input.id = id;
@@ -5404,11 +5404,11 @@ $p.h0 = (function(targetNode, tagName, markup) {
   targetNode.appendChild(el);
   return el;
 });
-$p.jG = (function(targetNode, app, textContent) {
+$p.jH = (function(targetNode, app, textContent) {
   var linkParagraph = document.createElement("p");
   var linkToApp = document.createElement("a");
   linkToApp.textContent = textContent;
-  linkToApp.href = app.qb();
+  linkToApp.href = app.qc();
   linkParagraph.append(linkToApp);
   targetNode.appendChild(linkParagraph);
   return linkToApp;
@@ -5423,12 +5423,12 @@ $p.fz = (function(id, targetNode) {
   targetNode.appendChild(containerElement);
   return containerElement;
 });
-$p.jF = (function() {
+$p.jG = (function() {
   return document.body;
 });
-$p.qw = (function() {
-  var containerElement = this.fz("container", this.jF());
-  $m_Lshared_Document$().jG(containerElement, $m_Lmuntabot_Muntabot$(), "Tillbaka hem");
+$p.qx = (function() {
+  var containerElement = this.fz("container", this.jG());
+  $m_Lshared_Document$().jH(containerElement, $m_Lmuntabot_Muntabot$(), "Tillbaka hem");
   this.ej(containerElement, "h1", "Oops! Page not found.");
 });
 var $d_Lshared_Document$ = new $TypeData().i($c_Lshared_Document$, "shared.Document$", ({
@@ -5443,11 +5443,11 @@ function $m_Lshared_Document$() {
 }
 /** @constructor */
 function $c_Lshared_Markup$() {
-  this.mo = null;
   this.mp = null;
+  this.mq = null;
   $n_Lshared_Markup$ = this;
-  this.mo = $m_sci_Set$().nk(new $c_sjsr_WrappedVarArgs(["abstract", "case", "catch", "class", "def", "do", "else", "enum", "export", "extends", "false", "final", "finally", "for", "given", "if", "implicit", "import", "lazy", "match", "new", "null", "object", "override", "package", "private", "protected", "return", "sealed", "super", "then", "throw", "trait", "true", "try", "type", "val", "var", "while", "with", "yield", "as", "derives", "end", "extension", "infix", "inline", "opaque", "open", "transparent", "using"]));
-  this.mp = $m_sc_StringOps$().qA("[A-Za-z_][A-Za-z0-9_]*");
+  this.mp = $m_sci_Set$().nl(new $c_sjsr_WrappedVarArgs(["abstract", "case", "catch", "class", "def", "do", "else", "enum", "export", "extends", "false", "final", "finally", "for", "given", "if", "implicit", "import", "lazy", "match", "new", "null", "object", "override", "package", "private", "protected", "return", "sealed", "super", "then", "throw", "trait", "true", "try", "type", "val", "var", "while", "with", "yield", "as", "derives", "end", "extension", "infix", "inline", "opaque", "open", "transparent", "using"]));
+  this.mq = $m_sc_StringOps$().qB("[A-Za-z_][A-Za-z0-9_]*");
 }
 $p = $c_Lshared_Markup$.prototype = new $h_O();
 $p.constructor = $c_Lshared_Markup$;
@@ -5460,27 +5460,27 @@ $p.d5 = (function(s) {
   var this$2 = this$1.split("<").join("&lt;");
   return this$2.split(">").join("&gt;");
 });
-$p.pa = (function(code) {
-  var this$1 = this.mp;
-  var rit = new $c_s_util_matching_Regex$MatchIterator$$anon$4(new $c_s_util_matching_Regex$MatchIterator(code, this$1, this$1.mb));
+$p.pb = (function(code) {
+  var this$1 = this.mq;
+  var rit = new $c_s_util_matching_Regex$MatchIterator$$anon$4(new $c_s_util_matching_Regex$MatchIterator(code, this$1, this$1.mc));
   while (rit.e()) {
-    var x0 = rit.nG();
+    var x0 = rit.nH();
     var w = $f_s_util_matching_Regex$MatchData__group__I__T(x0, 0);
-    var replacement = (this.mo.aH(w) ? (("<b>" + w) + "</b>") : w);
-    rit.k9().p2(rit.i5, replacement);
+    var replacement = (this.mp.aH(w) ? (("<b>" + w) + "</b>") : w);
+    rit.ka().p3(rit.i5, replacement);
   }
   return $f_s_util_matching_Regex$Replacement__replaced__T(rit);
 });
 $p.hq = (function(raw) {
   var parts = $f_T__split__T__I__AT(this.d5(raw), "`", (-1));
   var $x_21 = $m_s_Predef$();
-  var xs = $m_sc_ArrayOps$().r4(parts);
+  var xs = $m_sc_ArrayOps$().r6(parts);
   var f = ((x$1$2) => {
     var p = x$1$2.H;
     var i = (x$1$2.y | 0);
     var t = ((i >>> 31) | 0);
     if (((((1 & ((i + t) | 0)) - t) | 0) === 1)) {
-      return (("<code>" + this.pa(p)) + "</code>");
+      return (("<code>" + this.pb(p)) + "</code>");
     } else {
       return p;
     }
@@ -5571,7 +5571,7 @@ $p.hq = (function(raw) {
       throw new $c_s_MatchError(xs);
     }
   }
-  return $f_sc_IterableOnceOps__mkString__T__T__T__T($x_21.r1(ys), "", "", "");
+  return $f_sc_IterableOnceOps__mkString__T__T__T__T($x_21.r3(ys), "", "", "");
 });
 var $d_Lshared_Markup$ = new $TypeData().i($c_Lshared_Markup$, "shared.Markup$", ({
   hv: 1
@@ -5597,7 +5597,7 @@ $p.constructor = $c_Lshared_Question;
 function $h_Lshared_Question() {
 }
 $h_Lshared_Question.prototype = $p;
-$p.pG = (function() {
+$p.pH = (function() {
   return new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((f$3) => {
     this.gB.cE(f$3);
   }));
@@ -5611,26 +5611,26 @@ $p.constructor = $c_Lshared_Questions;
 function $h_Lshared_Questions() {
 }
 $h_Lshared_Questions.prototype = $p;
-$p.kf = (function() {
+$p.kg = (function() {
   return 63;
 });
 $p.ir = (function() {
   return $m_Lshared_lang$package$().fN().av(new $c_Lshared_Questions$$anon$1(this)).ap($m_s_$less$colon$less$().eX);
 });
-$p.nx = (function(globalIndex) {
+$p.ny = (function(globalIndex) {
   return this.ir().p(globalIndex).y;
 });
-$p.qy = (function(fromWeek, toWeek) {
+$p.qz = (function(fromWeek, toWeek) {
   var inRange = this.ir().hw().av(new $c_Lshared_Questions$$anon$2(fromWeek, toWeek));
   if (inRange.m()) {
     return (-1);
   } else {
-    var minCount = (inRange.x(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((p$2) => ($m_Lshared_model$package$().fx.f(p$2.y) | 0)))).kc($m_s_math_Ordering$Int$()) | 0);
+    var minCount = (inRange.x(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((p$2) => ($m_Lshared_model$package$().fx.f(p$2.y) | 0)))).kd($m_s_math_Ordering$Int$()) | 0);
     var least = inRange.av(new $c_Lshared_Questions$$anon$3(minCount));
     var this$2 = $m_s_util_Random$();
     var n = least.j();
-    var chosen = (least.p(this$2.jr.qs(n)) | 0);
-    $m_Lshared_model$package$().qC(this.ir().p(chosen).y);
+    var chosen = (least.p(this$2.jr.qt(n)) | 0);
+    $m_Lshared_model$package$().qD(this.ir().p(chosen).y);
     return chosen;
   }
 });
@@ -5649,13 +5649,13 @@ $p.eP = (function(question) {
   return this.hs(question);
 });
 $p.dA = (function(question) {
-  return (((this.ho() + " ") + this.hs(question)) + $cToS(this.kf()));
+  return (((this.ho() + " ") + this.hs(question)) + $cToS(this.kg()));
 });
 /** @constructor */
 function $c_Lshared_Questions$() {
-  this.ju = null;
+  this.jv = null;
   $n_Lshared_Questions$ = this;
-  this.ju = $m_sci_Vector$().eI(new $c_sjsr_WrappedVarArgs([$m_Lshared_Concepts$(), $m_Lshared_Contrasts$(), $m_Lshared_Code$()]));
+  this.jv = $m_sci_Vector$().eI(new $c_sjsr_WrappedVarArgs([$m_Lshared_Concepts$(), $m_Lshared_Contrasts$(), $m_Lshared_Code$()]));
 }
 $p = $c_Lshared_Questions$.prototype = new $h_O();
 $p.constructor = $c_Lshared_Questions$;
@@ -5675,9 +5675,9 @@ function $m_Lshared_Questions$() {
 }
 /** @constructor */
 function $c_Lshared_app$package$() {
-  this.mu = null;
+  this.mv = null;
   $n_Lshared_app$package$ = this;
-  this.mu = new ($d_Lshared_App.r().C)([$m_Lmuntabot_Muntabot$(), $m_Lrehearsal_Rehearsal$()]);
+  this.mv = new ($d_Lshared_App.r().C)([$m_Lmuntabot_Muntabot$(), $m_Lrehearsal_Rehearsal$()]);
 }
 $p = $c_Lshared_app$package$.prototype = new $h_O();
 $p.constructor = $c_Lshared_app$package$;
@@ -5697,8 +5697,8 @@ function $m_Lshared_app$package$() {
 }
 /** @constructor */
 function $c_Lshared_concept$minusheadings$minusEn$minusGENERATED$package$() {
-  this.mv = null;
-  this.mw = false;
+  this.mw = null;
+  this.mx = false;
 }
 $p = $c_Lshared_concept$minusheadings$minusEn$minusGENERATED$package$.prototype = new $h_O();
 $p.constructor = $c_Lshared_concept$minusheadings$minusEn$minusGENERATED$package$;
@@ -5706,12 +5706,12 @@ $p.constructor = $c_Lshared_concept$minusheadings$minusEn$minusGENERATED$package
 function $h_Lshared_concept$minusheadings$minusEn$minusGENERATED$package$() {
 }
 $h_Lshared_concept$minusheadings$minusEn$minusGENERATED$package$.prototype = $p;
-$p.ph = (function() {
-  if ((!this.mw)) {
-    this.mv = $m_sci_Map$().d7(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("function", "Funktion, argument, parameter"), new $c_T2("while statement", "Kontrollstrukturer: alternativ och repetition"), new $c_T2("for statement", "Kontrollstrukturer: alternativ och repetition"), new $c_T2("string interpolator", "Att bygga str\u00e4ngar: konkatenering och interpolering"), new $c_T2("assignment", "Variabeldeklaration och tilldelningssats"), new $c_T2("compilation", "Introduktion"), new $c_T2("basic types", "Grundtyper i Scala"), new $c_T2("boolean value", "Logiska uttryck"), new $c_T2("sequential execution", "Introduktion"), new $c_T2("abstraction", "Virtuell maskin (VM) == abstrakt h\u00e5rdvara"), new $c_T2("for expression", "Bygg ny samling fr\u00e5n befintlig med for-yield-uttryck"), new $c_T2("indexing", "Program, kontrollstrukturer, maskinkod"), new $c_T2("control structure", "Vad \u00e4r en kontrollstruktur?"), new $c_T2("main program", "Ett minimalt frist\u00e5ende program i Scala"), new $c_T2("anonymous function", "Anonyma funktioner"), new $c_T2("predicate", "Predikat, med och utan namn"), new $c_T2("pure function", "\u00c4kta funktioner"), new $c_T2("activation record", "Anropsstacken och aktiveringsposter"), new $c_T2("the call stack", "Anropsstacken och objektheapen"), new $c_T2("default argument", "Funktioner med defaultargument"), new $c_T2("return type", "Funktion: deklaration och anrop"), new $c_T2("named arguments", "Funktioner med namngivna argument"), new $c_T2("local function", "Lokala funktioner"), new $c_T2("function as a first-class value", "Funktioner \u00e4r \u00e4kta v\u00e4rden i Scala"), new $c_T2("the collection method map", "Applicera funktioner p\u00e5 element i samlingar med map"), new $c_T2("singleton object", "Singelobjekt \u00e4r lata"), new $c_T2("package", "Paket i REPL"), new $c_T2("private member", "Idiom: Privata variabler med understreck vid krock"), new $c_T2("namespace", "Namnrymd och skuggning"), new $c_T2("the apply method", "Ett smidigt s\u00e4tt att skapa 2-tupler med metoden ->"), new $c_T2("tuple", "Vad \u00e4r en tupel?"), new $c_T2("import", "Namnbyte vid import"), new $c_T2("dot notation", "Punktnotation och operatornotation"), new $c_T2("extension method", "Kollektiva extensionsmetoder"), new $c_T2("classpath", "Vad \u00e4r classpath?"), new $c_T2("class", "Vad \u00e4r en klass?"), new $c_T2("attribute", "F\u00f6rhindra felaktiga attributv\u00e4rden med setters"), new $c_T2("factory method", "Indirekt instansiering med fabriksmetoder"), new $c_T2("instantiation", "Klassdeklarationer och instansiering"), new $c_T2("state", "F\u00f6r\u00e4ndring av objektets tillst\u00e5nd"), new $c_T2("class parameter", "B\u00e4ttre att initialisera med hj\u00e4lp av klassparametrar"), new $c_T2("companion object", "Kompanjonsobjekt med indirekt instansiering"), new $c_T2("the keyword this", "Referensen this"), new $c_T2("string representation", "Skapa egen najs toString"), new $c_T2("pattern matching", "Vad \u00e4r matchning?"), new $c_T2("exception", "Undvik undantag om det g\u00e5r"), new $c_T2("constructor pattern", "Konstruktorm\u00f6nster med case-klasser"), new $c_T2("Option", "N\u00e5gra smidiga metoder p\u00e5 Option"), new $c_T2("Try", "Hantera undantag som ett v\u00e4rde med Try"), new $c_T2("sealed type", "M\u00f6nstermatchning och f\u00f6rseglade typer"), new $c_T2("pseudocode", "Pseudo-kod f\u00f6r SEQ-INSERT-COPY"), new $c_T2("sequence algorithm", "Vad \u00e4r en sekvens?"), new $c_T2("filtering", "Anv\u00e4nda samlingsmetoden filter f\u00f6r filtrering"), new $c_T2("transformation", "Sekvenser och enumerationer"), new $c_T2("registering", "Registrering"), new $c_T2("modifying in place", "Skapa ny sekvenssamling eller \u00e4ndra p\u00e5 plats?"), new $c_T2("equality between strings", "J\u00e4mf\u00f6ra str\u00e4ngar: likhet"), new $c_T2("sorted sequence of strings", "Att sortera och j\u00e4mf\u00f6ra str\u00e4ngar lexikografiskt"), new $c_T2("enumeration", "Enum och m\u00f6nster-matchning"), new $c_T2("linear search algorithm", "Linj\u00e4rs\u00f6kning: hitta index f\u00f6r elementet x"), new $c_T2("insertion sort", "Ins\u00e4ttningssortering p\u00e5 plats -- pseudo-kod"), new $c_T2("repeated parameters", "Repeterade parametrar blir sekvens"), new $c_T2("matrix", "Vad \u00e4r en matris?"), new $c_T2("nested structure", "Iterera \u00f6ver n\u00e4stlad struktur"), new $c_T2("type parameter", "Vad \u00e4r en typparameter?"), new $c_T2("generic function", "Exempel: Generisk funktion"), new $c_T2("set", "Vad \u00e4r en m\u00e4ngd?"), new $c_T2("key-value table", "Vad \u00e4r en nyckel-v\u00e4rde-tabell?"), new $c_T2("membership test", "Vad \u00e4r en m\u00e4ngd?"), new $c_T2("serialization", "Serialisering och deserialisering"), new $c_T2("persistence", "Serialisering och deserialisering"), new $c_T2("inheritance", "Vad \u00e4r arv?"), new $c_T2("subtype polymorphism", "Subtypspolymorfism och dynamisk bindning"), new $c_T2("base type", "Behovet av gemensam bastyp"), new $c_T2("final member", "En final medlem kan ej \u00f6verskuggas"), new $c_T2("protected member (protected)", "Protected ger synlighet begr\u00e4nsad till subtyper"), new $c_T2("overriding (override)", "Exempel: \u00d6verskuggning och override"), new $c_T2("dynamic binding", "Subtypspolymorfism och dynamisk bindning"), new $c_T2("code duplication", "Undvika kodduplicering med hj\u00e4lp av arv"), new $c_T2("anonymous class", "Anonym klass"), new $c_T2("while statement | for statement", "Uttryck eller sats?"), new $c_T2("type | value", "Variabler som \u00e4ndrar v\u00e4rden kan vara knepiga"), new $c_T2("if expression | if statement", "Uttryck eller sats?"), new $c_T2("def | val", "Variabeldeklaration och tilldelningssats"), new $c_T2("var | val", "Variabeldeklaration och tilldelningssats"), new $c_T2("compile error | run-time error", "Introduktion"), new $c_T2("Char | String", "Grundtyper i Scala"), new $c_T2("source code | machine code", "Virtuell maskin (VM) == abstrakt h\u00e5rdvara"), new $c_T2("pseudocode | executable implementation", "Vad \u00e4r en algoritm?"), new $c_T2("parameter | argument", "Parameter och argument"), new $c_T2("return type | parameter type", "Parameter och argument"), new $c_T2("for expression | for statement", "Bygg ny samling fr\u00e5n befintlig med for-yield-uttryck"), new $c_T2("Vector | Array", "Program, kontrollstrukturer, maskinkod"), new $c_T2("overloading | default argument", "Funktioner med defaultargument"), new $c_T2("named arguments | default argument", "Funktioner med namngivna argument"), new $c_T2("map | foreach", "Applicera funktioner p\u00e5 element i samlingar med map"), new $c_T2("call by value | call by name", "V\u00e4rdeanrop och namnanrop"), new $c_T2("val | lazy val", "Vad \u00e4r skillnaden mellan val, var, def, lazy val?"), new $c_T2("def | lazy val", "Vad \u00e4r skillnaden mellan val, var, def, lazy val?"), new $c_T2("function | method", "Klasser och datamodellering"), new $c_T2("class | case class", "Case-klasser"), new $c_T2("singleton object | class", "Singelobjekt j\u00e4mf\u00f6rt med klass"), new $c_T2("getter | setter", "Getters och setters"), new $c_T2("reference equality | structural equality", "Referenslikhet eller inneh\u00e5llslikhet?"), new $c_T2("Try | try-catch", "Primitiva try-catch-uttryck"), new $c_T2("sealed (sealed) type hierarchy | non-sealed type hierarchy", "M\u00f6nstermatchning och f\u00f6rseglade typer"), new $c_T2("ArrayBuffer | Array", "N\u00e5gra konstigheter med Array"), new $c_T2("mutable collection | immutable collection", "Of\u00f6r\u00e4nderlig eller f\u00f6r\u00e4ndringsbar?"), new $c_T2("create a new sequence | modify in place", "Skapa ny sekvenssamling eller \u00e4ndra p\u00e5 plats?"), new $c_T2("enumerated values with integers | enumerated values with enum", "Enumerationer har en ordning"), new $c_T2("List | ListBuffer", "Sekvenser och enumerationer"), new $c_T2("matrix | vector", "Vad \u00e4r en matris?"), new $c_T2("generic data structure | generic function", "Exempel: Generisk funktion"), new $c_T2("set | sequence", "Vad \u00e4r en m\u00e4ngd?"), new $c_T2("set | key-value table", "Vad \u00e4r en nyckel-v\u00e4rde-tabell?"), new $c_T2("key-value table | sequence", "Vad \u00e4r en nyckel-v\u00e4rde-tabell?"), new $c_T2("subtype | supertype", "Hur f\u00f6rhindra subtypning?"), new $c_T2("class | trait", "Trait eller abstrakt klass?"), new $c_T2("inheritance | composition", "Alternativ till arv: komposition"), new $c_T2("abstract member | concrete member", "Abstrakta och konkreta medlemmar"), new $c_T2("static type | dynamic type", "Statisk och dynamisk typ")]))));
-    this.mw = true;
+$p.pi = (function() {
+  if ((!this.mx)) {
+    this.mw = $m_sci_Map$().d7(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("function", "Funktion, argument, parameter"), new $c_T2("while statement", "Kontrollstrukturer: alternativ och repetition"), new $c_T2("for statement", "Kontrollstrukturer: alternativ och repetition"), new $c_T2("string interpolator", "Att bygga str\u00e4ngar: konkatenering och interpolering"), new $c_T2("assignment", "Variabeldeklaration och tilldelningssats"), new $c_T2("compilation", "Introduktion"), new $c_T2("basic types", "Grundtyper i Scala"), new $c_T2("boolean value", "Logiska uttryck"), new $c_T2("sequential execution", "Introduktion"), new $c_T2("abstraction", "Virtuell maskin (VM) == abstrakt h\u00e5rdvara"), new $c_T2("for expression", "Bygg ny samling fr\u00e5n befintlig med for-yield-uttryck"), new $c_T2("indexing", "Program, kontrollstrukturer, maskinkod"), new $c_T2("control structure", "Vad \u00e4r en kontrollstruktur?"), new $c_T2("main program", "Ett minimalt frist\u00e5ende program i Scala"), new $c_T2("anonymous function", "Anonyma funktioner"), new $c_T2("predicate", "Predikat, med och utan namn"), new $c_T2("pure function", "\u00c4kta funktioner"), new $c_T2("activation record", "Anropsstacken och aktiveringsposter"), new $c_T2("the call stack", "Anropsstacken och objektheapen"), new $c_T2("default argument", "Funktioner med defaultargument"), new $c_T2("return type", "Funktion: deklaration och anrop"), new $c_T2("named arguments", "Funktioner med namngivna argument"), new $c_T2("local function", "Lokala funktioner"), new $c_T2("function as a first-class value", "Funktioner \u00e4r \u00e4kta v\u00e4rden i Scala"), new $c_T2("the collection method map", "Applicera funktioner p\u00e5 element i samlingar med map"), new $c_T2("singleton object", "Singelobjekt \u00e4r lata"), new $c_T2("package", "Paket i REPL"), new $c_T2("private member", "Idiom: Privata variabler med understreck vid krock"), new $c_T2("namespace", "Namnrymd och skuggning"), new $c_T2("the apply method", "Ett smidigt s\u00e4tt att skapa 2-tupler med metoden ->"), new $c_T2("tuple", "Vad \u00e4r en tupel?"), new $c_T2("import", "Namnbyte vid import"), new $c_T2("dot notation", "Punktnotation och operatornotation"), new $c_T2("extension method", "Kollektiva extensionsmetoder"), new $c_T2("classpath", "Vad \u00e4r classpath?"), new $c_T2("class", "Vad \u00e4r en klass?"), new $c_T2("attribute", "F\u00f6rhindra felaktiga attributv\u00e4rden med setters"), new $c_T2("factory method", "Indirekt instansiering med fabriksmetoder"), new $c_T2("instantiation", "Klassdeklarationer och instansiering"), new $c_T2("state", "F\u00f6r\u00e4ndring av objektets tillst\u00e5nd"), new $c_T2("class parameter", "B\u00e4ttre att initialisera med hj\u00e4lp av klassparametrar"), new $c_T2("companion object", "Kompanjonsobjekt med indirekt instansiering"), new $c_T2("the keyword this", "Referensen this"), new $c_T2("string representation", "Skapa egen najs toString"), new $c_T2("pattern matching", "Vad \u00e4r matchning?"), new $c_T2("exception", "Undvik undantag om det g\u00e5r"), new $c_T2("constructor pattern", "Konstruktorm\u00f6nster med case-klasser"), new $c_T2("Option", "N\u00e5gra smidiga metoder p\u00e5 Option"), new $c_T2("Try", "Hantera undantag som ett v\u00e4rde med Try"), new $c_T2("sealed type", "M\u00f6nstermatchning och f\u00f6rseglade typer"), new $c_T2("pseudocode", "Pseudo-kod f\u00f6r SEQ-INSERT-COPY"), new $c_T2("sequence algorithm", "Vad \u00e4r en sekvens?"), new $c_T2("filtering", "Anv\u00e4nda samlingsmetoden filter f\u00f6r filtrering"), new $c_T2("transformation", "Sekvenser och enumerationer"), new $c_T2("registering", "Registrering"), new $c_T2("modifying in place", "Skapa ny sekvenssamling eller \u00e4ndra p\u00e5 plats?"), new $c_T2("equality between strings", "J\u00e4mf\u00f6ra str\u00e4ngar: likhet"), new $c_T2("sorted sequence of strings", "Att sortera och j\u00e4mf\u00f6ra str\u00e4ngar lexikografiskt"), new $c_T2("enumeration", "Enum och m\u00f6nster-matchning"), new $c_T2("linear search algorithm", "Linj\u00e4rs\u00f6kning: hitta index f\u00f6r elementet x"), new $c_T2("insertion sort", "Ins\u00e4ttningssortering p\u00e5 plats -- pseudo-kod"), new $c_T2("repeated parameters", "Repeterade parametrar blir sekvens"), new $c_T2("matrix", "Vad \u00e4r en matris?"), new $c_T2("nested structure", "Iterera \u00f6ver n\u00e4stlad struktur"), new $c_T2("type parameter", "Vad \u00e4r en typparameter?"), new $c_T2("generic function", "Exempel: Generisk funktion"), new $c_T2("set", "Vad \u00e4r en m\u00e4ngd?"), new $c_T2("key-value table", "Vad \u00e4r en nyckel-v\u00e4rde-tabell?"), new $c_T2("membership test", "Vad \u00e4r en m\u00e4ngd?"), new $c_T2("serialization", "Serialisering och deserialisering"), new $c_T2("persistence", "Serialisering och deserialisering"), new $c_T2("inheritance", "Vad \u00e4r arv?"), new $c_T2("subtype polymorphism", "Subtypspolymorfism och dynamisk bindning"), new $c_T2("base type", "Behovet av gemensam bastyp"), new $c_T2("final member", "En final medlem kan ej \u00f6verskuggas"), new $c_T2("protected member (protected)", "Protected ger synlighet begr\u00e4nsad till subtyper"), new $c_T2("overriding (override)", "Exempel: \u00d6verskuggning och override"), new $c_T2("dynamic binding", "Subtypspolymorfism och dynamisk bindning"), new $c_T2("code duplication", "Undvika kodduplicering med hj\u00e4lp av arv"), new $c_T2("anonymous class", "Anonym klass"), new $c_T2("while statement | for statement", "Uttryck eller sats?"), new $c_T2("type | value", "Variabler som \u00e4ndrar v\u00e4rden kan vara knepiga"), new $c_T2("if expression | if statement", "Uttryck eller sats?"), new $c_T2("def | val", "Variabeldeklaration och tilldelningssats"), new $c_T2("var | val", "Variabeldeklaration och tilldelningssats"), new $c_T2("compile error | run-time error", "Introduktion"), new $c_T2("Char | String", "Grundtyper i Scala"), new $c_T2("source code | machine code", "Virtuell maskin (VM) == abstrakt h\u00e5rdvara"), new $c_T2("pseudocode | executable implementation", "Vad \u00e4r en algoritm?"), new $c_T2("parameter | argument", "Parameter och argument"), new $c_T2("return type | parameter type", "Parameter och argument"), new $c_T2("for expression | for statement", "Bygg ny samling fr\u00e5n befintlig med for-yield-uttryck"), new $c_T2("Vector | Array", "Program, kontrollstrukturer, maskinkod"), new $c_T2("overloading | default argument", "Funktioner med defaultargument"), new $c_T2("named arguments | default argument", "Funktioner med namngivna argument"), new $c_T2("map | foreach", "Applicera funktioner p\u00e5 element i samlingar med map"), new $c_T2("call by value | call by name", "V\u00e4rdeanrop och namnanrop"), new $c_T2("val | lazy val", "Vad \u00e4r skillnaden mellan val, var, def, lazy val?"), new $c_T2("def | lazy val", "Vad \u00e4r skillnaden mellan val, var, def, lazy val?"), new $c_T2("function | method", "Klasser och datamodellering"), new $c_T2("class | case class", "Case-klasser"), new $c_T2("singleton object | class", "Singelobjekt j\u00e4mf\u00f6rt med klass"), new $c_T2("getter | setter", "Getters och setters"), new $c_T2("reference equality | structural equality", "Referenslikhet eller inneh\u00e5llslikhet?"), new $c_T2("Try | try-catch", "Primitiva try-catch-uttryck"), new $c_T2("sealed (sealed) type hierarchy | non-sealed type hierarchy", "M\u00f6nstermatchning och f\u00f6rseglade typer"), new $c_T2("ArrayBuffer | Array", "N\u00e5gra konstigheter med Array"), new $c_T2("mutable collection | immutable collection", "Of\u00f6r\u00e4nderlig eller f\u00f6r\u00e4ndringsbar?"), new $c_T2("create a new sequence | modify in place", "Skapa ny sekvenssamling eller \u00e4ndra p\u00e5 plats?"), new $c_T2("enumerated values with integers | enumerated values with enum", "Enumerationer har en ordning"), new $c_T2("List | ListBuffer", "Sekvenser och enumerationer"), new $c_T2("matrix | vector", "Vad \u00e4r en matris?"), new $c_T2("generic data structure | generic function", "Exempel: Generisk funktion"), new $c_T2("set | sequence", "Vad \u00e4r en m\u00e4ngd?"), new $c_T2("set | key-value table", "Vad \u00e4r en nyckel-v\u00e4rde-tabell?"), new $c_T2("key-value table | sequence", "Vad \u00e4r en nyckel-v\u00e4rde-tabell?"), new $c_T2("subtype | supertype", "Hur f\u00f6rhindra subtypning?"), new $c_T2("class | trait", "Trait eller abstrakt klass?"), new $c_T2("inheritance | composition", "Alternativ till arv: komposition"), new $c_T2("abstract member | concrete member", "Abstrakta och konkreta medlemmar"), new $c_T2("static type | dynamic type", "Statisk och dynamisk typ")]))));
+    this.mx = true;
   }
-  return this.mv;
+  return this.mw;
 });
 var $d_Lshared_concept$minusheadings$minusEn$minusGENERATED$package$ = new $TypeData().i($c_Lshared_concept$minusheadings$minusEn$minusGENERATED$package$, "shared.concept$minusheadings$minusEn$minusGENERATED$package$", ({
   hD: 1
@@ -5725,8 +5725,8 @@ function $m_Lshared_concept$minusheadings$minusEn$minusGENERATED$package$() {
 }
 /** @constructor */
 function $c_Lshared_concept$minusheadings$minusGENERATED$package$() {
-  this.mx = null;
-  this.my = false;
+  this.my = null;
+  this.mz = false;
 }
 $p = $c_Lshared_concept$minusheadings$minusGENERATED$package$.prototype = new $h_O();
 $p.constructor = $c_Lshared_concept$minusheadings$minusGENERATED$package$;
@@ -5734,12 +5734,12 @@ $p.constructor = $c_Lshared_concept$minusheadings$minusGENERATED$package$;
 function $h_Lshared_concept$minusheadings$minusGENERATED$package$() {
 }
 $h_Lshared_concept$minusheadings$minusGENERATED$package$.prototype = $p;
-$p.pg = (function() {
-  if ((!this.my)) {
-    this.mx = $m_sci_Map$().d7(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("funktion", "Funktion, argument, parameter"), new $c_T2("while-sats", "Kontrollstrukturer: alternativ och repetition"), new $c_T2("for-sats", "Kontrollstrukturer: alternativ och repetition"), new $c_T2("str\u00e4nginterpolator", "Att bygga str\u00e4ngar: konkatenering och interpolering"), new $c_T2("tilldelning", "Variabeldeklaration och tilldelningssats"), new $c_T2("kompilering", "Introduktion"), new $c_T2("grundtyper", "Grundtyper i Scala"), new $c_T2("booleskt v\u00e4rde", "Logiska uttryck"), new $c_T2("exekvering i sekvens", "Introduktion"), new $c_T2("abstraktion", "Virtuell maskin (VM) == abstrakt h\u00e5rdvara"), new $c_T2("for-uttryck", "Bygg ny samling fr\u00e5n befintlig med for-yield-uttryck"), new $c_T2("indexering", "Program, kontrollstrukturer, maskinkod"), new $c_T2("kontrollstruktur", "Vad \u00e4r en kontrollstruktur?"), new $c_T2("huvudprogram", "Ett minimalt frist\u00e5ende program i Scala"), new $c_T2("anonym funktion", "Anonyma funktioner"), new $c_T2("predikat", "Predikat, med och utan namn"), new $c_T2("\u00e4kta funktion", "\u00c4kta funktioner"), new $c_T2("aktiveringspost", "Anropsstacken och aktiveringsposter"), new $c_T2("anropsstacken", "Anropsstacken och objektheapen"), new $c_T2("defaultargument", "Funktioner med defaultargument"), new $c_T2("returtyp", "Funktion: deklaration och anrop"), new $c_T2("namngivna argument", "Funktioner med namngivna argument"), new $c_T2("lokal funktion", "Lokala funktioner"), new $c_T2("funktion som \u00e4kta v\u00e4rde", "Funktioner \u00e4r \u00e4kta v\u00e4rden i Scala"), new $c_T2("samlingsmetoden map", "Applicera funktioner p\u00e5 element i samlingar med map"), new $c_T2("singelobjekt", "Singelobjekt \u00e4r lata"), new $c_T2("paket", "Paket i REPL"), new $c_T2("privat medlem", "Idiom: Privata variabler med understreck vid krock"), new $c_T2("namnrymd", "Namnrymd och skuggning"), new $c_T2("metoden apply", "Ett smidigt s\u00e4tt att skapa 2-tupler med metoden ->"), new $c_T2("tupel", "Vad \u00e4r en tupel?"), new $c_T2("import", "Namnbyte vid import"), new $c_T2("punktnotation", "Punktnotation och operatornotation"), new $c_T2("extensionsmetod", "Kollektiva extensionsmetoder"), new $c_T2("classpath", "Vad \u00e4r classpath?"), new $c_T2("klass", "Vad \u00e4r en klass?"), new $c_T2("attribut", "F\u00f6rhindra felaktiga attributv\u00e4rden med setters"), new $c_T2("fabriksmetod", "Indirekt instansiering med fabriksmetoder"), new $c_T2("instansiering", "Klassdeklarationer och instansiering"), new $c_T2("tillst\u00e5nd", "F\u00f6r\u00e4ndring av objektets tillst\u00e5nd"), new $c_T2("klassparameter", "B\u00e4ttre att initialisera med hj\u00e4lp av klassparametrar"), new $c_T2("kompanjonsobjekt", "Kompanjonsobjekt med indirekt instansiering"), new $c_T2("nyckelordet this", "Referensen this"), new $c_T2("str\u00e4ngrepresentation", "Skapa egen najs toString"), new $c_T2("m\u00f6nstermatchning", "Vad \u00e4r matchning?"), new $c_T2("undantag", "Undvik undantag om det g\u00e5r"), new $c_T2("konstruktorm\u00f6nster", "Konstruktorm\u00f6nster med case-klasser"), new $c_T2("Option", "N\u00e5gra smidiga metoder p\u00e5 Option"), new $c_T2("Try", "Hantera undantag som ett v\u00e4rde med Try"), new $c_T2("f\u00f6rseglad typ", "M\u00f6nstermatchning och f\u00f6rseglade typer"), new $c_T2("pseudokod", "Pseudo-kod f\u00f6r SEQ-INSERT-COPY"), new $c_T2("sekvensalgoritm", "Vad \u00e4r en sekvens?"), new $c_T2("filtrering", "Anv\u00e4nda samlingsmetoden filter f\u00f6r filtrering"), new $c_T2("transformering", "Sekvenser och enumerationer"), new $c_T2("registrering", "Registrering"), new $c_T2("att \u00e4ndra p\u00e5 plats", "Skapa ny sekvenssamling eller \u00e4ndra p\u00e5 plats?"), new $c_T2("likhet mellan str\u00e4ngar", "J\u00e4mf\u00f6ra str\u00e4ngar: likhet"), new $c_T2("sorterad sekvens av str\u00e4ngar", "Att sortera och j\u00e4mf\u00f6ra str\u00e4ngar lexikografiskt"), new $c_T2("enumeration", "Enum och m\u00f6nster-matchning"), new $c_T2("linj\u00e4rs\u00f6kning", "Linj\u00e4rs\u00f6kning: hitta index f\u00f6r elementet x"), new $c_T2("ins\u00e4ttningssortering", "Ins\u00e4ttningssortering p\u00e5 plats -- pseudo-kod"), new $c_T2("repeterade parametrar", "Repeterade parametrar blir sekvens"), new $c_T2("matris", "Vad \u00e4r en matris?"), new $c_T2("n\u00e4stlad struktur", "Iterera \u00f6ver n\u00e4stlad struktur"), new $c_T2("typparameter", "Vad \u00e4r en typparameter?"), new $c_T2("generisk funktion", "Exempel: Generisk funktion"), new $c_T2("m\u00e4ngd", "Vad \u00e4r en m\u00e4ngd?"), new $c_T2("nyckel-v\u00e4rde-tabell", "Vad \u00e4r en nyckel-v\u00e4rde-tabell?"), new $c_T2("inneh\u00e5llstest", "Vad \u00e4r en m\u00e4ngd?"), new $c_T2("serialisering", "Serialisering och deserialisering"), new $c_T2("persistens", "Serialisering och deserialisering"), new $c_T2("arv", "Vad \u00e4r arv?"), new $c_T2("subtypspolymorfism", "Subtypspolymorfism och dynamisk bindning"), new $c_T2("bastyp", "Behovet av gemensam bastyp"), new $c_T2("final medlem", "En final medlem kan ej \u00f6verskuggas"), new $c_T2("skyddad medlem (protected)", "Protected ger synlighet begr\u00e4nsad till subtyper"), new $c_T2("\u00f6verskuggning (override)", "Exempel: \u00d6verskuggning och override"), new $c_T2("dynamisk bindning", "Subtypspolymorfism och dynamisk bindning"), new $c_T2("kod-duplicering", "Undvika kodduplicering med hj\u00e4lp av arv"), new $c_T2("anonym klass", "Anonym klass"), new $c_T2("while-sats | for-sats", "Uttryck eller sats?"), new $c_T2("typ | v\u00e4rde", "Variabler som \u00e4ndrar v\u00e4rden kan vara knepiga"), new $c_T2("if-uttryck | if-sats", "Uttryck eller sats?"), new $c_T2("def | val", "Variabeldeklaration och tilldelningssats"), new $c_T2("var | val", "Variabeldeklaration och tilldelningssats"), new $c_T2("kompileringsfel | k\u00f6rtidsfel", "Introduktion"), new $c_T2("Char | String", "Grundtyper i Scala"), new $c_T2("k\u00e4llkod | maskinkod", "Virtuell maskin (VM) == abstrakt h\u00e5rdvara"), new $c_T2("pseudokod | exekverbar implementation", "Vad \u00e4r en algoritm?"), new $c_T2("parameter | argument", "Parameter och argument"), new $c_T2("returtyp | parametertyp", "Parameter och argument"), new $c_T2("for-uttryck | for-sats", "Bygg ny samling fr\u00e5n befintlig med for-yield-uttryck"), new $c_T2("Vector | Array", "Program, kontrollstrukturer, maskinkod"), new $c_T2("\u00f6verlagring | defaultargument", "Funktioner med defaultargument"), new $c_T2("namngivna argument | defaultargument", "Funktioner med namngivna argument"), new $c_T2("map | foreach", "Applicera funktioner p\u00e5 element i samlingar med map"), new $c_T2("v\u00e4rdeanrop | namnanrop", "V\u00e4rdeanrop och namnanrop"), new $c_T2("val | lazy val", "Vad \u00e4r skillnaden mellan val, var, def, lazy val?"), new $c_T2("def | lazy val", "Vad \u00e4r skillnaden mellan val, var, def, lazy val?"), new $c_T2("funktion | metod", "Klasser och datamodellering"), new $c_T2("klass | case-klass", "Case-klasser"), new $c_T2("singelobjekt | klass", "Singelobjekt j\u00e4mf\u00f6rt med klass"), new $c_T2("getter | setter", "Getters och setters"), new $c_T2("referenslikhet | inneh\u00e5llslikhet", "Referenslikhet eller inneh\u00e5llslikhet?"), new $c_T2("Try | try-catch", "Primitiva try-catch-uttryck"), new $c_T2("f\u00f6rseglad (sealed) typhierarki | ej f\u00f6rseglad typhierarki", "M\u00f6nstermatchning och f\u00f6rseglade typer"), new $c_T2("ArrayBuffer | Array", "N\u00e5gra konstigheter med Array"), new $c_T2("f\u00f6r\u00e4ndringsbar samling | of\u00f6r\u00e4nderlig samling", "Of\u00f6r\u00e4nderlig eller f\u00f6r\u00e4ndringsbar?"), new $c_T2("skapa ny sekvens | \u00e4ndra p\u00e5 plats", "Skapa ny sekvenssamling eller \u00e4ndra p\u00e5 plats?"), new $c_T2("uppr\u00e4knade v\u00e4rden med heltal | uppr\u00e4knade v\u00e4rden med enum", "Enumerationer har en ordning"), new $c_T2("List | ListBuffer", "Sekvenser och enumerationer"), new $c_T2("matris | vektor", "Vad \u00e4r en matris?"), new $c_T2("generisk datastruktur | generisk funktion", "Exempel: Generisk funktion"), new $c_T2("m\u00e4ngd | sekvens", "Vad \u00e4r en m\u00e4ngd?"), new $c_T2("m\u00e4ngd | nyckel-v\u00e4rde-tabell", "Vad \u00e4r en nyckel-v\u00e4rde-tabell?"), new $c_T2("nyckel-v\u00e4rde-tabell | sekvens", "Vad \u00e4r en nyckel-v\u00e4rde-tabell?"), new $c_T2("subtyp | supertyp", "Hur f\u00f6rhindra subtypning?"), new $c_T2("klass | trait", "Trait eller abstrakt klass?"), new $c_T2("arv | komposition", "Alternativ till arv: komposition"), new $c_T2("abstrakt medlem | konkret medlem", "Abstrakta och konkreta medlemmar"), new $c_T2("statisk typ | dynamisk typ", "Statisk och dynamisk typ")]))));
-    this.my = true;
+$p.ph = (function() {
+  if ((!this.mz)) {
+    this.my = $m_sci_Map$().d7(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("funktion", "Funktion, argument, parameter"), new $c_T2("while-sats", "Kontrollstrukturer: alternativ och repetition"), new $c_T2("for-sats", "Kontrollstrukturer: alternativ och repetition"), new $c_T2("str\u00e4nginterpolator", "Att bygga str\u00e4ngar: konkatenering och interpolering"), new $c_T2("tilldelning", "Variabeldeklaration och tilldelningssats"), new $c_T2("kompilering", "Introduktion"), new $c_T2("grundtyper", "Grundtyper i Scala"), new $c_T2("booleskt v\u00e4rde", "Logiska uttryck"), new $c_T2("exekvering i sekvens", "Introduktion"), new $c_T2("abstraktion", "Virtuell maskin (VM) == abstrakt h\u00e5rdvara"), new $c_T2("for-uttryck", "Bygg ny samling fr\u00e5n befintlig med for-yield-uttryck"), new $c_T2("indexering", "Program, kontrollstrukturer, maskinkod"), new $c_T2("kontrollstruktur", "Vad \u00e4r en kontrollstruktur?"), new $c_T2("huvudprogram", "Ett minimalt frist\u00e5ende program i Scala"), new $c_T2("anonym funktion", "Anonyma funktioner"), new $c_T2("predikat", "Predikat, med och utan namn"), new $c_T2("\u00e4kta funktion", "\u00c4kta funktioner"), new $c_T2("aktiveringspost", "Anropsstacken och aktiveringsposter"), new $c_T2("anropsstacken", "Anropsstacken och objektheapen"), new $c_T2("defaultargument", "Funktioner med defaultargument"), new $c_T2("returtyp", "Funktion: deklaration och anrop"), new $c_T2("namngivna argument", "Funktioner med namngivna argument"), new $c_T2("lokal funktion", "Lokala funktioner"), new $c_T2("funktion som \u00e4kta v\u00e4rde", "Funktioner \u00e4r \u00e4kta v\u00e4rden i Scala"), new $c_T2("samlingsmetoden map", "Applicera funktioner p\u00e5 element i samlingar med map"), new $c_T2("singelobjekt", "Singelobjekt \u00e4r lata"), new $c_T2("paket", "Paket i REPL"), new $c_T2("privat medlem", "Idiom: Privata variabler med understreck vid krock"), new $c_T2("namnrymd", "Namnrymd och skuggning"), new $c_T2("metoden apply", "Ett smidigt s\u00e4tt att skapa 2-tupler med metoden ->"), new $c_T2("tupel", "Vad \u00e4r en tupel?"), new $c_T2("import", "Namnbyte vid import"), new $c_T2("punktnotation", "Punktnotation och operatornotation"), new $c_T2("extensionsmetod", "Kollektiva extensionsmetoder"), new $c_T2("classpath", "Vad \u00e4r classpath?"), new $c_T2("klass", "Vad \u00e4r en klass?"), new $c_T2("attribut", "F\u00f6rhindra felaktiga attributv\u00e4rden med setters"), new $c_T2("fabriksmetod", "Indirekt instansiering med fabriksmetoder"), new $c_T2("instansiering", "Klassdeklarationer och instansiering"), new $c_T2("tillst\u00e5nd", "F\u00f6r\u00e4ndring av objektets tillst\u00e5nd"), new $c_T2("klassparameter", "B\u00e4ttre att initialisera med hj\u00e4lp av klassparametrar"), new $c_T2("kompanjonsobjekt", "Kompanjonsobjekt med indirekt instansiering"), new $c_T2("nyckelordet this", "Referensen this"), new $c_T2("str\u00e4ngrepresentation", "Skapa egen najs toString"), new $c_T2("m\u00f6nstermatchning", "Vad \u00e4r matchning?"), new $c_T2("undantag", "Undvik undantag om det g\u00e5r"), new $c_T2("konstruktorm\u00f6nster", "Konstruktorm\u00f6nster med case-klasser"), new $c_T2("Option", "N\u00e5gra smidiga metoder p\u00e5 Option"), new $c_T2("Try", "Hantera undantag som ett v\u00e4rde med Try"), new $c_T2("f\u00f6rseglad typ", "M\u00f6nstermatchning och f\u00f6rseglade typer"), new $c_T2("pseudokod", "Pseudo-kod f\u00f6r SEQ-INSERT-COPY"), new $c_T2("sekvensalgoritm", "Vad \u00e4r en sekvens?"), new $c_T2("filtrering", "Anv\u00e4nda samlingsmetoden filter f\u00f6r filtrering"), new $c_T2("transformering", "Sekvenser och enumerationer"), new $c_T2("registrering", "Registrering"), new $c_T2("att \u00e4ndra p\u00e5 plats", "Skapa ny sekvenssamling eller \u00e4ndra p\u00e5 plats?"), new $c_T2("likhet mellan str\u00e4ngar", "J\u00e4mf\u00f6ra str\u00e4ngar: likhet"), new $c_T2("sorterad sekvens av str\u00e4ngar", "Att sortera och j\u00e4mf\u00f6ra str\u00e4ngar lexikografiskt"), new $c_T2("enumeration", "Enum och m\u00f6nster-matchning"), new $c_T2("linj\u00e4rs\u00f6kning", "Linj\u00e4rs\u00f6kning: hitta index f\u00f6r elementet x"), new $c_T2("ins\u00e4ttningssortering", "Ins\u00e4ttningssortering p\u00e5 plats -- pseudo-kod"), new $c_T2("repeterade parametrar", "Repeterade parametrar blir sekvens"), new $c_T2("matris", "Vad \u00e4r en matris?"), new $c_T2("n\u00e4stlad struktur", "Iterera \u00f6ver n\u00e4stlad struktur"), new $c_T2("typparameter", "Vad \u00e4r en typparameter?"), new $c_T2("generisk funktion", "Exempel: Generisk funktion"), new $c_T2("m\u00e4ngd", "Vad \u00e4r en m\u00e4ngd?"), new $c_T2("nyckel-v\u00e4rde-tabell", "Vad \u00e4r en nyckel-v\u00e4rde-tabell?"), new $c_T2("inneh\u00e5llstest", "Vad \u00e4r en m\u00e4ngd?"), new $c_T2("serialisering", "Serialisering och deserialisering"), new $c_T2("persistens", "Serialisering och deserialisering"), new $c_T2("arv", "Vad \u00e4r arv?"), new $c_T2("subtypspolymorfism", "Subtypspolymorfism och dynamisk bindning"), new $c_T2("bastyp", "Behovet av gemensam bastyp"), new $c_T2("final medlem", "En final medlem kan ej \u00f6verskuggas"), new $c_T2("skyddad medlem (protected)", "Protected ger synlighet begr\u00e4nsad till subtyper"), new $c_T2("\u00f6verskuggning (override)", "Exempel: \u00d6verskuggning och override"), new $c_T2("dynamisk bindning", "Subtypspolymorfism och dynamisk bindning"), new $c_T2("kod-duplicering", "Undvika kodduplicering med hj\u00e4lp av arv"), new $c_T2("anonym klass", "Anonym klass"), new $c_T2("while-sats | for-sats", "Uttryck eller sats?"), new $c_T2("typ | v\u00e4rde", "Variabler som \u00e4ndrar v\u00e4rden kan vara knepiga"), new $c_T2("if-uttryck | if-sats", "Uttryck eller sats?"), new $c_T2("def | val", "Variabeldeklaration och tilldelningssats"), new $c_T2("var | val", "Variabeldeklaration och tilldelningssats"), new $c_T2("kompileringsfel | k\u00f6rtidsfel", "Introduktion"), new $c_T2("Char | String", "Grundtyper i Scala"), new $c_T2("k\u00e4llkod | maskinkod", "Virtuell maskin (VM) == abstrakt h\u00e5rdvara"), new $c_T2("pseudokod | exekverbar implementation", "Vad \u00e4r en algoritm?"), new $c_T2("parameter | argument", "Parameter och argument"), new $c_T2("returtyp | parametertyp", "Parameter och argument"), new $c_T2("for-uttryck | for-sats", "Bygg ny samling fr\u00e5n befintlig med for-yield-uttryck"), new $c_T2("Vector | Array", "Program, kontrollstrukturer, maskinkod"), new $c_T2("\u00f6verlagring | defaultargument", "Funktioner med defaultargument"), new $c_T2("namngivna argument | defaultargument", "Funktioner med namngivna argument"), new $c_T2("map | foreach", "Applicera funktioner p\u00e5 element i samlingar med map"), new $c_T2("v\u00e4rdeanrop | namnanrop", "V\u00e4rdeanrop och namnanrop"), new $c_T2("val | lazy val", "Vad \u00e4r skillnaden mellan val, var, def, lazy val?"), new $c_T2("def | lazy val", "Vad \u00e4r skillnaden mellan val, var, def, lazy val?"), new $c_T2("funktion | metod", "Klasser och datamodellering"), new $c_T2("klass | case-klass", "Case-klasser"), new $c_T2("singelobjekt | klass", "Singelobjekt j\u00e4mf\u00f6rt med klass"), new $c_T2("getter | setter", "Getters och setters"), new $c_T2("referenslikhet | inneh\u00e5llslikhet", "Referenslikhet eller inneh\u00e5llslikhet?"), new $c_T2("Try | try-catch", "Primitiva try-catch-uttryck"), new $c_T2("f\u00f6rseglad (sealed) typhierarki | ej f\u00f6rseglad typhierarki", "M\u00f6nstermatchning och f\u00f6rseglade typer"), new $c_T2("ArrayBuffer | Array", "N\u00e5gra konstigheter med Array"), new $c_T2("f\u00f6r\u00e4ndringsbar samling | of\u00f6r\u00e4nderlig samling", "Of\u00f6r\u00e4nderlig eller f\u00f6r\u00e4ndringsbar?"), new $c_T2("skapa ny sekvens | \u00e4ndra p\u00e5 plats", "Skapa ny sekvenssamling eller \u00e4ndra p\u00e5 plats?"), new $c_T2("uppr\u00e4knade v\u00e4rden med heltal | uppr\u00e4knade v\u00e4rden med enum", "Enumerationer har en ordning"), new $c_T2("List | ListBuffer", "Sekvenser och enumerationer"), new $c_T2("matris | vektor", "Vad \u00e4r en matris?"), new $c_T2("generisk datastruktur | generisk funktion", "Exempel: Generisk funktion"), new $c_T2("m\u00e4ngd | sekvens", "Vad \u00e4r en m\u00e4ngd?"), new $c_T2("m\u00e4ngd | nyckel-v\u00e4rde-tabell", "Vad \u00e4r en nyckel-v\u00e4rde-tabell?"), new $c_T2("nyckel-v\u00e4rde-tabell | sekvens", "Vad \u00e4r en nyckel-v\u00e4rde-tabell?"), new $c_T2("subtyp | supertyp", "Hur f\u00f6rhindra subtypning?"), new $c_T2("klass | trait", "Trait eller abstrakt klass?"), new $c_T2("arv | komposition", "Alternativ till arv: komposition"), new $c_T2("abstrakt medlem | konkret medlem", "Abstrakta och konkreta medlemmar"), new $c_T2("statisk typ | dynamisk typ", "Statisk och dynamisk typ")]))));
+    this.mz = true;
   }
-  return this.mx;
+  return this.my;
 });
 var $d_Lshared_concept$minusheadings$minusGENERATED$package$ = new $TypeData().i($c_Lshared_concept$minusheadings$minusGENERATED$package$, "shared.concept$minusheadings$minusGENERATED$package$", ({
   hE: 1
@@ -5753,8 +5753,8 @@ function $m_Lshared_concept$minusheadings$minusGENERATED$package$() {
 }
 /** @constructor */
 function $c_Lshared_data$minusen$package$() {
-  this.mz = null;
-  this.mA = false;
+  this.mA = null;
+  this.mB = false;
 }
 $p = $c_Lshared_data$minusen$package$.prototype = new $h_O();
 $p.constructor = $c_Lshared_data$minusen$package$;
@@ -5762,12 +5762,12 @@ $p.constructor = $c_Lshared_data$minusen$package$;
 function $h_Lshared_data$minusen$package$() {
 }
 $h_Lshared_data$minusen$package$.prototype = $p;
-$p.qW = (function() {
-  if ((!this.mA)) {
-    this.mz = $m_sci_Seq$().fA(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2(new $c_Lshared_Week(1), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["function", "while statement", "for statement", "string interpolator", "assignment", "compilation", "basic types", "boolean value", "sequential execution", "abstraction"]))))), new $c_T2(new $c_Lshared_Week(1), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("while statement", "for statement"), new $c_T2("type", "value"), new $c_T2("if expression", "if statement"), new $c_T2("`def`", "`val`"), new $c_T2("`var`", "`val`"), new $c_T2("compile error", "run-time error"), new $c_T2("`Char`", "`String`"), new $c_T2("source code", "machine code")]))))), new $c_T2(new $c_Lshared_Week(1), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("a function `double` that takes an integer and returns the number multiplied by two", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion,%20argument,%20parameter"), new $c_T2("a function `square` that takes an integer n and returns n to the power of two", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion,%20argument,%20parameter"), new $c_T2("an expression that computes the remainder when 41 is divided by 2 using the operator %", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("an expression that computes the integer part of 41 divided by 2", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("a boolean expression that is true exactly when the integer n is divisible by 3", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("a boolean expression that is true exactly when age is between 13 and 19", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("an if expression that returns the string \"pass\" if the score is at least 50, otherwise \"fail\"", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20med%20if-uttryck"), new $c_T2("an expression that concatenates the strings \"foot\" and \"ball\" into a single string", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering"), new $c_T2("an expression that repeats the string \"ha\" 10 times using the operator *", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering"), new $c_T2("an expression that computes the area of a circle given the radius r (the area of a circle is \u03c0\u00b7r\u00b2, where \u03c0 is available as `math.Pi`)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Definiera%20namn%20p%C3%A5%20uttryck"), new $c_T2("a boolean expression that is true if x is greater than zero or x is less than -42", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20med%20if-uttryck"), new $c_T2("a loop that prints the first 42 integers", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kontrollstrukturer:%20alternativ%20och%20repetition"), new $c_T2("an expression that computes the sum of the numbers 7 and 5", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("an expression that computes the product of the numbers 9 and 6", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("an expression that computes the remainder when 100 is divided by 7", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("given an integer n, an expression that gives n increased by one", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("given an integer n, an expression that gives n to the power of two", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("given an integer n, an expression that gives the last digit of n", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("given two integers a and b, an expression that gives their average as a `Double`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Flyttalsaritmetik"), new $c_T2("given a radius r, an expression that gives the circle's circumference (the circumference of a circle is 2\u00b7\u03c0\u00b7r)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Flyttalsaritmetik"), new $c_T2("given width b and height h, an expression that gives the rectangle's area", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Flyttalsaritmetik"), new $c_T2("given degrees Celsius c, an expression that gives the corresponding temperature in Fahrenheit (Fahrenheit = Celsius \u00b7 9/5 + 32)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Flyttalsaritmetik"), new $c_T2("given an integer n, a boolean expression that is true if n is even", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("given an age in years, a boolean expression that is true if the person is of legal age (of legal age = at least 18 years)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("given a temperature, a boolean expression that is true if it is below zero", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("given two integers a and b, a boolean expression that is true if they are equal", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("given an integer n, a boolean expression that is true if n is divisible by both 2 and 3", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("given a first name and a last name, an expression that joins them into a full name with a space in between", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering"), new $c_T2("given a name, an expression that uses a string interpolator to build the greeting \"Hello <name>!\"", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering"), new $c_T2("given a string s, an expression that gives the string s repeated three times", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering")]))))), new $c_T2(new $c_Lshared_Week(2), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["for expression", "indexing", "control structure", "main program"]))))), new $c_T2(new $c_Lshared_Week(2), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("pseudocode", "executable implementation"), new $c_T2("parameter", "argument"), new $c_T2("return type", "parameter type"), new $c_T2("for expression", "for statement"), new $c_T2("`Vector`", "`Array`")]))))), new $c_T2(new $c_Lshared_Week(2), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("a program that prints the number of negative integers in args", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Algoritmexempel:%20MIN"), new $c_T2("a function that with a while loop returns the product of all integers in an `Array[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("an expression that with for-yield builds a new `Vector` where each number in xs has been increased by 10", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Bygg%20ny%20samling%20fr%C3%A5n%20befintlig%20med%20for-yield-uttryck"), new $c_T2("a function that with a for-yield expression returns the square of each number in a `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Bygg%20ny%20samling%20fr%C3%A5n%20befintlig%20med%20for-yield-uttryck"), new $c_T2("a program that with a for-do statement prints each element in args on its own line together with its position number", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20med%20Range"), new $c_T2("a function that with a while loop counts the number of elements in an `Array[Int]` that are evenly divisible by 3", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("an expression that with `Range` and for-yield creates a `Vector` with the first ten odd numbers", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Samlingen%20Range%20h%C3%A5ller%20reda%20p%C3%A5%20intervall"), new $c_T2("a function that with for-yield returns a new `Vector[String]` where each string in a `Vector` has had an exclamation mark added at the end", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Bygg%20ny%20samling%20fr%C3%A5n%20befintlig%20med%20for-yield-uttryck"), new $c_T2("a program that with @main receives an integer n and the rest as strings and prints the last n strings", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Typs%C3%A4kra%20argument%20till%20ett%20program%20med%20@main"), new $c_T2("a function that with a while loop returns the average of the numbers in an `Array[Int]` or zero if the array is empty", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Algoritmexempel:%20MIN"), new $c_T2("an expression that with `Range` and sum computes the sum of all even numbers from 0 up to and including 100", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20med%20Range%20skapad%20med%20to"), new $c_T2("a function that with a for-do statement and a var variable counts how many times the number zero occurs in a `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("a program that swaps the second and the second-to-last element in args and prints the result with spaces in between", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20Array?"), new $c_T2("a function that with indexing and a while loop returns the index of the first negative number in an `Array[Int]` or minus one if none exists", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Algoritmexempel:%20MIN"), new $c_T2("a function that gives the smallest integer in an integer sequence,\nwithout using the built-in min", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("a function that gives the largest integer in an integer sequence,\nwithout using the built-in max", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("two mutable variables that are first initialized\nwith two different integers and then swap values with each other", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20algoritm?"), new $c_T2("a function that sums all integers in a sequence,\nwithout using the built-in sum", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20elementen%20i%20en%20vektor"), new $c_T2("a loop that with a for statement prints the square of the numbers 1 to 10", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20med%20Range"), new $c_T2("a loop that with a while statement prints the numbers from 10 down to 1", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("a loop that rolls 100 dice and counts the number of ones", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats")]))))), new $c_T2(new $c_Lshared_Week(3), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["anonymous function", "predicate", "pure function", "activation record", "the call stack", "default argument", "return type", "named arguments", "local function", "function as a first-class value", "the collection method `map`"]))))), new $c_T2(new $c_Lshared_Week(3), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("overloading", "default argument"), new $c_T2("named arguments", "default argument"), new $c_T2("`map`", "`foreach`"), new $c_T2("call by value", "call by name")]))))), new $c_T2(new $c_Lshared_Week(3), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("a predicate that determines whether a string is a palindrome, that is, reads the same forwards and backwards", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("a function that returns the product of two integers", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("a function that computes the area of a rectangle from width and height and returns a `Double`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("a function that greets a person by returning the string \"Hello \" followed by a name, with default argument \"world\"", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktioner%20med%20defaultargument"), new $c_T2("a function that raises an integer to an exponent with default argument 2", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktioner%20med%20defaultargument"), new $c_T2("a function that returns a formatted address from the parameters street, number and city and calls it with named arguments in any order", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktioner%20med%20namngivna%20argument"), new $c_T2("an anonymous function that doubles an integer and applies it to all elements in `Vector(1, 2, 3)` with `map`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Applicera%20anonyma%20funktioner%20p%C3%A5%20element%20i%20samlingar"), new $c_T2("an anonymous function that adds an exclamation mark after a string and applies it to `Vector(\"hi\", \"ho\")` with `map`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Applicera%20anonyma%20funktioner%20p%C3%A5%20element%20i%20samlingar"), new $c_T2("an anonymous function with placeholder syntax that triples an integer and applies it to `Vector(1, 2, 3)` with `map`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Platsh%C3%A5llarsyntax%20f%C3%B6r%20anonyma%20funktioner"), new $c_T2("a predicate that determines whether an integer is even", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("a predicate that determines whether a string is empty and filters `Vector(\"a\", \"\", \"b\")` with `filter`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("a predicate that determines whether an integer is positive and splits `Vector(-2, 3, -1, 5)` with `partition`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("a higher-order function that applies a `given` function of type `Int` => `Int` three times to an integer", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktionsv%C3%A4rden%20kan%20vara%20argument"), new $c_T2("a function with two parameter lists that adds two integers and calls it with both arguments", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Multipla%20parameterlistor"), new $c_T2("a recursive function that computes the factorial of an integer (the factorial n! = 1\u00b72\u00b7\u2026\u00b7n, and 0! = 1)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Rekursiva%20funktioner"), new $c_T2("an anonymous function `Int` => `Int` that gives the square and is applied to all elements in an integer sequence", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anonyma%20funktioner"), new $c_T2("a definition of an impure function that returns random even integers between n and m", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel%20p%C3%A5%20o%C3%A4kta%20funktioner:%20slumptal"), new $c_T2("a function `roll` that gives a random integer between 1 and 6", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel%20p%C3%A5%20o%C3%A4kta%20funktioner:%20slumptal"), new $c_T2("a function `circumference` that takes a radius of type `Double` and gives the circle's circumference (the circumference of a circle is 2\u00b7\u03c0\u00b7r)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("a function `isAdult` that takes an age of type `Int` and returns `true` if the age is at least 18, otherwise `false`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("a function `average` that takes two decimal numbers and gives their mean", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("a function `isFreezing` that takes a temperature and returns `true` if it is below zero", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("a function `rectangleArea` that takes width and height and gives the rectangle's area", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("a function `celsiusToFahrenheit` that converts degrees Celsius to Fahrenheit (Fahrenheit = Celsius \u00b7 9/5 + 32)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("a function `isEven(n: Int)` that is true if n is an even number", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn")]))))), new $c_T2(new $c_Lshared_Week(4), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["singleton object", "package", "private member", "namespace", "the `apply` method", "tuple", "`import`", "dot notation", "extension method", "classpath"]))))), new $c_T2(new $c_Lshared_Week(4), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("`val`", "`lazy` `val`"), new $c_T2("`def`", "`lazy` `val`")]))))), new $c_T2(new $c_Lshared_Week(4), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("an extension method that adds the methods inc and dec on integers so that the number is increased respectively decreased by one", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4gg%20till%20metoder%20i%20efterhand%20med%20extension"), new $c_T2("a type alias Pt for the tuple type (`Int`, `Int`) and a function that takes two points of type Pt and returns their so-called Manhattan distance, defined as the sum of the absolute values of the differences between the respective coordinates, that is in mathematical notation: |x1 - x2| + |y1 - y2| ", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Typalias%20f%C3%B6r%20att%20abstrahera%20typnamn"), new $c_T2("a singleton object called `myBankAccount` with an immutable account number, a mutable balance and a predicate `isInDebt` that is true when the balance is negative", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20singelobjektet%20med%20f%C3%B6r%C3%A4ndringsbart%20tillst%C3%A5nd"), new $c_T2("a singleton object called `Counter` with a private variable _count starting at zero, a getter count and a method `increment` that increases the counter by one", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Inkapsling:%20att%20d%C3%B6lja%20interna%20delar"), new $c_T2("a singleton object called `Thermostat` with a private variable _temp, a getter temp and a method `raise` that increases the temperature by a given number of degrees", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Inkapsling:%20att%20d%C3%B6lja%20interna%20delar"), new $c_T2("a function called `length` that takes a 2-tuple (`Double`, `Double`) as parameter and gives the distance to the origin with `math.hypot`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("a function called `polar` that takes a 2-tuple (`Double`, `Double`) and returns a 2-tuple with length and angle computed with `math.hypot` and `math.atan2`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("a function called `midpoint` that takes two 2-tuples (`Double`, `Double`) and returns a 2-tuple with the average of the x-coordinates and the average of the y-coordinates", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("a function called `splitEvenOdd` that takes an integer sequence and returns a 2-tuple with the even numbers in the first element and the odd ones in the second", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("a type alias called `Pt` for the type (`Int`, `Int`) and a function `distToOrigo` that takes a Pt and gives the distance to the origin with `math.hypot`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Typalias%20f%C3%B6r%20att%20abstrahera%20typnamn"), new $c_T2("an extension method called `square` on the type `Int` that gives the number multiplied by itself", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4gg%20till%20metoder%20i%20efterhand%20med%20extension"), new $c_T2("collective extension methods on the type `Double` with half that gives the number divided by two and double that gives the number times two, gathered under one and the same `extension`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kollektiva%20extensionsmetoder"), new $c_T2("a singleton object called `Colors` that, with renaming on `import`, makes `java.awt.Color` available as JColor", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Namnbyte%20vid%20import"), new $c_T2("a lazy variable that with `lazy` `val` delays the initialization of a large vector until it is referenced for the first time", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Lata%20variabler%20med%20f%C3%B6rdr%C3%B6jd%20initialisering"), new $c_T2("a pair that with the method -> associates the string \"Age\" with the number 42, and a vector with three such pairs", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Ett%20smidigt%20s%C3%A4tt%20att%20skapa%202-tupler%20med%20metoden%20->"), new $c_T2("a singleton object `Highscore` with a private variable for the highest score,\na getter, a method `isHighscore(p: Int)` and a method `update(p: Int)` that changes the state", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20singelobjektet%20med%20f%C3%B6r%C3%A4ndringsbart%20tillst%C3%A5nd"), new $c_T2("a function that takes a point as a 2-tuple (`Double`, `Double`)\nand returns a new 2-tuple changed in any way, and show how to access the parts with dot notation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("an extension method on `String` that gives the string reversed and in uppercase,\nand call it both with dot notation and as an ordinary function", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kollektiva%20extensionsmetoder")]))))), new $c_T2(new $c_Lshared_Week(5), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["class", "attribute", "factory method", "instantiation", "state", "class parameter", "companion object", "the keyword this", "string representation"]))))), new $c_T2(new $c_Lshared_Week(5), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("function", "method"), new $c_T2("class", "case class"), new $c_T2("singleton object", "class"), new $c_T2("getter", "setter"), new $c_T2("reference equality", "structural equality")]))))), new $c_T2(new $c_Lshared_Week(5), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("a case class that models a book with title, author and number of pages, as well as a method that returns a new copy with one page added", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("a case class that models a temperature in Celsius with a derived attribute that gives the corresponding value in Fahrenheit (Fahrenheit = Celsius \u00b7 9/5 + 32)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("a case class that models a rectangular room with width and height and a derived attribute that gives the area", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("a case class that models a bank account with owner and balance, as well as a method that returns a new copy with a deposited amount added to the balance", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("a case class that models a vector in two dimensions with dx and dy and a derived attribute that gives the length with `math.hypot`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Klassen%20Complex"), new $c_T2("a class that has the class parameters first name, last name and city and its own `toString` that gives a nice string representation with string interpolation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Skapa%20egen%20najs%20toString"), new $c_T2("a class that has the class parameters title and length in minutes for a movie and its own `toString` that shows the state with string interpolation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Skapa%20egen%20najs%20toString"), new $c_T2("a class that has a class parameter name and a mutable class parameter score with default argument zero as well as its own `toString`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%B6sning:%20klassen%20Person"), new $c_T2("a companion object that contains a factory method `apply` which creates an instance of an immutable class with a private constructor", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kompanjonsobjekt%20med%20indirekt%20instansiering"), new $c_T2("a companion object that contains an immutable shared `val` that specifies a default color common to all instances of the class", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Attribut%20i%20kompanjonsobjekt%20anv%C3%A4ndas%20f%C3%B6r%20s%C3%A5dant%20som%20%C3%A4r%20gemensamt%20f%C3%B6r%20alla%20instanser"), new $c_T2("a class that has a private attribute for balance and a setter that with `require` prevents negative values", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=F%C3%B6rhindra%20felaktiga%20attributv%C3%A4rden%20med%20setters"), new $c_T2("a class that has a private attribute for a percentage value and a getter as well as a setter that only allows values between zero and one hundred", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Getters%20och%20setters%20i%20Scala"), new $c_T2("a case class that models a date with year, month and day and a method that returns a new copy with the day increased by one", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("a case class that models a circle with radius and a derived attribute that gives the area with `math.Pi` (the area is \u03c0\u00b7r\u00b2)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Datamodellering"), new $c_T2("a class that models a counter with a private attribute and methods to increase by one and read the current value", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Getters%20och%20setters%20i%20Scala"), new $c_T2("a case class that models a player with name and lives and a method that returns a new copy with one life removed", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Case-klasser%20%C3%A4r%20som%20vanliga%20klasser%20med%20extra%20godis"), new $c_T2("a class `Person` with class parameters for first name, last name and age\nand its own `toString` that gives a readable string representation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Skapa%20egen%20najs%20toString"), new $c_T2("an immutable case class `Point` and explain the difference between == and eq,\nand use `copy` to create a partially changed copy", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("a class with a private variable for age that is protected by a getter\nand a setter that prevents negative values", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=F%C3%B6rhindra%20felaktiga%20attributv%C3%A4rden%20med%20setters")]))))), new $c_T2(new $c_Lshared_Week(6), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["pattern matching", "exception", "constructor pattern", "`Option`", "`Try`", "sealed type"]))))), new $c_T2(new $c_Lshared_Week(6), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("`Try`", "try-catch"), new $c_T2("sealed (`sealed`) type hierarchy", "non-sealed type hierarchy")]))))), new $c_T2(new $c_Lshared_Week(6), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("a function that with a match expression takes a `Vector` of strings and returns empty if it is empty, the single element reversed if it has one element, otherwise the first and last element joined together", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Plocka%20is%C3%A4r%20samlingar%20med%20djupa%20m%C3%B6nster"), new $c_T2("a function that with a match expression takes a tuple of two integers and returns equal if the numbers are equal, increasing if the first is less than the second, otherwise decreasing", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20p%C3%A5%20tupler"), new $c_T2("a match expression that takes a string day and returns weekend if the value is Saturday or Sunday, otherwise weekday, with constant patterns and a wildcard branch", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kolla%20om%20det%20passar%20med%20match-uttryck"), new $c_T2("a match expression that takes an integer grade and returns fail for 0, 1, 2, pass for 3, 4 and pass with distinction for 5, with or-patterns and a wildcard branch last", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20med%20eller-m%C3%B6nster"), new $c_T2("a function that with a match expression and guards returns negative if n is less than zero, zero if n is zero and positive otherwise", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20med%20gard"), new $c_T2("a match expression that matches a dice roll and returns six with a guard, otherwise binds a variable pattern and returns the roll", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20med%20variabelm%C3%B6nster"), new $c_T2("a function that with typed patterns takes a value of type `Any` and returns different strings depending on whether the value is an `Int`, a `String` or something else", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20med%20typade%20m%C3%B6nster"), new $c_T2("a case class `Point` and a function that with a constructor pattern returns on the axis if the point lies on an axis, otherwise in the plane", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Konstruktorm%C3%B6nster%20med%20case-klasser"), new $c_T2("a match expression that takes apart a tuple of name and age and with a guard returns different strings for even respectively odd age", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20p%C3%A5%20tupler"), new $c_T2("a sealed base type `CompassDirection` with four case objects and a function that with a match expression returns the opposite compass direction", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=M%C3%B6nstermatchning%20och%20f%C3%B6rseglade%20typer"), new $c_T2("an enumeration `TrafficLight` and a function that with a match expression returns the next light in order", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=M%C3%B6nstermatcha%20enumeration"), new $c_T2("a function that with `getOrElse` returns the value in an `Option` if it exists, otherwise the string \"missing\"", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20smidiga%20metoder%20p%C3%A5%20Option"), new $c_T2("a function that with a match expression on `Some` and `None` describes whether an Option value exists or is missing", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Option%20f%C3%B6r%20hantering%20av%20ev.%20saknade%20v%C3%A4rden"), new $c_T2("a function that with `map` doubles the value in an `Option` if it exists, otherwise gives `None`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20smidiga%20metoder%20p%C3%A5%20Option"), new $c_T2("a function that with `require` requires that the argument is not negative before it returns the square root", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Orsaka%20undantag%20indirekt%20med%20require%20och%20assert"), new $c_T2("a function that with `throw` throws an exception if a withdrawal is larger than the balance, otherwise returns the new balance", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kasta%20undantag%20direkt%20med%20primitiva%20throw"), new $c_T2("a try-catch expression that computes an integer division and catches an ArithmeticException by returning minus one", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Primitiva%20try-catch-uttryck"), new $c_T2("a function that with a try-catch expression looks up an element at an index and catches an IndexOutOfBoundsException by returning zero", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Primitiva%20try-catch-uttryck"), new $c_T2("a function that with a match expression on `Success` and `Failure` describes the result of a `Try`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hantera%20undantag%20som%20ett%20v%C3%A4rde%20med%20Try"), new $c_T2("a sealed (`sealed`) type hierarchy of vegetables and a function that with\npattern matching and a guard classifies a vegetable (exhaustive matching)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=M%C3%B6nstermatchning%20och%20f%C3%B6rseglade%20typer"), new $c_T2("a function that looks up a value in a key-value table and gives a\ndefault value if the key is missing, and a variant that pattern matches on `Some` and `None`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Option%20f%C3%B6r%20hantering%20av%20ev.%20saknade%20v%C3%A4rden"), new $c_T2("a function that parses a string to an integer and catches any error\nwith `Try`, and a variant that uses try-catch", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hantera%20undantag%20som%20ett%20v%C3%A4rde%20med%20Try")]))))), new $c_T2(new $c_Lshared_Week(7), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["pseudocode", "sequence algorithm", "filtering", "transformation", "registering", "modifying in place", "equality between strings", "sorted sequence of strings", "enumeration", "linear search algorithm", "insertion sort", "repeated parameters"]))))), new $c_T2(new $c_Lshared_Week(7), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("`ArrayBuffer`", "`Array`"), new $c_T2("mutable collection", "immutable collection"), new $c_T2("create a new sequence", "modify in place"), new $c_T2("enumerated values with integers", "enumerated values with `enum`"), new $c_T2("`List`", "`ListBuffer`")]))))), new $c_T2(new $c_Lshared_Week(7), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("an `enum` `CompassDirection` with the cases North, East, South and West and a function that with pattern matching gives the opposite compass direction", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enum%20och%20m%C3%B6nster-matchning"), new $c_T2("an `enum` `Coin` where each case has a denomination value in \u00f6re as parameter and a method that gives the value in kronor as `Double` (1 krona = 100 \u00f6re)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enumerationer%20kan%20ha%20parametrar%20och%20medlemmar"), new $c_T2("a function that with the method `filter` gives a new vector with only the positive integers from a `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anv%C3%A4nda%20samlingsmetoden%20filter%20f%C3%B6r%20filtrering"), new $c_T2("a function that with the method `filter` gives a new vector with only the strings that are longer than three characters from a `Vector[String]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anv%C3%A4nda%20samlingsmetoden%20filter%20f%C3%B6r%20filtrering"), new $c_T2("a function that with the method `map` gives a new vector where each integer in a `Vector[Int]` has been doubled", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Implementation%20av%20sekvensproblem%20med%20map,%20filter"), new $c_T2("a function that with the method `map` gives a new vector with the length of each string in a `Vector[String]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Implementation%20av%20sekvensproblem%20med%20map,%20filter"), new $c_T2("a function that with the method `count` counts the number of even integers in a `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20anv%C3%A4ndbara%20samlingsmetoder%20vid%20implementation%20av%20sekvensalgoritmer"), new $c_T2("a function that with the method `find` gives the first element in a `Vector[String]` that begins with the letter a", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20anv%C3%A4ndbara%20samlingsmetoder%20vid%20implementation%20av%20sekvensalgoritmer"), new $c_T2("a function that with a for expression and a guard gives a new vector with only the integers in a `Vector[Int]` that are divisible by three", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anv%C3%A4nda%20for-uttryck%20f%C3%B6r%20filtrering%20med%20hj%C3%A4lp%20av%20gard"), new $c_T2("a function that with a while statement counts and returns the number of negative integers in a `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("a function that with a while statement gives the sum of all integers in an `Array[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("an `enum` that enumerates the four seasons Spring, Summer, Autumn and Winter", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enumerationer%20har%20en%20ordning"), new $c_T2("an `enum` called `TrafficLight` with the cases Red, Yellow and Green and a parameter stops of type `Boolean` where Red and Yellow stop but Green does not", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enumerationer%20kan%20ha%20parametrar%20och%20medlemmar"), new $c_T2("an `enum` called `Planet` with a parameter mass of type `Double` and a member method that gives the mass doubled", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enumerationer%20kan%20ha%20parametrar%20och%20medlemmar"), new $c_T2("a function with repeated parameters of type `Int` that gives the number of arguments that are greater than zero", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Repeterade%20parametrar%20blir%20sekvens"), new $c_T2("a function with repeated parameters of type `Double` that gives the average of the arguments", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Repeterade%20parametrar%20blir%20sekvens"), new $c_T2("a predicate that takes two strings and gives `true` if they begin with the same letter", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("a function that with the method `sortBy` gives a new vector with the strings in a `Vector[String]` sorted by their length", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20anv%C3%A4ndbara%20samlingsmetoder%20vid%20implementation%20av%20sekvensalgoritmer"), new $c_T2("a function that with the method `sortWith` gives a new vector with the integers in a `Vector[Int]` sorted from largest to smallest", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Sortera%20till%20ny%20samling%20med%20godtyckligt%20ordningspredikat"), new $c_T2("a function that linearly searches for an instance of the class `Person`\nwith a certain last name in an unsorted sequence of persons\nusing a `while` (and not `find`/`indexOf`).\n The function's return type should be `Option`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=S%C3%B6kning"), new $c_T2("a program that registers 1000 dice rolls in an `Array`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Registrering"), new $c_T2("a function `copy` that copies an `Array` of integers\nelement by element to a new `Array`\nthat uses a while statement in the implementation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Algoritm:%20SEQ-COPY"), new $c_T2("a function `insert` that given an `Array` of integers\ninserts an element at a certain position\nthat uses a while statement in the implementation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20SEQ-INSERT/REMOVE-COPY"), new $c_T2("a function that determines whether two strings are equal\nthat uses a while statement in the implementation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=J%C3%A4mf%C3%B6ra%20str%C3%A4ngar:%20likhet")]))))), new $c_T2(new $c_Lshared_Week(8), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["matrix", "nested structure", "type parameter", "generic function"]))))), new $c_T2(new $c_Lshared_Week(8), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("matrix", "vector"), new $c_T2("generic data structure", "generic function")]))))), new $c_T2(new $c_Lshared_Week(8), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("a generic function that takes a function `f` of type A => B, a function `g` of type B => C and an argument x of type A and returns g(`f(x)`)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Generisk%20funktion"), new $c_T2("a function that takes a matrix of type `Vector[Vector[Int]]` and a column index and returns the column at that index as a `Vector`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20indexera%20i%20matriser?"), new $c_T2("a function that with the help of nested for expressions sums all integers in a matrix of type `Vector[Vector[Int]]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("a function that counts the number of elements in a matrix of type `Vector[Vector[Int]]` that are even", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("a generic function that with a type parameter counts how many elements in a matrix of type `Vector[Vector[T]]` satisfy a given predicate", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Generisk%20funktion"), new $c_T2("a function that with the help of `Vector.tabulate` builds a matrix with m rows and n columns where the element at position i,j has the value i times n plus j", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20skapa%20matriser?"), new $c_T2("a function that with the help of `Vector.fill` builds a square matrix of size n times n where all elements are zero", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20skapa%20matriser?"), new $c_T2("a generic function that transposes a matrix of type `Vector[Vector[T]]` so that rows swap places with columns", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("a function that returns the largest integer in a matrix of type `Vector[Vector[Int]]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("a predicate that with the help of `forall` determines whether all elements in a matrix of type `Vector[Vector[Int]]` are positive", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20indexera%20i%20matriser?"), new $c_T2("a generic function that gives the main diagonal as a `Vector` from a square matrix of type `Vector[Vector[T]]` (the main diagonal = the elements where the row index equals the column index)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("a generic function that returns row r as a `Vector` from a matrix of type `Vector[Vector[T]]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("a generic function that takes a value x and an integer n and returns a `Vector` with n copies of x", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Generisk%20funktion"), new $c_T2("a generic function that takes a pair of type (A, B) and returns the pair with the components in reverse order", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Generisk%20funktion"), new $c_T2("a function that prints a string matrix row by row", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Iterera%20%C3%B6ver%20n%C3%A4stlad%20struktur"), new $c_T2("a predicate that tests whether a nested sequence of integers\nis a mathematical matrix with m rows and n columns\nwith and without the help of the existing method `forall` (i.e. all rows have the same number of elements)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20indexera%20i%20matriser?")]))))), new $c_T2(new $c_Lshared_Week(9), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["set", "key-value table", "membership test", "serialization", "persistence"]))))), new $c_T2(new $c_Lshared_Week(9), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("set", "sequence"), new $c_T2("set", "key-value table"), new $c_T2("key-value table", "sequence")]))))), new $c_T2(new $c_Lshared_Week(9), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("a function that takes a string with words separated by spaces and returns the number of unique words using `split` and `toSet`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20m%C3%A4ngd?"), new $c_T2("a set that contains the colors red, green and blue and an expression that with `apply` determines whether yellow is in the set", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20m%C3%A4ngd?"), new $c_T2("a set that is created from a number sequence with duplicates and an expression that gives the number of unique numbers", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20m%C3%A4ngd?"), new $c_T2("a function that takes two integer sets and returns their intersection", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Of%C3%B6r%C3%A4nderlig%20m%C3%A4ngd"), new $c_T2("a function that takes two string sets and returns their union", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Of%C3%B6r%C3%A4nderlig%20m%C3%A4ngd"), new $c_T2("a function that takes a sequence of strings and returns the set of the strings that are longer than three characters", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Konvertera%20mellan%20olika%20samlingstyper"), new $c_T2("a function that takes a sequence of integers and returns the number of numbers that occur more than once", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20m%C3%A4ngd?"), new $c_T2("a key-value table that maps three fruits to their price and an expression that looks up the price of banana", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Den%20fantastiska%20nyckel-v%C3%A4rde-tabellen%20Map"), new $c_T2("a function that takes a table and a key and returns the value, or zero if the key is missing, using `getOrElse`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Of%C3%B6r%C3%A4nderlig%20nyckel-v%C3%A4rde-tabell"), new $c_T2("a function that takes a sequence of animal names and returns a table that maps each name to its length in number of characters", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Fr%C3%A5n%20sekvens%20av%20par%20till%20tabell"), new $c_T2("a function that takes a table with integer values and returns a new table where all values have been doubled", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Fler%20exempel%20nyckel-v%C3%A4rde-tabell"), new $c_T2("a key-value table that starts from an existing table and gives a new table where a pair has been added", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Of%C3%B6r%C3%A4nderlig%20nyckel-v%C3%A4rde-tabell"), new $c_T2("a function that takes a table and returns a string where the pairs are serialized with `mkString`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Serialisering%20och%20deserialisering"), new $c_T2("a function `readPersonSet` that reads in lines with comma-separated last names and first names from a text file\nand creates a set of instances of the case class `Person` and throws an exception if there are duplicates", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4sa%20text%20fr%C3%A5n%20fil%20och%20webbsida"), new $c_T2("a function `readPersonMap` that reads in lines with comma-separated last names and first names and personal identity numbers from a text file\nand creates a key-value table with the personal identity number of type `Long` as key and instances of the case class `Person` as value", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4sa%20text%20fr%C3%A5n%20fil%20och%20webbsida"), new $c_T2("a function that groups a sequence of words into a key-value table\nby word length using `groupBy`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Metoderna%20zipWithIndex,%20groupBy"), new $c_T2("a function that with `sliding` computes the average of each pair\nof adjacent numbers in a number sequence", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Metoden%20sliding"), new $c_T2("a key-value table that is created from a sequence of pairs (name, age)\nusing `toMap`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Fr%C3%A5n%20sekvens%20av%20par%20till%20tabell")]))))), new $c_T2(new $c_Lshared_Week(10), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["inheritance", "subtype polymorphism", "base type", "`final` member", "protected member (`protected`)", "overriding (`override`)", "dynamic binding", "code duplication", "anonymous class"]))))), new $c_T2(new $c_Lshared_Week(10), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("subtype", "supertype"), new $c_T2("class", "`trait`"), new $c_T2("inheritance", "composition"), new $c_T2("abstract member", "concrete member"), new $c_T2("static type", "dynamic type")]))))), new $c_T2(new $c_Lshared_Week(10), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("a function that returns one of several subtypes to a common base type and thereby demonstrates subtype polymorphism", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("a class that through mixin combines several traits to reuse common members", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Inmixning"), new $c_T2("a `trait` that has an abstract method and two concrete subtypes that implement it differently, as well as a function that receives the base type and calls the method polymorphically", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("a base type `Vehicle` with an abstract attribute maxSpeed and three subtypes that each give a value, as well as a `Vector` with mixed vehicles whose max speeds are summed", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("a subtype that with `override` replaces a concrete method in its supertype and calls `super` to reuse the supertype's behavior", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20%C3%96verskuggning%20och%20override"), new $c_T2("a subtype that with `override` replaces a concrete method in its supertype without calling `super`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20%C3%96verskuggning%20och%20override"), new $c_T2("a class `Player` that through composition has an attribute that refers to an Account and delegates the method balance to the account", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20till%20arv:%20komposition"), new $c_T2("a base type `Shape` with an abstract method `area` and the subtypes Square and Circle that implement area, as well as a `Vector` of Shape whose areas are summed polymorphically", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("a `trait` `Account` that has a protected variable balance and a concrete method `deposit` that increases the balance, as well as a subtype that reads the balance", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Protected%20ger%20synlighet%20begr%C3%A4nsad%20till%20subtyper"), new $c_T2("a supertype that has a `final` method that cannot be overridden and a subtype that inherits the final method", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=En%20final%20medlem%20kan%20ej%20%C3%B6verskuggas"), new $c_T2("a `trait` `Animal` that has an abstract attribute sound and a concrete method `makeSound` that prints the sound, as well as two case classes that inherit the trait", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=En%20trait%20kan%20ha%20abstrakta%20medlemmar"), new $c_T2("a base type `Message` with an abstract method `format` and the subtypes Sms and Email, as well as a function that takes a `Vector` of Message and prints all formatted", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("an anonymous class that directly at instantiation fills in the abstract method greeting in a `trait` `Greeter`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anonym%20klass"), new $c_T2("a class `Thermometer` that through composition has an attribute Sensor and delegates the method `read` to the sensor instead of inheriting it", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20till%20arv:%20komposition"), new $c_T2("a common base type (`trait`) for different vegetables with an abstract member for weight,\nand code that puts several vegetables in a sequence and sums the weight", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Skapa%20en%20gemensam%20bastyp%20med%20trait%20och%20extends"), new $c_T2("a subclass that overrides a method with `override`\nand calls the supertype's version with `super`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20%C3%96verskuggning%20och%20override"), new $c_T2("a class that is rewritten from using inheritance to instead using composition", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20till%20arv:%20komposition")])))))]))));
-    this.mA = true;
+$p.qY = (function() {
+  if ((!this.mB)) {
+    this.mA = $m_sci_Seq$().fA(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2(new $c_Lshared_Week(1), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["function", "while statement", "for statement", "string interpolator", "assignment", "compilation", "basic types", "boolean value", "sequential execution", "abstraction"]))))), new $c_T2(new $c_Lshared_Week(1), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("while statement", "for statement"), new $c_T2("type", "value"), new $c_T2("if expression", "if statement"), new $c_T2("`def`", "`val`"), new $c_T2("`var`", "`val`"), new $c_T2("compile error", "run-time error"), new $c_T2("`Char`", "`String`"), new $c_T2("source code", "machine code")]))))), new $c_T2(new $c_Lshared_Week(1), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("a function `double` that takes an integer and returns the number multiplied by two", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion,%20argument,%20parameter"), new $c_T2("a function `square` that takes an integer n and returns n to the power of two", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion,%20argument,%20parameter"), new $c_T2("an expression that computes the remainder when 41 is divided by 2 using the operator %", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("an expression that computes the integer part of 41 divided by 2", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("a boolean expression that is true exactly when the integer n is divisible by 3", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("a boolean expression that is true exactly when age is between 13 and 19", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("an if expression that returns the string \"pass\" if the score is at least 50, otherwise \"fail\"", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20med%20if-uttryck"), new $c_T2("an expression that concatenates the strings \"foot\" and \"ball\" into a single string", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering"), new $c_T2("an expression that repeats the string \"ha\" 10 times using the operator *", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering"), new $c_T2("an expression that computes the area of a circle given the radius r (the area of a circle is \u03c0\u00b7r\u00b2, where \u03c0 is available as `math.Pi`)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Definiera%20namn%20p%C3%A5%20uttryck"), new $c_T2("a boolean expression that is true if x is greater than zero or x is less than -42", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20med%20if-uttryck"), new $c_T2("a loop that prints the first 42 integers", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kontrollstrukturer:%20alternativ%20och%20repetition"), new $c_T2("an expression that computes the sum of the numbers 7 and 5", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("an expression that computes the product of the numbers 9 and 6", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("an expression that computes the remainder when 100 is divided by 7", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("given an integer n, an expression that gives n increased by one", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("given an integer n, an expression that gives n to the power of two", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("given an integer n, an expression that gives the last digit of n", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("given two integers a and b, an expression that gives their average as a `Double`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Flyttalsaritmetik"), new $c_T2("given a radius r, an expression that gives the circle's circumference (the circumference of a circle is 2\u00b7\u03c0\u00b7r)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Flyttalsaritmetik"), new $c_T2("given width b and height h, an expression that gives the rectangle's area", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Flyttalsaritmetik"), new $c_T2("given degrees Celsius c, an expression that gives the corresponding temperature in Fahrenheit (Fahrenheit = Celsius \u00b7 9/5 + 32)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Flyttalsaritmetik"), new $c_T2("given an integer n, a boolean expression that is true if n is even", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("given an age in years, a boolean expression that is true if the person is of legal age (of legal age = at least 18 years)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("given a temperature, a boolean expression that is true if it is below zero", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("given two integers a and b, a boolean expression that is true if they are equal", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("given an integer n, a boolean expression that is true if n is divisible by both 2 and 3", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("given a first name and a last name, an expression that joins them into a full name with a space in between", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering"), new $c_T2("given a name, an expression that uses a string interpolator to build the greeting \"Hello <name>!\"", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering"), new $c_T2("given a string s, an expression that gives the string s repeated three times", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering")]))))), new $c_T2(new $c_Lshared_Week(2), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["for expression", "indexing", "control structure", "main program"]))))), new $c_T2(new $c_Lshared_Week(2), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("pseudocode", "executable implementation"), new $c_T2("parameter", "argument"), new $c_T2("return type", "parameter type"), new $c_T2("for expression", "for statement"), new $c_T2("`Vector`", "`Array`")]))))), new $c_T2(new $c_Lshared_Week(2), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("a program that prints the number of negative integers in args", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Algoritmexempel:%20MIN"), new $c_T2("a function that with a while loop returns the product of all integers in an `Array[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("an expression that with for-yield builds a new `Vector` where each number in xs has been increased by 10", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Bygg%20ny%20samling%20fr%C3%A5n%20befintlig%20med%20for-yield-uttryck"), new $c_T2("a function that with a for-yield expression returns the square of each number in a `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Bygg%20ny%20samling%20fr%C3%A5n%20befintlig%20med%20for-yield-uttryck"), new $c_T2("a program that with a for-do statement prints each element in args on its own line together with its position number", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20med%20Range"), new $c_T2("a function that with a while loop counts the number of elements in an `Array[Int]` that are evenly divisible by 3", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("an expression that with `Range` and for-yield creates a `Vector` with the first ten odd numbers", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Samlingen%20Range%20h%C3%A5ller%20reda%20p%C3%A5%20intervall"), new $c_T2("a function that with for-yield returns a new `Vector[String]` where each string in a `Vector` has had an exclamation mark added at the end", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Bygg%20ny%20samling%20fr%C3%A5n%20befintlig%20med%20for-yield-uttryck"), new $c_T2("a program that with @main receives an integer n and the rest as strings and prints the last n strings", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Typs%C3%A4kra%20argument%20till%20ett%20program%20med%20@main"), new $c_T2("a function that with a while loop returns the average of the numbers in an `Array[Int]` or zero if the array is empty", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Algoritmexempel:%20MIN"), new $c_T2("an expression that with `Range` and sum computes the sum of all even numbers from 0 up to and including 100", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20med%20Range%20skapad%20med%20to"), new $c_T2("a function that with a for-do statement and a var variable counts how many times the number zero occurs in a `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("a program that swaps the second and the second-to-last element in args and prints the result with spaces in between", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20Array?"), new $c_T2("a function that with indexing and a while loop returns the index of the first negative number in an `Array[Int]` or minus one if none exists", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Algoritmexempel:%20MIN"), new $c_T2("a function that gives the smallest integer in an integer sequence,\nwithout using the built-in min", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("a function that gives the largest integer in an integer sequence,\nwithout using the built-in max", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("two mutable variables that are first initialized\nwith two different integers and then swap values with each other", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20algoritm?"), new $c_T2("a function that sums all integers in a sequence,\nwithout using the built-in sum", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20elementen%20i%20en%20vektor"), new $c_T2("a loop that with a for statement prints the square of the numbers 1 to 10", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20med%20Range"), new $c_T2("a loop that with a while statement prints the numbers from 10 down to 1", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("a loop that rolls 100 dice and counts the number of ones", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats")]))))), new $c_T2(new $c_Lshared_Week(3), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["anonymous function", "predicate", "pure function", "activation record", "the call stack", "default argument", "return type", "named arguments", "local function", "function as a first-class value", "the collection method `map`"]))))), new $c_T2(new $c_Lshared_Week(3), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("overloading", "default argument"), new $c_T2("named arguments", "default argument"), new $c_T2("`map`", "`foreach`"), new $c_T2("call by value", "call by name")]))))), new $c_T2(new $c_Lshared_Week(3), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("a predicate that determines whether a string is a palindrome, that is, reads the same forwards and backwards", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("a function that returns the product of two integers", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("a function that computes the area of a rectangle from width and height and returns a `Double`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("a function that greets a person by returning the string \"Hello \" followed by a name, with default argument \"world\"", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktioner%20med%20defaultargument"), new $c_T2("a function that raises an integer to an exponent with default argument 2", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktioner%20med%20defaultargument"), new $c_T2("a function that returns a formatted address from the parameters street, number and city and calls it with named arguments in any order", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktioner%20med%20namngivna%20argument"), new $c_T2("an anonymous function that doubles an integer and applies it to all elements in `Vector(1, 2, 3)` with `map`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Applicera%20anonyma%20funktioner%20p%C3%A5%20element%20i%20samlingar"), new $c_T2("an anonymous function that adds an exclamation mark after a string and applies it to `Vector(\"hi\", \"ho\")` with `map`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Applicera%20anonyma%20funktioner%20p%C3%A5%20element%20i%20samlingar"), new $c_T2("an anonymous function with placeholder syntax that triples an integer and applies it to `Vector(1, 2, 3)` with `map`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Platsh%C3%A5llarsyntax%20f%C3%B6r%20anonyma%20funktioner"), new $c_T2("a predicate that determines whether an integer is even", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("a predicate that determines whether a string is empty and filters `Vector(\"a\", \"\", \"b\")` with `filter`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("a predicate that determines whether an integer is positive and splits `Vector(-2, 3, -1, 5)` with `partition`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("a higher-order function that applies a `given` function of type `Int` => `Int` three times to an integer", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktionsv%C3%A4rden%20kan%20vara%20argument"), new $c_T2("a function with two parameter lists that adds two integers and calls it with both arguments", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Multipla%20parameterlistor"), new $c_T2("a recursive function that computes the factorial of an integer (the factorial n! = 1\u00b72\u00b7\u2026\u00b7n, and 0! = 1)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Rekursiva%20funktioner"), new $c_T2("an anonymous function `Int` => `Int` that gives the square and is applied to all elements in an integer sequence", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anonyma%20funktioner"), new $c_T2("a definition of an impure function that returns random even integers between n and m", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel%20p%C3%A5%20o%C3%A4kta%20funktioner:%20slumptal"), new $c_T2("a function `roll` that gives a random integer between 1 and 6", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel%20p%C3%A5%20o%C3%A4kta%20funktioner:%20slumptal"), new $c_T2("a function `circumference` that takes a radius of type `Double` and gives the circle's circumference (the circumference of a circle is 2\u00b7\u03c0\u00b7r)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("a function `isAdult` that takes an age of type `Int` and returns `true` if the age is at least 18, otherwise `false`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("a function `average` that takes two decimal numbers and gives their mean", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("a function `isFreezing` that takes a temperature and returns `true` if it is below zero", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("a function `rectangleArea` that takes width and height and gives the rectangle's area", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("a function `celsiusToFahrenheit` that converts degrees Celsius to Fahrenheit (Fahrenheit = Celsius \u00b7 9/5 + 32)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("a function `isEven(n: Int)` that is true if n is an even number", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn")]))))), new $c_T2(new $c_Lshared_Week(4), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["singleton object", "package", "private member", "namespace", "the `apply` method", "tuple", "`import`", "dot notation", "extension method", "classpath"]))))), new $c_T2(new $c_Lshared_Week(4), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("`val`", "`lazy` `val`"), new $c_T2("`def`", "`lazy` `val`")]))))), new $c_T2(new $c_Lshared_Week(4), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("an extension method that adds the methods inc and dec on integers so that the number is increased respectively decreased by one", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4gg%20till%20metoder%20i%20efterhand%20med%20extension"), new $c_T2("a type alias Pt for the tuple type (`Int`, `Int`) and a function that takes two points of type Pt and returns their so-called Manhattan distance, defined as the sum of the absolute values of the differences between the respective coordinates, that is in mathematical notation: |x1 - x2| + |y1 - y2| ", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Typalias%20f%C3%B6r%20att%20abstrahera%20typnamn"), new $c_T2("a singleton object called `myBankAccount` with an immutable account number, a mutable balance and a predicate `isInDebt` that is true when the balance is negative", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20singelobjektet%20med%20f%C3%B6r%C3%A4ndringsbart%20tillst%C3%A5nd"), new $c_T2("a singleton object called `Counter` with a private variable _count starting at zero, a getter count and a method `increment` that increases the counter by one", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Inkapsling:%20att%20d%C3%B6lja%20interna%20delar"), new $c_T2("a singleton object called `Thermostat` with a private variable _temp, a getter temp and a method `raise` that increases the temperature by a given number of degrees", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Inkapsling:%20att%20d%C3%B6lja%20interna%20delar"), new $c_T2("a function called `length` that takes a 2-tuple (`Double`, `Double`) as parameter and gives the distance to the origin with `math.hypot`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("a function called `polar` that takes a 2-tuple (`Double`, `Double`) and returns a 2-tuple with length and angle computed with `math.hypot` and `math.atan2`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("a function called `midpoint` that takes two 2-tuples (`Double`, `Double`) and returns a 2-tuple with the average of the x-coordinates and the average of the y-coordinates", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("a function called `splitEvenOdd` that takes an integer sequence and returns a 2-tuple with the even numbers in the first element and the odd ones in the second", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("a type alias called `Pt` for the type (`Int`, `Int`) and a function `distToOrigo` that takes a Pt and gives the distance to the origin with `math.hypot`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Typalias%20f%C3%B6r%20att%20abstrahera%20typnamn"), new $c_T2("an extension method called `square` on the type `Int` that gives the number multiplied by itself", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4gg%20till%20metoder%20i%20efterhand%20med%20extension"), new $c_T2("collective extension methods on the type `Double` with half that gives the number divided by two and double that gives the number times two, gathered under one and the same `extension`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kollektiva%20extensionsmetoder"), new $c_T2("a singleton object called `Colors` that, with renaming on `import`, makes `java.awt.Color` available as JColor", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Namnbyte%20vid%20import"), new $c_T2("a lazy variable that with `lazy` `val` delays the initialization of a large vector until it is referenced for the first time", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Lata%20variabler%20med%20f%C3%B6rdr%C3%B6jd%20initialisering"), new $c_T2("a pair that with the method -> associates the string \"Age\" with the number 42, and a vector with three such pairs", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Ett%20smidigt%20s%C3%A4tt%20att%20skapa%202-tupler%20med%20metoden%20->"), new $c_T2("a singleton object `Highscore` with a private variable for the highest score,\na getter, a method `isHighscore(p: Int)` and a method `update(p: Int)` that changes the state", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20singelobjektet%20med%20f%C3%B6r%C3%A4ndringsbart%20tillst%C3%A5nd"), new $c_T2("a function that takes a point as a 2-tuple (`Double`, `Double`)\nand returns a new 2-tuple changed in any way, and show how to access the parts with dot notation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("an extension method on `String` that gives the string reversed and in uppercase,\nand call it both with dot notation and as an ordinary function", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kollektiva%20extensionsmetoder")]))))), new $c_T2(new $c_Lshared_Week(5), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["class", "attribute", "factory method", "instantiation", "state", "class parameter", "companion object", "the keyword this", "string representation"]))))), new $c_T2(new $c_Lshared_Week(5), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("function", "method"), new $c_T2("class", "case class"), new $c_T2("singleton object", "class"), new $c_T2("getter", "setter"), new $c_T2("reference equality", "structural equality")]))))), new $c_T2(new $c_Lshared_Week(5), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("a case class that models a book with title, author and number of pages, as well as a method that returns a new copy with one page added", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("a case class that models a temperature in Celsius with a derived attribute that gives the corresponding value in Fahrenheit (Fahrenheit = Celsius \u00b7 9/5 + 32)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("a case class that models a rectangular room with width and height and a derived attribute that gives the area", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("a case class that models a bank account with owner and balance, as well as a method that returns a new copy with a deposited amount added to the balance", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("a case class that models a vector in two dimensions with dx and dy and a derived attribute that gives the length with `math.hypot`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Klassen%20Complex"), new $c_T2("a class that has the class parameters first name, last name and city and its own `toString` that gives a nice string representation with string interpolation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Skapa%20egen%20najs%20toString"), new $c_T2("a class that has the class parameters title and length in minutes for a movie and its own `toString` that shows the state with string interpolation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Skapa%20egen%20najs%20toString"), new $c_T2("a class that has a class parameter name and a mutable class parameter score with default argument zero as well as its own `toString`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%B6sning:%20klassen%20Person"), new $c_T2("a companion object that contains a factory method `apply` which creates an instance of an immutable class with a private constructor", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kompanjonsobjekt%20med%20indirekt%20instansiering"), new $c_T2("a companion object that contains an immutable shared `val` that specifies a default color common to all instances of the class", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Attribut%20i%20kompanjonsobjekt%20anv%C3%A4ndas%20f%C3%B6r%20s%C3%A5dant%20som%20%C3%A4r%20gemensamt%20f%C3%B6r%20alla%20instanser"), new $c_T2("a class that has a private attribute for balance and a setter that with `require` prevents negative values", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=F%C3%B6rhindra%20felaktiga%20attributv%C3%A4rden%20med%20setters"), new $c_T2("a class that has a private attribute for a percentage value and a getter as well as a setter that only allows values between zero and one hundred", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Getters%20och%20setters%20i%20Scala"), new $c_T2("a case class that models a date with year, month and day and a method that returns a new copy with the day increased by one", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("a case class that models a circle with radius and a derived attribute that gives the area with `math.Pi` (the area is \u03c0\u00b7r\u00b2)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Datamodellering"), new $c_T2("a class that models a counter with a private attribute and methods to increase by one and read the current value", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Getters%20och%20setters%20i%20Scala"), new $c_T2("a case class that models a player with name and lives and a method that returns a new copy with one life removed", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Case-klasser%20%C3%A4r%20som%20vanliga%20klasser%20med%20extra%20godis"), new $c_T2("a class `Person` with class parameters for first name, last name and age\nand its own `toString` that gives a readable string representation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Skapa%20egen%20najs%20toString"), new $c_T2("an immutable case class `Point` and explain the difference between == and eq,\nand use `copy` to create a partially changed copy", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("a class with a private variable for age that is protected by a getter\nand a setter that prevents negative values", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=F%C3%B6rhindra%20felaktiga%20attributv%C3%A4rden%20med%20setters")]))))), new $c_T2(new $c_Lshared_Week(6), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["pattern matching", "exception", "constructor pattern", "`Option`", "`Try`", "sealed type"]))))), new $c_T2(new $c_Lshared_Week(6), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("`Try`", "try-catch"), new $c_T2("sealed (`sealed`) type hierarchy", "non-sealed type hierarchy")]))))), new $c_T2(new $c_Lshared_Week(6), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("a function that with a match expression takes a `Vector` of strings and returns empty if it is empty, the single element reversed if it has one element, otherwise the first and last element joined together", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Plocka%20is%C3%A4r%20samlingar%20med%20djupa%20m%C3%B6nster"), new $c_T2("a function that with a match expression takes a tuple of two integers and returns equal if the numbers are equal, increasing if the first is less than the second, otherwise decreasing", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20p%C3%A5%20tupler"), new $c_T2("a match expression that takes a string day and returns weekend if the value is Saturday or Sunday, otherwise weekday, with constant patterns and a wildcard branch", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kolla%20om%20det%20passar%20med%20match-uttryck"), new $c_T2("a match expression that takes an integer grade and returns fail for 0, 1, 2, pass for 3, 4 and pass with distinction for 5, with or-patterns and a wildcard branch last", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20med%20eller-m%C3%B6nster"), new $c_T2("a function that with a match expression and guards returns negative if n is less than zero, zero if n is zero and positive otherwise", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20med%20gard"), new $c_T2("a match expression that matches a dice roll and returns six with a guard, otherwise binds a variable pattern and returns the roll", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20med%20variabelm%C3%B6nster"), new $c_T2("a function that with typed patterns takes a value of type `Any` and returns different strings depending on whether the value is an `Int`, a `String` or something else", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20med%20typade%20m%C3%B6nster"), new $c_T2("a case class `Point` and a function that with a constructor pattern returns on the axis if the point lies on an axis, otherwise in the plane", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Konstruktorm%C3%B6nster%20med%20case-klasser"), new $c_T2("a match expression that takes apart a tuple of name and age and with a guard returns different strings for even respectively odd age", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20p%C3%A5%20tupler"), new $c_T2("a sealed base type `CompassDirection` with four case objects and a function that with a match expression returns the opposite compass direction", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=M%C3%B6nstermatchning%20och%20f%C3%B6rseglade%20typer"), new $c_T2("an enumeration `TrafficLight` and a function that with a match expression returns the next light in order", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=M%C3%B6nstermatcha%20enumeration"), new $c_T2("a function that with `getOrElse` returns the value in an `Option` if it exists, otherwise the string \"missing\"", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20smidiga%20metoder%20p%C3%A5%20Option"), new $c_T2("a function that with a match expression on `Some` and `None` describes whether an Option value exists or is missing", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Option%20f%C3%B6r%20hantering%20av%20ev.%20saknade%20v%C3%A4rden"), new $c_T2("a function that with `map` doubles the value in an `Option` if it exists, otherwise gives `None`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20smidiga%20metoder%20p%C3%A5%20Option"), new $c_T2("a function that with `require` requires that the argument is not negative before it returns the square root", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Orsaka%20undantag%20indirekt%20med%20require%20och%20assert"), new $c_T2("a function that with `throw` throws an exception if a withdrawal is larger than the balance, otherwise returns the new balance", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kasta%20undantag%20direkt%20med%20primitiva%20throw"), new $c_T2("a try-catch expression that computes an integer division and catches an ArithmeticException by returning minus one", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Primitiva%20try-catch-uttryck"), new $c_T2("a function that with a try-catch expression looks up an element at an index and catches an IndexOutOfBoundsException by returning zero", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Primitiva%20try-catch-uttryck"), new $c_T2("a function that with a match expression on `Success` and `Failure` describes the result of a `Try`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hantera%20undantag%20som%20ett%20v%C3%A4rde%20med%20Try"), new $c_T2("a sealed (`sealed`) type hierarchy of vegetables and a function that with\npattern matching and a guard classifies a vegetable (exhaustive matching)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=M%C3%B6nstermatchning%20och%20f%C3%B6rseglade%20typer"), new $c_T2("a function that looks up a value in a key-value table and gives a\ndefault value if the key is missing, and a variant that pattern matches on `Some` and `None`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Option%20f%C3%B6r%20hantering%20av%20ev.%20saknade%20v%C3%A4rden"), new $c_T2("a function that parses a string to an integer and catches any error\nwith `Try`, and a variant that uses try-catch", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hantera%20undantag%20som%20ett%20v%C3%A4rde%20med%20Try")]))))), new $c_T2(new $c_Lshared_Week(7), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["pseudocode", "sequence algorithm", "filtering", "transformation", "registering", "modifying in place", "equality between strings", "sorted sequence of strings", "enumeration", "linear search algorithm", "insertion sort", "repeated parameters"]))))), new $c_T2(new $c_Lshared_Week(7), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("`ArrayBuffer`", "`Array`"), new $c_T2("mutable collection", "immutable collection"), new $c_T2("create a new sequence", "modify in place"), new $c_T2("enumerated values with integers", "enumerated values with `enum`"), new $c_T2("`List`", "`ListBuffer`")]))))), new $c_T2(new $c_Lshared_Week(7), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("an `enum` `CompassDirection` with the cases North, East, South and West and a function that with pattern matching gives the opposite compass direction", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enum%20och%20m%C3%B6nster-matchning"), new $c_T2("an `enum` `Coin` where each case has a denomination value in \u00f6re as parameter and a method that gives the value in kronor as `Double` (1 krona = 100 \u00f6re)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enumerationer%20kan%20ha%20parametrar%20och%20medlemmar"), new $c_T2("a function that with the method `filter` gives a new vector with only the positive integers from a `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anv%C3%A4nda%20samlingsmetoden%20filter%20f%C3%B6r%20filtrering"), new $c_T2("a function that with the method `filter` gives a new vector with only the strings that are longer than three characters from a `Vector[String]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anv%C3%A4nda%20samlingsmetoden%20filter%20f%C3%B6r%20filtrering"), new $c_T2("a function that with the method `map` gives a new vector where each integer in a `Vector[Int]` has been doubled", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Implementation%20av%20sekvensproblem%20med%20map,%20filter"), new $c_T2("a function that with the method `map` gives a new vector with the length of each string in a `Vector[String]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Implementation%20av%20sekvensproblem%20med%20map,%20filter"), new $c_T2("a function that with the method `count` counts the number of even integers in a `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20anv%C3%A4ndbara%20samlingsmetoder%20vid%20implementation%20av%20sekvensalgoritmer"), new $c_T2("a function that with the method `find` gives the first element in a `Vector[String]` that begins with the letter a", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20anv%C3%A4ndbara%20samlingsmetoder%20vid%20implementation%20av%20sekvensalgoritmer"), new $c_T2("a function that with a for expression and a guard gives a new vector with only the integers in a `Vector[Int]` that are divisible by three", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anv%C3%A4nda%20for-uttryck%20f%C3%B6r%20filtrering%20med%20hj%C3%A4lp%20av%20gard"), new $c_T2("a function that with a while statement counts and returns the number of negative integers in a `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("a function that with a while statement gives the sum of all integers in an `Array[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("an `enum` that enumerates the four seasons Spring, Summer, Autumn and Winter", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enumerationer%20har%20en%20ordning"), new $c_T2("an `enum` called `TrafficLight` with the cases Red, Yellow and Green and a parameter stops of type `Boolean` where Red and Yellow stop but Green does not", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enumerationer%20kan%20ha%20parametrar%20och%20medlemmar"), new $c_T2("an `enum` called `Planet` with a parameter mass of type `Double` and a member method that gives the mass doubled", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enumerationer%20kan%20ha%20parametrar%20och%20medlemmar"), new $c_T2("a function with repeated parameters of type `Int` that gives the number of arguments that are greater than zero", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Repeterade%20parametrar%20blir%20sekvens"), new $c_T2("a function with repeated parameters of type `Double` that gives the average of the arguments", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Repeterade%20parametrar%20blir%20sekvens"), new $c_T2("a predicate that takes two strings and gives `true` if they begin with the same letter", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("a function that with the method `sortBy` gives a new vector with the strings in a `Vector[String]` sorted by their length", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20anv%C3%A4ndbara%20samlingsmetoder%20vid%20implementation%20av%20sekvensalgoritmer"), new $c_T2("a function that with the method `sortWith` gives a new vector with the integers in a `Vector[Int]` sorted from largest to smallest", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Sortera%20till%20ny%20samling%20med%20godtyckligt%20ordningspredikat"), new $c_T2("a function that linearly searches for an instance of the class `Person`\nwith a certain last name in an unsorted sequence of persons\nusing a `while` (and not `find`/`indexOf`).\n The function's return type should be `Option`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=S%C3%B6kning"), new $c_T2("a program that registers 1000 dice rolls in an `Array`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Registrering"), new $c_T2("a function `copy` that copies an `Array` of integers\nelement by element to a new `Array`\nthat uses a while statement in the implementation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Algoritm:%20SEQ-COPY"), new $c_T2("a function `insert` that given an `Array` of integers\ninserts an element at a certain position\nthat uses a while statement in the implementation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20SEQ-INSERT/REMOVE-COPY"), new $c_T2("a function that determines whether two strings are equal\nthat uses a while statement in the implementation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=J%C3%A4mf%C3%B6ra%20str%C3%A4ngar:%20likhet")]))))), new $c_T2(new $c_Lshared_Week(8), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["matrix", "nested structure", "type parameter", "generic function"]))))), new $c_T2(new $c_Lshared_Week(8), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("matrix", "vector"), new $c_T2("generic data structure", "generic function")]))))), new $c_T2(new $c_Lshared_Week(8), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("a generic function that takes a function `f` of type A => B, a function `g` of type B => C and an argument x of type A and returns g(`f(x)`)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Generisk%20funktion"), new $c_T2("a function that takes a matrix of type `Vector[Vector[Int]]` and a column index and returns the column at that index as a `Vector`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20indexera%20i%20matriser?"), new $c_T2("a function that with the help of nested for expressions sums all integers in a matrix of type `Vector[Vector[Int]]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("a function that counts the number of elements in a matrix of type `Vector[Vector[Int]]` that are even", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("a generic function that with a type parameter counts how many elements in a matrix of type `Vector[Vector[T]]` satisfy a given predicate", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Generisk%20funktion"), new $c_T2("a function that with the help of `Vector.tabulate` builds a matrix with m rows and n columns where the element at position i,j has the value i times n plus j", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20skapa%20matriser?"), new $c_T2("a function that with the help of `Vector.fill` builds a square matrix of size n times n where all elements are zero", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20skapa%20matriser?"), new $c_T2("a generic function that transposes a matrix of type `Vector[Vector[T]]` so that rows swap places with columns", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("a function that returns the largest integer in a matrix of type `Vector[Vector[Int]]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("a predicate that with the help of `forall` determines whether all elements in a matrix of type `Vector[Vector[Int]]` are positive", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20indexera%20i%20matriser?"), new $c_T2("a generic function that gives the main diagonal as a `Vector` from a square matrix of type `Vector[Vector[T]]` (the main diagonal = the elements where the row index equals the column index)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("a generic function that returns row r as a `Vector` from a matrix of type `Vector[Vector[T]]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("a generic function that takes a value x and an integer n and returns a `Vector` with n copies of x", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Generisk%20funktion"), new $c_T2("a generic function that takes a pair of type (A, B) and returns the pair with the components in reverse order", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Generisk%20funktion"), new $c_T2("a function that prints a string matrix row by row", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Iterera%20%C3%B6ver%20n%C3%A4stlad%20struktur"), new $c_T2("a predicate that tests whether a nested sequence of integers\nis a mathematical matrix with m rows and n columns\nwith and without the help of the existing method `forall` (i.e. all rows have the same number of elements)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20indexera%20i%20matriser?")]))))), new $c_T2(new $c_Lshared_Week(9), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["set", "key-value table", "membership test", "serialization", "persistence"]))))), new $c_T2(new $c_Lshared_Week(9), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("set", "sequence"), new $c_T2("set", "key-value table"), new $c_T2("key-value table", "sequence")]))))), new $c_T2(new $c_Lshared_Week(9), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("a function that takes a string with words separated by spaces and returns the number of unique words using `split` and `toSet`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20m%C3%A4ngd?"), new $c_T2("a set that contains the colors red, green and blue and an expression that with `apply` determines whether yellow is in the set", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20m%C3%A4ngd?"), new $c_T2("a set that is created from a number sequence with duplicates and an expression that gives the number of unique numbers", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20m%C3%A4ngd?"), new $c_T2("a function that takes two integer sets and returns their intersection", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Of%C3%B6r%C3%A4nderlig%20m%C3%A4ngd"), new $c_T2("a function that takes two string sets and returns their union", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Of%C3%B6r%C3%A4nderlig%20m%C3%A4ngd"), new $c_T2("a function that takes a sequence of strings and returns the set of the strings that are longer than three characters", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Konvertera%20mellan%20olika%20samlingstyper"), new $c_T2("a function that takes a sequence of integers and returns the number of numbers that occur more than once", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20m%C3%A4ngd?"), new $c_T2("a key-value table that maps three fruits to their price and an expression that looks up the price of banana", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Den%20fantastiska%20nyckel-v%C3%A4rde-tabellen%20Map"), new $c_T2("a function that takes a table and a key and returns the value, or zero if the key is missing, using `getOrElse`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Of%C3%B6r%C3%A4nderlig%20nyckel-v%C3%A4rde-tabell"), new $c_T2("a function that takes a sequence of animal names and returns a table that maps each name to its length in number of characters", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Fr%C3%A5n%20sekvens%20av%20par%20till%20tabell"), new $c_T2("a function that takes a table with integer values and returns a new table where all values have been doubled", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Fler%20exempel%20nyckel-v%C3%A4rde-tabell"), new $c_T2("a key-value table that starts from an existing table and gives a new table where a pair has been added", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Of%C3%B6r%C3%A4nderlig%20nyckel-v%C3%A4rde-tabell"), new $c_T2("a function that takes a table and returns a string where the pairs are serialized with `mkString`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Serialisering%20och%20deserialisering"), new $c_T2("a function `readPersonSet` that reads in lines with comma-separated last names and first names from a text file\nand creates a set of instances of the case class `Person` and throws an exception if there are duplicates", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4sa%20text%20fr%C3%A5n%20fil%20och%20webbsida"), new $c_T2("a function `readPersonMap` that reads in lines with comma-separated last names and first names and personal identity numbers from a text file\nand creates a key-value table with the personal identity number of type `Long` as key and instances of the case class `Person` as value", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4sa%20text%20fr%C3%A5n%20fil%20och%20webbsida"), new $c_T2("a function that groups a sequence of words into a key-value table\nby word length using `groupBy`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Metoderna%20zipWithIndex,%20groupBy"), new $c_T2("a function that with `sliding` computes the average of each pair\nof adjacent numbers in a number sequence", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Metoden%20sliding"), new $c_T2("a key-value table that is created from a sequence of pairs (name, age)\nusing `toMap`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Fr%C3%A5n%20sekvens%20av%20par%20till%20tabell")]))))), new $c_T2(new $c_Lshared_Week(10), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["inheritance", "subtype polymorphism", "base type", "`final` member", "protected member (`protected`)", "overriding (`override`)", "dynamic binding", "code duplication", "anonymous class"]))))), new $c_T2(new $c_Lshared_Week(10), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("subtype", "supertype"), new $c_T2("class", "`trait`"), new $c_T2("inheritance", "composition"), new $c_T2("abstract member", "concrete member"), new $c_T2("static type", "dynamic type")]))))), new $c_T2(new $c_Lshared_Week(10), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("a function that returns one of several subtypes to a common base type and thereby demonstrates subtype polymorphism", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("a class that through mixin combines several traits to reuse common members", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Inmixning"), new $c_T2("a `trait` that has an abstract method and two concrete subtypes that implement it differently, as well as a function that receives the base type and calls the method polymorphically", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("a base type `Vehicle` with an abstract attribute maxSpeed and three subtypes that each give a value, as well as a `Vector` with mixed vehicles whose max speeds are summed", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("a subtype that with `override` replaces a concrete method in its supertype and calls `super` to reuse the supertype's behavior", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20%C3%96verskuggning%20och%20override"), new $c_T2("a subtype that with `override` replaces a concrete method in its supertype without calling `super`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20%C3%96verskuggning%20och%20override"), new $c_T2("a class `Player` that through composition has an attribute that refers to an Account and delegates the method balance to the account", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20till%20arv:%20komposition"), new $c_T2("a base type `Shape` with an abstract method `area` and the subtypes Square and Circle that implement area, as well as a `Vector` of Shape whose areas are summed polymorphically", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("a `trait` `Account` that has a protected variable balance and a concrete method `deposit` that increases the balance, as well as a subtype that reads the balance", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Protected%20ger%20synlighet%20begr%C3%A4nsad%20till%20subtyper"), new $c_T2("a supertype that has a `final` method that cannot be overridden and a subtype that inherits the final method", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=En%20final%20medlem%20kan%20ej%20%C3%B6verskuggas"), new $c_T2("a `trait` `Animal` that has an abstract attribute sound and a concrete method `makeSound` that prints the sound, as well as two case classes that inherit the trait", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=En%20trait%20kan%20ha%20abstrakta%20medlemmar"), new $c_T2("a base type `Message` with an abstract method `format` and the subtypes Sms and Email, as well as a function that takes a `Vector` of Message and prints all formatted", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("an anonymous class that directly at instantiation fills in the abstract method greeting in a `trait` `Greeter`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anonym%20klass"), new $c_T2("a class `Thermometer` that through composition has an attribute Sensor and delegates the method `read` to the sensor instead of inheriting it", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20till%20arv:%20komposition"), new $c_T2("a common base type (`trait`) for different vegetables with an abstract member for weight,\nand code that puts several vegetables in a sequence and sums the weight", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Skapa%20en%20gemensam%20bastyp%20med%20trait%20och%20extends"), new $c_T2("a subclass that overrides a method with `override`\nand calls the supertype's version with `super`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20%C3%96verskuggning%20och%20override"), new $c_T2("a class that is rewritten from using inheritance to instead using composition", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20till%20arv:%20komposition")])))))]))));
+    this.mB = true;
   }
-  return this.mz;
+  return this.mA;
 });
 var $d_Lshared_data$minusen$package$ = new $TypeData().i($c_Lshared_data$minusen$package$, "shared.data$minusen$package$", ({
   hF: 1
@@ -5781,8 +5781,8 @@ function $m_Lshared_data$minusen$package$() {
 }
 /** @constructor */
 function $c_Lshared_data$minussv$package$() {
-  this.mB = null;
-  this.mC = false;
+  this.mC = null;
+  this.mD = false;
 }
 $p = $c_Lshared_data$minussv$package$.prototype = new $h_O();
 $p.constructor = $c_Lshared_data$minussv$package$;
@@ -5790,12 +5790,12 @@ $p.constructor = $c_Lshared_data$minussv$package$;
 function $h_Lshared_data$minussv$package$() {
 }
 $h_Lshared_data$minussv$package$.prototype = $p;
-$p.qX = (function() {
-  if ((!this.mC)) {
-    this.mB = $m_sci_Seq$().fA(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2(new $c_Lshared_Week(1), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["funktion", "while-sats", "for-sats", "str\u00e4nginterpolator", "tilldelning", "kompilering", "grundtyper", "booleskt v\u00e4rde", "exekvering i sekvens", "abstraktion"]))))), new $c_T2(new $c_Lshared_Week(1), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("while-sats", "for-sats"), new $c_T2("typ", "v\u00e4rde"), new $c_T2("if-uttryck", "if-sats"), new $c_T2("`def`", "`val`"), new $c_T2("`var`", "`val`"), new $c_T2("kompileringsfel", "k\u00f6rtidsfel"), new $c_T2("`Char`", "`String`"), new $c_T2("k\u00e4llkod", "maskinkod")]))))), new $c_T2(new $c_Lshared_Week(1), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("en funktion `dubblera` som tar ett heltal och ger tillbaka talet multiplicerat med tv\u00e5", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion,%20argument,%20parameter"), new $c_T2("en funktion `kvadrat` som tar ett heltal n och ger n upph\u00f6jt till tv\u00e5", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion,%20argument,%20parameter"), new $c_T2("ett uttryck som ber\u00e4knar resten n\u00e4r 41 delas med 2 med operatorn %", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("ett uttryck som ber\u00e4knar heltalsdelen av 41 dividerat med 2", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("ett booleskt uttryck som \u00e4r sant precis n\u00e4r heltalet n \u00e4r delbart med 3", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("ett booleskt uttryck som \u00e4r sant precis n\u00e4r age ligger mellan 13 och 19", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("ett if-uttryck som ger str\u00e4ngen \"godk\u00e4nt\" om po\u00e4ng \u00e4r minst 50, annars \"underk\u00e4nt\"", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20med%20if-uttryck"), new $c_T2("ett uttryck som konkatenerar str\u00e4ngarna \"gurk\" och \"burk\" till en enda str\u00e4ng", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering"), new $c_T2("ett uttryck som upprepar str\u00e4ngen \"ha\" 10 g\u00e5nger med operatorn *", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering"), new $c_T2("ett uttryck som r\u00e4knar ut cirkelarean givet radien av r (cirkelns area \u00e4r \u03c0\u00b7r\u00b2, \u03c0 finns som `math.Pi`)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Definiera%20namn%20p%C3%A5%20uttryck"), new $c_T2("ett booleskt uttryck som \u00e4r sant om x \u00e4r st\u00f6rre \u00e4n noll eller x \u00e4r mindre \u00e4n -42", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20med%20if-uttryck"), new $c_T2("en repetition som skriver ut de f\u00f6rsta 42 heltalen", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kontrollstrukturer:%20alternativ%20och%20repetition"), new $c_T2("ett uttryck som ber\u00e4knar summan av talen 7 och 5", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("ett uttryck som ber\u00e4knar produkten av talen 9 och 6", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("ett uttryck som ber\u00e4knar resten n\u00e4r 100 delas med 7", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("givet ett heltal n, ett uttryck som ger n \u00f6kat med ett", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("givet ett heltal n, ett uttryck som ger n upph\u00f6jt till tv\u00e5", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("givet ett heltal n, ett uttryck som ger den sista siffran i n", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("givet tv\u00e5 heltal a och b, ett uttryck som ger deras medelv\u00e4rde som `Double`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Flyttalsaritmetik"), new $c_T2("givet en radie r, ett uttryck som ger cirkelns omkrets (cirkelns omkrets \u00e4r 2\u00b7\u03c0\u00b7r)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Flyttalsaritmetik"), new $c_T2("givet bredd b och h\u00f6jd h, ett uttryck som ger rektangelns area", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Flyttalsaritmetik"), new $c_T2("givet grader Celsius c, ett uttryck som ger motsvarande temperatur i Fahrenheit (Fahrenheit = Celsius \u00b7 9/5 + 32)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Flyttalsaritmetik"), new $c_T2("givet ett heltal n, ett booleskt uttryck som \u00e4r sant om n \u00e4r j\u00e4mnt", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("givet en \u00e5lder i \u00e5r, ett booleskt uttryck som \u00e4r sant om personen \u00e4r myndig (myndig = minst 18 \u00e5r)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("givet en temperatur, ett booleskt uttryck som \u00e4r sant om det \u00e4r minusgrader", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("givet tv\u00e5 heltal a och b, ett booleskt uttryck som \u00e4r sant om de \u00e4r lika", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("givet ett heltal n, ett booleskt uttryck som \u00e4r sant om n \u00e4r delbart med b\u00e5de 2 och 3", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("givet ett f\u00f6rnamn och ett efternamn, ett uttryck som s\u00e4tter ihop dem till ett namn med ett mellanslag emellan", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering"), new $c_T2("givet ett namn, ett uttryck som med en str\u00e4nginterpolator bygger h\u00e4lsningen \"Hej <namn>!\"", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering"), new $c_T2("givet en str\u00e4ng s, ett uttryck som ger str\u00e4ngen s upprepad tre g\u00e5nger", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering")]))))), new $c_T2(new $c_Lshared_Week(2), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["for-uttryck", "indexering", "kontrollstruktur", "huvudprogram"]))))), new $c_T2(new $c_Lshared_Week(2), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("pseudokod", "exekverbar implementation"), new $c_T2("parameter", "argument"), new $c_T2("returtyp", "parametertyp"), new $c_T2("for-uttryck", "for-sats"), new $c_T2("`Vector`", "`Array`")]))))), new $c_T2(new $c_Lshared_Week(2), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("ett program som skriver ut antalet negativa heltal i args", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Algoritmexempel:%20MIN"), new $c_T2("en funktion som med en while-loop returnerar produkten av alla heltal i en `Array[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("ett uttryck som med for-yield bygger en ny `Vector` d\u00e4r varje tal i xs har \u00f6kats med 10", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Bygg%20ny%20samling%20fr%C3%A5n%20befintlig%20med%20for-yield-uttryck"), new $c_T2("en funktion som med ett for-yield-uttryck returnerar kvadraten av varje tal i en `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Bygg%20ny%20samling%20fr%C3%A5n%20befintlig%20med%20for-yield-uttryck"), new $c_T2("ett program som med en for-do-sats skriver ut varje element i args p\u00e5 en egen rad tillsammans med dess platsnummer", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20med%20Range"), new $c_T2("en funktion som med en while-loop r\u00e4knar antalet element i en `Array[Int]` som \u00e4r j\u00e4mnt delbara med 3", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("ett uttryck som med `Range` och for-yield skapar en `Vector` med de tio f\u00f6rsta udda talen", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Samlingen%20Range%20h%C3%A5ller%20reda%20p%C3%A5%20intervall"), new $c_T2("en funktion som med for-yield returnerar en ny `Vector[String]` d\u00e4r varje str\u00e4ng i en `Vector` har f\u00e5tt ett utropstecken tillagt p\u00e5 slutet", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Bygg%20ny%20samling%20fr%C3%A5n%20befintlig%20med%20for-yield-uttryck"), new $c_T2("ett program som med @main tar emot ett heltal n och resten som str\u00e4ngar och skriver ut de n sista str\u00e4ngarna", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Typs%C3%A4kra%20argument%20till%20ett%20program%20med%20@main"), new $c_T2("en funktion som med en while-loop returnerar medelv\u00e4rdet av talen i en `Array[Int]` eller noll om arrayen \u00e4r tom", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Algoritmexempel:%20MIN"), new $c_T2("ett uttryck som med `Range` och sum ber\u00e4knar summan av alla j\u00e4mna tal fr\u00e5n 0 till och med 100", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20med%20Range%20skapad%20med%20to"), new $c_T2("en funktion som med en for-do-sats och en var-variabel r\u00e4knar hur m\u00e5nga g\u00e5nger talet noll f\u00f6rekommer i en `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("ett program som byter plats p\u00e5 det andra och det n\u00e4st sista elementet i args och skriver ut resultatet med blanktecken emellan", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20Array?"), new $c_T2("en funktion som med indexering och en while-loop returnerar indexet f\u00f6r det f\u00f6rsta negativa talet i en `Array[Int]` eller minus ett om inget finns", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Algoritmexempel:%20MIN"), new $c_T2("en funktion som ger minsta heltalet i en heltalssekvens,\nutan att anv\u00e4nda inbyggda min", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("en funktion som ger st\u00f6rsta heltalet i en heltalssekvens,\nutan att anv\u00e4nda inbyggda max", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("tv\u00e5 f\u00f6r\u00e4ndringsbara variabler som f\u00f6rst initialiseras\nmed tv\u00e5 olika helatal och sedan byter v\u00e4rde med varandra", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20algoritm?"), new $c_T2("en funktion som summerar alla heltal i en sekvens,\nutan att anv\u00e4nda inbyggda sum", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20elementen%20i%20en%20vektor"), new $c_T2("en repetition som med en for-sats skriver ut kvadraten av talen 1 till 10", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20med%20Range"), new $c_T2("en repetition som med en while-sats skriver ut talen fr\u00e5n 10 ner till 1", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("en repetition som kastar 100 t\u00e4rningar och r\u00e4knar antalet ettor", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats")]))))), new $c_T2(new $c_Lshared_Week(3), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["anonym funktion", "predikat", "\u00e4kta funktion", "aktiveringspost", "anropsstacken", "defaultargument", "returtyp", "namngivna argument", "lokal funktion", "funktion som \u00e4kta v\u00e4rde", "samlingsmetoden `map`"]))))), new $c_T2(new $c_Lshared_Week(3), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("\u00f6verlagring", "defaultargument"), new $c_T2("namngivna argument", "defaultargument"), new $c_T2("`map`", "`foreach`"), new $c_T2("v\u00e4rdeanrop", "namnanrop")]))))), new $c_T2(new $c_Lshared_Week(3), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("ett predikat som avg\u00f6r om en str\u00e4ng \u00e4r ett palindrom, det vill s\u00e4ga l\u00e4ses likadant framl\u00e4nges och bakl\u00e4nges", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("en funktion som returnerar produkten av tv\u00e5 heltal", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("en funktion som ber\u00e4knar arean av en rektangel utifr\u00e5n bredd och h\u00f6jd och returnerar en `Double`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("en funktion som h\u00e4lsar p\u00e5 en person genom att returnera str\u00e4ngen \"Hej \" f\u00f6ljt av ett namn, med defaultargument \"v\u00e4rlden\"", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktioner%20med%20defaultargument"), new $c_T2("en funktion som upph\u00f6jer ett heltal till en exponent med defaultargument 2", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktioner%20med%20defaultargument"), new $c_T2("en funktion som returnerar en formaterad adress utifr\u00e5n parametrarna gata, nummer och postort och anropar den med namngivna argument i valfri ordning", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktioner%20med%20namngivna%20argument"), new $c_T2("en anonym funktion som dubblerar ett heltal och applicerar den p\u00e5 alla element i `Vector(1, 2, 3)` med `map`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Applicera%20anonyma%20funktioner%20p%C3%A5%20element%20i%20samlingar"), new $c_T2("en anonym funktion som l\u00e4gger till ett utropstecken efter en str\u00e4ng och applicerar den p\u00e5 `Vector(\"hej\", \"h\u00e5\")` med `map`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Applicera%20anonyma%20funktioner%20p%C3%A5%20element%20i%20samlingar"), new $c_T2("en anonym funktion med platsh\u00e5llarsyntax som tredubblar ett heltal och applicerar den p\u00e5 `Vector(1, 2, 3)` med `map`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Platsh%C3%A5llarsyntax%20f%C3%B6r%20anonyma%20funktioner"), new $c_T2("ett predikat som avg\u00f6r om ett heltal \u00e4r j\u00e4mnt", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("ett predikat som avg\u00f6r om en str\u00e4ng \u00e4r tom och filtrerar `Vector(\"a\", \"\", \"b\")` med `filter`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("ett predikat som avg\u00f6r om ett heltal \u00e4r positivt och delar upp `Vector(-2, 3, -1, 5)` med `partition`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("en h\u00f6gre ordningens funktion som applicerar en `given` funktion av typ `Int` => `Int` tre g\u00e5nger p\u00e5 ett heltal", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktionsv%C3%A4rden%20kan%20vara%20argument"), new $c_T2("en funktion med tv\u00e5 parameterlistor som adderar tv\u00e5 heltal och anropar den med b\u00e5da argumenten", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Multipla%20parameterlistor"), new $c_T2("en rekursiv funktion som ber\u00e4knar fakulteten av ett heltal (fakulteten n! = 1\u00b72\u00b7\u2026\u00b7n, och 0! = 1)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Rekursiva%20funktioner"), new $c_T2("en anonym funktion `Int` => `Int` som ger kvadraten och som appliceras p\u00e5 alla element i en heltalssekvens", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anonyma%20funktioner"), new $c_T2("en definition av en o\u00e4kta funktion som returnerar slumpm\u00e4ssiga j\u00e4mna heltal mellan n och m", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel%20p%C3%A5%20o%C3%A4kta%20funktioner:%20slumptal"), new $c_T2("en funktion `roll` som ger ett slumpm\u00e4ssigt heltal mellan 1 och 6", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel%20p%C3%A5%20o%C3%A4kta%20funktioner:%20slumptal"), new $c_T2("en funktion `omkrets` som tar en radie av typen `Double` och ger cirkelns omkrets (cirkelns omkrets \u00e4r 2\u00b7\u03c0\u00b7r)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("en funktion `isAdult` som tar en \u00e5lder av typen `Int` och ger `true` om \u00e5ldern \u00e4r minst 18, annars `false`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("en funktion `medelv\u00e4rde` som tar tv\u00e5 decimaltal och ger deras genomsnitt", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("en funktion `isFreezing` som tar en temperatur och ger `true` om den \u00e4r under noll", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("en funktion `areaRektangel` som tar bredd och h\u00f6jd och ger rektangelns area", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("en funktion `celsiusTillFahrenheit` som omvandlar grader Celsius till Fahrenheit (Fahrenheit = Celsius \u00b7 9/5 + 32)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("en funktion `isEven(n: Int)` som \u00e4r sann om n \u00e4r ett j\u00e4mt tal", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn")]))))), new $c_T2(new $c_Lshared_Week(4), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["singelobjekt", "paket", "privat medlem", "namnrymd", "metoden `apply`", "tupel", "`import`", "punktnotation", "extensionsmetod", "classpath"]))))), new $c_T2(new $c_Lshared_Week(4), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("`val`", "`lazy` `val`"), new $c_T2("`def`", "`lazy` `val`")]))))), new $c_T2(new $c_Lshared_Week(4), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("en extensionsmetod som l\u00e4gger till metoderna inc och dec p\u00e5 heltal s\u00e5 att talet \u00f6kas respektive minskas med ett", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4gg%20till%20metoder%20i%20efterhand%20med%20extension"), new $c_T2("ett typalias Pt f\u00f6r tupeltypen (`Int`, `Int`) och en funktion som tar tv\u00e5 punkter av typen Pt och returnerar deras s.k. manhattanavst\u00e5nd, definierat som summan av absolutbeloppen av differenserna mellan respektive koordinater, allts\u00e5 i matematisk notation: |x1 - x2| + |y1 - y2| ", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Typalias%20f%C3%B6r%20att%20abstrahera%20typnamn"), new $c_T2("ett singelobjekt som heter `mittBankkonto` med ett of\u00f6r\u00e4nderligt kontonr, ett f\u00f6r\u00e4nderligt saldo och ett predikat `\u00e4rSkuldsatt` som \u00e4r sant d\u00e5 saldot \u00e4r negativt", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20singelobjektet%20med%20f%C3%B6r%C3%A4ndringsbart%20tillst%C3%A5nd"), new $c_T2("ett singelobjekt som heter `R\u00e4knare` med en privat variabel _antal som b\u00f6rjar p\u00e5 noll, en getter antal och en metod `\u00f6ka` som \u00f6kar r\u00e4knaren med ett", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Inkapsling:%20att%20d%C3%B6lja%20interna%20delar"), new $c_T2("ett singelobjekt som heter `Termostat` med en privat variabel _temp, en getter temp och en metod `h\u00f6j` som \u00f6kar temperaturen med ett givet antal grader", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Inkapsling:%20att%20d%C3%B6lja%20interna%20delar"), new $c_T2("en funktion som heter `l\u00e4ngd` och tar en 2-tupel (`Double`, `Double`) som parameter och ger avst\u00e5ndet till origo med `math.hypot`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("en funktion som heter `pol\u00e4r` och tar en 2-tupel (`Double`, `Double`) och returnerar en 2-tupel med l\u00e4ngd och vinkel ber\u00e4knade med `math.hypot` och `math.atan2`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("en funktion som heter `mittpunkt` och tar tv\u00e5 2-tupler (`Double`, `Double`) och returnerar en 2-tupel med medelv\u00e4rdet av x-koordinaterna och medelv\u00e4rdet av y-koordinaterna", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("en funktion som heter `delaUpp` och tar en heltalssekvens och returnerar en 2-tupel med de j\u00e4mna talen i f\u00f6rsta elementet och de udda i andra", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("ett typalias som heter `Pt` f\u00f6r typen (`Int`, `Int`) och en funktion `distToOrigo` som tar ett Pt och ger avst\u00e5ndet till origo med `math.hypot`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Typalias%20f%C3%B6r%20att%20abstrahera%20typnamn"), new $c_T2("en extensionsmetod som heter `kvadrat` p\u00e5 typen `Int` och som ger talet multiplicerat med sig sj\u00e4lvt", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4gg%20till%20metoder%20i%20efterhand%20med%20extension"), new $c_T2("kollektiva extensionsmetoder p\u00e5 typen `Double` med halva som ger talet delat med tv\u00e5 och dubbla som ger talet g\u00e5nger tv\u00e5, samlade under en och samma `extension`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kollektiva%20extensionsmetoder"), new $c_T2("ett singelobjekt som heter `F\u00e4rger` och som med namnbyte vid `import` g\u00f6r `java.awt.Color` tillg\u00e4nglig som JColor", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Namnbyte%20vid%20import"), new $c_T2("en lat variabel som med `lazy` `val` f\u00f6rdr\u00f6jer initialiseringen av en stor vektor tills den refereras f\u00f6rsta g\u00e5ngen", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Lata%20variabler%20med%20f%C3%B6rdr%C3%B6jd%20initialisering"), new $c_T2("ett par som med metoden -> kopplar str\u00e4ngen \"\u00c5lder\" till talet 42, samt en vektor med tre s\u00e5dana par", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Ett%20smidigt%20s%C3%A4tt%20att%20skapa%202-tupler%20med%20metoden%20->"), new $c_T2("ett singelobjekt `Highscore` med en privat variabel f\u00f6r h\u00f6gsta po\u00e4ng,\nen getter, en metod `isHighscore(p: Int)` och en metod `update(p: Int)` som \u00e4ndrar tillst\u00e5ndet", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20singelobjektet%20med%20f%C3%B6r%C3%A4ndringsbart%20tillst%C3%A5nd"), new $c_T2("en funktion som tar en punkt som en 2-tupel (`Double`, `Double`)\noch returnerar en ny 2-tupel f\u00f6r\u00e4ndrad p\u00e5 valfritt vis, och visa hur man kommer \u00e5t delarna med punktnotation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("en extensionsmetod p\u00e5 `String` som ger str\u00e4ngen bakl\u00e4nges och med versaler,\noch anropa den b\u00e5de med punktnotation och som en vanlig funktion", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kollektiva%20extensionsmetoder")]))))), new $c_T2(new $c_Lshared_Week(5), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["klass", "attribut", "fabriksmetod", "instansiering", "tillst\u00e5nd", "klassparameter", "kompanjonsobjekt", "nyckelordet this", "str\u00e4ngrepresentation"]))))), new $c_T2(new $c_Lshared_Week(5), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("funktion", "metod"), new $c_T2("klass", "case-klass"), new $c_T2("singelobjekt", "klass"), new $c_T2("getter", "setter"), new $c_T2("referenslikhet", "inneh\u00e5llslikhet")]))))), new $c_T2(new $c_Lshared_Week(5), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("en case-klass som modellerar en bok med titel, f\u00f6rfattare och antal sidor, samt en metod som returnerar en ny kopia med en sida tillagd", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("en case-klass som modellerar en temperatur i Celsius med ett h\u00e4rlett attribut som ger motsvarande v\u00e4rde i Fahrenheit (Fahrenheit = Celsius \u00b7 9/5 + 32)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("en case-klass som modellerar ett rektangul\u00e4rt rum med bredd och h\u00f6jd och ett h\u00e4rlett attribut som ger arean", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("en case-klass som modellerar ett bankkonto med \u00e4gare och saldo, samt en metod som returnerar en ny kopia med ett insatt belopp adderat till saldot", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("en case-klass som modellerar en vektor i tv\u00e5 dimensioner med dx och dy och ett h\u00e4rlett attribut som ger l\u00e4ngden med `math.hypot`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Klassen%20Complex"), new $c_T2("en klass som har klassparametrarna f\u00f6rnamn, efternamn och stad och en egen `toString` som ger en snygg str\u00e4ngrepresentation med str\u00e4nginterpolering", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Skapa%20egen%20najs%20toString"), new $c_T2("en klass som har klassparametrarna titel och l\u00e4ngd i minuter f\u00f6r en film och en egen `toString` som visar tillst\u00e5ndet med str\u00e4nginterpolering", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Skapa%20egen%20najs%20toString"), new $c_T2("en klass som har en klassparameter namn och en f\u00f6r\u00e4ndringsbar klassparameter po\u00e4ng med defaultargument noll samt en egen `toString`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%B6sning:%20klassen%20Person"), new $c_T2("ett kompanjonsobjekt som inneh\u00e5ller en fabriksmetod `apply` vilken skapar en instans av en of\u00f6r\u00e4nderlig klass med privat konstruktor", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kompanjonsobjekt%20med%20indirekt%20instansiering"), new $c_T2("ett kompanjonsobjekt som inneh\u00e5ller en of\u00f6r\u00e4nderlig delad `val` som anger en standardf\u00e4rg gemensam f\u00f6r alla instanser av klassen", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Attribut%20i%20kompanjonsobjekt%20anv%C3%A4ndas%20f%C3%B6r%20s%C3%A5dant%20som%20%C3%A4r%20gemensamt%20f%C3%B6r%20alla%20instanser"), new $c_T2("en klass som har ett privat attribut f\u00f6r saldo och en setter som med `require` f\u00f6rhindrar negativa v\u00e4rden", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=F%C3%B6rhindra%20felaktiga%20attributv%C3%A4rden%20med%20setters"), new $c_T2("en klass som har ett privat attribut f\u00f6r procentv\u00e4rde och en getter samt en setter som bara till\u00e5ter v\u00e4rden mellan noll och hundra", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Getters%20och%20setters%20i%20Scala"), new $c_T2("en case-klass som modellerar ett datum med \u00e5r, m\u00e5nad och dag och en metod som returnerar en ny kopia med dagen \u00f6kad med ett", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("en case-klass som modellerar en cirkel med radie och ett h\u00e4rlett attribut som ger arean med `math.Pi` (arean \u00e4r \u03c0\u00b7r\u00b2)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Datamodellering"), new $c_T2("en klass som modellerar en r\u00e4knare med ett privat attribut och metoder f\u00f6r att \u00f6ka med ett och avl\u00e4sa nuvarande v\u00e4rde", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Getters%20och%20setters%20i%20Scala"), new $c_T2("en case-klass som modellerar en spelare med namn och liv och en metod som returnerar en ny kopia med ett liv borttaget", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Case-klasser%20%C3%A4r%20som%20vanliga%20klasser%20med%20extra%20godis"), new $c_T2("en klass `Person` med klassparametrar f\u00f6r f\u00f6rnamn, efternamn och \u00e5lder\noch en egen `toString` som ger en l\u00e4sbar str\u00e4ngrepresentation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Skapa%20egen%20najs%20toString"), new $c_T2("en of\u00f6r\u00e4nderlig case-klass `Point` och f\u00f6rklara skillnaden mellan == och eq,\noch anv\u00e4nd `copy` f\u00f6r att skapa en delvis f\u00f6r\u00e4ndrad kopia", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("en klass med en privat variabel f\u00f6r \u00e5lder som skyddas av en getter\noch en setter som f\u00f6rhindrar negativa v\u00e4rden", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=F%C3%B6rhindra%20felaktiga%20attributv%C3%A4rden%20med%20setters")]))))), new $c_T2(new $c_Lshared_Week(6), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["m\u00f6nstermatchning", "undantag", "konstruktorm\u00f6nster", "`Option`", "`Try`", "f\u00f6rseglad typ"]))))), new $c_T2(new $c_Lshared_Week(6), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("`Try`", "try-catch"), new $c_T2("f\u00f6rseglad (`sealed`) typhierarki", "ej f\u00f6rseglad typhierarki")]))))), new $c_T2(new $c_Lshared_Week(6), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("en funktion som med ett match-uttryck tar en `Vector` av str\u00e4ngar och returnerar tom om den \u00e4r tom, det enda elementet bakl\u00e4nges om den har ett element, annars f\u00f6rsta och sista elementet sammanfogade", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Plocka%20is%C3%A4r%20samlingar%20med%20djupa%20m%C3%B6nster"), new $c_T2("en funktion som med ett match-uttryck tar en tupel av tv\u00e5 heltal och returnerar lika om talen \u00e4r lika, v\u00e4xer om det f\u00f6rsta \u00e4r mindre \u00e4n det andra, annars minskar", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20p%C3%A5%20tupler"), new $c_T2("ett match-uttryck som tar en str\u00e4ng dag och returnerar helg om v\u00e4rdet \u00e4r l\u00f6rdag eller s\u00f6ndag, annars vardag, med konstant-m\u00f6nster och en wildcard-gren", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kolla%20om%20det%20passar%20med%20match-uttryck"), new $c_T2("ett match-uttryck som tar ett heltalsbetyg och returnerar underk\u00e4nd f\u00f6r 0, 1, 2, godk\u00e4nd f\u00f6r 3, 4 och v\u00e4l godk\u00e4nd f\u00f6r 5, med eller-m\u00f6nster och en wildcard-gren sist", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20med%20eller-m%C3%B6nster"), new $c_T2("en funktion som med ett match-uttryck och garder returnerar negativt om n \u00e4r mindre \u00e4n noll, noll om n \u00e4r noll och positivt annars", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20med%20gard"), new $c_T2("ett match-uttryck som matchar ett t\u00e4rningsslag och returnerar sexa med en gard, annars binder ett variabelm\u00f6nster och returnerar slaget", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20med%20variabelm%C3%B6nster"), new $c_T2("en funktion som med typade m\u00f6nster tar ett v\u00e4rde av typen `Any` och returnerar olika str\u00e4ngar beroende p\u00e5 om v\u00e4rdet \u00e4r en `Int`, en `String` eller n\u00e5got annat", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20med%20typade%20m%C3%B6nster"), new $c_T2("en case-klass `Punkt` och en funktion som med ett konstruktorm\u00f6nster returnerar p\u00e5 axeln om punkten ligger p\u00e5 en axel, annars i planet", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Konstruktorm%C3%B6nster%20med%20case-klasser"), new $c_T2("ett match-uttryck som plockar is\u00e4r en tupel av namn och \u00e5lder och med en gard returnerar olika str\u00e4ngar f\u00f6r j\u00e4mn respektive udda \u00e5lder", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20p%C3%A5%20tupler"), new $c_T2("en f\u00f6rseglad bastyp `V\u00e4derstreck` med fyra case-objekt och en funktion som med ett match-uttryck returnerar det motsatta v\u00e4derstrecket", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=M%C3%B6nstermatchning%20och%20f%C3%B6rseglade%20typer"), new $c_T2("en enumeration `Trafikljus` och en funktion som med ett match-uttryck returnerar n\u00e4sta ljus i ordningen", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=M%C3%B6nstermatcha%20enumeration"), new $c_T2("en funktion som med `getOrElse` returnerar v\u00e4rdet i en `Option` om det finns, annars str\u00e4ngen \"saknas\"", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20smidiga%20metoder%20p%C3%A5%20Option"), new $c_T2("en funktion som med ett match-uttryck p\u00e5 `Some` och `None` beskriver om ett Option-v\u00e4rde finns eller saknas", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Option%20f%C3%B6r%20hantering%20av%20ev.%20saknade%20v%C3%A4rden"), new $c_T2("en funktion som med `map` f\u00f6rdubblar v\u00e4rdet i en `Option` om det finns, annars ger `None`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20smidiga%20metoder%20p%C3%A5%20Option"), new $c_T2("en funktion som med `require` kr\u00e4ver att argumentet inte \u00e4r negativt innan den returnerar kvadratroten", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Orsaka%20undantag%20indirekt%20med%20require%20och%20assert"), new $c_T2("en funktion som med `throw` kastar ett undantag om ett uttag \u00e4r st\u00f6rre \u00e4n saldot, annars returnerar nytt saldo", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kasta%20undantag%20direkt%20med%20primitiva%20throw"), new $c_T2("ett try-catch-uttryck som ber\u00e4knar en heltalsdivision och f\u00e5ngar ett ArithmeticException genom att returnera minus ett", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Primitiva%20try-catch-uttryck"), new $c_T2("en funktion som med ett try-catch-uttryck sl\u00e5r upp ett element p\u00e5 ett index och f\u00e5ngar ett IndexOutOfBoundsException genom att returnera noll", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Primitiva%20try-catch-uttryck"), new $c_T2("en funktion som med ett match-uttryck p\u00e5 `Success` och `Failure` beskriver resultatet av ett `Try`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hantera%20undantag%20som%20ett%20v%C3%A4rde%20med%20Try"), new $c_T2("en f\u00f6rseglad (`sealed`) typhierarki av gr\u00f6nsaker och en funktion som med\nm\u00f6nstermatchning och en gard klassificerar en gr\u00f6nsak (utt\u00f6mmande matchning)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=M%C3%B6nstermatchning%20och%20f%C3%B6rseglade%20typer"), new $c_T2("en funktion som sl\u00e5r upp ett v\u00e4rde i en nyckel-v\u00e4rde-tabell och ger ett\nstandardv\u00e4rde om nyckeln saknas, och en variant som m\u00f6nstermatchar p\u00e5 `Some` och `None`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Option%20f%C3%B6r%20hantering%20av%20ev.%20saknade%20v%C3%A4rden"), new $c_T2("en funktion som tolkar en str\u00e4ng till ett heltal och f\u00e5ngar eventuellt fel\nmed `Try`, och en variant som anv\u00e4nder try-catch", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hantera%20undantag%20som%20ett%20v%C3%A4rde%20med%20Try")]))))), new $c_T2(new $c_Lshared_Week(7), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["pseudokod", "sekvensalgoritm", "filtrering", "transformering", "registrering", "att \u00e4ndra p\u00e5 plats", "likhet mellan str\u00e4ngar", "sorterad sekvens av str\u00e4ngar", "enumeration", "linj\u00e4rs\u00f6kning", "ins\u00e4ttningssortering", "repeterade parametrar"]))))), new $c_T2(new $c_Lshared_Week(7), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("`ArrayBuffer`", "`Array`"), new $c_T2("f\u00f6r\u00e4ndringsbar samling", "of\u00f6r\u00e4nderlig samling"), new $c_T2("skapa ny sekvens", "\u00e4ndra p\u00e5 plats"), new $c_T2("uppr\u00e4knade v\u00e4rden med heltal", "uppr\u00e4knade v\u00e4rden med `enum`"), new $c_T2("`List`", "`ListBuffer`")]))))), new $c_T2(new $c_Lshared_Week(7), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("ett `enum` `V\u00e4derstreck` med fallen Norr, \u00d6ster, S\u00f6der och V\u00e4ster och en funktion som med m\u00f6nstermatchning ger det motsatta v\u00e4derstrecket", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enum%20och%20m%C3%B6nster-matchning"), new $c_T2("ett `enum` `Mynt` d\u00e4r varje fall har ett val\u00f6rv\u00e4rde i \u00f6ren som parameter och en metod som ger v\u00e4rdet i kronor som `Double` (1 krona = 100 \u00f6re)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enumerationer%20kan%20ha%20parametrar%20och%20medlemmar"), new $c_T2("en funktion som med metoden `filter` ger en ny vektor med bara de positiva heltalen ur en `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anv%C3%A4nda%20samlingsmetoden%20filter%20f%C3%B6r%20filtrering"), new $c_T2("en funktion som med metoden `filter` ger en ny vektor med bara de str\u00e4ngar som \u00e4r l\u00e4ngre \u00e4n tre tecken ur en `Vector[String]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anv%C3%A4nda%20samlingsmetoden%20filter%20f%C3%B6r%20filtrering"), new $c_T2("en funktion som med metoden `map` ger en ny vektor d\u00e4r varje heltal i en `Vector[Int]` har dubblerats", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Implementation%20av%20sekvensproblem%20med%20map,%20filter"), new $c_T2("en funktion som med metoden `map` ger en ny vektor med l\u00e4ngden av varje str\u00e4ng i en `Vector[String]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Implementation%20av%20sekvensproblem%20med%20map,%20filter"), new $c_T2("en funktion som med metoden `count` r\u00e4knar antalet j\u00e4mna heltal i en `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20anv%C3%A4ndbara%20samlingsmetoder%20vid%20implementation%20av%20sekvensalgoritmer"), new $c_T2("en funktion som med metoden `find` ger det f\u00f6rsta elementet i en `Vector[String]` som b\u00f6rjar med bokstaven a", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20anv%C3%A4ndbara%20samlingsmetoder%20vid%20implementation%20av%20sekvensalgoritmer"), new $c_T2("en funktion som med ett for-uttryck och en gard ger en ny vektor med bara de heltal i en `Vector[Int]` som \u00e4r delbara med tre", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anv%C3%A4nda%20for-uttryck%20f%C3%B6r%20filtrering%20med%20hj%C3%A4lp%20av%20gard"), new $c_T2("en funktion som med en while-sats r\u00e4knar och returnerar antalet negativa heltal i en `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("en funktion som med en while-sats ger summan av alla heltal i en `Array[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("ett `enum` som r\u00e4knar upp de fyra \u00e5rstiderna V\u00e5r, Sommar, H\u00f6st och Vinter", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enumerationer%20har%20en%20ordning"), new $c_T2("ett `enum` som heter `Trafikljus` med fallen R\u00f6d, Gul och Gr\u00f6n och en parameter stannar av typen `Boolean` d\u00e4r R\u00f6d och Gul stannar men Gr\u00f6n inte g\u00f6r det", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enumerationer%20kan%20ha%20parametrar%20och%20medlemmar"), new $c_T2("ett `enum` som heter `Planet` med en parameter massa av typen `Double` och en medlemsmetod som ger massan dubblerad", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enumerationer%20kan%20ha%20parametrar%20och%20medlemmar"), new $c_T2("en funktion med repeterade parametrar av typen `Int` som ger antalet argument som \u00e4r st\u00f6rre \u00e4n noll", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Repeterade%20parametrar%20blir%20sekvens"), new $c_T2("en funktion med repeterade parametrar av typen `Double` som ger medelv\u00e4rdet av argumenten", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Repeterade%20parametrar%20blir%20sekvens"), new $c_T2("ett predikat som tar tv\u00e5 str\u00e4ngar och ger `true` om de b\u00f6rjar med samma bokstav", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("en funktion som med metoden `sortBy` ger en ny vektor med str\u00e4ngarna i en `Vector[String]` sorterade efter sin l\u00e4ngd", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20anv%C3%A4ndbara%20samlingsmetoder%20vid%20implementation%20av%20sekvensalgoritmer"), new $c_T2("en funktion som med metoden `sortWith` ger en ny vektor med heltalen i en `Vector[Int]` sorterade fr\u00e5n st\u00f6rst till minst", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Sortera%20till%20ny%20samling%20med%20godtyckligt%20ordningspredikat"), new $c_T2("en funktion som linj\u00e4rs\u00f6ker efter en instans av klassen `Person`\nmed ett visst efternamn i en osorterad sekvens av personer\nmed hj\u00e4lp av en `while` (och inte `find`/`indexOf`).\n Funktionens returtyp ska vara `Option`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=S%C3%B6kning"), new $c_T2("ett program som registrerar 1000 t\u00e4rningskast i en `Array`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Registrering"), new $c_T2("en funktion `copy` som kopierar en `Array` med heltal\nelement f\u00f6r element till en ny `Array`\nsom anv\u00e4nder en while-sats i implementationen", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Algoritm:%20SEQ-COPY"), new $c_T2("en funktion `insert` som givet en `Array` med heltal\nstoppar in ett element p\u00e5 en viss plats\nsom anv\u00e4nder en while-sats i implementationen", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20SEQ-INSERT/REMOVE-COPY"), new $c_T2("en funktion som avg\u00f6r om tv\u00e5 str\u00e4ngar \u00e4r lika\nsom anv\u00e4nder en while-sats i implementationen", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=J%C3%A4mf%C3%B6ra%20str%C3%A4ngar:%20likhet")]))))), new $c_T2(new $c_Lshared_Week(8), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["matris", "n\u00e4stlad struktur", "typparameter", "generisk funktion"]))))), new $c_T2(new $c_Lshared_Week(8), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("matris", "vektor"), new $c_T2("generisk datastruktur", "generisk funktion")]))))), new $c_T2(new $c_Lshared_Week(8), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("en generisk funktion som tar en funktion `f` av typ A => B, en funktion `g` av typ B => C och ett argument x av typ A och returnerar g(`f(x)`)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Generisk%20funktion"), new $c_T2("en funktion som tar en matris av typen `Vector[Vector[Int]]` och ett kolumnindex och returnerar kolonnen p\u00e5 det indexet som en `Vector`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20indexera%20i%20matriser?"), new $c_T2("en funktion som med hj\u00e4lp av n\u00e4stlade for-uttryck summerar alla heltal i en matris av typen `Vector[Vector[Int]]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("en funktion som r\u00e4knar antalet element i en matris av typen `Vector[Vector[Int]]` som \u00e4r j\u00e4mna", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("en generisk funktion som med en typparameter r\u00e4knar hur m\u00e5nga element i en matris av typen `Vector[Vector[T]]` som uppfyller ett givet predikat", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Generisk%20funktion"), new $c_T2("en funktion som med hj\u00e4lp av `Vector.tabulate` bygger en matris med m rader och n kolumner d\u00e4r elementet p\u00e5 plats i,j har v\u00e4rdet i g\u00e5nger n plus j", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20skapa%20matriser?"), new $c_T2("en funktion som med hj\u00e4lp av `Vector.fill` bygger en kvadratisk matris av storlek n g\u00e5nger n d\u00e4r alla element \u00e4r noll", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20skapa%20matriser?"), new $c_T2("en generisk funktion som transponerar en matris av typen `Vector[Vector[T]]` s\u00e5 att rader byter plats med kolumner", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("en funktion som returnerar det st\u00f6rsta heltalet i en matris av typen `Vector[Vector[Int]]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("ett predikat som med hj\u00e4lp av `forall` avg\u00f6r om alla element i en matris av typen `Vector[Vector[Int]]` \u00e4r positiva", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20indexera%20i%20matriser?"), new $c_T2("en generisk funktion som ger huvuddiagonalen som en `Vector` ur en kvadratisk matris av typen `Vector[Vector[T]]` (huvuddiagonalen = elementen d\u00e4r radindex \u00e4r lika med kolumnindex)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("en generisk funktion som returnerar rad r som en `Vector` ur en matris av typen `Vector[Vector[T]]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("en generisk funktion som tar emot ett v\u00e4rde x och ett heltal n och returnerar en `Vector` med n kopior av x", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Generisk%20funktion"), new $c_T2("en generisk funktion som tar ett par av typen (A, B) och returnerar paret med komponenterna i omv\u00e4nd ordning", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Generisk%20funktion"), new $c_T2("en funktion som skriver ut en str\u00e4ngmatris rad f\u00f6r rad", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Iterera%20%C3%B6ver%20n%C3%A4stlad%20struktur"), new $c_T2("ett predikat som testar om en n\u00e4stlad sekvens av heltal\n\u00e4r en matematisk matris med m rader och n kolumner\nmed och utan hj\u00e4lp av befintliga metoden `forall` (dvs. alla rader har lika m\u00e5nga element)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20indexera%20i%20matriser?")]))))), new $c_T2(new $c_Lshared_Week(9), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["m\u00e4ngd", "nyckel-v\u00e4rde-tabell", "inneh\u00e5llstest", "serialisering", "persistens"]))))), new $c_T2(new $c_Lshared_Week(9), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("m\u00e4ngd", "sekvens"), new $c_T2("m\u00e4ngd", "nyckel-v\u00e4rde-tabell"), new $c_T2("nyckel-v\u00e4rde-tabell", "sekvens")]))))), new $c_T2(new $c_Lshared_Week(9), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("en funktion som tar en str\u00e4ng med ord separerade av blanksteg och returnerar antalet unika ord med hj\u00e4lp av `split` och `toSet`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20m%C3%A4ngd?"), new $c_T2("en m\u00e4ngd som inneh\u00e5ller f\u00e4rgerna r\u00f6d, gr\u00f6n och bl\u00e5 och ett uttryck som med `apply` avg\u00f6r om gul finns i m\u00e4ngden", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20m%C3%A4ngd?"), new $c_T2("en m\u00e4ngd som skapas ur en talsekvens med dubbletter och ett uttryck som ger antalet unika tal", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20m%C3%A4ngd?"), new $c_T2("en funktion som tar tv\u00e5 heltalsm\u00e4ngder och returnerar deras snitt", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Of%C3%B6r%C3%A4nderlig%20m%C3%A4ngd"), new $c_T2("en funktion som tar tv\u00e5 str\u00e4ngm\u00e4ngder och returnerar deras union", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Of%C3%B6r%C3%A4nderlig%20m%C3%A4ngd"), new $c_T2("en funktion som tar en sekvens av str\u00e4ngar och returnerar m\u00e4ngden av de str\u00e4ngar som \u00e4r l\u00e4ngre \u00e4n tre tecken", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Konvertera%20mellan%20olika%20samlingstyper"), new $c_T2("en funktion som tar en sekvens av heltal och returnerar antalet tal som f\u00f6rekommer mer \u00e4n en g\u00e5ng", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20m%C3%A4ngd?"), new $c_T2("en nyckel-v\u00e4rde-tabell som mappar tre frukter till deras pris och ett uttryck som sl\u00e5r upp priset p\u00e5 banan", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Den%20fantastiska%20nyckel-v%C3%A4rde-tabellen%20Map"), new $c_T2("en funktion som tar en tabell och en nyckel och returnerar v\u00e4rdet, eller noll om nyckeln saknas, med hj\u00e4lp av `getOrElse`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Of%C3%B6r%C3%A4nderlig%20nyckel-v%C3%A4rde-tabell"), new $c_T2("en funktion som tar en sekvens av djurnamn och returnerar en tabell som mappar varje namn till dess l\u00e4ngd i antal tecken", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Fr%C3%A5n%20sekvens%20av%20par%20till%20tabell"), new $c_T2("en funktion som tar en tabell med heltalsv\u00e4rden och returnerar en ny tabell d\u00e4r alla v\u00e4rden har dubblerats", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Fler%20exempel%20nyckel-v%C3%A4rde-tabell"), new $c_T2("en nyckel-v\u00e4rde-tabell som utg\u00e5r fr\u00e5n en befintlig tabell och ger en ny tabell d\u00e4r ett par har lagts till", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Of%C3%B6r%C3%A4nderlig%20nyckel-v%C3%A4rde-tabell"), new $c_T2("en funktion som tar en tabell och returnerar en str\u00e4ng d\u00e4r paren \u00e4r serialiserade med `mkString`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Serialisering%20och%20deserialisering"), new $c_T2("en funktion `readPersonSet` som l\u00e4ser in rader med kommaseparerade efternamn och f\u00f6rnamn fr\u00e5n en textfil\noch skapar en m\u00e4ngd av instanser av case-klassen `Person` och kastar ett undantag om det finns dubbletter", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4sa%20text%20fr%C3%A5n%20fil%20och%20webbsida"), new $c_T2("en funktion `readPersonMap` som l\u00e4ser in rader med kommaseparerade efternamn och f\u00f6rnamn och personnummer fr\u00e5n en textfil\noch skapar en nyckel-v\u00e4rde-tabell med personnummer av typen `Long` som nyckel och instanser av case-klassen `Person` som v\u00e4rde", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4sa%20text%20fr%C3%A5n%20fil%20och%20webbsida"), new $c_T2("en funktion som grupperar en sekvens av ord i en nyckel-v\u00e4rde-tabell\nefter ordl\u00e4ngd med hj\u00e4lp av `groupBy`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Metoderna%20zipWithIndex,%20groupBy"), new $c_T2("en funktion som med `sliding` ber\u00e4knar medelv\u00e4rdet av varje par\nav intilliggande tal i en talsekvens", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Metoden%20sliding"), new $c_T2("en nyckel-v\u00e4rde-tabell som skapas fr\u00e5n en sekvens av par (namn, \u00e5lder)\nmed hj\u00e4lp av `toMap`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Fr%C3%A5n%20sekvens%20av%20par%20till%20tabell")]))))), new $c_T2(new $c_Lshared_Week(10), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["arv", "subtypspolymorfism", "bastyp", "`final` medlem", "skyddad medlem (`protected`)", "\u00f6verskuggning (`override`)", "dynamisk bindning", "kod-duplicering", "anonym klass"]))))), new $c_T2(new $c_Lshared_Week(10), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("subtyp", "supertyp"), new $c_T2("klass", "`trait`"), new $c_T2("arv", "komposition"), new $c_T2("abstrakt medlem", "konkret medlem"), new $c_T2("statisk typ", "dynamisk typ")]))))), new $c_T2(new $c_Lshared_Week(10), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("en funktion som returnerar en av flera subtyper till en gemensam bastyp och p\u00e5 s\u00e5 vis visar subtypspolymorfism", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("en klass som genom inmixning kombinerar flera traits f\u00f6r att \u00e5teranv\u00e4nda gemensamma medlemmar", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Inmixning"), new $c_T2("en `trait` som har en abstrakt metod och tv\u00e5 konkreta subtyper som implementerar den olika, samt en funktion som tar emot bastypen och anropar metoden polymorft", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("en bastyp `Fordon` med ett abstrakt attribut maxfart och tre subtyper som ger varsitt v\u00e4rde, samt en `Vector` med blandade fordon vars maxfarter summeras", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("en subtyp som med `override` ers\u00e4tter en konkret metod i sin supertyp och anropar `super` f\u00f6r att \u00e5teranv\u00e4nda supertypens beteende", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20%C3%96verskuggning%20och%20override"), new $c_T2("en subtyp som med `override` ers\u00e4tter en konkret metod i sin supertyp utan att anropa `super`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20%C3%96verskuggning%20och%20override"), new $c_T2("en klass `Spelare` som genom komposition har ett attribut som refererar till ett Konto och vidaredelegerar metoden saldo till kontot", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20till%20arv:%20komposition"), new $c_T2("en bastyp `Form` med en abstrakt metod `area` och subtyperna Kvadrat och Cirkel som implementerar area, samt en `Vector` av Form vars areor summeras polymorft", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("en `trait` `Konto` som har en skyddad variabel saldo och en konkret metod `s\u00e4ttIn` som \u00f6kar saldot, samt en subtyp som l\u00e4ser saldot", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Protected%20ger%20synlighet%20begr%C3%A4nsad%20till%20subtyper"), new $c_T2("en supertyp som har en `final` metod som ej kan \u00f6verskuggas och en subtyp som \u00e4rver den finala metoden", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=En%20final%20medlem%20kan%20ej%20%C3%B6verskuggas"), new $c_T2("en `trait` `Djur` som har ett abstrakt attribut l\u00e4te och en konkret metod `l\u00e5ter` som skriver ut l\u00e4tet, samt tv\u00e5 case-klasser som \u00e4rver traiten", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=En%20trait%20kan%20ha%20abstrakta%20medlemmar"), new $c_T2("en bastyp `Meddelande` med en abstrakt metod `formatera` och subtyperna Sms och Epost, samt en funktion som tar en `Vector` av Meddelande och skriver ut alla formaterade", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("en anonym klass som direkt vid instansiering fyller i den abstrakta metoden h\u00e4lsning i en `trait` `H\u00e4lsare`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anonym%20klass"), new $c_T2("en klass `Termometer` som genom komposition har ett attribut Sensor och delegerar metoden `l\u00e4sAv` till sensorn i st\u00e4llet f\u00f6r att \u00e4rva den", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20till%20arv:%20komposition"), new $c_T2("en gemensam bastyp (`trait`) f\u00f6r olika gr\u00f6nsaker med en abstrakt medlem f\u00f6r vikt,\noch kod som l\u00e4gger flera gr\u00f6nsaker i en sekvens och summerar vikten", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Skapa%20en%20gemensam%20bastyp%20med%20trait%20och%20extends"), new $c_T2("en subklass som \u00f6verskuggar en metod med `override`\noch anropar supertypens version med `super`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20%C3%96verskuggning%20och%20override"), new $c_T2("en klass som skrivs om fr\u00e5n att anv\u00e4nda arv till att i st\u00e4llet anv\u00e4nda komposition", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20till%20arv:%20komposition")])))))]))));
-    this.mC = true;
+$p.qZ = (function() {
+  if ((!this.mD)) {
+    this.mC = $m_sci_Seq$().fA(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2(new $c_Lshared_Week(1), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["funktion", "while-sats", "for-sats", "str\u00e4nginterpolator", "tilldelning", "kompilering", "grundtyper", "booleskt v\u00e4rde", "exekvering i sekvens", "abstraktion"]))))), new $c_T2(new $c_Lshared_Week(1), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("while-sats", "for-sats"), new $c_T2("typ", "v\u00e4rde"), new $c_T2("if-uttryck", "if-sats"), new $c_T2("`def`", "`val`"), new $c_T2("`var`", "`val`"), new $c_T2("kompileringsfel", "k\u00f6rtidsfel"), new $c_T2("`Char`", "`String`"), new $c_T2("k\u00e4llkod", "maskinkod")]))))), new $c_T2(new $c_Lshared_Week(1), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("en funktion `dubblera` som tar ett heltal och ger tillbaka talet multiplicerat med tv\u00e5", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion,%20argument,%20parameter"), new $c_T2("en funktion `kvadrat` som tar ett heltal n och ger n upph\u00f6jt till tv\u00e5", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion,%20argument,%20parameter"), new $c_T2("ett uttryck som ber\u00e4knar resten n\u00e4r 41 delas med 2 med operatorn %", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("ett uttryck som ber\u00e4knar heltalsdelen av 41 dividerat med 2", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("ett booleskt uttryck som \u00e4r sant precis n\u00e4r heltalet n \u00e4r delbart med 3", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("ett booleskt uttryck som \u00e4r sant precis n\u00e4r age ligger mellan 13 och 19", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("ett if-uttryck som ger str\u00e4ngen \"godk\u00e4nt\" om po\u00e4ng \u00e4r minst 50, annars \"underk\u00e4nt\"", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20med%20if-uttryck"), new $c_T2("ett uttryck som konkatenerar str\u00e4ngarna \"gurk\" och \"burk\" till en enda str\u00e4ng", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering"), new $c_T2("ett uttryck som upprepar str\u00e4ngen \"ha\" 10 g\u00e5nger med operatorn *", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering"), new $c_T2("ett uttryck som r\u00e4knar ut cirkelarean givet radien av r (cirkelns area \u00e4r \u03c0\u00b7r\u00b2, \u03c0 finns som `math.Pi`)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Definiera%20namn%20p%C3%A5%20uttryck"), new $c_T2("ett booleskt uttryck som \u00e4r sant om x \u00e4r st\u00f6rre \u00e4n noll eller x \u00e4r mindre \u00e4n -42", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20med%20if-uttryck"), new $c_T2("en repetition som skriver ut de f\u00f6rsta 42 heltalen", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kontrollstrukturer:%20alternativ%20och%20repetition"), new $c_T2("ett uttryck som ber\u00e4knar summan av talen 7 och 5", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("ett uttryck som ber\u00e4knar produkten av talen 9 och 6", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("ett uttryck som ber\u00e4knar resten n\u00e4r 100 delas med 7", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("givet ett heltal n, ett uttryck som ger n \u00f6kat med ett", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("givet ett heltal n, ett uttryck som ger n upph\u00f6jt till tv\u00e5", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("givet ett heltal n, ett uttryck som ger den sista siffran i n", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Heltalsaritmetik"), new $c_T2("givet tv\u00e5 heltal a och b, ett uttryck som ger deras medelv\u00e4rde som `Double`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Flyttalsaritmetik"), new $c_T2("givet en radie r, ett uttryck som ger cirkelns omkrets (cirkelns omkrets \u00e4r 2\u00b7\u03c0\u00b7r)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Flyttalsaritmetik"), new $c_T2("givet bredd b och h\u00f6jd h, ett uttryck som ger rektangelns area", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Flyttalsaritmetik"), new $c_T2("givet grader Celsius c, ett uttryck som ger motsvarande temperatur i Fahrenheit (Fahrenheit = Celsius \u00b7 9/5 + 32)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Flyttalsaritmetik"), new $c_T2("givet ett heltal n, ett booleskt uttryck som \u00e4r sant om n \u00e4r j\u00e4mnt", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("givet en \u00e5lder i \u00e5r, ett booleskt uttryck som \u00e4r sant om personen \u00e4r myndig (myndig = minst 18 \u00e5r)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("givet en temperatur, ett booleskt uttryck som \u00e4r sant om det \u00e4r minusgrader", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("givet tv\u00e5 heltal a och b, ett booleskt uttryck som \u00e4r sant om de \u00e4r lika", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("givet ett heltal n, ett booleskt uttryck som \u00e4r sant om n \u00e4r delbart med b\u00e5de 2 och 3", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Logiska%20uttryck"), new $c_T2("givet ett f\u00f6rnamn och ett efternamn, ett uttryck som s\u00e4tter ihop dem till ett namn med ett mellanslag emellan", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering"), new $c_T2("givet ett namn, ett uttryck som med en str\u00e4nginterpolator bygger h\u00e4lsningen \"Hej <namn>!\"", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering"), new $c_T2("givet en str\u00e4ng s, ett uttryck som ger str\u00e4ngen s upprepad tre g\u00e5nger", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Att%20bygga%20str%C3%A4ngar:%20konkatenering%20och%20interpolering")]))))), new $c_T2(new $c_Lshared_Week(2), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["for-uttryck", "indexering", "kontrollstruktur", "huvudprogram"]))))), new $c_T2(new $c_Lshared_Week(2), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("pseudokod", "exekverbar implementation"), new $c_T2("parameter", "argument"), new $c_T2("returtyp", "parametertyp"), new $c_T2("for-uttryck", "for-sats"), new $c_T2("`Vector`", "`Array`")]))))), new $c_T2(new $c_Lshared_Week(2), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("ett program som skriver ut antalet negativa heltal i args", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Algoritmexempel:%20MIN"), new $c_T2("en funktion som med en while-loop returnerar produkten av alla heltal i en `Array[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("ett uttryck som med for-yield bygger en ny `Vector` d\u00e4r varje tal i xs har \u00f6kats med 10", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Bygg%20ny%20samling%20fr%C3%A5n%20befintlig%20med%20for-yield-uttryck"), new $c_T2("en funktion som med ett for-yield-uttryck returnerar kvadraten av varje tal i en `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Bygg%20ny%20samling%20fr%C3%A5n%20befintlig%20med%20for-yield-uttryck"), new $c_T2("ett program som med en for-do-sats skriver ut varje element i args p\u00e5 en egen rad tillsammans med dess platsnummer", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20med%20Range"), new $c_T2("en funktion som med en while-loop r\u00e4knar antalet element i en `Array[Int]` som \u00e4r j\u00e4mnt delbara med 3", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("ett uttryck som med `Range` och for-yield skapar en `Vector` med de tio f\u00f6rsta udda talen", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Samlingen%20Range%20h%C3%A5ller%20reda%20p%C3%A5%20intervall"), new $c_T2("en funktion som med for-yield returnerar en ny `Vector[String]` d\u00e4r varje str\u00e4ng i en `Vector` har f\u00e5tt ett utropstecken tillagt p\u00e5 slutet", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Bygg%20ny%20samling%20fr%C3%A5n%20befintlig%20med%20for-yield-uttryck"), new $c_T2("ett program som med @main tar emot ett heltal n och resten som str\u00e4ngar och skriver ut de n sista str\u00e4ngarna", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Typs%C3%A4kra%20argument%20till%20ett%20program%20med%20@main"), new $c_T2("en funktion som med en while-loop returnerar medelv\u00e4rdet av talen i en `Array[Int]` eller noll om arrayen \u00e4r tom", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Algoritmexempel:%20MIN"), new $c_T2("ett uttryck som med `Range` och sum ber\u00e4knar summan av alla j\u00e4mna tal fr\u00e5n 0 till och med 100", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20med%20Range%20skapad%20med%20to"), new $c_T2("en funktion som med en for-do-sats och en var-variabel r\u00e4knar hur m\u00e5nga g\u00e5nger talet noll f\u00f6rekommer i en `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("ett program som byter plats p\u00e5 det andra och det n\u00e4st sista elementet i args och skriver ut resultatet med blanktecken emellan", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20Array?"), new $c_T2("en funktion som med indexering och en while-loop returnerar indexet f\u00f6r det f\u00f6rsta negativa talet i en `Array[Int]` eller minus ett om inget finns", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Algoritmexempel:%20MIN"), new $c_T2("en funktion som ger minsta heltalet i en heltalssekvens,\nutan att anv\u00e4nda inbyggda min", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("en funktion som ger st\u00f6rsta heltalet i en heltalssekvens,\nutan att anv\u00e4nda inbyggda max", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("tv\u00e5 f\u00f6r\u00e4ndringsbara variabler som f\u00f6rst initialiseras\nmed tv\u00e5 olika helatal och sedan byter v\u00e4rde med varandra", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20algoritm?"), new $c_T2("en funktion som summerar alla heltal i en sekvens,\nutan att anv\u00e4nda inbyggda sum", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20elementen%20i%20en%20vektor"), new $c_T2("en repetition som med en for-sats skriver ut kvadraten av talen 1 till 10", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20med%20Range"), new $c_T2("en repetition som med en while-sats skriver ut talen fr\u00e5n 10 ner till 1", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("en repetition som kastar 100 t\u00e4rningar och r\u00e4knar antalet ettor", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats")]))))), new $c_T2(new $c_Lshared_Week(3), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["anonym funktion", "predikat", "\u00e4kta funktion", "aktiveringspost", "anropsstacken", "defaultargument", "returtyp", "namngivna argument", "lokal funktion", "funktion som \u00e4kta v\u00e4rde", "samlingsmetoden `map`"]))))), new $c_T2(new $c_Lshared_Week(3), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("\u00f6verlagring", "defaultargument"), new $c_T2("namngivna argument", "defaultargument"), new $c_T2("`map`", "`foreach`"), new $c_T2("v\u00e4rdeanrop", "namnanrop")]))))), new $c_T2(new $c_Lshared_Week(3), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("ett predikat som avg\u00f6r om en str\u00e4ng \u00e4r ett palindrom, det vill s\u00e4ga l\u00e4ses likadant framl\u00e4nges och bakl\u00e4nges", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("en funktion som returnerar produkten av tv\u00e5 heltal", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("en funktion som ber\u00e4knar arean av en rektangel utifr\u00e5n bredd och h\u00f6jd och returnerar en `Double`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("en funktion som h\u00e4lsar p\u00e5 en person genom att returnera str\u00e4ngen \"Hej \" f\u00f6ljt av ett namn, med defaultargument \"v\u00e4rlden\"", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktioner%20med%20defaultargument"), new $c_T2("en funktion som upph\u00f6jer ett heltal till en exponent med defaultargument 2", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktioner%20med%20defaultargument"), new $c_T2("en funktion som returnerar en formaterad adress utifr\u00e5n parametrarna gata, nummer och postort och anropar den med namngivna argument i valfri ordning", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktioner%20med%20namngivna%20argument"), new $c_T2("en anonym funktion som dubblerar ett heltal och applicerar den p\u00e5 alla element i `Vector(1, 2, 3)` med `map`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Applicera%20anonyma%20funktioner%20p%C3%A5%20element%20i%20samlingar"), new $c_T2("en anonym funktion som l\u00e4gger till ett utropstecken efter en str\u00e4ng och applicerar den p\u00e5 `Vector(\"hej\", \"h\u00e5\")` med `map`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Applicera%20anonyma%20funktioner%20p%C3%A5%20element%20i%20samlingar"), new $c_T2("en anonym funktion med platsh\u00e5llarsyntax som tredubblar ett heltal och applicerar den p\u00e5 `Vector(1, 2, 3)` med `map`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Platsh%C3%A5llarsyntax%20f%C3%B6r%20anonyma%20funktioner"), new $c_T2("ett predikat som avg\u00f6r om ett heltal \u00e4r j\u00e4mnt", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("ett predikat som avg\u00f6r om en str\u00e4ng \u00e4r tom och filtrerar `Vector(\"a\", \"\", \"b\")` med `filter`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("ett predikat som avg\u00f6r om ett heltal \u00e4r positivt och delar upp `Vector(-2, 3, -1, 5)` med `partition`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("en h\u00f6gre ordningens funktion som applicerar en `given` funktion av typ `Int` => `Int` tre g\u00e5nger p\u00e5 ett heltal", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktionsv%C3%A4rden%20kan%20vara%20argument"), new $c_T2("en funktion med tv\u00e5 parameterlistor som adderar tv\u00e5 heltal och anropar den med b\u00e5da argumenten", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Multipla%20parameterlistor"), new $c_T2("en rekursiv funktion som ber\u00e4knar fakulteten av ett heltal (fakulteten n! = 1\u00b72\u00b7\u2026\u00b7n, och 0! = 1)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Rekursiva%20funktioner"), new $c_T2("en anonym funktion `Int` => `Int` som ger kvadraten och som appliceras p\u00e5 alla element i en heltalssekvens", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anonyma%20funktioner"), new $c_T2("en definition av en o\u00e4kta funktion som returnerar slumpm\u00e4ssiga j\u00e4mna heltal mellan n och m", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel%20p%C3%A5%20o%C3%A4kta%20funktioner:%20slumptal"), new $c_T2("en funktion `roll` som ger ett slumpm\u00e4ssigt heltal mellan 1 och 6", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel%20p%C3%A5%20o%C3%A4kta%20funktioner:%20slumptal"), new $c_T2("en funktion `omkrets` som tar en radie av typen `Double` och ger cirkelns omkrets (cirkelns omkrets \u00e4r 2\u00b7\u03c0\u00b7r)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("en funktion `isAdult` som tar en \u00e5lder av typen `Int` och ger `true` om \u00e5ldern \u00e4r minst 18, annars `false`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("en funktion `medelv\u00e4rde` som tar tv\u00e5 decimaltal och ger deras genomsnitt", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("en funktion `isFreezing` som tar en temperatur och ger `true` om den \u00e4r under noll", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("en funktion `areaRektangel` som tar bredd och h\u00f6jd och ger rektangelns area", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("en funktion `celsiusTillFahrenheit` som omvandlar grader Celsius till Fahrenheit (Fahrenheit = Celsius \u00b7 9/5 + 32)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Funktion:%20deklaration%20och%20anrop"), new $c_T2("en funktion `isEven(n: Int)` som \u00e4r sann om n \u00e4r ett j\u00e4mt tal", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn")]))))), new $c_T2(new $c_Lshared_Week(4), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["singelobjekt", "paket", "privat medlem", "namnrymd", "metoden `apply`", "tupel", "`import`", "punktnotation", "extensionsmetod", "classpath"]))))), new $c_T2(new $c_Lshared_Week(4), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("`val`", "`lazy` `val`"), new $c_T2("`def`", "`lazy` `val`")]))))), new $c_T2(new $c_Lshared_Week(4), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("en extensionsmetod som l\u00e4gger till metoderna inc och dec p\u00e5 heltal s\u00e5 att talet \u00f6kas respektive minskas med ett", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4gg%20till%20metoder%20i%20efterhand%20med%20extension"), new $c_T2("ett typalias Pt f\u00f6r tupeltypen (`Int`, `Int`) och en funktion som tar tv\u00e5 punkter av typen Pt och returnerar deras s.k. manhattanavst\u00e5nd, definierat som summan av absolutbeloppen av differenserna mellan respektive koordinater, allts\u00e5 i matematisk notation: |x1 - x2| + |y1 - y2| ", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Typalias%20f%C3%B6r%20att%20abstrahera%20typnamn"), new $c_T2("ett singelobjekt som heter `mittBankkonto` med ett of\u00f6r\u00e4nderligt kontonr, ett f\u00f6r\u00e4nderligt saldo och ett predikat `\u00e4rSkuldsatt` som \u00e4r sant d\u00e5 saldot \u00e4r negativt", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20singelobjektet%20med%20f%C3%B6r%C3%A4ndringsbart%20tillst%C3%A5nd"), new $c_T2("ett singelobjekt som heter `R\u00e4knare` med en privat variabel _antal som b\u00f6rjar p\u00e5 noll, en getter antal och en metod `\u00f6ka` som \u00f6kar r\u00e4knaren med ett", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Inkapsling:%20att%20d%C3%B6lja%20interna%20delar"), new $c_T2("ett singelobjekt som heter `Termostat` med en privat variabel _temp, en getter temp och en metod `h\u00f6j` som \u00f6kar temperaturen med ett givet antal grader", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Inkapsling:%20att%20d%C3%B6lja%20interna%20delar"), new $c_T2("en funktion som heter `l\u00e4ngd` och tar en 2-tupel (`Double`, `Double`) som parameter och ger avst\u00e5ndet till origo med `math.hypot`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("en funktion som heter `pol\u00e4r` och tar en 2-tupel (`Double`, `Double`) och returnerar en 2-tupel med l\u00e4ngd och vinkel ber\u00e4knade med `math.hypot` och `math.atan2`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("en funktion som heter `mittpunkt` och tar tv\u00e5 2-tupler (`Double`, `Double`) och returnerar en 2-tupel med medelv\u00e4rdet av x-koordinaterna och medelv\u00e4rdet av y-koordinaterna", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("en funktion som heter `delaUpp` och tar en heltalssekvens och returnerar en 2-tupel med de j\u00e4mna talen i f\u00f6rsta elementet och de udda i andra", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("ett typalias som heter `Pt` f\u00f6r typen (`Int`, `Int`) och en funktion `distToOrigo` som tar ett Pt och ger avst\u00e5ndet till origo med `math.hypot`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Typalias%20f%C3%B6r%20att%20abstrahera%20typnamn"), new $c_T2("en extensionsmetod som heter `kvadrat` p\u00e5 typen `Int` och som ger talet multiplicerat med sig sj\u00e4lvt", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4gg%20till%20metoder%20i%20efterhand%20med%20extension"), new $c_T2("kollektiva extensionsmetoder p\u00e5 typen `Double` med halva som ger talet delat med tv\u00e5 och dubbla som ger talet g\u00e5nger tv\u00e5, samlade under en och samma `extension`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kollektiva%20extensionsmetoder"), new $c_T2("ett singelobjekt som heter `F\u00e4rger` och som med namnbyte vid `import` g\u00f6r `java.awt.Color` tillg\u00e4nglig som JColor", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Namnbyte%20vid%20import"), new $c_T2("en lat variabel som med `lazy` `val` f\u00f6rdr\u00f6jer initialiseringen av en stor vektor tills den refereras f\u00f6rsta g\u00e5ngen", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Lata%20variabler%20med%20f%C3%B6rdr%C3%B6jd%20initialisering"), new $c_T2("ett par som med metoden -> kopplar str\u00e4ngen \"\u00c5lder\" till talet 42, samt en vektor med tre s\u00e5dana par", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Ett%20smidigt%20s%C3%A4tt%20att%20skapa%202-tupler%20med%20metoden%20->"), new $c_T2("ett singelobjekt `Highscore` med en privat variabel f\u00f6r h\u00f6gsta po\u00e4ng,\nen getter, en metod `isHighscore(p: Int)` och en metod `update(p: Int)` som \u00e4ndrar tillst\u00e5ndet", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20singelobjektet%20med%20f%C3%B6r%C3%A4ndringsbart%20tillst%C3%A5nd"), new $c_T2("en funktion som tar en punkt som en 2-tupel (`Double`, `Double`)\noch returnerar en ny 2-tupel f\u00f6r\u00e4ndrad p\u00e5 valfritt vis, och visa hur man kommer \u00e5t delarna med punktnotation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Tupler%20som%20parametrar%20och%20returv%C3%A4rde."), new $c_T2("en extensionsmetod p\u00e5 `String` som ger str\u00e4ngen bakl\u00e4nges och med versaler,\noch anropa den b\u00e5de med punktnotation och som en vanlig funktion", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kollektiva%20extensionsmetoder")]))))), new $c_T2(new $c_Lshared_Week(5), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["klass", "attribut", "fabriksmetod", "instansiering", "tillst\u00e5nd", "klassparameter", "kompanjonsobjekt", "nyckelordet this", "str\u00e4ngrepresentation"]))))), new $c_T2(new $c_Lshared_Week(5), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("funktion", "metod"), new $c_T2("klass", "case-klass"), new $c_T2("singelobjekt", "klass"), new $c_T2("getter", "setter"), new $c_T2("referenslikhet", "inneh\u00e5llslikhet")]))))), new $c_T2(new $c_Lshared_Week(5), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("en case-klass som modellerar en bok med titel, f\u00f6rfattare och antal sidor, samt en metod som returnerar en ny kopia med en sida tillagd", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("en case-klass som modellerar en temperatur i Celsius med ett h\u00e4rlett attribut som ger motsvarande v\u00e4rde i Fahrenheit (Fahrenheit = Celsius \u00b7 9/5 + 32)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("en case-klass som modellerar ett rektangul\u00e4rt rum med bredd och h\u00f6jd och ett h\u00e4rlett attribut som ger arean", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("en case-klass som modellerar ett bankkonto med \u00e4gare och saldo, samt en metod som returnerar en ny kopia med ett insatt belopp adderat till saldot", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("en case-klass som modellerar en vektor i tv\u00e5 dimensioner med dx och dy och ett h\u00e4rlett attribut som ger l\u00e4ngden med `math.hypot`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Klassen%20Complex"), new $c_T2("en klass som har klassparametrarna f\u00f6rnamn, efternamn och stad och en egen `toString` som ger en snygg str\u00e4ngrepresentation med str\u00e4nginterpolering", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Skapa%20egen%20najs%20toString"), new $c_T2("en klass som har klassparametrarna titel och l\u00e4ngd i minuter f\u00f6r en film och en egen `toString` som visar tillst\u00e5ndet med str\u00e4nginterpolering", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Skapa%20egen%20najs%20toString"), new $c_T2("en klass som har en klassparameter namn och en f\u00f6r\u00e4ndringsbar klassparameter po\u00e4ng med defaultargument noll samt en egen `toString`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%B6sning:%20klassen%20Person"), new $c_T2("ett kompanjonsobjekt som inneh\u00e5ller en fabriksmetod `apply` vilken skapar en instans av en of\u00f6r\u00e4nderlig klass med privat konstruktor", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kompanjonsobjekt%20med%20indirekt%20instansiering"), new $c_T2("ett kompanjonsobjekt som inneh\u00e5ller en of\u00f6r\u00e4nderlig delad `val` som anger en standardf\u00e4rg gemensam f\u00f6r alla instanser av klassen", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Attribut%20i%20kompanjonsobjekt%20anv%C3%A4ndas%20f%C3%B6r%20s%C3%A5dant%20som%20%C3%A4r%20gemensamt%20f%C3%B6r%20alla%20instanser"), new $c_T2("en klass som har ett privat attribut f\u00f6r saldo och en setter som med `require` f\u00f6rhindrar negativa v\u00e4rden", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=F%C3%B6rhindra%20felaktiga%20attributv%C3%A4rden%20med%20setters"), new $c_T2("en klass som har ett privat attribut f\u00f6r procentv\u00e4rde och en getter samt en setter som bara till\u00e5ter v\u00e4rden mellan noll och hundra", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Getters%20och%20setters%20i%20Scala"), new $c_T2("en case-klass som modellerar ett datum med \u00e5r, m\u00e5nad och dag och en metod som returnerar en ny kopia med dagen \u00f6kad med ett", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("en case-klass som modellerar en cirkel med radie och ett h\u00e4rlett attribut som ger arean med `math.Pi` (arean \u00e4r \u03c0\u00b7r\u00b2)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Datamodellering"), new $c_T2("en klass som modellerar en r\u00e4knare med ett privat attribut och metoder f\u00f6r att \u00f6ka med ett och avl\u00e4sa nuvarande v\u00e4rde", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Getters%20och%20setters%20i%20Scala"), new $c_T2("en case-klass som modellerar en spelare med namn och liv och en metod som returnerar en ny kopia med ett liv borttaget", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Case-klasser%20%C3%A4r%20som%20vanliga%20klasser%20med%20extra%20godis"), new $c_T2("en klass `Person` med klassparametrar f\u00f6r f\u00f6rnamn, efternamn och \u00e5lder\noch en egen `toString` som ger en l\u00e4sbar str\u00e4ngrepresentation", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Skapa%20egen%20najs%20toString"), new $c_T2("en of\u00f6r\u00e4nderlig case-klass `Point` och f\u00f6rklara skillnaden mellan == och eq,\noch anv\u00e4nd `copy` f\u00f6r att skapa en delvis f\u00f6r\u00e4ndrad kopia", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20of%C3%B6r%C3%A4nderliga%20case-klassen%20Point"), new $c_T2("en klass med en privat variabel f\u00f6r \u00e5lder som skyddas av en getter\noch en setter som f\u00f6rhindrar negativa v\u00e4rden", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=F%C3%B6rhindra%20felaktiga%20attributv%C3%A4rden%20med%20setters")]))))), new $c_T2(new $c_Lshared_Week(6), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["m\u00f6nstermatchning", "undantag", "konstruktorm\u00f6nster", "`Option`", "`Try`", "f\u00f6rseglad typ"]))))), new $c_T2(new $c_Lshared_Week(6), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("`Try`", "try-catch"), new $c_T2("f\u00f6rseglad (`sealed`) typhierarki", "ej f\u00f6rseglad typhierarki")]))))), new $c_T2(new $c_Lshared_Week(6), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("en funktion som med ett match-uttryck tar en `Vector` av str\u00e4ngar och returnerar tom om den \u00e4r tom, det enda elementet bakl\u00e4nges om den har ett element, annars f\u00f6rsta och sista elementet sammanfogade", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Plocka%20is%C3%A4r%20samlingar%20med%20djupa%20m%C3%B6nster"), new $c_T2("en funktion som med ett match-uttryck tar en tupel av tv\u00e5 heltal och returnerar lika om talen \u00e4r lika, v\u00e4xer om det f\u00f6rsta \u00e4r mindre \u00e4n det andra, annars minskar", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20p%C3%A5%20tupler"), new $c_T2("ett match-uttryck som tar en str\u00e4ng dag och returnerar helg om v\u00e4rdet \u00e4r l\u00f6rdag eller s\u00f6ndag, annars vardag, med konstant-m\u00f6nster och en wildcard-gren", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kolla%20om%20det%20passar%20med%20match-uttryck"), new $c_T2("ett match-uttryck som tar ett heltalsbetyg och returnerar underk\u00e4nd f\u00f6r 0, 1, 2, godk\u00e4nd f\u00f6r 3, 4 och v\u00e4l godk\u00e4nd f\u00f6r 5, med eller-m\u00f6nster och en wildcard-gren sist", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20med%20eller-m%C3%B6nster"), new $c_T2("en funktion som med ett match-uttryck och garder returnerar negativt om n \u00e4r mindre \u00e4n noll, noll om n \u00e4r noll och positivt annars", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20med%20gard"), new $c_T2("ett match-uttryck som matchar ett t\u00e4rningsslag och returnerar sexa med en gard, annars binder ett variabelm\u00f6nster och returnerar slaget", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20med%20variabelm%C3%B6nster"), new $c_T2("en funktion som med typade m\u00f6nster tar ett v\u00e4rde av typen `Any` och returnerar olika str\u00e4ngar beroende p\u00e5 om v\u00e4rdet \u00e4r en `Int`, en `String` eller n\u00e5got annat", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20med%20typade%20m%C3%B6nster"), new $c_T2("en case-klass `Punkt` och en funktion som med ett konstruktorm\u00f6nster returnerar p\u00e5 axeln om punkten ligger p\u00e5 en axel, annars i planet", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Konstruktorm%C3%B6nster%20med%20case-klasser"), new $c_T2("ett match-uttryck som plockar is\u00e4r en tupel av namn och \u00e5lder och med en gard returnerar olika str\u00e4ngar f\u00f6r j\u00e4mn respektive udda \u00e5lder", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Matchning%20p%C3%A5%20tupler"), new $c_T2("en f\u00f6rseglad bastyp `V\u00e4derstreck` med fyra case-objekt och en funktion som med ett match-uttryck returnerar det motsatta v\u00e4derstrecket", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=M%C3%B6nstermatchning%20och%20f%C3%B6rseglade%20typer"), new $c_T2("en enumeration `Trafikljus` och en funktion som med ett match-uttryck returnerar n\u00e4sta ljus i ordningen", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=M%C3%B6nstermatcha%20enumeration"), new $c_T2("en funktion som med `getOrElse` returnerar v\u00e4rdet i en `Option` om det finns, annars str\u00e4ngen \"saknas\"", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20smidiga%20metoder%20p%C3%A5%20Option"), new $c_T2("en funktion som med ett match-uttryck p\u00e5 `Some` och `None` beskriver om ett Option-v\u00e4rde finns eller saknas", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Option%20f%C3%B6r%20hantering%20av%20ev.%20saknade%20v%C3%A4rden"), new $c_T2("en funktion som med `map` f\u00f6rdubblar v\u00e4rdet i en `Option` om det finns, annars ger `None`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20smidiga%20metoder%20p%C3%A5%20Option"), new $c_T2("en funktion som med `require` kr\u00e4ver att argumentet inte \u00e4r negativt innan den returnerar kvadratroten", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Orsaka%20undantag%20indirekt%20med%20require%20och%20assert"), new $c_T2("en funktion som med `throw` kastar ett undantag om ett uttag \u00e4r st\u00f6rre \u00e4n saldot, annars returnerar nytt saldo", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Kasta%20undantag%20direkt%20med%20primitiva%20throw"), new $c_T2("ett try-catch-uttryck som ber\u00e4knar en heltalsdivision och f\u00e5ngar ett ArithmeticException genom att returnera minus ett", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Primitiva%20try-catch-uttryck"), new $c_T2("en funktion som med ett try-catch-uttryck sl\u00e5r upp ett element p\u00e5 ett index och f\u00e5ngar ett IndexOutOfBoundsException genom att returnera noll", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Primitiva%20try-catch-uttryck"), new $c_T2("en funktion som med ett match-uttryck p\u00e5 `Success` och `Failure` beskriver resultatet av ett `Try`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hantera%20undantag%20som%20ett%20v%C3%A4rde%20med%20Try"), new $c_T2("en f\u00f6rseglad (`sealed`) typhierarki av gr\u00f6nsaker och en funktion som med\nm\u00f6nstermatchning och en gard klassificerar en gr\u00f6nsak (utt\u00f6mmande matchning)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=M%C3%B6nstermatchning%20och%20f%C3%B6rseglade%20typer"), new $c_T2("en funktion som sl\u00e5r upp ett v\u00e4rde i en nyckel-v\u00e4rde-tabell och ger ett\nstandardv\u00e4rde om nyckeln saknas, och en variant som m\u00f6nstermatchar p\u00e5 `Some` och `None`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Option%20f%C3%B6r%20hantering%20av%20ev.%20saknade%20v%C3%A4rden"), new $c_T2("en funktion som tolkar en str\u00e4ng till ett heltal och f\u00e5ngar eventuellt fel\nmed `Try`, och en variant som anv\u00e4nder try-catch", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hantera%20undantag%20som%20ett%20v%C3%A4rde%20med%20Try")]))))), new $c_T2(new $c_Lshared_Week(7), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["pseudokod", "sekvensalgoritm", "filtrering", "transformering", "registrering", "att \u00e4ndra p\u00e5 plats", "likhet mellan str\u00e4ngar", "sorterad sekvens av str\u00e4ngar", "enumeration", "linj\u00e4rs\u00f6kning", "ins\u00e4ttningssortering", "repeterade parametrar"]))))), new $c_T2(new $c_Lshared_Week(7), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("`ArrayBuffer`", "`Array`"), new $c_T2("f\u00f6r\u00e4ndringsbar samling", "of\u00f6r\u00e4nderlig samling"), new $c_T2("skapa ny sekvens", "\u00e4ndra p\u00e5 plats"), new $c_T2("uppr\u00e4knade v\u00e4rden med heltal", "uppr\u00e4knade v\u00e4rden med `enum`"), new $c_T2("`List`", "`ListBuffer`")]))))), new $c_T2(new $c_Lshared_Week(7), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("ett `enum` `V\u00e4derstreck` med fallen Norr, \u00d6ster, S\u00f6der och V\u00e4ster och en funktion som med m\u00f6nstermatchning ger det motsatta v\u00e4derstrecket", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enum%20och%20m%C3%B6nster-matchning"), new $c_T2("ett `enum` `Mynt` d\u00e4r varje fall har ett val\u00f6rv\u00e4rde i \u00f6ren som parameter och en metod som ger v\u00e4rdet i kronor som `Double` (1 krona = 100 \u00f6re)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enumerationer%20kan%20ha%20parametrar%20och%20medlemmar"), new $c_T2("en funktion som med metoden `filter` ger en ny vektor med bara de positiva heltalen ur en `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anv%C3%A4nda%20samlingsmetoden%20filter%20f%C3%B6r%20filtrering"), new $c_T2("en funktion som med metoden `filter` ger en ny vektor med bara de str\u00e4ngar som \u00e4r l\u00e4ngre \u00e4n tre tecken ur en `Vector[String]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anv%C3%A4nda%20samlingsmetoden%20filter%20f%C3%B6r%20filtrering"), new $c_T2("en funktion som med metoden `map` ger en ny vektor d\u00e4r varje heltal i en `Vector[Int]` har dubblerats", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Implementation%20av%20sekvensproblem%20med%20map,%20filter"), new $c_T2("en funktion som med metoden `map` ger en ny vektor med l\u00e4ngden av varje str\u00e4ng i en `Vector[String]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Implementation%20av%20sekvensproblem%20med%20map,%20filter"), new $c_T2("en funktion som med metoden `count` r\u00e4knar antalet j\u00e4mna heltal i en `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20anv%C3%A4ndbara%20samlingsmetoder%20vid%20implementation%20av%20sekvensalgoritmer"), new $c_T2("en funktion som med metoden `find` ger det f\u00f6rsta elementet i en `Vector[String]` som b\u00f6rjar med bokstaven a", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20anv%C3%A4ndbara%20samlingsmetoder%20vid%20implementation%20av%20sekvensalgoritmer"), new $c_T2("en funktion som med ett for-uttryck och en gard ger en ny vektor med bara de heltal i en `Vector[Int]` som \u00e4r delbara med tre", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anv%C3%A4nda%20for-uttryck%20f%C3%B6r%20filtrering%20med%20hj%C3%A4lp%20av%20gard"), new $c_T2("en funktion som med en while-sats r\u00e4knar och returnerar antalet negativa heltal i en `Vector[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("en funktion som med en while-sats ger summan av alla heltal i en `Array[Int]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Loopa%20genom%20en%20samling%20med%20en%20while-sats"), new $c_T2("ett `enum` som r\u00e4knar upp de fyra \u00e5rstiderna V\u00e5r, Sommar, H\u00f6st och Vinter", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enumerationer%20har%20en%20ordning"), new $c_T2("ett `enum` som heter `Trafikljus` med fallen R\u00f6d, Gul och Gr\u00f6n och en parameter stannar av typen `Boolean` d\u00e4r R\u00f6d och Gul stannar men Gr\u00f6n inte g\u00f6r det", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enumerationer%20kan%20ha%20parametrar%20och%20medlemmar"), new $c_T2("ett `enum` som heter `Planet` med en parameter massa av typen `Double` och en medlemsmetod som ger massan dubblerad", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Enumerationer%20kan%20ha%20parametrar%20och%20medlemmar"), new $c_T2("en funktion med repeterade parametrar av typen `Int` som ger antalet argument som \u00e4r st\u00f6rre \u00e4n noll", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Repeterade%20parametrar%20blir%20sekvens"), new $c_T2("en funktion med repeterade parametrar av typen `Double` som ger medelv\u00e4rdet av argumenten", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Repeterade%20parametrar%20blir%20sekvens"), new $c_T2("ett predikat som tar tv\u00e5 str\u00e4ngar och ger `true` om de b\u00f6rjar med samma bokstav", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Predikat,%20med%20och%20utan%20namn"), new $c_T2("en funktion som med metoden `sortBy` ger en ny vektor med str\u00e4ngarna i en `Vector[String]` sorterade efter sin l\u00e4ngd", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=N%C3%A5gra%20anv%C3%A4ndbara%20samlingsmetoder%20vid%20implementation%20av%20sekvensalgoritmer"), new $c_T2("en funktion som med metoden `sortWith` ger en ny vektor med heltalen i en `Vector[Int]` sorterade fr\u00e5n st\u00f6rst till minst", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Sortera%20till%20ny%20samling%20med%20godtyckligt%20ordningspredikat"), new $c_T2("en funktion som linj\u00e4rs\u00f6ker efter en instans av klassen `Person`\nmed ett visst efternamn i en osorterad sekvens av personer\nmed hj\u00e4lp av en `while` (och inte `find`/`indexOf`).\n Funktionens returtyp ska vara `Option`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=S%C3%B6kning"), new $c_T2("ett program som registrerar 1000 t\u00e4rningskast i en `Array`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Registrering"), new $c_T2("en funktion `copy` som kopierar en `Array` med heltal\nelement f\u00f6r element till en ny `Array`\nsom anv\u00e4nder en while-sats i implementationen", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Algoritm:%20SEQ-COPY"), new $c_T2("en funktion `insert` som givet en `Array` med heltal\nstoppar in ett element p\u00e5 en viss plats\nsom anv\u00e4nder en while-sats i implementationen", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20SEQ-INSERT/REMOVE-COPY"), new $c_T2("en funktion som avg\u00f6r om tv\u00e5 str\u00e4ngar \u00e4r lika\nsom anv\u00e4nder en while-sats i implementationen", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=J%C3%A4mf%C3%B6ra%20str%C3%A4ngar:%20likhet")]))))), new $c_T2(new $c_Lshared_Week(8), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["matris", "n\u00e4stlad struktur", "typparameter", "generisk funktion"]))))), new $c_T2(new $c_Lshared_Week(8), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("matris", "vektor"), new $c_T2("generisk datastruktur", "generisk funktion")]))))), new $c_T2(new $c_Lshared_Week(8), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("en generisk funktion som tar en funktion `f` av typ A => B, en funktion `g` av typ B => C och ett argument x av typ A och returnerar g(`f(x)`)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Generisk%20funktion"), new $c_T2("en funktion som tar en matris av typen `Vector[Vector[Int]]` och ett kolumnindex och returnerar kolonnen p\u00e5 det indexet som en `Vector`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20indexera%20i%20matriser?"), new $c_T2("en funktion som med hj\u00e4lp av n\u00e4stlade for-uttryck summerar alla heltal i en matris av typen `Vector[Vector[Int]]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("en funktion som r\u00e4knar antalet element i en matris av typen `Vector[Vector[Int]]` som \u00e4r j\u00e4mna", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("en generisk funktion som med en typparameter r\u00e4knar hur m\u00e5nga element i en matris av typen `Vector[Vector[T]]` som uppfyller ett givet predikat", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Generisk%20funktion"), new $c_T2("en funktion som med hj\u00e4lp av `Vector.tabulate` bygger en matris med m rader och n kolumner d\u00e4r elementet p\u00e5 plats i,j har v\u00e4rdet i g\u00e5nger n plus j", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20skapa%20matriser?"), new $c_T2("en funktion som med hj\u00e4lp av `Vector.fill` bygger en kvadratisk matris av storlek n g\u00e5nger n d\u00e4r alla element \u00e4r noll", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20skapa%20matriser?"), new $c_T2("en generisk funktion som transponerar en matris av typen `Vector[Vector[T]]` s\u00e5 att rader byter plats med kolumner", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("en funktion som returnerar det st\u00f6rsta heltalet i en matris av typen `Vector[Vector[Int]]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("ett predikat som med hj\u00e4lp av `forall` avg\u00f6r om alla element i en matris av typen `Vector[Vector[Int]]` \u00e4r positiva", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20indexera%20i%20matriser?"), new $c_T2("en generisk funktion som ger huvuddiagonalen som en `Vector` ur en kvadratisk matris av typen `Vector[Vector[T]]` (huvuddiagonalen = elementen d\u00e4r radindex \u00e4r lika med kolumnindex)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("en generisk funktion som returnerar rad r som en `Vector` ur en matris av typen `Vector[Vector[T]]`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Indexering%20i%20en%20matris"), new $c_T2("en generisk funktion som tar emot ett v\u00e4rde x och ett heltal n och returnerar en `Vector` med n kopior av x", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Generisk%20funktion"), new $c_T2("en generisk funktion som tar ett par av typen (A, B) och returnerar paret med komponenterna i omv\u00e4nd ordning", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20Generisk%20funktion"), new $c_T2("en funktion som skriver ut en str\u00e4ngmatris rad f\u00f6r rad", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Iterera%20%C3%B6ver%20n%C3%A4stlad%20struktur"), new $c_T2("ett predikat som testar om en n\u00e4stlad sekvens av heltal\n\u00e4r en matematisk matris med m rader och n kolumner\nmed och utan hj\u00e4lp av befintliga metoden `forall` (dvs. alla rader har lika m\u00e5nga element)", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Hur%20indexera%20i%20matriser?")]))))), new $c_T2(new $c_Lshared_Week(9), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["m\u00e4ngd", "nyckel-v\u00e4rde-tabell", "inneh\u00e5llstest", "serialisering", "persistens"]))))), new $c_T2(new $c_Lshared_Week(9), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("m\u00e4ngd", "sekvens"), new $c_T2("m\u00e4ngd", "nyckel-v\u00e4rde-tabell"), new $c_T2("nyckel-v\u00e4rde-tabell", "sekvens")]))))), new $c_T2(new $c_Lshared_Week(9), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("en funktion som tar en str\u00e4ng med ord separerade av blanksteg och returnerar antalet unika ord med hj\u00e4lp av `split` och `toSet`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20m%C3%A4ngd?"), new $c_T2("en m\u00e4ngd som inneh\u00e5ller f\u00e4rgerna r\u00f6d, gr\u00f6n och bl\u00e5 och ett uttryck som med `apply` avg\u00f6r om gul finns i m\u00e4ngden", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20m%C3%A4ngd?"), new $c_T2("en m\u00e4ngd som skapas ur en talsekvens med dubbletter och ett uttryck som ger antalet unika tal", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20m%C3%A4ngd?"), new $c_T2("en funktion som tar tv\u00e5 heltalsm\u00e4ngder och returnerar deras snitt", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Of%C3%B6r%C3%A4nderlig%20m%C3%A4ngd"), new $c_T2("en funktion som tar tv\u00e5 str\u00e4ngm\u00e4ngder och returnerar deras union", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Of%C3%B6r%C3%A4nderlig%20m%C3%A4ngd"), new $c_T2("en funktion som tar en sekvens av str\u00e4ngar och returnerar m\u00e4ngden av de str\u00e4ngar som \u00e4r l\u00e4ngre \u00e4n tre tecken", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Konvertera%20mellan%20olika%20samlingstyper"), new $c_T2("en funktion som tar en sekvens av heltal och returnerar antalet tal som f\u00f6rekommer mer \u00e4n en g\u00e5ng", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Vad%20%C3%A4r%20en%20m%C3%A4ngd?"), new $c_T2("en nyckel-v\u00e4rde-tabell som mappar tre frukter till deras pris och ett uttryck som sl\u00e5r upp priset p\u00e5 banan", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Den%20fantastiska%20nyckel-v%C3%A4rde-tabellen%20Map"), new $c_T2("en funktion som tar en tabell och en nyckel och returnerar v\u00e4rdet, eller noll om nyckeln saknas, med hj\u00e4lp av `getOrElse`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Of%C3%B6r%C3%A4nderlig%20nyckel-v%C3%A4rde-tabell"), new $c_T2("en funktion som tar en sekvens av djurnamn och returnerar en tabell som mappar varje namn till dess l\u00e4ngd i antal tecken", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Fr%C3%A5n%20sekvens%20av%20par%20till%20tabell"), new $c_T2("en funktion som tar en tabell med heltalsv\u00e4rden och returnerar en ny tabell d\u00e4r alla v\u00e4rden har dubblerats", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Fler%20exempel%20nyckel-v%C3%A4rde-tabell"), new $c_T2("en nyckel-v\u00e4rde-tabell som utg\u00e5r fr\u00e5n en befintlig tabell och ger en ny tabell d\u00e4r ett par har lagts till", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Of%C3%B6r%C3%A4nderlig%20nyckel-v%C3%A4rde-tabell"), new $c_T2("en funktion som tar en tabell och returnerar en str\u00e4ng d\u00e4r paren \u00e4r serialiserade med `mkString`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Serialisering%20och%20deserialisering"), new $c_T2("en funktion `readPersonSet` som l\u00e4ser in rader med kommaseparerade efternamn och f\u00f6rnamn fr\u00e5n en textfil\noch skapar en m\u00e4ngd av instanser av case-klassen `Person` och kastar ett undantag om det finns dubbletter", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4sa%20text%20fr%C3%A5n%20fil%20och%20webbsida"), new $c_T2("en funktion `readPersonMap` som l\u00e4ser in rader med kommaseparerade efternamn och f\u00f6rnamn och personnummer fr\u00e5n en textfil\noch skapar en nyckel-v\u00e4rde-tabell med personnummer av typen `Long` som nyckel och instanser av case-klassen `Person` som v\u00e4rde", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4sa%20text%20fr%C3%A5n%20fil%20och%20webbsida"), new $c_T2("en funktion som grupperar en sekvens av ord i en nyckel-v\u00e4rde-tabell\nefter ordl\u00e4ngd med hj\u00e4lp av `groupBy`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Metoderna%20zipWithIndex,%20groupBy"), new $c_T2("en funktion som med `sliding` ber\u00e4knar medelv\u00e4rdet av varje par\nav intilliggande tal i en talsekvens", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Metoden%20sliding"), new $c_T2("en nyckel-v\u00e4rde-tabell som skapas fr\u00e5n en sekvens av par (namn, \u00e5lder)\nmed hj\u00e4lp av `toMap`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Fr%C3%A5n%20sekvens%20av%20par%20till%20tabell")]))))), new $c_T2(new $c_Lshared_Week(10), new $c_Lshared_Concepts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T.r().C)(["arv", "subtypspolymorfism", "bastyp", "`final` medlem", "skyddad medlem (`protected`)", "\u00f6verskuggning (`override`)", "dynamisk bindning", "kod-duplicering", "anonym klass"]))))), new $c_T2(new $c_Lshared_Week(10), new $c_Lshared_Contrasts(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("subtyp", "supertyp"), new $c_T2("klass", "`trait`"), new $c_T2("arv", "komposition"), new $c_T2("abstrakt medlem", "konkret medlem"), new $c_T2("statisk typ", "dynamisk typ")]))))), new $c_T2(new $c_Lshared_Week(10), new $c_Lshared_Code(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("en funktion som returnerar en av flera subtyper till en gemensam bastyp och p\u00e5 s\u00e5 vis visar subtypspolymorfism", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("en klass som genom inmixning kombinerar flera traits f\u00f6r att \u00e5teranv\u00e4nda gemensamma medlemmar", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Inmixning"), new $c_T2("en `trait` som har en abstrakt metod och tv\u00e5 konkreta subtyper som implementerar den olika, samt en funktion som tar emot bastypen och anropar metoden polymorft", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("en bastyp `Fordon` med ett abstrakt attribut maxfart och tre subtyper som ger varsitt v\u00e4rde, samt en `Vector` med blandade fordon vars maxfarter summeras", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("en subtyp som med `override` ers\u00e4tter en konkret metod i sin supertyp och anropar `super` f\u00f6r att \u00e5teranv\u00e4nda supertypens beteende", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20%C3%96verskuggning%20och%20override"), new $c_T2("en subtyp som med `override` ers\u00e4tter en konkret metod i sin supertyp utan att anropa `super`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20%C3%96verskuggning%20och%20override"), new $c_T2("en klass `Spelare` som genom komposition har ett attribut som refererar till ett Konto och vidaredelegerar metoden saldo till kontot", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20till%20arv:%20komposition"), new $c_T2("en bastyp `Form` med en abstrakt metod `area` och subtyperna Kvadrat och Cirkel som implementerar area, samt en `Vector` av Form vars areor summeras polymorft", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("en `trait` `Konto` som har en skyddad variabel saldo och en konkret metod `s\u00e4ttIn` som \u00f6kar saldot, samt en subtyp som l\u00e4ser saldot", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Protected%20ger%20synlighet%20begr%C3%A4nsad%20till%20subtyper"), new $c_T2("en supertyp som har en `final` metod som ej kan \u00f6verskuggas och en subtyp som \u00e4rver den finala metoden", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=En%20final%20medlem%20kan%20ej%20%C3%B6verskuggas"), new $c_T2("en `trait` `Djur` som har ett abstrakt attribut l\u00e4te och en konkret metod `l\u00e5ter` som skriver ut l\u00e4tet, samt tv\u00e5 case-klasser som \u00e4rver traiten", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=En%20trait%20kan%20ha%20abstrakta%20medlemmar"), new $c_T2("en bastyp `Meddelande` med en abstrakt metod `formatera` och subtyperna Sms och Epost, samt en funktion som tar en `Vector` av Meddelande och skriver ut alla formaterade", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Subtypspolymorfism%20och%20dynamisk%20bindning"), new $c_T2("en anonym klass som direkt vid instansiering fyller i den abstrakta metoden h\u00e4lsning i en `trait` `H\u00e4lsare`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Anonym%20klass"), new $c_T2("en klass `Termometer` som genom komposition har ett attribut Sensor och delegerar metoden `l\u00e4sAv` till sensorn i st\u00e4llet f\u00f6r att \u00e4rva den", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20till%20arv:%20komposition"), new $c_T2("en gemensam bastyp (`trait`) f\u00f6r olika gr\u00f6nsaker med en abstrakt medlem f\u00f6r vikt,\noch kod som l\u00e4gger flera gr\u00f6nsaker i en sekvens och summerar vikten", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Skapa%20en%20gemensam%20bastyp%20med%20trait%20och%20extends"), new $c_T2("en subklass som \u00f6verskuggar en metod med `override`\noch anropar supertypens version med `super`", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Exempel:%20%C3%96verskuggning%20och%20override"), new $c_T2("en klass som skrivs om fr\u00e5n att anv\u00e4nda arv till att i st\u00e4llet anv\u00e4nda komposition", "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Alternativ%20till%20arv:%20komposition")])))))]))));
+    this.mD = true;
   }
-  return this.mB;
+  return this.mC;
 });
 var $d_Lshared_data$minussv$package$ = new $TypeData().i($c_Lshared_data$minussv$package$, "shared.data$minussv$package$", ({
   hG: 1
@@ -5809,8 +5809,8 @@ function $m_Lshared_data$minussv$package$() {
 }
 /** @constructor */
 function $c_Lshared_heading$minustranslate$minusGENERATED$package$() {
-  this.mD = null;
-  this.mE = false;
+  this.mE = null;
+  this.mF = false;
 }
 $p = $c_Lshared_heading$minustranslate$minusGENERATED$package$.prototype = new $h_O();
 $p.constructor = $c_Lshared_heading$minustranslate$minusGENERATED$package$;
@@ -5818,12 +5818,12 @@ $p.constructor = $c_Lshared_heading$minustranslate$minusGENERATED$package$;
 function $h_Lshared_heading$minustranslate$minusGENERATED$package$() {
 }
 $h_Lshared_heading$minustranslate$minusGENERATED$package$.prototype = $p;
-$p.pW = (function() {
-  if ((!this.mE)) {
-    this.mD = $m_sci_Map$().d7(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("Abstrakta och konkreta medlemmar", "Abstract and concrete members"), new $c_T2("Ad hoc polymorfism", "Ad hoc polymorphism"), new $c_T2("Algebraisk datatyp med typparameter", "Algebraic data type with type parameter"), new $c_T2("Algebraisk datatyp, kombinerad produkt och summa", "Algebraic data type, combined product and sum"), new $c_T2("Algoritm: SEQ-COPY", "Algorithm: SEQ-COPY"), new $c_T2("Algoritmexempel: MIN", "Algorithm example: MIN"), new $c_T2("Algoritmexempel: N-FAKULTET", "Algorithm example: N-FACTORIAL"), new $c_T2("Algoritmexempel: str\u00e4nglikhet, implementation", "Algorithm examples: string similarity, implementation"), new $c_T2("Algoritmexempel: str\u00e4nglikhet, pseudokod", "Algorithm examples: string similarity, pseudocode"), new $c_T2("Algoritmisk komplexitet", "Algorithmic Complexity"), new $c_T2("Alla typer \u00e4r subtyper till Any", "All types are subtypes of Any"), new $c_T2("Allokering: minne reserveras med plats f\u00f6r data", "Allocation: memory is reserved with space for data"), new $c_T2("Alternativ med if-uttryck", "Alternative with if-expressions"), new $c_T2("Alternativ till arv: komposition", "Alternatives to inheritance: composition"), new $c_T2("Alternativa direktinstansieringar med default-argument", "Alternative direct instantiation with default arguments"), new $c_T2("Alternativa s\u00e4tt att instansiera med fabriksmetod", "Alternative ways to instantiate with factory method"), new $c_T2("Anonym klass", "Anonymous class"), new $c_T2("Anonyma funktioner", "Anonymous functions"), new $c_T2("Anpassa Git", "Configure Git"), new $c_T2("Anropsstacken och aktiveringsposter", "Call Stack and Activation Records"), new $c_T2("Anropsstacken och objektheapen", "Call Stack and Object Heap"), new $c_T2("Anvisningar", "Instructions"), new $c_T2("Anv\u00e4nd INTE sameElements p\u00e5 n\u00e4stlade arrayer", "Do not use sameElements on nested arrays"), new $c_T2("Anv\u00e4nda Java-samlingar i Scala med CollectionConverters", "Using Java collections in Scala with CollectionConverters"), new $c_T2("Anv\u00e4nda Kommandon i LaTeX", "Using Commands in LaTeX"), new $c_T2("Anv\u00e4nda debuggern i VS Code", "Using the debugger in VS Code"), new $c_T2("Anv\u00e4nda dokumentation fr\u00e5n scaladoc", "Using documentation from scaladoc"), new $c_T2("Anv\u00e4nda dokumentation f\u00f6r f\u00e4rdiga klasser.", "Using documentation for ready-made classes."), new $c_T2("Anv\u00e4nda en debugger", "Using a debugger"), new $c_T2("Anv\u00e4nda for-uttryck f\u00f6r filtrering med hj\u00e4lp av gard", "Using for-expressions for filtering with a guard"), new $c_T2("Anv\u00e4nda f\u00e4rdiga sekvenssamlingsmetoder", "Using ready-made sequence collection methods"), new $c_T2("Anv\u00e4nda git", "Using git"), new $c_T2("Anv\u00e4nda grafikbiblioteket i Kojo", "Using the graphics library in Kojo"), new $c_T2("Anv\u00e4nda klassen Color", "Using the class Color"), new $c_T2("Anv\u00e4nda optioner f\u00f6r att styra Scala CLI", "Using options to control Scala CLI"), new $c_T2("Anv\u00e4nda samlingsmetoden filter f\u00f6r filtrering", "Using the collection method filter for filtering"), new $c_T2("Anv\u00e4nda sbt", "Using sbt"), new $c_T2("Anv\u00e4ndargr\u00e4nssnitt", "User interface"), new $c_T2("Anv\u00e4ndning av kompanjonsobjekt med fabriksmetoder", "Usage of companion objects with factory methods"), new $c_T2("Api-design med Scala", "API Design with Scala"), new $c_T2("Applicera anonyma funktioner p\u00e5 element i samlingar", "Apply anonymous functions to elements in collections"), new $c_T2("Applicera funktioner p\u00e5 element i samlingar med map", "Apply functions to elements in collections with map"), new $c_T2("Arbeta distribuerat med Git", "Work distributed with Git"), new $c_T2("Arv och komposition, info om projektet", "Inheritance and composition, project information"), new $c_T2("Assembly-spr\u00e5k", "Assembly language"), new $c_T2("Att bygga str\u00e4ngar: konkatenering och interpolering", "Building strings: concatenation and interpolation"), new $c_T2("Att f\u00f6rebygga fel", "Preventing Errors"), new $c_T2("Att referera till etiketter", "Referencing labels"), new $c_T2("Att skilja p\u00e5 mitt och ditt med super", "To distinguish my own and yours with super"), new $c_T2("Att sortera och j\u00e4mf\u00f6ra str\u00e4ngar lexikografiskt", "Sorting and comparing strings lexicographically"), new $c_T2("Attribut i kompanjonsobjekt anv\u00e4nds f\u00f6r s\u00e5dant som \u00e4r gemensamt f\u00f6r alla instanser", "Attributes in the companion object are used for what is shared among all instances"), new $c_T2("Automatiska beroenden med Scala CLI i REPL:", "Automatic dependencies with Scala CLI in REPL:"), new $c_T2("Bakgrund", "Background"), new $c_T2("Bash vs. Zsh f\u00f6r Mac-anv\u00e4ndare", "Bash vs. Zsh for Mac Users"), new $c_T2("Bastypen f\u00f6r alla typer: Any", "The base type for all types: Any"), new $c_T2("Be kompilatorn att varna vid initialiseringsproblem", "Let the compiler warn about initialization issues"), new $c_T2("Be kompilatorn ge fler bra varningar", "Let the compiler give more good warnings"), new $c_T2("Begr\u00e4nsningar med funktionsprogrammering i Java", "Limitations of functional programming in Java"), new $c_T2("Behovet av gemensam bastyp", "The need for a common base type"), new $c_T2("Bidrag \u00e4r varmt v\u00e4lkomna!", "Contributions are warmly welcome!"), new $c_T2("Bilder", "Images"), new $c_T2("Bilder med exempel p\u00e5 olika pokerh\u00e4nder", "Images with examples of different poker hands"), new $c_T2("Bilder med figurmilj\u00f6", "Images with figure environment"), new $c_T2("Bin\u00e4ra tal - I Datorer", "Binary numbers - In Computers"), new $c_T2("Bin\u00e4ra tal - Introduktion", "Binary Numbers - Introduction"), new $c_T2("Bin\u00e4ra tal - Varf\u00f6r?", "Binary numbers - Why?"), new $c_T2("Bogo sort", "Bogo sort"), new $c_T2("Bra att veta", "Good to know"), new $c_T2("Bygg ny samling fr\u00e5n befintlig med for-yield-uttryck", "Build a new collection from an existing one with for-yield-expression"), new $c_T2("Byggverktyg", "Build tools"), new $c_T2("B\u00e4ttre att initialisera med hj\u00e4lp av klassparametrar", "Better to initialize using class parameters"), new $c_T2("B\u00e4ttre m\u00e5nga sm\u00e5 abstraktioner som g\u00f6r en sak var", "Better many small abstractions that do one thing well"), new $c_T2("B\u00e5da samtidigt!? -- fetch", "Both at the same time!? -- fetch"), new $c_T2("B\u00e5da samtidigt!? -- merge efter fetch", "Both at the same time!? -- merge after fetch"), new $c_T2("B\u00e5da samtidigt!? -- push", "Both at the same time!? -- push"), new $c_T2("Case-klasser", "case classes"), new $c_T2("Case-klasser ger inneh\u00e5llslikhet", "Case classes provide structural equality"), new $c_T2("Case-klasser \u00e4r som vanliga klasser med extra godis", "Case classes are like regular classes with extra goodies"), new $c_T2("Central Processing Unit (CPU)", "Central Processing Unit (CPU)"), new $c_T2("Centraliserad versionshantering", "Centralized version control"), new $c_T2("Citationstecken (1/2)", "Quotation marks (1/2)"), new $c_T2("Citationstecken (2/2)", "Quotation marks (2/2)"), new $c_T2("Datamodellering", "Data modeling"), new $c_T2("Datorarbete", "Computer Work"), new $c_T2("De Morgans lagar", "De Morgan's laws"), new $c_T2("Debugging -- Appendix D", "Debugging -- Appendix D"), new $c_T2("Defaultv\u00e4rden under p\u00e5g\u00e5ende konstruktion", "Default values during ongoing construction"), new $c_T2("Definiera namn p\u00e5 uttryck", "Define names for expressions"), new $c_T2("Definitioner", "Definitions"), new $c_T2("Deklarera funktioner, \u00f6verlagring", "Declare functions, overloading"), new $c_T2("Deklarera paket", "Declare package"), new $c_T2("Deklarera, allokera, referera", "Declare, allocate, reference"), new $c_T2("Den fantastiska nyckel-v\u00e4rde-tabellen Map", "The fantastic key-value table Map"), new $c_T2("Den f\u00f6rsta buggen", "The first bug"), new $c_T2("Design", "Design"), new $c_T2("Det finns m\u00e5nga olika sorteringsalgoritmer", "There are many different sorting algorithms"), new $c_T2("Det g\u00e5r inte att skapa generisk Array i Java", "It is not possible to create a generic Array in Java"), new $c_T2("Dina egna referenstyper \u00e4r subtyper till AnyRef", "Your own reference types are subtypes of AnyRef"), new $c_T2("Distribuerad versionshantering", "Distributed version control"), new $c_T2("Dokumentation", "Documentation"), new $c_T2("Dokumentationskommentarer", "Documentation Comments"), new $c_T2("Dokumentklasser", "Document classes"), new $c_T2("Dom\u00e4nmodell", "Domain model"), new $c_T2("Editera, kompilera och exekvera", "Edit, compile, and execute"), new $c_T2("Egenskaper hos n\u00e5gra sekvenssamlingar i Scala", "Properties of Some Sequence Collections in Scala"), new $c_T2("Egentyp + anonym klass f\u00f6r att injektera beroenden", "Self type + anonymous class for injecting dependencies"), new $c_T2("Egna kommandon", "Own Commands"), new $c_T2("Element f\u00f6r element med speciell for-each-sats i Java", "Element by element with a specific for-each statement in Java"), new $c_T2("En case-klass \u00e4r en produkt.", "A case class is a product."), new $c_T2("En final medlem kan ej \u00f6verskuggas", "A final member cannot be overridden"), new $c_T2("En gemensam bastyp f\u00f6r ett v\u00e4rde som kanske saknas", "A common base type for a value that may be missing"), new $c_T2("En gemensam bastyp f\u00f6r n\u00e5got som kan misslyckas", "A common base type for something that can fail"), new $c_T2("En gemensam bastyp med gemensamma delar", "A common base type with shared parts"), new $c_T2("En konceptuell bild av en vektor", "A conceptual image of a vector"), new $c_T2("En metafor f\u00f6r klass: St\u00e4mpel", "A metaphor for class: Stamp"), new $c_T2("En samling str\u00e4ngar", "A collection of strings"), new $c_T2("En str\u00e4ng \u00e4r ocks\u00e5 en IndexedSeq[Char]", "A string is also a IndexedSeq[Char]"), new $c_T2("En trait f\u00e5r ej vidarebefordra parametrar", "A trait cannot forward parameters"), new $c_T2("En trait kan ha abstrakta medlemmar", "A trait can have abstract members"), new $c_T2("En trait kan ha parametrar", "A trait can have parameters"), new $c_T2("En typisk kursvecka", "A Typical Course Week"), new $c_T2("Enhetlig access", "Uniform access"), new $c_T2("Enkla formler", "Simple Formulas"), new $c_T2("Enum kan motsvara fullfj\u00e4drade case-klasser", "Enums can correspond to fully-fledged case classes"), new $c_T2("Enum och m\u00f6nster-matchning", "Enumerations and Pattern Matching"), new $c_T2("Enumerationer har en ordning", "Enumerations have an ordering"), new $c_T2("Enumerationer kan ha parametrar och medlemmar", "Enumerations can have parameters and members"), new $c_T2("Ett minimalt frist\u00e5ende program i Scala", "A minimal standalone program in Scala"), new $c_T2("Ett smidigt s\u00e4tt att skapa 2-tupler med metoden ->", "A convenient way to create 2-tuples with the method ->"), new $c_T2("Ett st\u00f6rre exempel", "A larger example"), new $c_T2("Exempel", "Example"), new $c_T2("Exempel p\u00e5 abstraktionsmekanismer inom datavetenskapen", "Examples of abstraction mechanisms in computer science"), new $c_T2("Exempel p\u00e5 anv\u00e4ndning av Scala CLI", "Example of using Scala CLI"), new $c_T2("Exempel p\u00e5 en assembly-instruktion", "Example of an assembly instruction"), new $c_T2("Exempel p\u00e5 funktionell nedbrytning", "Examples of functional decomposition"), new $c_T2("Exempel p\u00e5 f\u00f6rkortade tilldelningssatser", "Examples of shorthand assignment statements"), new $c_T2("Exempel p\u00e5 historikfil", "Example of history file"), new $c_T2("Exempel p\u00e5 inbyggda datatyper i Scala", "Examples of built-in data types in Scala"), new $c_T2("Exempel p\u00e5 komposition i snake-labben", "Example of composition in snake-lab"), new $c_T2("Exempel p\u00e5 k\u00f6rning av programmet", "Example of running the program"), new $c_T2("Exempel p\u00e5 o\u00e4kta funktioner: slumptal", "Examples of impure functions: random numbers"), new $c_T2("Exempel p\u00e5 platsh\u00e5llarsyntax med reduceLeft", "Example of placeholder syntax with reduceLeft"), new $c_T2("Exempel p\u00e5 programmeringsspr\u00e5k", "Examples of programming languages"), new $c_T2("Exempel p\u00e5 skapande av of\u00f6r\u00e4nderlig n\u00e4stlad struktur", "Example of creating an immutable nested structure"), new $c_T2("Exempel p\u00e5 \u00f6vre och undre typgr\u00e4ns", "Example of upper and lower type bound"), new $c_T2("Exempel: Anv\u00e4nda JComplex i Java-kod", "Example: Using JComplex in Java code"), new $c_T2("Exempel: Anv\u00e4nda JComplex i Scala-kod", "Example: Using JComplex in Scala code"), new $c_T2("Exempel: En str\u00e4ng \u00e4r en sekvens av tecken", "Example: A string is a sequence of characters"), new $c_T2("Exempel: F\u00f6r\u00e4ndringsbar klass i Scala och Java", "Example: Mutable Class in Scala and Java"), new $c_T2("Exempel: Generisk case-klass", "Example: Generic case class"), new $c_T2("Exempel: Generisk case-klass med generell matris", "Example: Generic case class with general matrix"), new $c_T2("Exempel: Generisk funktion", "Example: Generic Function"), new $c_T2("Exempel: Icke-generisk case-klass med heltalsmatris", "Example: Non-generic case class with integer matrix"), new $c_T2("Exempel: Klassen Complex", "Example: The class Complex"), new $c_T2("Exempel: Lista med heltal och autoboxning", "Example: List of Integers and Autoboxing"), new $c_T2("Exempel: Lista med heltal utan autoboxning", "Example: List of Integers without Autoboxing"), new $c_T2("Exempel: Merge-konflikt i k\u00e4llkoden", "Example: Merge conflict in source code"), new $c_T2("Exempel: Motsvarande Java-klassen JComplex", "Example: Corresponding Java class JComplex"), new $c_T2("Exempel: Polygon med primitiv array i Java", "Example: Polygon with primitive array in Java"), new $c_T2("Exempel: Polygon som of\u00f6r\u00e4nderlig case class", "Example: Polygon as immutable case class"), new $c_T2("Exempel: PolygonArray, \u00e4ndring p\u00e5 plats", "Example: PolygonArray, in-place modification"), new $c_T2("Exempel: PolygonVector, variabel referens till of\u00f6r\u00e4nderlig datastruktur", "Example: PolygonVector, variable reference to immutable data structure"), new $c_T2("Exempel: PolygonWindow", "Example: PolygonWindow"), new $c_T2("Exempel: Principen om enhetlig access", "Example: The Principle of Uniform Access"), new $c_T2("Exempel: Robot som bastyp f\u00f6r tv\u00e5 subtyper", "Example: Robot as a base type for two subtypes"), new $c_T2("Exempel: SEQ-INSERT/REMOVE-COPY", "Example: SEQ-INSERT/REMOVE-COPY"), new $c_T2("Exempel: Scala-klassen Complex", "Example: Scala class Complex"), new $c_T2("Exempel: Scanner", "Example: Scanner"), new $c_T2("Exempel: null", "Example: null"), new $c_T2("Exempel: of\u00e4rdig kod", "Example: unfinished code"), new $c_T2("Exempel: of\u00f6r\u00e4nderlig klass i Scala och Java", "Example: immutable class in Scala and Java"), new $c_T2("Exempel: of\u00f6r\u00e4nderliga case-klassen Point", "Example: immutable case class Point"), new $c_T2("Exempel: referenslikhet och inneh\u00e5llslikhet", "Example: reference equality and structural equality"), new $c_T2("Exempel: singelobjektet med f\u00f6r\u00e4ndringsbart tillst\u00e5nd", "Example: singleton object with mutable state"), new $c_T2("Exempel: tillst\u00e5nd, attribut", "Example: state, attribute"), new $c_T2("Exempel: \u00d6verskuggning och override", "Example: Overriding and override"), new $c_T2("Exkludera (g\u00f6mma) namn vid import", "Exclude (hide) names during import"), new $c_T2("Exponenter, r\u00f6tter", "Exponents, roots"), new $c_T2("Export", "export"), new $c_T2("Extrauppgifter (frivilliga)", "Optional Exercises"), new $c_T2("Extrauppgifter; tr\u00e4na mer", "Extra tasks; practice more"), new $c_T2("Fallgrop med samlingar: metoden contains kr\u00e4ver implementation av equals", "Trap with collections: the contains method requires an implementation of equals"), new $c_T2("Fallgrop: Typradering (eng. type erasure)", "Trap: TypeMismatch"), new $c_T2("Fallgrop: initialiseringsordning och defaultv\u00e4rden", "Trap: initialization order and default values"), new $c_T2("Fallgrop: likhet av array", "Trap: equality of array"), new $c_T2("Fallgropar vid autoboxning", "Trapdoors with Autoboxing"), new $c_T2("Fast-forward merge", "Fast-forward merge"), new $c_T2("Filer i Unix/Linux", "Files in Unix/Linux"), new $c_T2("Filnamn och s\u00f6kv\u00e4gar", "File names and paths"), new $c_T2("Filnamnsregler och -konventioner", "File name rules and conventions"), new $c_T2("Filskydd 1/3", "File protection 1/3"), new $c_T2("Filskydd 2/3", "File protection 2/3"), new $c_T2("Filskydd 3/3", "File protection 3/3"), new $c_T2("Filter", "Filter"), new $c_T2("Fixa buggar", "Fix bugs"), new $c_T2("Fler anv\u00e4ndbara samlingsmetoder", "More Useful Collection Methods"), new $c_T2("Fler exempel nyckel-v\u00e4rde-tabell", "More example key-value table"), new $c_T2("Flytande tabeller", "Floating tables"), new $c_T2("Flyttalsaritmetik", "Floating-point arithmetic"), new $c_T2("Fokus", "Focus"), new $c_T2("For-each-sats i Java:", "For-each statements in Java:"), new $c_T2("For-each-sats med array", "For-each statement with array"), new $c_T2("For-sats i Scala med indices", "For statement in Scala with indices"), new $c_T2("For-sats i Scala och Java", "for statement in Scala and Java"), new $c_T2("For-satser och arrayer i Java", "for statements and arrays in Java"), new $c_T2("Fotnoter", "Footnotes"), new $c_T2("Framkalla v\u00e4rde med summon", "Summon a value with summon"), new $c_T2("Frivilliga extrauppgifter", "Optional extra tasks"), new $c_T2("Frivilliga uppgifter", "Voluntary exercises"), new $c_T2("Fr\u00e5n k\u00e4llkod till maskinkod med JVM", "From source code to machine code with JVM"), new $c_T2("Fr\u00e5n sekvens av par till tabell", "From sequence of pairs to table"), new $c_T2("Fullst\u00e4ndigt recept f\u00f6r equals", "Complete recipe for equals"), new $c_T2("Funktion med f\u00e5ngad variabelrymd: closure", "Function with captured variable scope: closure"), new $c_T2("Funktion, argument, parameter", "Function, argument, parameter"), new $c_T2("Funktion: deklaration och anrop", "Function: declaration and invocation"), new $c_T2("Funktioner", "Functions"), new $c_T2("Funktioner med defaultargument", "Functions with Default Arguments"), new $c_T2("Funktioner med namngivna argument", "Functions with Named Arguments"), new $c_T2("Funktioner och abstraktion", "Functions and Abstraction"), new $c_T2("Funktioner \u00e4r \u00e4kta objekt i Scala", "Functions are true objects in Scala"), new $c_T2("Funktioner \u00e4r \u00e4kta v\u00e4rden i Scala", "Functions are first-class values in Scala"), new $c_T2("Funktionsv\u00e4rde vid tom parameterlista: anv\u00e4nd thunk", "Function value with empty parameter list: use 'thunk'"), new $c_T2("Funktionsv\u00e4rden kan vara argument", "Function values can be arguments"), new $c_T2("F\u00e4rdiga grafikmetoder i klassen PixelWindow", "Ready graphical methods in the class PixelWindow"), new $c_T2("F\u00e4rdiga matte-funktioner i paketet scala.math", "Ready math functions in the package scala.math"), new $c_T2("F\u00e5nga undantag i Scala och Java", "Catch exceptions in Scala and Java"), new $c_T2("F\u00f6nstersystem, skrivbordsmilj\u00f6", "Window system, desktop environment"), new $c_T2("F\u00f6rberedelse Lab 1: linux", "Preparation Lab 1: linux"), new $c_T2("F\u00f6rberedelser inf\u00f6r redovisningen", "Preparations for Reporting"), new $c_T2("F\u00f6rdelar med enum j\u00e4mf\u00f6rt med uppr\u00e4kning med heltal", "Advantages of enum compared to enumeration with integers"), new $c_T2("F\u00f6rdjupning: Anv\u00e4nda Java-samlingar i Scala med CollectionConverters", "Deep dive: Using Java Collections in Scala with CollectionConverters"), new $c_T2("F\u00f6rdjupning: Anv\u00e4ndning av hj\u00e4lpkonstruktor", "Deep dive: Using auxiliary constructors"), new $c_T2("F\u00f6rdjupning: Detaljerade regler f\u00f6r override", "Deep dive: Detailed Rules for Override"), new $c_T2("F\u00f6rdjupning: Hj\u00e4lpkonstruktorer i Scala (ovanliga)", "Deep dive: Auxiliary constructors in Scala (uncommon)"), new $c_T2("F\u00f6rdjupning: Implementera equals med match", "Deep dive: Implement equals with match"), new $c_T2("F\u00f6rdjupning: Kontrollerade undantag", "Deep dive: Checked Exceptions"), new $c_T2("F\u00f6rdjupning: Recept i 8 steg f\u00f6r arvss\u00e4ker equals", "Deep dive: 8-step recipe for inheritance-safe equals"), new $c_T2("F\u00f6rdjupning: Skapa generisk Array", "Deep dive: Create a Generic Array"), new $c_T2("F\u00f6rdjupning: Styra synlighet med private[X]", "Deep dive: Controlling visibility with private[X]"), new $c_T2("F\u00f6rdjupning: S\u00e4krare likhetstest i Scala 3", "Deep dive: Safer Equality Tests in Scala 3"), new $c_T2("F\u00f6rdjupning: Unionstyper och typen Matchable", "Deep dive: Union Types and the Type Matchable"), new $c_T2("F\u00f6rdjupning: Varians, kontextparametrar, info om valfri tenta", "Deep dive: Variance, context parameters, info about the optional exam"), new $c_T2("F\u00f6rdjupning: equals som fungerar f\u00f6r finala klasser", "Deep dive: equals that works for final classes"), new $c_T2("F\u00f6rdjupning: groupMap, groupMapReduce", "Deep dive: groupMap, groupMapReduce"), new $c_T2("F\u00f6rdjupning: metoden unapply", "Deep dive: the method unapply"), new $c_T2("F\u00f6rdjupning: override av def med var", "Deep dive: overriding def with var"), new $c_T2("F\u00f6rdjupning: override av var med var", "Deep dive: overriding var with var"), new $c_T2("F\u00f6rdjupning: \u00c4kta funktionsobjekt \u00e4r av funktionstyp", "Deep dive: Genuine function objects have a function type"), new $c_T2("F\u00f6rdjupningsuppgifter; utmaningar", "Advanced tasks; challenges"), new $c_T2("F\u00f6rebygga fel", "Prevent Errors"), new $c_T2("F\u00f6rel\u00e4sningar", "Lectures"), new $c_T2("F\u00f6rhindra felaktiga attributv\u00e4rden med setters", "Prevent invalid attribute values with setters"), new $c_T2("F\u00f6rkortade filnamn", "Short File Names"), new $c_T2("F\u00f6rkortade tilldelningssatser", "Shorthand assignment statements"), new $c_T2("F\u00f6rseglade typer med sealed", "Sealed types with sealed"), new $c_T2("F\u00f6r\u00e4ndring av objektets tillst\u00e5nd", "Change of an object's state"), new $c_T2("F\u00f6r\u00e4ndringsbar m\u00e4ngd", "Mutable set"), new $c_T2("Generera dokumentation", "Generate documentation"), new $c_T2("Generera dokumentation med Scala CLI", "Generate documentation with Scala CLI"), new $c_T2("Generiska klasser (t.ex. ArrayList) med primitiva typer", "Generic classes (e.g., ArrayList) with primitive types"), new $c_T2("Generiska samlingar i Java", "Generic collections in Java"), new $c_T2("Getters och setters", "Getters and setters"), new $c_T2("Getters och setters i Scala", "Getters and setters in Scala"), new $c_T2("Git Reset", "Git Reset"), new $c_T2("Git vs. GitHub: Vad \u00e4r skillnaden?", "Git vs. GitHub: What is the difference?"), new $c_T2("Git-kommandon", "Git commands"), new $c_T2("Git-modellen", "Git model"), new $c_T2("Given kod", "Given code"), new $c_T2("Givna v\u00e4rden + kontextparameter", "Given values + context parameter"), new $c_T2("Grenar (Branches)", "Branches"), new $c_T2("Grundl\u00e4ggande Git-kommandon", "Basic Git Commands"), new $c_T2("Grundl\u00e4ggande byggfunktioner i Scala CLI", "Basic build features in Scala CLI"), new $c_T2("Grundl\u00e4ggande likheter och skillnader Java--Scala", "Basic similarities and differences Java--Scala"), new $c_T2("Grundtyper i Scala", "Basic types in Scala"), new $c_T2("Grundtyper i Scala och primitiva typer Java", "Basic types in Scala and primitive types in Java"), new $c_T2("Grundtypernas omf\u00e5ng", "Range of the basic types"), new $c_T2("Grunduppgifter", "Basic tasks"), new $c_T2("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "Basic tasks; preparation for the lab"), new $c_T2("Grupplaboration", "Group lab assignment"), new $c_T2("Gr\u00e4nssnittet List i Java", "The interface List in Java"), new $c_T2("G\u00e5r det inte lika bra att ha en global variabel?", "Is it not just as good to have a global variable?"), new $c_T2("HIGHSCORE implementerad i Java", "Highscore implemented in Java"), new $c_T2("Hantera undantag som ett v\u00e4rde med Try", "Handle exceptions as a value with Try"), new $c_T2("Hello world", "Hello, world"), new $c_T2("Heltalsaritmetik", "Integer Arithmetic"), new $c_T2("Hexadecimala Tal", "Hexadecimal Numbers"), new $c_T2("Hierarki av samlingstyper i scala.collection v2.13", "Hierarchy of collection types in scala.collection v2.13"), new $c_T2("Hitta felorsaken: debugging (avlusning)", "Find the cause of the error: debugging"), new $c_T2("Hur bidra till kursmaterialet?", "How can you contribute to the course material?"), new $c_T2("Hur fungerar egentligen upprepa i Kojo?", "How does repeat actually work in Kojo?"), new $c_T2("Hur fungerar en dator?", "How does a computer work?"), new $c_T2("Hur f\u00e5 typklassen Parser att funka f\u00f6r fler typer?", "How to make the type class Parser work for more types?"), new $c_T2("Hur f\u00f6rhindra direkt instansiering?", "How to prevent direct instantiation?"), new $c_T2("Hur f\u00f6rhindra subtypning?", "How to prevent subtyping?"), new $c_T2("Hur hantera saknade v\u00e4rden?", "How to handle missing values?"), new $c_T2("Hur hittas felorsaken?", "How is the cause of the error found?"), new $c_T2("Hur indexera i matriser?", "How to Index into Matrices?"), new $c_T2("Hur l\u00e4r du dig?", "How do you learn?"), new $c_T2("Hur l\u00e4sa en stack trace?", "How to read a stack trace?"), new $c_T2("Hur skapa matriser?", "How to create matrices?"), new $c_T2("Hur undvika initialiseringsproblem vid konstruktion?", "How to avoid initialization issues during construction?"), new $c_T2("Huvudprogram i Scala och Java", "Main program in Scala and Java"), new $c_T2("Idiom: Privata variabler med understreck vid krock", "Idiom: Private variables with underscore prefix"), new $c_T2("Implementation av SEQ-COPY i Java med for-sats", "SEQ-COPY in Java with a for statement"), new $c_T2("Implementation av SEQ-COPY med while", "Implementation of SEQ-COPY with while"), new $c_T2("Implementation av sekvensproblem med for-uttryck eller f\u00e4rdiga samlingsmetoder", "Implementation of sequence problems with for expressions or ready-made collection methods"), new $c_T2("Implementation av sekvensproblem med map, filter", "Implementation of sequence problems with map, filter"), new $c_T2("Implementation med generiska funktioner", "Implementation with generic functions"), new $c_T2("Implementation saknas: ???", "Implementation is missing: ???"), new $c_T2("Implementera Polygon", "Implement Polygon"), new $c_T2("Implicita supertyper till dina egna klasser", "Implicit supertypes for your own classes"), new $c_T2("Import", "import"), new $c_T2("Import av alla namn i en viss modul", "Import of all names in a certain module"), new $c_T2("Import av kontextparameter", "Import of context parameter"), new $c_T2("Indexering i en matris", "Indexing in a matrix"), new $c_T2("Indirekt instansiering med fabriksmetoder", "Indirect instantiation with factory methods"), new $c_T2("Ingenting \u00e4r faktiskt n\u00e5gonting i Scala", "``Nothing is actually something in Scala"), new $c_T2("Initieringsfiler", "Initialization files"), new $c_T2("Inkapsling: att d\u00f6lja interna delar", "Encapsulation: hiding internal parts"), new $c_T2("Inmixning", "mixin"), new $c_T2("Inspiration", "Inspiration"), new $c_T2("Inspiration och tips", "Inspiration and tips"), new $c_T2("Installera IntelliJ IDEA", "Install IntelliJ IDEA"), new $c_T2("Installera JDK", "Install JDK"), new $c_T2("Installera Scala", "Install Scala"), new $c_T2("Installera VS Code och Metals", "Install VS Code and Metals"), new $c_T2("Installera git", "Install git"), new $c_T2("Installera sbt", "Install sbt"), new $c_T2("Installera verktyg p\u00e5 din egen dator", "Install tools on your own computer"), new $c_T2("Instansiering med direkt anv\u00e4ndning av new", "Instantiation with direct usage of new"), new $c_T2("Instansprivata klassparametrar", "Instance-private class parameters"), new $c_T2("Instruktioner", "Instructions"), new $c_T2("Instruktionsupps\u00e4ttningsarkitektur (ISA)", "Instruction Set Architecture (ISA)"), new $c_T2("Ins\u00e4ttning/borttagning i kopia av primitiv Array", "Insertion/deletion in copy of primitive Array"), new $c_T2("Ins\u00e4ttningssortering p\u00e5 plats -- implementation", "In-place insertion sorting -- implementation"), new $c_T2("Ins\u00e4ttningssortering p\u00e5 plats -- pseudo-kod", "In-place Insertion Sorting -- pseudocode"), new $c_T2("Integraler, summor", "Integrals, sums"), new $c_T2("Integrerad utvecklingsmilj\u00f6", "Integrated development environment"), new $c_T2("Interaktiv Demonstration", "Interactive Demonstration"), new $c_T2("Intersektionstyp med och-operator", "Intersection type with and-operator"), new $c_T2("Introduktion", "Introduction"), new $c_T2("Introduktion till Git", "Introduction to Git"), new $c_T2("Introduktion till Java", "Introduction to Java"), new $c_T2("Invarians vid f\u00f6r\u00e4ndringsbarhet", "Invariance with Mutability"), new $c_T2("Iterera \u00f6ver element i en sekvens", "Iterate over elements in a sequence"), new $c_T2("Iterera \u00f6ver n\u00e4stlad struktur", "Iterate over nested structure"), new $c_T2("Iterera \u00f6ver n\u00e4stlad struktur: for-sats", "Iterate over nested structure: for statement"), new $c_T2("Jar-filer", "jar-files"), new $c_T2("Java JDK", "Java JDK"), new $c_T2("Java-exempel: Klassen JPerson", "Java example: The class JPerson"), new $c_T2("Javas switch-sats", "Java's switch statement"), new $c_T2("Javas switch-sats med gl\u00f6md break", "Java's switch statement with omitted break"), new $c_T2("Javas switch-sats utan break", "Java's switch statement without break"), new $c_T2("JetBrains IntelliJ IDEA med Scala-plugin", "IntelliJ IDEA by JetBrains with Scala plugin"), new $c_T2("J\u00e4mf\u00f6ra str\u00e4ngar i Java", "Compare strings in Java"), new $c_T2("J\u00e4mf\u00f6ra str\u00e4ngar i Java: exempel", "Comparing strings in Java: example"), new $c_T2("J\u00e4mf\u00f6ra str\u00e4ngar: likhet", "Compare strings: equality"), new $c_T2("J\u00e4mf\u00f6ra str\u00e4ngar: mindre \u00e4n", "Compare strings: ``less than"), new $c_T2("Kasta undantag direkt med primitiva throw", "Throw exceptions directly with the primitive throw"), new $c_T2("Kataloger", "Directories"), new $c_T2("Kataloghantering", "Directory Management"), new $c_T2("Klammerparenteser vid ensam parameter", "Curly braces around a single parameter"), new $c_T2("Klassdeklarationer och instansiering", "Class declarations and instantiation"), new $c_T2("Klassdiagram med UML (Unified Modeling Language)", "Class diagram with UML (Unified Modeling Language)"), new $c_T2("Klasser och datamodellering", "Classes and Data Modeling"), new $c_T2("Klasser, arv och klassparametrar", "Classes, Inheritance, and Class Parameters"), new $c_T2("Kodlagringsplatser p\u00e5 n\u00e4tet", "Online code hosting platforms"), new $c_T2("Kojo", "Kojo"), new $c_T2("Kojo Desktop", "Kojo Desktop"), new $c_T2("Kojo i Webbl\u00e4saren", "Kojo in the Browser"), new $c_T2("Kolla likhet mellan tv\u00e5 heltalsmatriser (uppfinner hjulet)", "Check equality between two integer matrices (reinventing the wheel)"), new $c_T2("Kolla om det passar med match-uttryck", "Checking for a match with match expressions"), new $c_T2("Kolla om det passar med n\u00e4stlade if-uttryck", "Check with nested if expressions"), new $c_T2("Kollektiva extensionsmetoder", "Collective extension methods"), new $c_T2("Kolon vid ensam parameter", "Colon after single parameter"), new $c_T2("Kommandoformat", "Command format"), new $c_T2("Kommandon f\u00f6r filhantering", "File Handling Commands"), new $c_T2("Kommandotolk (shell, skal) och terminal", "Command interpreter (shell) and terminal"), new $c_T2("Kompanjonsobjekt med indirekt instansiering", "Companion object with indirect instantiation"), new $c_T2("Kompilera och k\u00f6r med Scala Command Line Interface", "Compile and run with the Scala Command Line Interface"), new $c_T2("Kompilera om det som \u00e4ndrats vid varje sparning", "Recompile what has changed at each save"), new $c_T2("Kompilera om vid varje \u00e4ndring", "Compile again after each change"), new $c_T2("Kompilera paket", "Compile package"), new $c_T2("Konstruktorm\u00f6nster med case-klasser", "Constructor patterns with case classes"), new $c_T2("Kontextgr\u00e4ns", "Context bound"), new $c_T2("Kontextparameter i snake-labben", "Context parameters in the snake lab"), new $c_T2("Kontinuerlig muntatr\u00e4ning", "Continuous oral exam training"), new $c_T2("Kontravarians", "Contravariance"), new $c_T2("Kontravarians (eng. contravariance)", "Contravariance"), new $c_T2("Kontroll av inneh\u00e5llslikhet mellan n\u00e4stlade arrayer", "Checking structural equality between nested arrays"), new $c_T2("Kontrollera om du har JDK installerat", "Check if you have JDK installed"), new $c_T2("Kontrollfr\u00e5gor", "Control questions"), new $c_T2("Kontrollstrukturer: alternativ och repetition", "Control structures: alternatives and repetition"), new $c_T2("Konvertera mellan olika samlingstyper", "Convert between different collection types"), new $c_T2("Kort teori om maskinkod", "Short theory on machine code"), new $c_T2("Kovarians (eng. covariance)", "Covariance"), new $c_T2("Krav", "Requirements"), new $c_T2("Kursens arkitektur", "Course Architecture"), new $c_T2("Kursmoment \u2014 varf\u00f6r?", "Course components \u2014 why?"), new $c_T2("K\u00e4nnetecken f\u00f6r Unix", "Characteristics of Unix"), new $c_T2("K\u00f6ra program + kodbibliotek med Scala CLI", "Run programs + libraries with Scala CLI"), new $c_T2("K\u00f6ra program i VS Code", "Run programs in VS Code"), new $c_T2("K\u00f6rtidstyp vid inmixning", "Runtime type at mixin"), new $c_T2("Laboration -- c3pu", "Lab -- c3pu"), new $c_T2("Laborationer", "Labs"), new $c_T2("Lata variabler med f\u00f6rdr\u00f6jd initialisering", "Lazy variables with delayed initialization"), new $c_T2("Likhet och case-klasser", "Equality and Case Classes"), new $c_T2("Linj\u00e4rs\u00f6kning: hitta index f\u00f6r elementet x", "Linear search algorithm: find the index for element x"), new $c_T2("Linux och GNU", "Linux and GNU"), new $c_T2("Listor", "Lists"), new $c_T2("Litteraler", "Literals"), new $c_T2("Local vs remote: commit och push", "Local vs Remote: commit and push"), new $c_T2("Local vs remote: fetch och merge", "Local vs Remote: fetch and merge"), new $c_T2("Logiska uttryck", "Logical expressions"), new $c_T2("Lokal import-deklaration", "Local import declaration"), new $c_T2("Lokala funktioner", "Local functions"), new $c_T2("Loopa genom argumenten i ett Java-huvudprogram", "Loop through the arguments in a Java main program"), new $c_T2("Loopa genom elementen i en vektor", "Loop through the elements in a vector"), new $c_T2("Loopa genom en samling med en while-sats", "Loop through a collection with a while statement"), new $c_T2("Loopa med Range", "Loop with Range"), new $c_T2("Loopa med Range skapad med to", "Loop with a Range created with to"), new $c_T2("Loopa med rekursion", "Loop with recursion"), new $c_T2("L\u00e4gg till i b\u00f6rjan och i slutet av en sekvens", "Add at the beginning and end of a sequence"), new $c_T2("L\u00e4gg till metoder i efterhand med extension", "Add methods later with extension"), new $c_T2("L\u00e4mna det \u00f6ppet: anv\u00e4nd Seq", "Leave it open: use Seq"), new $c_T2("L\u00e4sa text fr\u00e5n fil och webbsida", "Reading text from a file and webpage"), new $c_T2("L\u00f6pande text", "Running text"), new $c_T2("L\u00f6sning ArrayList: implementera metoden hasVertex", "Solution ArrayList: implement the hasVertex method"), new $c_T2("L\u00f6sning: F\u00f6r\u00e4ndringsbar lokalt, returnera of\u00f6r\u00e4nderlig", "Solution: Mutable local, return immutable"), new $c_T2("L\u00f6sning: Multimap", "Solution: Multimap"), new $c_T2("L\u00f6sning: klassen Person", "Solution: the class Person"), new $c_T2("L\u00f6sningar till \u00f6vningarna", "Solutions to Exercises"), new $c_T2("MUNTLIGT PROV", "ORAL EXAM"), new $c_T2("Mall f\u00f6r funktionsdefinitioner", "Template for function definitions"), new $c_T2("Maskininstruktioner", "Machine instructions"), new $c_T2("Maskinkod -- definition och egenskaper", "Machine code -- definition and properties"), new $c_T2("Maskinkod vs. H\u00f6gniv\u00e5spr\u00e5k", "Machine code vs. High-level languages"), new $c_T2("Matchning med eller-m\u00f6nster", "Matching with or-patterns"), new $c_T2("Matchning med gard", "Matching with guard"), new $c_T2("Matchning med typade m\u00f6nster", "Matching with Typed Patterns"), new $c_T2("Matchning med variabelm\u00f6nster", "Matching with variable pattern"), new $c_T2("Matchning p\u00e5 tupler", "Matching on Tuples"), new $c_T2("Matematiska formler", "Mathematical formulas"), new $c_T2("Matris med v\u00e4rden av typen Short", "Matrix with values of type Short"), new $c_T2("Matriser, parenteser", "matrices, parentheses"), new $c_T2("Medlemmar i singelobjekt \u00e4r statiskt allokerade", "Members in a singleton object are statically allocated"), new $c_T2("Medlemmar som bara beh\u00f6vs i en enda upplaga", "Members that are needed in only a single copy"), new $c_T2("Medlemmar, arv och \u00f6verskuggning", "Members, Inheritance, and Overriding"), new $c_T2("Mer om Kojo", "More about Kojo"), new $c_T2("Mer om varians f\u00f6r den nyfikne", "More on variance for the curious"), new $c_T2("Mer specifika samlingstyper i scala.collection", "More specific collection types in scala.collection"), new $c_T2("Merge-situationer", "Merging situations"), new $c_T2("Mergekonflikt", "Merge conflict"), new $c_T2("Metoden iterator ger en eng\u00e5ngs-iterator", "The method iterator gives a ``single-use iterator"), new $c_T2("Metoden sliding", "Method sliding"), new $c_T2("Metoderna zipWithIndex, groupBy", "The methods zipWithIndex and groupBy"), new $c_T2("Minne i datorer", "Memory in computers"), new $c_T2("Modul", "Module"), new $c_T2("Motsvarande JPerson i Scala", "Corresponding JPerson in Scala"), new $c_T2("Multipla parameterlistor", "Multiple parameter lists"), new $c_T2("Muntligt prov", "Oral exam"), new $c_T2("Mysteriet med de f\u00f6rsvunna elementen", "The Mystery of the Missing Elements"), new $c_T2("M\u00e4ngder och tabeller, versionshantering", "Sets and Tables, Version Control"), new $c_T2("M\u00e5nga nyheter i senare Java-versioner", "Many new features in later Java versions"), new $c_T2("M\u00f6nster och felhantering", "Patterns and Error Handling"), new $c_T2("M\u00f6nster p\u00e5 andra st\u00e4llen \u00e4n i match", "Patterns elsewhere than in match"), new $c_T2("M\u00f6nsterdelar och variabelt antal argument", "Patterns and variable number of arguments"), new $c_T2("M\u00f6nstermatcha enumeration", "Pattern match on enumeration"), new $c_T2("M\u00f6nstermatchning och f\u00f6rseglade typer", "Pattern Matching and Sealed Types"), new $c_T2("M\u00f6nstermatchning och uppr\u00e4kning med case-objekt", "Pattern matching and enumeration with case objects"), new $c_T2("Namn i block blir lokala", "Name in a block becomes local"), new $c_T2("Namnbyte vid import", "Renaming on import"), new $c_T2("Namnet p\u00e5 kontextparametrar kan utel\u00e4mnas", "The names of context parameters can be omitted"), new $c_T2("Namnrymd och skuggning", "Namespace and Shadowing"), new $c_T2("N\u00e4r anv\u00e4nda vilken slags varians?", "When to use which variance?"), new $c_T2("N\u00e4r uppt\u00e4cks fel?", "When are errors discovered?"), new $c_T2("N\u00e4stlade for-uttryck", "Nested for-expressions"), new $c_T2("N\u00e4stlade map-uttryck", "Nested map expressions"), new $c_T2("N\u00e4stlade och generiska strukturer", "Nested and Generic Structures"), new $c_T2("N\u00e5gra anv\u00e4ndbara metoder p\u00e5 samlingar", "Some useful methods on collections"), new $c_T2("N\u00e5gra anv\u00e4ndbara samlingsmetoder vid implementation av sekvensalgoritmer", "Some useful collection methods for implementing sequence algorithms"), new $c_T2("N\u00e5gra konstigheter med Array", "Some Oddities with Array"), new $c_T2("N\u00e5gra of\u00f6r\u00e4nderliga och f\u00f6r\u00e4ndringsbara sekvenssamlingar", "Some immutable and mutable sequence collections"), new $c_T2("N\u00e5gra olika s\u00e4tt att skapa f\u00f6r\u00e4ndringsbara matriser", "Several ways to create mutable matrices"), new $c_T2("N\u00e5gra saker som finns i Java men inte i Scala", "Some things that exist in Java but not in Scala"), new $c_T2("N\u00e5gra saker som finns i Scala men inte i Java (\u00e4nnu...)", "Some things that exist in Scala but not in Java (yet...)"), new $c_T2("N\u00e5gra samlingar i scala.collection", "Some collections in scala.collection"), new $c_T2("N\u00e5gra samlingsmetoder som ger en Option, svar", "Some collection methods that give a Option, response"), new $c_T2("N\u00e5gra samlingsmetoder som ger en Option, \u00f6vning", "Some collection methods that give a Option, exercise"), new $c_T2("N\u00e5gra smidiga metoder p\u00e5 Option", "Some handy methods for Option"), new $c_T2("N\u00e5gra viktiga operationer p\u00e5 ArrayList<E>", "Some important operations on ArrayList<E>"), new $c_T2("N\u00e5gra viktiga terminalkommando", "Some important terminal commands"), new $c_T2("Objekt och inkapsling", "Objects and Encapsulation"), new $c_T2("Obligatoriska design-krav", "Mandatory design requirements"), new $c_T2("Obligatoriska funktionella krav", "Mandatory functional requirements"), new $c_T2("Obligatoriska krav", "Mandatory requirements"), new $c_T2("Obligatoriska uppgifter", "Required assignments"), new $c_T2("Of\u00f6r\u00e4nderlig eller f\u00f6r\u00e4ndringsbar?", "Immutable or mutable?"), new $c_T2("Of\u00f6r\u00e4nderlig m\u00e4ngd", "Immutable set"), new $c_T2("Of\u00f6r\u00e4nderlig nyckel-v\u00e4rde-tabell", "Immutable key-value table"), new $c_T2("Olika programmeringsparadigm", "Different programming paradigms"), new $c_T2("Olika sorters fel", "Different types of errors"), new $c_T2("Olika sorters fel?", "Different types of errors?"), new $c_T2("Olika strukturer f\u00f6r att hantera data", "Different structures for handling data"), new $c_T2("Olika s\u00e4tt att allokera objekt", "Different ways to allocate objects"), new $c_T2("Olika s\u00e4tt att begr\u00e4nsa generiska typer", "Different ways to constrain generic types"), new $c_T2("Om ArrayList i Java", "About ArrayList in Java"), new $c_T2("Om din avslutande projektuppgift", "About your final project assignment"), new $c_T2("Om ditt l\u00e4rande", "About your learning"), new $c_T2("Omgivningar", "Environments"), new $c_T2("Operativsystem", "Operating System"), new $c_T2("Option f\u00f6r hantering av ev. saknade v\u00e4rden", "Option for handling possible missing values"), new $c_T2("Optioner som anv\u00e4ndningsdirektiv i magiska kommentarer", "Options as usage directives in 'magic' comments"), new $c_T2("Ordbehandling: Wysiwyg vs. LaTeX", "Word Processing: Wysiwyg vs. LaTeX"), new $c_T2("Orsaka undantag indirekt med require och assert", "Raise exceptions indirectly with require and assert"), new $c_T2("PROJEKT", "PROJECT"), new $c_T2("Paket", "package"), new $c_T2("Paket i REPL", "Packages in REPL"), new $c_T2("Paketering av exekverbar fil med Scala CLI", "Packaging of executable file with Scala CLI"), new $c_T2("Parameter och argument", "Parameters and Arguments"), new $c_T2("Partiella funktioner och metoden collect", "Partial functions and method collect"), new $c_T2("Placera gemensamma delar i bastypen", "Place common parts in the base type"), new $c_T2("Platsh\u00e5llarsyntax f\u00f6r anonyma funktioner", "Placeholder syntax for anonymous functions"), new $c_T2("Plocka is\u00e4r ett objekt i sina best\u00e5ndsdelar med m\u00f6nster", "Separate an object into its components with patterns"), new $c_T2("Plocka is\u00e4r samlingar med djupa m\u00f6nster", "Split collections with deep patterns"), new $c_T2("Polygon med ArrayList i Java", "Polygon with ArrayList in Java"), new $c_T2("Polygon med ArrayList: iterera \u00f6ver alla h\u00f6rnpunkter i draw med foreach-sats", "Polygon with ArrayList: iterate over all vertices in draw using a foreach statement"), new $c_T2("Polygon med ArrayList: iterera \u00f6ver alla h\u00f6rnpunkter i draw med indexering", "Polygon with ArrayList: iterate over all vertices in draw with indexing"), new $c_T2("Polygon med ArrayList: metoderna blir enklare", "Polygon with ArrayList: the methods become simpler"), new $c_T2("Polygon med primitiv array i Java: stoppa in mitt i p\u00e5 angiven plats", "Polygon with primitive array in Java: insert at a specified position"), new $c_T2("Polygon med primitiv array i Java: stoppa in sist och vid behov skapa mer plats", "Polygon with primitive array in Java: add at the end and as needed create more space"), new $c_T2("Predikat, med och utan namn", "Predicate, with and without name"), new $c_T2("Primitiva try-catch-uttryck", "Primitive try-catch expressions"), new $c_T2("Principen om enhetlig access", "The Principle of Uniform Access"), new $c_T2("Prioritetsordning vid framkallning av givna v\u00e4rden", "Priority ordering when invoking given values"), new $c_T2("Problem med initialisering av attribut vid konstruktion", "Problem with initialization of attribute during construction"), new $c_T2("Probleml\u00f6sning: nedbrytning i abstraktioner som kan kombineras", "Problem-solving: breaking down into abstractions that can be combined"), new $c_T2("Procedurer", "Procedures"), new $c_T2("Processer", "Processes"), new $c_T2("Program, kontrollstrukturer, maskinkod", "Program, control structures, machine code"), new $c_T2("Programlistor", "Program Lists"), new $c_T2("Programlistor med listings", "Program lists with listings"), new $c_T2("Programmeringsparadigm", "Programming paradigm"), new $c_T2("Progression", "Progression"), new $c_T2("Projektuppgift", "Project assignment"), new $c_T2("Projektuppgifter", "Project assignments"), new $c_T2("Protected ger synlighet begr\u00e4nsad till subtyper", "Protected visibility is limited to subtypes"), new $c_T2("Pseudo-kod f\u00f6r SEQ-INSERT-COPY", "Pseudocode for SEQ-INSERT-COPY"), new $c_T2("Punktnotation och operatornotation", "Dot notation and operator notation"), new $c_T2("Punktnotation, tillst\u00e5ndsf\u00f6r\u00e4ndring med tilldelning", "Dot notation, state change with assignment"), new $c_T2("REPETITION", "REVIEW"), new $c_T2("Rebase", "Rebase"), new $c_T2("Redovisning av grupplabb", "Submission of group lab assignment"), new $c_T2("Referens saknas: null", "Reference missing: null"), new $c_T2("Referensen this", "Reference this"), new $c_T2("Referenslikhet eller inneh\u00e5llslikhet i Scala och Java", "Reference equality or structural equality in Scala and Java"), new $c_T2("Referenslikhet eller inneh\u00e5llslikhet?", "Reference equality or structural equality?"), new $c_T2("Referenslikhet och egna klasser", "Reference Equality and Your Own Classes"), new $c_T2("Registrering", "Registering"), new $c_T2("Registrering av t\u00e4rningskast i Array", "Registering dice rolls in Array"), new $c_T2("Regler f\u00f6r identifierare", "Rules for Identifiers"), new $c_T2("Regler f\u00f6r \u00f6verskuggning i Java", "Rules for Overriding in Java"), new $c_T2("Rekommenderad l\u00e4sning", "Recommended reading"), new $c_T2("Rekursiva datastrukturer", "Recursive data structures"), new $c_T2("Rekursiva funktioner", "Recursive functions"), new $c_T2("Remote", "Remote"), new $c_T2("Repetera m\u00e5nga satser", "Repeating many statements"), new $c_T2("Repeterade parametrar blir sekvens", "Repeated parameters become a sequence"), new $c_T2("Repetition och tentatips", "Review and Exam Tips"), new $c_T2("Repetition: Den primitiva typen Array i JVM", "Revisiting: The primitive type Array in JVM"), new $c_T2("Repetition: Vad \u00e4r en sekvens?", "Revisiting: What is a sequence?"), new $c_T2("Repetition: default-argument", "Revisiting: default argument"), new $c_T2("Repetition: uppdelade parameterlistor", "Revisiting: split parameter lists"), new $c_T2("Resurstider", "Help Sessions"), new $c_T2("Rubriker", "Headings"), new $c_T2("Samarbetsgrupper", "Collaboration Groups"), new $c_T2("Samarbetskontrakt", "Collaboration Contract"), new $c_T2("Samlingen Range h\u00e5ller reda p\u00e5 intervall", "The collection Range keeps track of intervals"), new $c_T2("Sammanfattning case-klass-godis", "Summary of case-class candy"), new $c_T2("Sammanhanget \u00e4r avg\u00f6rande n\u00e4r du kodar!", "The context is crucial when you code!"), new $c_T2("Scala", "Scala"), new $c_T2("Scala Build Tool sbt", "Scala Build Tool sbt"), new $c_T2("Scala Command Line Interface (CLI)", "Scala Command Line Interface (CLI)"), new $c_T2("Scala Command Line Interface scala-cli", "Scala Command Line Interface scala-cli"), new $c_T2("Scala Read-Evaluate-Print-Loop (REPL)", "Scala Read-Evaluate-Print-Loop (REPL)"), new $c_T2("Scala-2-syntax f\u00f6r kontrollstrukturer fungerar i Scala 3", "Scala-2 syntax for control structures works in Scala 3"), new $c_T2("Scalas case-klass-godis finns inte i Java", "Scala's 'case class-candy' doesn't exist in Java"), new $c_T2("Scalas typhierarki", "Scala type hierarchy"), new $c_T2("Scanna filer och str\u00e4ngar med java.util.Scanner", "Scan files and strings with java.util.Scanner"), new $c_T2("Sekvenser och enumerationer, typs\u00e4ttning", "Sequences and enumerations, typesetting"), new $c_T2("Sekvenssamling som argument till repeterade parametrar", "Sequence collection as argument to repeated parameters"), new $c_T2("Serialisering i modulen introprog.IO", "Serialization in the module introprog.IO"), new $c_T2("Serialisering och deserialisering", "Serialization and Deserialization"), new $c_T2("Singelobjekt j\u00e4mf\u00f6rt med klass", "Singleton object compared to class"), new $c_T2("Singelobjekt \u00e4r lata", "Singleton objects are lazy"), new $c_T2("Skapa din egen kontrollstruktur", "Create your own control structure"), new $c_T2("Skapa dokumentation", "Create documentation"), new $c_T2("Skapa egen najs toString", "Write your own nice toString"), new $c_T2("Skapa en gemensam bastyp med arv", "Create a common base type with inheritance"), new $c_T2("Skapa en gemensam bastyp med trait och extends", "Create a common base type with trait and extends"), new $c_T2("Skapa l\u00f6sningar p\u00e5 sekvensproblem fr\u00e5n grunden", "Create solutions to sequence problems from scratch"), new $c_T2("Skapa ny sekvenssamling eller \u00e4ndra p\u00e5 plats?", "Create a new sequence collection or modify in place?"), new $c_T2("Skapa webb-appar med ScalaJS", "Create web apps with ScalaJS"), new $c_T2("Skriva dokumentationskommentarer", "Writing documentation comments"), new $c_T2("Slumptalsfr\u00f6: f\u00e5 samma slumptal varje g\u00e5ng", "Random seed: get the same random numbers every time"), new $c_T2("Sortera samlingar med given ordning", "Sort collections with the given ordering"), new $c_T2("Sortera samlingar med \u00e4nnu smidigare given ordning", "Sort collections with even more convenient given ordering"), new $c_T2("Sortera till ny samling med godtyckligt ordningspredikat", "Sort a new collection with any ordering predicate"), new $c_T2("Sortera till ny vektor med ins\u00e4ttningssortering: implementation", "Sort the new vector with insertion sorting: implementation"), new $c_T2("Sortera till ny vektor med ins\u00e4ttningssortering: pseudo-kod", "Perform sorting into a new vector with insertion sorting: pseudo-code"), new $c_T2("Sortering", "Sorting"), new $c_T2("Specialregler f\u00f6r wrapper-klasser", "Special rules for wrapper classes"), new $c_T2("Specialtecken", "Special characters"), new $c_T2("Speciella metoder p\u00e5 f\u00f6r\u00e4ndringsbar m\u00e4ngd", "Mutable special methods on set"), new $c_T2("Speciella metoder p\u00e5 f\u00f6r\u00e4ndringsbar tabell", "Mutable Table with Special Methods"), new $c_T2("Statisk och dynamisk typ", "Static and Dynamic Typing"), new $c_T2("Statiska medlemmar i Java", "Static members in Java"), new $c_T2("Stegade funktioner, Curry-funktioner", "Curried functions"), new $c_T2("Stora/sm\u00e5 begynnelsebokst\u00e4ver vid matchning", "Case sensitivity in matching"), new $c_T2("Styra anv\u00e4ndningen av infixa alfanumeriska operatorer", "Control the usage of infix alphanumeric operators"), new $c_T2("Subtypspolymorfism och dynamisk bindning", "Subtype Polymorphism and Dynamic Binding"), new $c_T2("Svenska eller engelska?", "Swedish or English?"), new $c_T2("Symboler, index", "Symbols, indices"), new $c_T2("Syntax f\u00f6r Array i Scala och Java", "Syntax for Array in Scala and Java"), new $c_T2("Syntax f\u00f6r match-uttryck", "Syntax for match expressions"), new $c_T2("Syntax f\u00f6r variabeldeklaration i Scala och Java", "Syntax for variable declaration in Scala and Java"), new $c_T2("S\u00f6kning", "Search"), new $c_T2("Tabeller", "Tables"), new $c_T2("Teori", "Theory"), new $c_T2("Teori datorer och datoranv\u00e4ndning: maskinkod", "Theory of computers and computing: machine code"), new $c_T2("Teori datorer och datoranv\u00e4ndning: operativsystem", "Theory of computers and computing: operating systems"), new $c_T2("Teori datorer och datoranv\u00e4ndning: typs\u00e4ttning", "Theory computers and computer usage: typesetting"), new $c_T2("Teori datorer och datoranv\u00e4ndning: versionshantering", "Theory of computers and computing: version control"), new $c_T2("Teori programmering: introduktion", "Programming theory: introduction"), new $c_T2("Teori programmering: kontrollstrukturer", "Programming theory: control structures"), new $c_T2("Teori programmering: m\u00e4ngder och tabeller", "Programming theory: sets and tables"), new $c_T2("Teori programmering: n\u00e4stlade och generiska strukturer", "Programming theory: nested and generic structures"), new $c_T2("Terminalf\u00f6nster", "Terminal window"), new $c_T2("Terminologi och nyckelord vid arv", "Terminology and Key Terms for Inheritance"), new $c_T2("Testa Java i jshell", "Test Java in jshell"), new $c_T2("Tilldelningssatser \u00e4r inte matematisk likhet", "Assignment statements are not mathematical equality"), new $c_T2("Tillst\u00e5nds\u00e4ndring", "State Change"), new $c_T2("Tips", "Tips"), new $c_T2("Tips f\u00f6r att komma ig\u00e5ng", "Tips for Getting Started"), new $c_T2("Tips och f\u00f6rslag", "Tips and Suggestions"), new $c_T2("Tips och trix med scala i terminalen", "Tips and tricks with scala in the terminal"), new $c_T2("Trait eller abstrakt klass?", "Trait or abstract class?"), new $c_T2("Transparenta typer", "Transparent Types"), new $c_T2("Tupler som parametrar och returv\u00e4rde.", "Tuples as parameters and return values."), new $c_T2("Typ-alias f\u00f6r att abstrahera typnamn", "Type alias for abstracting type names"), new $c_T2("Typalias f\u00f6r att abstrahera typnamn", "Type alias for abstracting type names"), new $c_T2("Typer av versionshanteringssystem (1/2)", "Types of version control systems (1/2)"), new $c_T2("Typer av versionshanteringssystem (2/2)", "Types of version control systems (2/2)"), new $c_T2("Typisk utformning av Java-klass", "Typical Java-class formulation"), new $c_T2("Typjoker: gr\u00e4nsl\u00f6sa typer", "Type wildcard: unbounded types"), new $c_T2("Typparameter, generisk struktur, typkonstruktor", "Type parameter, generic structure, type constructor"), new $c_T2("Typs\u00e4kra argument till ett program med @main", "Type-safe arguments to a program with @main"), new $c_T2("Typtest och typkonvertering", "Type testing and type conversion"), new $c_T2("Typunioner med eller-operator", "Union types with or-operator"), new $c_T2("Undvik undantag om det g\u00e5r", "Avoid exceptions if possible"), new $c_T2("Undvika kodduplicering med hj\u00e4lp av arv", "Avoid code duplication by using inheritance"), new $c_T2("Unix historia", "Unix history"), new $c_T2("Unix-shellalternativ f\u00f6r Windows-anv\u00e4ndare", "Unix shell alternatives for Windows users"), new $c_T2("Uppdaterad sekvens med kraftfulla metoden patch", "Updated sequence with powerful method patch"), new $c_T2("Uppdatering av en f\u00f6r\u00e4ndringsbar n\u00e4stlad struktur", "Updating a mutable nested structure"), new $c_T2("Uppdatering av en of\u00f6r\u00e4nderlig n\u00e4stlad struktur", "Updating an immutable nested structure"), new $c_T2("Uppgifter om s\u00f6kning och sortering", "Tasks on search and sorting"), new $c_T2("Uppgifter om tr\u00e5dar och j\u00e4ml\u00f6pande exekvering", "Tasks on threads and parallel execution"), new $c_T2("Uttryck", "Expression"), new $c_T2("Uttryck eller sats?", "Expression or statement?"), new $c_T2("Utvecklingscykeln", "Development Cycle"), new $c_T2("Utvecklingsverktyg", "Development tools"), new $c_T2("Vad anv\u00e4nds en trait till?", "What is a trait used for?"), new $c_T2("Vad beh\u00f6vs f\u00f6r att kunna bidra?", "What is needed to be able to contribute?"), new $c_T2("Vad best\u00e5r ett program av?", "What does a program consist of?"), new $c_T2("Vad g\u00f6r ett byggverktyg?", "What does a build tool do?"), new $c_T2("Vad g\u00f6r ett dokumentationsverktyg?", "What does a documentation tool do?"), new $c_T2("Vad l\u00e4r du dig?", "What do you learn?"), new $c_T2("Vad rymmer sk\u00f6ldpaddan i Kojo i sitt tillst\u00e5nd?", "What does the turtle in Kojo hold in its state?"), new $c_T2("Vad \u00e4r Kojo?", "What is Kojo?"), new $c_T2("Vad \u00e4r abstraktion?", "What is abstraction?"), new $c_T2("Vad \u00e4r arv?", "What is inheritance?"), new $c_T2("Vad \u00e4r c3pu?", "What is c3pu?"), new $c_T2("Vad \u00e4r classpath?", "What is classpath ?"), new $c_T2("Vad \u00e4r debugging?", "What is debugging?"), new $c_T2("Vad \u00e4r egentligen ett kommando?", "What is a command actually?"), new $c_T2("Vad \u00e4r en Array?", "What is a Array?"), new $c_T2("Vad \u00e4r en Commit?", "What is a Commit?"), new $c_T2("Vad \u00e4r en algebraisk datatyp?", "What is an algebraic data type?"), new $c_T2("Vad \u00e4r en algoritm?", "What is an algorithm?"), new $c_T2("Vad \u00e4r en bugg?", "What is a bug?"), new $c_T2("Vad \u00e4r en datastruktur?", "What is a data structure?"), new $c_T2("Vad \u00e4r en dator?", "What is a computer?"), new $c_T2("Vad \u00e4r en editor?", "What is an editor?"), new $c_T2("Vad \u00e4r en integrerad utvecklingsmilj\u00f6?", "What is an integrated development environment?"), new $c_T2("Vad \u00e4r en jar-fil?", "What is a jar file?"), new $c_T2("Vad \u00e4r en klass?", "What is a class?"), new $c_T2("Vad \u00e4r en kompilator?", "What is a compiler?"), new $c_T2("Vad \u00e4r en konstruktor?", "What is a constructor?"), new $c_T2("Vad \u00e4r en kontrollstruktur?", "What is a control structure?"), new $c_T2("Vad \u00e4r en matris?", "What is a matrix?"), new $c_T2("Vad \u00e4r en m\u00e4ngd?", "What is a set?"), new $c_T2("Vad \u00e4r en nyckel-v\u00e4rde-tabell?", "What is a key-value table?"), new $c_T2("Vad \u00e4r en path/s\u00f6kv\u00e4g?", "What is a path/pathway?"), new $c_T2("Vad \u00e4r en sekvens?", "What is a sequence?"), new $c_T2("Vad \u00e4r en sekvensalgoritm?", "What is a sequence algorithm?"), new $c_T2("Vad \u00e4r en stack trace?", "What is a stack trace?"), new $c_T2("Vad \u00e4r en trait?", "What is a trait?"), new $c_T2("Vad \u00e4r en tupel?", "What is a tuple?"), new $c_T2("Vad \u00e4r en typparameter?", "What is a type parameter?"), new $c_T2("Vad \u00e4r en vektor?", "What is a vector?"), new $c_T2("Vad \u00e4r ett block?", "What is a block?"), new $c_T2("Vad \u00e4r ett bra api?", "What is a good API?"), new $c_T2("Vad \u00e4r ett objekt?", "What is an object?"), new $c_T2("Vad \u00e4r ett singelobjekt?", "What is a singleton object?"), new $c_T2("Vad \u00e4r ett terminalf\u00f6nster?", "What is a terminal window?"), new $c_T2("Vad \u00e4r ett undantag (eng. exception)?", "What is an exception?"), new $c_T2("Vad \u00e4r f\u00f6rdelen med egentyper i st\u00e4llet f\u00f6r arv?", "What is the advantage of self-types instead of inheritance?"), new $c_T2("Vad \u00e4r matchning?", "What is matching?"), new $c_T2("Vad \u00e4r programmering?", "What is programming?"), new $c_T2("Vad \u00e4r skillnaden mellan val, var, def, lazy val?", "What is the difference between val, var, def, lazy val?"), new $c_T2("Vad \u00e4r varians?", "What is variance?"), new $c_T2("Vad \u00e4r versionshantering?", "What is version control?"), new $c_T2("Valbara krav -- varje person ska v\u00e4lja minst ett", "Optional requirements -- each person must choose at least one"), new $c_T2("Valbara krav -- v\u00e4lj minst ett", "Optional requirements -- choose at least one"), new $c_T2("Valfri tentamen", "Optional written exam"), new $c_T2("Valfria uppgifter", "Optional tasks"), new $c_T2("Vanlig merge -- skapar en merge commit", "Normal merge -- creates a merge commit"), new $c_T2("Vanliga sekvensproblem som funktionshuvuden", "Common sequence problems as function headers"), new $c_T2("Varf\u00f6r abstraktion?", "Why abstraction?"), new $c_T2("Varf\u00f6r beh\u00f6vs arv?", "Why is inheritance needed?"), new $c_T2("Varf\u00f6r beh\u00f6vs varians?", "Why is variance needed?"), new $c_T2("Varf\u00f6r grenar (branches)?", "Why branches?"), new $c_T2("Varf\u00f6r kan kodduplicering orsaka problem?", "Why can code duplication cause problems?"), new $c_T2("Varf\u00f6r syns inte gemensam medlem i en typunion?", "Why doesn't a common member appear in a type union?"), new $c_T2("Variabeldeklaration och tilldelningssats", "Variable declaration and assignment statement"), new $c_T2("Variabler", "Variables"), new $c_T2("Variabler som \u00e4ndrar v\u00e4rden kan vara knepiga", "Variables that change values can be tricky"), new $c_T2("Variansproblem -- tack kompilatorn!", "Variance problem -- thanks to the compiler!"), new $c_T2("Veckans labb: life", "Week's lab: life"), new $c_T2("Veckans laboration", "Week's lab"), new $c_T2("Vecko\u00f6versikt", "Weekly overview"), new $c_T2("Versionshantering och kodlagring", "Version control and code storage"), new $c_T2("Versionshanteringssystem", "Version control system"), new $c_T2("Versionshanteringsverktyget Git", "Version control tool Git"), new $c_T2("Vilka problem kan uppst\u00e5?", "What problems can arise?"), new $c_T2("Vilka v\u00e4rden har attribut medan konstruktion p\u00e5g\u00e5r?", "What values does the attribute have during construction?"), new $c_T2("Vilken sekvenssamling ska jag v\u00e4lja?", "Which sequence collection should I choose?"), new $c_T2("Villkorsuttryck i Java", "Conditional expressions in Java"), new $c_T2("Virtuell maskin (VM) == abstrakt h\u00e5rdvara", "Virtual machine (VM) == abstract hardware"), new $c_T2("Visual Studio Code med till\u00e4gget Scala Metals", "Visual Studio Code with the Scala Metals extension"), new $c_T2("V\u00e4lj editor", "Choose editor"), new $c_T2("V\u00e4lkommen till Datorer och datoranv\u00e4ndning (dod)", "Welcome to Computers and Computer Usage (dod)"), new $c_T2("V\u00e4rdeanrop och namnanrop", "Call by Value and Call by Name"), new $c_T2("Wrapper-klassen Integer", "The wrapper class Integer"), new $c_T2("Wrapper-klasser i java.lang", "Wrapper classes in java.lang"), new $c_T2("bash-finesser 1", "bash tricks 1"), new $c_T2("bash-finesser 2", "bash tricks 2"), new $c_T2("scaladoc", "scala doc"), new $c_T2("\u00c4kta funktioner", "Pure functions"), new $c_T2("\u00c4ndra p\u00e5 plats i f\u00f6r\u00e4ndringsbar samling", "Modify in place in a mutable collection"), new $c_T2("\u00c4ndra textens utseende", "Change the text appearance"), new $c_T2("\u00c4nnu smidigare typklass med extensionsmetod", "More convenient type class with extension method"), new $c_T2("\u00c5tg\u00e4rda fel", "Fix error"), new $c_T2("\u00d6ka eller minska avst\u00e5nd", "Increase or decrease distance"), new $c_T2("\u00d6ppen klass signalerar uppmuntrad subtypning", "Open class signals encouragement for subclassing"), new $c_T2("\u00d6ppen k\u00e4llkod p\u00e5 Maven Central", "Open source on Maven Central"), new $c_T2("\u00d6versikt av kursens avslutning", "Overview of the course conclusion"), new $c_T2("\u00d6vning ArrayList: implementera metoden hasVertex", "Exercise ArrayList: implement the hasVertex method"), new $c_T2("\u00d6vning ArrayList: new och add", "Exercise ArrayList: new and add"), new $c_T2("\u00d6vning expressions och labb kojo", "Practice expressions and lab kojo"), new $c_T2("\u00d6vning scalajava och labb javatext", "Practice scalajava and lab javatext"), new $c_T2("\u00d6vning: F\u00f6r\u00e4ndringsbar lokalt, returnera of\u00f6r\u00e4nderlig", "Exercise: Mutable Local, Return Immutable"), new $c_T2("\u00d6vning: Implementera en Multimap", "Exercise: Implement a Multimap"), new $c_T2("\u00d6vning: Klassen Complex", "Exercise: The class Complex"), new $c_T2("\u00d6vning: Multimap", "Exercise: Multimap"), new $c_T2("\u00d6vning: en klass som representerar en person", "Exercise: a class that represents a person"), new $c_T2("\u00d6vning: en l\u00e4skig mutant", "Exercise: a scary mutant"), new $c_T2("\u00d6vning: primitiva versus inpackade typer", "Exercise: Primitive Versus Wrapped Types"), new $c_T2("\u00d6vningar", "Exercises"), new $c_T2("\u00d6vningsexempel: Yatzy", "Exercise Example: Yahtzee"), new $c_T2("\u00d6vre och undre typgr\u00e4ns", "Upper and lower type bound")]))));
-    this.mE = true;
+$p.pX = (function() {
+  if ((!this.mF)) {
+    this.mE = $m_sci_Map$().d7(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T2.r().C)([new $c_T2("Abstrakta och konkreta medlemmar", "Abstract and concrete members"), new $c_T2("Ad hoc polymorfism", "Ad hoc polymorphism"), new $c_T2("Algebraisk datatyp med typparameter", "Algebraic data type with type parameter"), new $c_T2("Algebraisk datatyp, kombinerad produkt och summa", "Algebraic data type, combined product and sum"), new $c_T2("Algoritm: SEQ-COPY", "Algorithm: SEQ-COPY"), new $c_T2("Algoritmexempel: MIN", "Algorithm example: MIN"), new $c_T2("Algoritmexempel: N-FAKULTET", "Algorithm example: N-FACTORIAL"), new $c_T2("Algoritmexempel: str\u00e4nglikhet, implementation", "Algorithm examples: string similarity, implementation"), new $c_T2("Algoritmexempel: str\u00e4nglikhet, pseudokod", "Algorithm examples: string similarity, pseudocode"), new $c_T2("Algoritmisk komplexitet", "Algorithmic Complexity"), new $c_T2("Alla typer \u00e4r subtyper till Any", "All types are subtypes of Any"), new $c_T2("Allokering: minne reserveras med plats f\u00f6r data", "Allocation: memory is reserved with space for data"), new $c_T2("Alternativ med if-uttryck", "Alternative with if-expressions"), new $c_T2("Alternativ till arv: komposition", "Alternatives to inheritance: composition"), new $c_T2("Alternativa direktinstansieringar med default-argument", "Alternative direct instantiation with default arguments"), new $c_T2("Alternativa s\u00e4tt att instansiera med fabriksmetod", "Alternative ways to instantiate with factory method"), new $c_T2("Anonym klass", "Anonymous class"), new $c_T2("Anonyma funktioner", "Anonymous functions"), new $c_T2("Anpassa Git", "Configure Git"), new $c_T2("Anropsstacken och aktiveringsposter", "Call Stack and Activation Records"), new $c_T2("Anropsstacken och objektheapen", "Call Stack and Object Heap"), new $c_T2("Anvisningar", "Instructions"), new $c_T2("Anv\u00e4nd INTE sameElements p\u00e5 n\u00e4stlade arrayer", "Do not use sameElements on nested arrays"), new $c_T2("Anv\u00e4nda Java-samlingar i Scala med CollectionConverters", "Using Java collections in Scala with CollectionConverters"), new $c_T2("Anv\u00e4nda Kommandon i LaTeX", "Using Commands in LaTeX"), new $c_T2("Anv\u00e4nda debuggern i VS Code", "Using the debugger in VS Code"), new $c_T2("Anv\u00e4nda dokumentation fr\u00e5n scaladoc", "Using documentation from scaladoc"), new $c_T2("Anv\u00e4nda dokumentation f\u00f6r f\u00e4rdiga klasser.", "Using documentation for ready-made classes."), new $c_T2("Anv\u00e4nda en debugger", "Using a debugger"), new $c_T2("Anv\u00e4nda for-uttryck f\u00f6r filtrering med hj\u00e4lp av gard", "Using for-expressions for filtering with a guard"), new $c_T2("Anv\u00e4nda f\u00e4rdiga sekvenssamlingsmetoder", "Using ready-made sequence collection methods"), new $c_T2("Anv\u00e4nda git", "Using git"), new $c_T2("Anv\u00e4nda grafikbiblioteket i Kojo", "Using the graphics library in Kojo"), new $c_T2("Anv\u00e4nda klassen Color", "Using the class Color"), new $c_T2("Anv\u00e4nda optioner f\u00f6r att styra Scala CLI", "Using options to control Scala CLI"), new $c_T2("Anv\u00e4nda samlingsmetoden filter f\u00f6r filtrering", "Using the collection method filter for filtering"), new $c_T2("Anv\u00e4nda sbt", "Using sbt"), new $c_T2("Anv\u00e4ndargr\u00e4nssnitt", "User interface"), new $c_T2("Anv\u00e4ndning av kompanjonsobjekt med fabriksmetoder", "Usage of companion objects with factory methods"), new $c_T2("Api-design med Scala", "API Design with Scala"), new $c_T2("Applicera anonyma funktioner p\u00e5 element i samlingar", "Apply anonymous functions to elements in collections"), new $c_T2("Applicera funktioner p\u00e5 element i samlingar med map", "Apply functions to elements in collections with map"), new $c_T2("Arbeta distribuerat med Git", "Work distributed with Git"), new $c_T2("Arv och komposition, info om projektet", "Inheritance and composition, project information"), new $c_T2("Assembly-spr\u00e5k", "Assembly language"), new $c_T2("Att bygga str\u00e4ngar: konkatenering och interpolering", "Building strings: concatenation and interpolation"), new $c_T2("Att f\u00f6rebygga fel", "Preventing Errors"), new $c_T2("Att referera till etiketter", "Referencing labels"), new $c_T2("Att skilja p\u00e5 mitt och ditt med super", "To distinguish my own and yours with super"), new $c_T2("Att sortera och j\u00e4mf\u00f6ra str\u00e4ngar lexikografiskt", "Sorting and comparing strings lexicographically"), new $c_T2("Attribut i kompanjonsobjekt anv\u00e4nds f\u00f6r s\u00e5dant som \u00e4r gemensamt f\u00f6r alla instanser", "Attributes in the companion object are used for what is shared among all instances"), new $c_T2("Automatiska beroenden med Scala CLI i REPL:", "Automatic dependencies with Scala CLI in REPL:"), new $c_T2("Bakgrund", "Background"), new $c_T2("Bash vs. Zsh f\u00f6r Mac-anv\u00e4ndare", "Bash vs. Zsh for Mac Users"), new $c_T2("Bastypen f\u00f6r alla typer: Any", "The base type for all types: Any"), new $c_T2("Be kompilatorn att varna vid initialiseringsproblem", "Let the compiler warn about initialization issues"), new $c_T2("Be kompilatorn ge fler bra varningar", "Let the compiler give more good warnings"), new $c_T2("Begr\u00e4nsningar med funktionsprogrammering i Java", "Limitations of functional programming in Java"), new $c_T2("Behovet av gemensam bastyp", "The need for a common base type"), new $c_T2("Bidrag \u00e4r varmt v\u00e4lkomna!", "Contributions are warmly welcome!"), new $c_T2("Bilder", "Images"), new $c_T2("Bilder med exempel p\u00e5 olika pokerh\u00e4nder", "Images with examples of different poker hands"), new $c_T2("Bilder med figurmilj\u00f6", "Images with figure environment"), new $c_T2("Bin\u00e4ra tal - I Datorer", "Binary numbers - In Computers"), new $c_T2("Bin\u00e4ra tal - Introduktion", "Binary Numbers - Introduction"), new $c_T2("Bin\u00e4ra tal - Varf\u00f6r?", "Binary numbers - Why?"), new $c_T2("Bogo sort", "Bogo sort"), new $c_T2("Bra att veta", "Good to know"), new $c_T2("Bygg ny samling fr\u00e5n befintlig med for-yield-uttryck", "Build a new collection from an existing one with for-yield-expression"), new $c_T2("Byggverktyg", "Build tools"), new $c_T2("B\u00e4ttre att initialisera med hj\u00e4lp av klassparametrar", "Better to initialize using class parameters"), new $c_T2("B\u00e4ttre m\u00e5nga sm\u00e5 abstraktioner som g\u00f6r en sak var", "Better many small abstractions that do one thing well"), new $c_T2("B\u00e5da samtidigt!? -- fetch", "Both at the same time!? -- fetch"), new $c_T2("B\u00e5da samtidigt!? -- merge efter fetch", "Both at the same time!? -- merge after fetch"), new $c_T2("B\u00e5da samtidigt!? -- push", "Both at the same time!? -- push"), new $c_T2("Case-klasser", "case classes"), new $c_T2("Case-klasser ger inneh\u00e5llslikhet", "Case classes provide structural equality"), new $c_T2("Case-klasser \u00e4r som vanliga klasser med extra godis", "Case classes are like regular classes with extra goodies"), new $c_T2("Central Processing Unit (CPU)", "Central Processing Unit (CPU)"), new $c_T2("Centraliserad versionshantering", "Centralized version control"), new $c_T2("Citationstecken (1/2)", "Quotation marks (1/2)"), new $c_T2("Citationstecken (2/2)", "Quotation marks (2/2)"), new $c_T2("Datamodellering", "Data modeling"), new $c_T2("Datorarbete", "Computer Work"), new $c_T2("De Morgans lagar", "De Morgan's laws"), new $c_T2("Debugging -- Appendix D", "Debugging -- Appendix D"), new $c_T2("Defaultv\u00e4rden under p\u00e5g\u00e5ende konstruktion", "Default values during ongoing construction"), new $c_T2("Definiera namn p\u00e5 uttryck", "Define names for expressions"), new $c_T2("Definitioner", "Definitions"), new $c_T2("Deklarera funktioner, \u00f6verlagring", "Declare functions, overloading"), new $c_T2("Deklarera paket", "Declare package"), new $c_T2("Deklarera, allokera, referera", "Declare, allocate, reference"), new $c_T2("Den fantastiska nyckel-v\u00e4rde-tabellen Map", "The fantastic key-value table Map"), new $c_T2("Den f\u00f6rsta buggen", "The first bug"), new $c_T2("Design", "Design"), new $c_T2("Det finns m\u00e5nga olika sorteringsalgoritmer", "There are many different sorting algorithms"), new $c_T2("Det g\u00e5r inte att skapa generisk Array i Java", "It is not possible to create a generic Array in Java"), new $c_T2("Dina egna referenstyper \u00e4r subtyper till AnyRef", "Your own reference types are subtypes of AnyRef"), new $c_T2("Distribuerad versionshantering", "Distributed version control"), new $c_T2("Dokumentation", "Documentation"), new $c_T2("Dokumentationskommentarer", "Documentation Comments"), new $c_T2("Dokumentklasser", "Document classes"), new $c_T2("Dom\u00e4nmodell", "Domain model"), new $c_T2("Editera, kompilera och exekvera", "Edit, compile, and execute"), new $c_T2("Egenskaper hos n\u00e5gra sekvenssamlingar i Scala", "Properties of Some Sequence Collections in Scala"), new $c_T2("Egentyp + anonym klass f\u00f6r att injektera beroenden", "Self type + anonymous class for injecting dependencies"), new $c_T2("Egna kommandon", "Own Commands"), new $c_T2("Element f\u00f6r element med speciell for-each-sats i Java", "Element by element with a specific for-each statement in Java"), new $c_T2("En case-klass \u00e4r en produkt.", "A case class is a product."), new $c_T2("En final medlem kan ej \u00f6verskuggas", "A final member cannot be overridden"), new $c_T2("En gemensam bastyp f\u00f6r ett v\u00e4rde som kanske saknas", "A common base type for a value that may be missing"), new $c_T2("En gemensam bastyp f\u00f6r n\u00e5got som kan misslyckas", "A common base type for something that can fail"), new $c_T2("En gemensam bastyp med gemensamma delar", "A common base type with shared parts"), new $c_T2("En konceptuell bild av en vektor", "A conceptual image of a vector"), new $c_T2("En metafor f\u00f6r klass: St\u00e4mpel", "A metaphor for class: Stamp"), new $c_T2("En samling str\u00e4ngar", "A collection of strings"), new $c_T2("En str\u00e4ng \u00e4r ocks\u00e5 en IndexedSeq[Char]", "A string is also a IndexedSeq[Char]"), new $c_T2("En trait f\u00e5r ej vidarebefordra parametrar", "A trait cannot forward parameters"), new $c_T2("En trait kan ha abstrakta medlemmar", "A trait can have abstract members"), new $c_T2("En trait kan ha parametrar", "A trait can have parameters"), new $c_T2("En typisk kursvecka", "A Typical Course Week"), new $c_T2("Enhetlig access", "Uniform access"), new $c_T2("Enkla formler", "Simple Formulas"), new $c_T2("Enum kan motsvara fullfj\u00e4drade case-klasser", "Enums can correspond to fully-fledged case classes"), new $c_T2("Enum och m\u00f6nster-matchning", "Enumerations and Pattern Matching"), new $c_T2("Enumerationer har en ordning", "Enumerations have an ordering"), new $c_T2("Enumerationer kan ha parametrar och medlemmar", "Enumerations can have parameters and members"), new $c_T2("Ett minimalt frist\u00e5ende program i Scala", "A minimal standalone program in Scala"), new $c_T2("Ett smidigt s\u00e4tt att skapa 2-tupler med metoden ->", "A convenient way to create 2-tuples with the method ->"), new $c_T2("Ett st\u00f6rre exempel", "A larger example"), new $c_T2("Exempel", "Example"), new $c_T2("Exempel p\u00e5 abstraktionsmekanismer inom datavetenskapen", "Examples of abstraction mechanisms in computer science"), new $c_T2("Exempel p\u00e5 anv\u00e4ndning av Scala CLI", "Example of using Scala CLI"), new $c_T2("Exempel p\u00e5 en assembly-instruktion", "Example of an assembly instruction"), new $c_T2("Exempel p\u00e5 funktionell nedbrytning", "Examples of functional decomposition"), new $c_T2("Exempel p\u00e5 f\u00f6rkortade tilldelningssatser", "Examples of shorthand assignment statements"), new $c_T2("Exempel p\u00e5 historikfil", "Example of history file"), new $c_T2("Exempel p\u00e5 inbyggda datatyper i Scala", "Examples of built-in data types in Scala"), new $c_T2("Exempel p\u00e5 komposition i snake-labben", "Example of composition in snake-lab"), new $c_T2("Exempel p\u00e5 k\u00f6rning av programmet", "Example of running the program"), new $c_T2("Exempel p\u00e5 o\u00e4kta funktioner: slumptal", "Examples of impure functions: random numbers"), new $c_T2("Exempel p\u00e5 platsh\u00e5llarsyntax med reduceLeft", "Example of placeholder syntax with reduceLeft"), new $c_T2("Exempel p\u00e5 programmeringsspr\u00e5k", "Examples of programming languages"), new $c_T2("Exempel p\u00e5 skapande av of\u00f6r\u00e4nderlig n\u00e4stlad struktur", "Example of creating an immutable nested structure"), new $c_T2("Exempel p\u00e5 \u00f6vre och undre typgr\u00e4ns", "Example of upper and lower type bound"), new $c_T2("Exempel: Anv\u00e4nda JComplex i Java-kod", "Example: Using JComplex in Java code"), new $c_T2("Exempel: Anv\u00e4nda JComplex i Scala-kod", "Example: Using JComplex in Scala code"), new $c_T2("Exempel: En str\u00e4ng \u00e4r en sekvens av tecken", "Example: A string is a sequence of characters"), new $c_T2("Exempel: F\u00f6r\u00e4ndringsbar klass i Scala och Java", "Example: Mutable Class in Scala and Java"), new $c_T2("Exempel: Generisk case-klass", "Example: Generic case class"), new $c_T2("Exempel: Generisk case-klass med generell matris", "Example: Generic case class with general matrix"), new $c_T2("Exempel: Generisk funktion", "Example: Generic Function"), new $c_T2("Exempel: Icke-generisk case-klass med heltalsmatris", "Example: Non-generic case class with integer matrix"), new $c_T2("Exempel: Klassen Complex", "Example: The class Complex"), new $c_T2("Exempel: Lista med heltal och autoboxning", "Example: List of Integers and Autoboxing"), new $c_T2("Exempel: Lista med heltal utan autoboxning", "Example: List of Integers without Autoboxing"), new $c_T2("Exempel: Merge-konflikt i k\u00e4llkoden", "Example: Merge conflict in source code"), new $c_T2("Exempel: Motsvarande Java-klassen JComplex", "Example: Corresponding Java class JComplex"), new $c_T2("Exempel: Polygon med primitiv array i Java", "Example: Polygon with primitive array in Java"), new $c_T2("Exempel: Polygon som of\u00f6r\u00e4nderlig case class", "Example: Polygon as immutable case class"), new $c_T2("Exempel: PolygonArray, \u00e4ndring p\u00e5 plats", "Example: PolygonArray, in-place modification"), new $c_T2("Exempel: PolygonVector, variabel referens till of\u00f6r\u00e4nderlig datastruktur", "Example: PolygonVector, variable reference to immutable data structure"), new $c_T2("Exempel: PolygonWindow", "Example: PolygonWindow"), new $c_T2("Exempel: Principen om enhetlig access", "Example: The Principle of Uniform Access"), new $c_T2("Exempel: Robot som bastyp f\u00f6r tv\u00e5 subtyper", "Example: Robot as a base type for two subtypes"), new $c_T2("Exempel: SEQ-INSERT/REMOVE-COPY", "Example: SEQ-INSERT/REMOVE-COPY"), new $c_T2("Exempel: Scala-klassen Complex", "Example: Scala class Complex"), new $c_T2("Exempel: Scanner", "Example: Scanner"), new $c_T2("Exempel: null", "Example: null"), new $c_T2("Exempel: of\u00e4rdig kod", "Example: unfinished code"), new $c_T2("Exempel: of\u00f6r\u00e4nderlig klass i Scala och Java", "Example: immutable class in Scala and Java"), new $c_T2("Exempel: of\u00f6r\u00e4nderliga case-klassen Point", "Example: immutable case class Point"), new $c_T2("Exempel: referenslikhet och inneh\u00e5llslikhet", "Example: reference equality and structural equality"), new $c_T2("Exempel: singelobjektet med f\u00f6r\u00e4ndringsbart tillst\u00e5nd", "Example: singleton object with mutable state"), new $c_T2("Exempel: tillst\u00e5nd, attribut", "Example: state, attribute"), new $c_T2("Exempel: \u00d6verskuggning och override", "Example: Overriding and override"), new $c_T2("Exkludera (g\u00f6mma) namn vid import", "Exclude (hide) names during import"), new $c_T2("Exponenter, r\u00f6tter", "Exponents, roots"), new $c_T2("Export", "export"), new $c_T2("Extrauppgifter (frivilliga)", "Optional Exercises"), new $c_T2("Extrauppgifter; tr\u00e4na mer", "Extra tasks; practice more"), new $c_T2("Fallgrop med samlingar: metoden contains kr\u00e4ver implementation av equals", "Trap with collections: the contains method requires an implementation of equals"), new $c_T2("Fallgrop: Typradering (eng. type erasure)", "Trap: TypeMismatch"), new $c_T2("Fallgrop: initialiseringsordning och defaultv\u00e4rden", "Trap: initialization order and default values"), new $c_T2("Fallgrop: likhet av array", "Trap: equality of array"), new $c_T2("Fallgropar vid autoboxning", "Trapdoors with Autoboxing"), new $c_T2("Fast-forward merge", "Fast-forward merge"), new $c_T2("Filer i Unix/Linux", "Files in Unix/Linux"), new $c_T2("Filnamn och s\u00f6kv\u00e4gar", "File names and paths"), new $c_T2("Filnamnsregler och -konventioner", "File name rules and conventions"), new $c_T2("Filskydd 1/3", "File protection 1/3"), new $c_T2("Filskydd 2/3", "File protection 2/3"), new $c_T2("Filskydd 3/3", "File protection 3/3"), new $c_T2("Filter", "Filter"), new $c_T2("Fixa buggar", "Fix bugs"), new $c_T2("Fler anv\u00e4ndbara samlingsmetoder", "More Useful Collection Methods"), new $c_T2("Fler exempel nyckel-v\u00e4rde-tabell", "More example key-value table"), new $c_T2("Flytande tabeller", "Floating tables"), new $c_T2("Flyttalsaritmetik", "Floating-point arithmetic"), new $c_T2("Fokus", "Focus"), new $c_T2("For-each-sats i Java:", "For-each statements in Java:"), new $c_T2("For-each-sats med array", "For-each statement with array"), new $c_T2("For-sats i Scala med indices", "For statement in Scala with indices"), new $c_T2("For-sats i Scala och Java", "for statement in Scala and Java"), new $c_T2("For-satser och arrayer i Java", "for statements and arrays in Java"), new $c_T2("Fotnoter", "Footnotes"), new $c_T2("Framkalla v\u00e4rde med summon", "Summon a value with summon"), new $c_T2("Frivilliga extrauppgifter", "Optional extra tasks"), new $c_T2("Frivilliga uppgifter", "Voluntary exercises"), new $c_T2("Fr\u00e5n k\u00e4llkod till maskinkod med JVM", "From source code to machine code with JVM"), new $c_T2("Fr\u00e5n sekvens av par till tabell", "From sequence of pairs to table"), new $c_T2("Fullst\u00e4ndigt recept f\u00f6r equals", "Complete recipe for equals"), new $c_T2("Funktion med f\u00e5ngad variabelrymd: closure", "Function with captured variable scope: closure"), new $c_T2("Funktion, argument, parameter", "Function, argument, parameter"), new $c_T2("Funktion: deklaration och anrop", "Function: declaration and invocation"), new $c_T2("Funktioner", "Functions"), new $c_T2("Funktioner med defaultargument", "Functions with Default Arguments"), new $c_T2("Funktioner med namngivna argument", "Functions with Named Arguments"), new $c_T2("Funktioner och abstraktion", "Functions and Abstraction"), new $c_T2("Funktioner \u00e4r \u00e4kta objekt i Scala", "Functions are true objects in Scala"), new $c_T2("Funktioner \u00e4r \u00e4kta v\u00e4rden i Scala", "Functions are first-class values in Scala"), new $c_T2("Funktionsv\u00e4rde vid tom parameterlista: anv\u00e4nd thunk", "Function value with empty parameter list: use 'thunk'"), new $c_T2("Funktionsv\u00e4rden kan vara argument", "Function values can be arguments"), new $c_T2("F\u00e4rdiga grafikmetoder i klassen PixelWindow", "Ready graphical methods in the class PixelWindow"), new $c_T2("F\u00e4rdiga matte-funktioner i paketet scala.math", "Ready math functions in the package scala.math"), new $c_T2("F\u00e5nga undantag i Scala och Java", "Catch exceptions in Scala and Java"), new $c_T2("F\u00f6nstersystem, skrivbordsmilj\u00f6", "Window system, desktop environment"), new $c_T2("F\u00f6rberedelse Lab 1: linux", "Preparation Lab 1: linux"), new $c_T2("F\u00f6rberedelser inf\u00f6r redovisningen", "Preparations for Reporting"), new $c_T2("F\u00f6rdelar med enum j\u00e4mf\u00f6rt med uppr\u00e4kning med heltal", "Advantages of enum compared to enumeration with integers"), new $c_T2("F\u00f6rdjupning: Anv\u00e4nda Java-samlingar i Scala med CollectionConverters", "Deep dive: Using Java Collections in Scala with CollectionConverters"), new $c_T2("F\u00f6rdjupning: Anv\u00e4ndning av hj\u00e4lpkonstruktor", "Deep dive: Using auxiliary constructors"), new $c_T2("F\u00f6rdjupning: Detaljerade regler f\u00f6r override", "Deep dive: Detailed Rules for Override"), new $c_T2("F\u00f6rdjupning: Hj\u00e4lpkonstruktorer i Scala (ovanliga)", "Deep dive: Auxiliary constructors in Scala (uncommon)"), new $c_T2("F\u00f6rdjupning: Implementera equals med match", "Deep dive: Implement equals with match"), new $c_T2("F\u00f6rdjupning: Kontrollerade undantag", "Deep dive: Checked Exceptions"), new $c_T2("F\u00f6rdjupning: Recept i 8 steg f\u00f6r arvss\u00e4ker equals", "Deep dive: 8-step recipe for inheritance-safe equals"), new $c_T2("F\u00f6rdjupning: Skapa generisk Array", "Deep dive: Create a Generic Array"), new $c_T2("F\u00f6rdjupning: Styra synlighet med private[X]", "Deep dive: Controlling visibility with private[X]"), new $c_T2("F\u00f6rdjupning: S\u00e4krare likhetstest i Scala 3", "Deep dive: Safer Equality Tests in Scala 3"), new $c_T2("F\u00f6rdjupning: Unionstyper och typen Matchable", "Deep dive: Union Types and the Type Matchable"), new $c_T2("F\u00f6rdjupning: Varians, kontextparametrar, info om valfri tenta", "Deep dive: Variance, context parameters, info about the optional exam"), new $c_T2("F\u00f6rdjupning: equals som fungerar f\u00f6r finala klasser", "Deep dive: equals that works for final classes"), new $c_T2("F\u00f6rdjupning: groupMap, groupMapReduce", "Deep dive: groupMap, groupMapReduce"), new $c_T2("F\u00f6rdjupning: metoden unapply", "Deep dive: the method unapply"), new $c_T2("F\u00f6rdjupning: override av def med var", "Deep dive: overriding def with var"), new $c_T2("F\u00f6rdjupning: override av var med var", "Deep dive: overriding var with var"), new $c_T2("F\u00f6rdjupning: \u00c4kta funktionsobjekt \u00e4r av funktionstyp", "Deep dive: Genuine function objects have a function type"), new $c_T2("F\u00f6rdjupningsuppgifter; utmaningar", "Advanced tasks; challenges"), new $c_T2("F\u00f6rebygga fel", "Prevent Errors"), new $c_T2("F\u00f6rel\u00e4sningar", "Lectures"), new $c_T2("F\u00f6rhindra felaktiga attributv\u00e4rden med setters", "Prevent invalid attribute values with setters"), new $c_T2("F\u00f6rkortade filnamn", "Short File Names"), new $c_T2("F\u00f6rkortade tilldelningssatser", "Shorthand assignment statements"), new $c_T2("F\u00f6rseglade typer med sealed", "Sealed types with sealed"), new $c_T2("F\u00f6r\u00e4ndring av objektets tillst\u00e5nd", "Change of an object's state"), new $c_T2("F\u00f6r\u00e4ndringsbar m\u00e4ngd", "Mutable set"), new $c_T2("Generera dokumentation", "Generate documentation"), new $c_T2("Generera dokumentation med Scala CLI", "Generate documentation with Scala CLI"), new $c_T2("Generiska klasser (t.ex. ArrayList) med primitiva typer", "Generic classes (e.g., ArrayList) with primitive types"), new $c_T2("Generiska samlingar i Java", "Generic collections in Java"), new $c_T2("Getters och setters", "Getters and setters"), new $c_T2("Getters och setters i Scala", "Getters and setters in Scala"), new $c_T2("Git Reset", "Git Reset"), new $c_T2("Git vs. GitHub: Vad \u00e4r skillnaden?", "Git vs. GitHub: What is the difference?"), new $c_T2("Git-kommandon", "Git commands"), new $c_T2("Git-modellen", "Git model"), new $c_T2("Given kod", "Given code"), new $c_T2("Givna v\u00e4rden + kontextparameter", "Given values + context parameter"), new $c_T2("Grenar (Branches)", "Branches"), new $c_T2("Grundl\u00e4ggande Git-kommandon", "Basic Git Commands"), new $c_T2("Grundl\u00e4ggande byggfunktioner i Scala CLI", "Basic build features in Scala CLI"), new $c_T2("Grundl\u00e4ggande likheter och skillnader Java--Scala", "Basic similarities and differences Java--Scala"), new $c_T2("Grundtyper i Scala", "Basic types in Scala"), new $c_T2("Grundtyper i Scala och primitiva typer Java", "Basic types in Scala and primitive types in Java"), new $c_T2("Grundtypernas omf\u00e5ng", "Range of the basic types"), new $c_T2("Grunduppgifter", "Basic tasks"), new $c_T2("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "Basic tasks; preparation for the lab"), new $c_T2("Grupplaboration", "Group lab assignment"), new $c_T2("Gr\u00e4nssnittet List i Java", "The interface List in Java"), new $c_T2("G\u00e5r det inte lika bra att ha en global variabel?", "Is it not just as good to have a global variable?"), new $c_T2("HIGHSCORE implementerad i Java", "Highscore implemented in Java"), new $c_T2("Hantera undantag som ett v\u00e4rde med Try", "Handle exceptions as a value with Try"), new $c_T2("Hello world", "Hello, world"), new $c_T2("Heltalsaritmetik", "Integer Arithmetic"), new $c_T2("Hexadecimala Tal", "Hexadecimal Numbers"), new $c_T2("Hierarki av samlingstyper i scala.collection v2.13", "Hierarchy of collection types in scala.collection v2.13"), new $c_T2("Hitta felorsaken: debugging (avlusning)", "Find the cause of the error: debugging"), new $c_T2("Hur bidra till kursmaterialet?", "How can you contribute to the course material?"), new $c_T2("Hur fungerar egentligen upprepa i Kojo?", "How does repeat actually work in Kojo?"), new $c_T2("Hur fungerar en dator?", "How does a computer work?"), new $c_T2("Hur f\u00e5 typklassen Parser att funka f\u00f6r fler typer?", "How to make the type class Parser work for more types?"), new $c_T2("Hur f\u00f6rhindra direkt instansiering?", "How to prevent direct instantiation?"), new $c_T2("Hur f\u00f6rhindra subtypning?", "How to prevent subtyping?"), new $c_T2("Hur hantera saknade v\u00e4rden?", "How to handle missing values?"), new $c_T2("Hur hittas felorsaken?", "How is the cause of the error found?"), new $c_T2("Hur indexera i matriser?", "How to Index into Matrices?"), new $c_T2("Hur l\u00e4r du dig?", "How do you learn?"), new $c_T2("Hur l\u00e4sa en stack trace?", "How to read a stack trace?"), new $c_T2("Hur skapa matriser?", "How to create matrices?"), new $c_T2("Hur undvika initialiseringsproblem vid konstruktion?", "How to avoid initialization issues during construction?"), new $c_T2("Huvudprogram i Scala och Java", "Main program in Scala and Java"), new $c_T2("Idiom: Privata variabler med understreck vid krock", "Idiom: Private variables with underscore prefix"), new $c_T2("Implementation av SEQ-COPY i Java med for-sats", "SEQ-COPY in Java with a for statement"), new $c_T2("Implementation av SEQ-COPY med while", "Implementation of SEQ-COPY with while"), new $c_T2("Implementation av sekvensproblem med for-uttryck eller f\u00e4rdiga samlingsmetoder", "Implementation of sequence problems with for expressions or ready-made collection methods"), new $c_T2("Implementation av sekvensproblem med map, filter", "Implementation of sequence problems with map, filter"), new $c_T2("Implementation med generiska funktioner", "Implementation with generic functions"), new $c_T2("Implementation saknas: ???", "Implementation is missing: ???"), new $c_T2("Implementera Polygon", "Implement Polygon"), new $c_T2("Implicita supertyper till dina egna klasser", "Implicit supertypes for your own classes"), new $c_T2("Import", "import"), new $c_T2("Import av alla namn i en viss modul", "Import of all names in a certain module"), new $c_T2("Import av kontextparameter", "Import of context parameter"), new $c_T2("Indexering i en matris", "Indexing in a matrix"), new $c_T2("Indirekt instansiering med fabriksmetoder", "Indirect instantiation with factory methods"), new $c_T2("Ingenting \u00e4r faktiskt n\u00e5gonting i Scala", "``Nothing is actually something in Scala"), new $c_T2("Initieringsfiler", "Initialization files"), new $c_T2("Inkapsling: att d\u00f6lja interna delar", "Encapsulation: hiding internal parts"), new $c_T2("Inmixning", "mixin"), new $c_T2("Inspiration", "Inspiration"), new $c_T2("Inspiration och tips", "Inspiration and tips"), new $c_T2("Installera IntelliJ IDEA", "Install IntelliJ IDEA"), new $c_T2("Installera JDK", "Install JDK"), new $c_T2("Installera Scala", "Install Scala"), new $c_T2("Installera VS Code och Metals", "Install VS Code and Metals"), new $c_T2("Installera git", "Install git"), new $c_T2("Installera sbt", "Install sbt"), new $c_T2("Installera verktyg p\u00e5 din egen dator", "Install tools on your own computer"), new $c_T2("Instansiering med direkt anv\u00e4ndning av new", "Instantiation with direct usage of new"), new $c_T2("Instansprivata klassparametrar", "Instance-private class parameters"), new $c_T2("Instruktioner", "Instructions"), new $c_T2("Instruktionsupps\u00e4ttningsarkitektur (ISA)", "Instruction Set Architecture (ISA)"), new $c_T2("Ins\u00e4ttning/borttagning i kopia av primitiv Array", "Insertion/deletion in copy of primitive Array"), new $c_T2("Ins\u00e4ttningssortering p\u00e5 plats -- implementation", "In-place insertion sorting -- implementation"), new $c_T2("Ins\u00e4ttningssortering p\u00e5 plats -- pseudo-kod", "In-place Insertion Sorting -- pseudocode"), new $c_T2("Integraler, summor", "Integrals, sums"), new $c_T2("Integrerad utvecklingsmilj\u00f6", "Integrated development environment"), new $c_T2("Interaktiv Demonstration", "Interactive Demonstration"), new $c_T2("Intersektionstyp med och-operator", "Intersection type with and-operator"), new $c_T2("Introduktion", "Introduction"), new $c_T2("Introduktion till Git", "Introduction to Git"), new $c_T2("Introduktion till Java", "Introduction to Java"), new $c_T2("Invarians vid f\u00f6r\u00e4ndringsbarhet", "Invariance with Mutability"), new $c_T2("Iterera \u00f6ver element i en sekvens", "Iterate over elements in a sequence"), new $c_T2("Iterera \u00f6ver n\u00e4stlad struktur", "Iterate over nested structure"), new $c_T2("Iterera \u00f6ver n\u00e4stlad struktur: for-sats", "Iterate over nested structure: for statement"), new $c_T2("Jar-filer", "jar-files"), new $c_T2("Java JDK", "Java JDK"), new $c_T2("Java-exempel: Klassen JPerson", "Java example: The class JPerson"), new $c_T2("Javas switch-sats", "Java's switch statement"), new $c_T2("Javas switch-sats med gl\u00f6md break", "Java's switch statement with omitted break"), new $c_T2("Javas switch-sats utan break", "Java's switch statement without break"), new $c_T2("JetBrains IntelliJ IDEA med Scala-plugin", "IntelliJ IDEA by JetBrains with Scala plugin"), new $c_T2("J\u00e4mf\u00f6ra str\u00e4ngar i Java", "Compare strings in Java"), new $c_T2("J\u00e4mf\u00f6ra str\u00e4ngar i Java: exempel", "Comparing strings in Java: example"), new $c_T2("J\u00e4mf\u00f6ra str\u00e4ngar: likhet", "Compare strings: equality"), new $c_T2("J\u00e4mf\u00f6ra str\u00e4ngar: mindre \u00e4n", "Compare strings: ``less than"), new $c_T2("Kasta undantag direkt med primitiva throw", "Throw exceptions directly with the primitive throw"), new $c_T2("Kataloger", "Directories"), new $c_T2("Kataloghantering", "Directory Management"), new $c_T2("Klammerparenteser vid ensam parameter", "Curly braces around a single parameter"), new $c_T2("Klassdeklarationer och instansiering", "Class declarations and instantiation"), new $c_T2("Klassdiagram med UML (Unified Modeling Language)", "Class diagram with UML (Unified Modeling Language)"), new $c_T2("Klasser och datamodellering", "Classes and Data Modeling"), new $c_T2("Klasser, arv och klassparametrar", "Classes, Inheritance, and Class Parameters"), new $c_T2("Kodlagringsplatser p\u00e5 n\u00e4tet", "Online code hosting platforms"), new $c_T2("Kojo", "Kojo"), new $c_T2("Kojo Desktop", "Kojo Desktop"), new $c_T2("Kojo i Webbl\u00e4saren", "Kojo in the Browser"), new $c_T2("Kolla likhet mellan tv\u00e5 heltalsmatriser (uppfinner hjulet)", "Check equality between two integer matrices (reinventing the wheel)"), new $c_T2("Kolla om det passar med match-uttryck", "Checking for a match with match expressions"), new $c_T2("Kolla om det passar med n\u00e4stlade if-uttryck", "Check with nested if expressions"), new $c_T2("Kollektiva extensionsmetoder", "Collective extension methods"), new $c_T2("Kolon vid ensam parameter", "Colon after single parameter"), new $c_T2("Kommandoformat", "Command format"), new $c_T2("Kommandon f\u00f6r filhantering", "File Handling Commands"), new $c_T2("Kommandotolk (shell, skal) och terminal", "Command interpreter (shell) and terminal"), new $c_T2("Kompanjonsobjekt med indirekt instansiering", "Companion object with indirect instantiation"), new $c_T2("Kompilera och k\u00f6r med Scala Command Line Interface", "Compile and run with the Scala Command Line Interface"), new $c_T2("Kompilera om det som \u00e4ndrats vid varje sparning", "Recompile what has changed at each save"), new $c_T2("Kompilera om vid varje \u00e4ndring", "Compile again after each change"), new $c_T2("Kompilera paket", "Compile package"), new $c_T2("Konstruktorm\u00f6nster med case-klasser", "Constructor patterns with case classes"), new $c_T2("Kontextgr\u00e4ns", "Context bound"), new $c_T2("Kontextparameter i snake-labben", "Context parameters in the snake lab"), new $c_T2("Kontinuerlig muntatr\u00e4ning", "Continuous oral exam training"), new $c_T2("Kontravarians", "Contravariance"), new $c_T2("Kontravarians (eng. contravariance)", "Contravariance"), new $c_T2("Kontroll av inneh\u00e5llslikhet mellan n\u00e4stlade arrayer", "Checking structural equality between nested arrays"), new $c_T2("Kontrollera om du har JDK installerat", "Check if you have JDK installed"), new $c_T2("Kontrollfr\u00e5gor", "Control questions"), new $c_T2("Kontrollstrukturer: alternativ och repetition", "Control structures: alternatives and repetition"), new $c_T2("Konvertera mellan olika samlingstyper", "Convert between different collection types"), new $c_T2("Kort teori om maskinkod", "Short theory on machine code"), new $c_T2("Kovarians (eng. covariance)", "Covariance"), new $c_T2("Krav", "Requirements"), new $c_T2("Kursens arkitektur", "Course Architecture"), new $c_T2("Kursmoment \u2014 varf\u00f6r?", "Course components \u2014 why?"), new $c_T2("K\u00e4nnetecken f\u00f6r Unix", "Characteristics of Unix"), new $c_T2("K\u00f6ra program + kodbibliotek med Scala CLI", "Run programs + libraries with Scala CLI"), new $c_T2("K\u00f6ra program i VS Code", "Run programs in VS Code"), new $c_T2("K\u00f6rtidstyp vid inmixning", "Runtime type at mixin"), new $c_T2("Laboration -- c3pu", "Lab -- c3pu"), new $c_T2("Laborationer", "Labs"), new $c_T2("Lata variabler med f\u00f6rdr\u00f6jd initialisering", "Lazy variables with delayed initialization"), new $c_T2("Likhet och case-klasser", "Equality and Case Classes"), new $c_T2("Linj\u00e4rs\u00f6kning: hitta index f\u00f6r elementet x", "Linear search algorithm: find the index for element x"), new $c_T2("Linux och GNU", "Linux and GNU"), new $c_T2("Listor", "Lists"), new $c_T2("Litteraler", "Literals"), new $c_T2("Local vs remote: commit och push", "Local vs Remote: commit and push"), new $c_T2("Local vs remote: fetch och merge", "Local vs Remote: fetch and merge"), new $c_T2("Logiska uttryck", "Logical expressions"), new $c_T2("Lokal import-deklaration", "Local import declaration"), new $c_T2("Lokala funktioner", "Local functions"), new $c_T2("Loopa genom argumenten i ett Java-huvudprogram", "Loop through the arguments in a Java main program"), new $c_T2("Loopa genom elementen i en vektor", "Loop through the elements in a vector"), new $c_T2("Loopa genom en samling med en while-sats", "Loop through a collection with a while statement"), new $c_T2("Loopa med Range", "Loop with Range"), new $c_T2("Loopa med Range skapad med to", "Loop with a Range created with to"), new $c_T2("Loopa med rekursion", "Loop with recursion"), new $c_T2("L\u00e4gg till i b\u00f6rjan och i slutet av en sekvens", "Add at the beginning and end of a sequence"), new $c_T2("L\u00e4gg till metoder i efterhand med extension", "Add methods later with extension"), new $c_T2("L\u00e4mna det \u00f6ppet: anv\u00e4nd Seq", "Leave it open: use Seq"), new $c_T2("L\u00e4sa text fr\u00e5n fil och webbsida", "Reading text from a file and webpage"), new $c_T2("L\u00f6pande text", "Running text"), new $c_T2("L\u00f6sning ArrayList: implementera metoden hasVertex", "Solution ArrayList: implement the hasVertex method"), new $c_T2("L\u00f6sning: F\u00f6r\u00e4ndringsbar lokalt, returnera of\u00f6r\u00e4nderlig", "Solution: Mutable local, return immutable"), new $c_T2("L\u00f6sning: Multimap", "Solution: Multimap"), new $c_T2("L\u00f6sning: klassen Person", "Solution: the class Person"), new $c_T2("L\u00f6sningar till \u00f6vningarna", "Solutions to Exercises"), new $c_T2("MUNTLIGT PROV", "ORAL EXAM"), new $c_T2("Mall f\u00f6r funktionsdefinitioner", "Template for function definitions"), new $c_T2("Maskininstruktioner", "Machine instructions"), new $c_T2("Maskinkod -- definition och egenskaper", "Machine code -- definition and properties"), new $c_T2("Maskinkod vs. H\u00f6gniv\u00e5spr\u00e5k", "Machine code vs. High-level languages"), new $c_T2("Matchning med eller-m\u00f6nster", "Matching with or-patterns"), new $c_T2("Matchning med gard", "Matching with guard"), new $c_T2("Matchning med typade m\u00f6nster", "Matching with Typed Patterns"), new $c_T2("Matchning med variabelm\u00f6nster", "Matching with variable pattern"), new $c_T2("Matchning p\u00e5 tupler", "Matching on Tuples"), new $c_T2("Matematiska formler", "Mathematical formulas"), new $c_T2("Matris med v\u00e4rden av typen Short", "Matrix with values of type Short"), new $c_T2("Matriser, parenteser", "matrices, parentheses"), new $c_T2("Medlemmar i singelobjekt \u00e4r statiskt allokerade", "Members in a singleton object are statically allocated"), new $c_T2("Medlemmar som bara beh\u00f6vs i en enda upplaga", "Members that are needed in only a single copy"), new $c_T2("Medlemmar, arv och \u00f6verskuggning", "Members, Inheritance, and Overriding"), new $c_T2("Mer om Kojo", "More about Kojo"), new $c_T2("Mer om varians f\u00f6r den nyfikne", "More on variance for the curious"), new $c_T2("Mer specifika samlingstyper i scala.collection", "More specific collection types in scala.collection"), new $c_T2("Merge-situationer", "Merging situations"), new $c_T2("Mergekonflikt", "Merge conflict"), new $c_T2("Metoden iterator ger en eng\u00e5ngs-iterator", "The method iterator gives a ``single-use iterator"), new $c_T2("Metoden sliding", "Method sliding"), new $c_T2("Metoderna zipWithIndex, groupBy", "The methods zipWithIndex and groupBy"), new $c_T2("Minne i datorer", "Memory in computers"), new $c_T2("Modul", "Module"), new $c_T2("Motsvarande JPerson i Scala", "Corresponding JPerson in Scala"), new $c_T2("Multipla parameterlistor", "Multiple parameter lists"), new $c_T2("Muntligt prov", "Oral exam"), new $c_T2("Mysteriet med de f\u00f6rsvunna elementen", "The Mystery of the Missing Elements"), new $c_T2("M\u00e4ngder och tabeller, versionshantering", "Sets and Tables, Version Control"), new $c_T2("M\u00e5nga nyheter i senare Java-versioner", "Many new features in later Java versions"), new $c_T2("M\u00f6nster och felhantering", "Patterns and Error Handling"), new $c_T2("M\u00f6nster p\u00e5 andra st\u00e4llen \u00e4n i match", "Patterns elsewhere than in match"), new $c_T2("M\u00f6nsterdelar och variabelt antal argument", "Patterns and variable number of arguments"), new $c_T2("M\u00f6nstermatcha enumeration", "Pattern match on enumeration"), new $c_T2("M\u00f6nstermatchning och f\u00f6rseglade typer", "Pattern Matching and Sealed Types"), new $c_T2("M\u00f6nstermatchning och uppr\u00e4kning med case-objekt", "Pattern matching and enumeration with case objects"), new $c_T2("Namn i block blir lokala", "Name in a block becomes local"), new $c_T2("Namnbyte vid import", "Renaming on import"), new $c_T2("Namnet p\u00e5 kontextparametrar kan utel\u00e4mnas", "The names of context parameters can be omitted"), new $c_T2("Namnrymd och skuggning", "Namespace and Shadowing"), new $c_T2("N\u00e4r anv\u00e4nda vilken slags varians?", "When to use which variance?"), new $c_T2("N\u00e4r uppt\u00e4cks fel?", "When are errors discovered?"), new $c_T2("N\u00e4stlade for-uttryck", "Nested for-expressions"), new $c_T2("N\u00e4stlade map-uttryck", "Nested map expressions"), new $c_T2("N\u00e4stlade och generiska strukturer", "Nested and Generic Structures"), new $c_T2("N\u00e5gra anv\u00e4ndbara metoder p\u00e5 samlingar", "Some useful methods on collections"), new $c_T2("N\u00e5gra anv\u00e4ndbara samlingsmetoder vid implementation av sekvensalgoritmer", "Some useful collection methods for implementing sequence algorithms"), new $c_T2("N\u00e5gra konstigheter med Array", "Some Oddities with Array"), new $c_T2("N\u00e5gra of\u00f6r\u00e4nderliga och f\u00f6r\u00e4ndringsbara sekvenssamlingar", "Some immutable and mutable sequence collections"), new $c_T2("N\u00e5gra olika s\u00e4tt att skapa f\u00f6r\u00e4ndringsbara matriser", "Several ways to create mutable matrices"), new $c_T2("N\u00e5gra saker som finns i Java men inte i Scala", "Some things that exist in Java but not in Scala"), new $c_T2("N\u00e5gra saker som finns i Scala men inte i Java (\u00e4nnu...)", "Some things that exist in Scala but not in Java (yet...)"), new $c_T2("N\u00e5gra samlingar i scala.collection", "Some collections in scala.collection"), new $c_T2("N\u00e5gra samlingsmetoder som ger en Option, svar", "Some collection methods that give a Option, response"), new $c_T2("N\u00e5gra samlingsmetoder som ger en Option, \u00f6vning", "Some collection methods that give a Option, exercise"), new $c_T2("N\u00e5gra smidiga metoder p\u00e5 Option", "Some handy methods for Option"), new $c_T2("N\u00e5gra viktiga operationer p\u00e5 ArrayList<E>", "Some important operations on ArrayList<E>"), new $c_T2("N\u00e5gra viktiga terminalkommando", "Some important terminal commands"), new $c_T2("Objekt och inkapsling", "Objects and Encapsulation"), new $c_T2("Obligatoriska design-krav", "Mandatory design requirements"), new $c_T2("Obligatoriska funktionella krav", "Mandatory functional requirements"), new $c_T2("Obligatoriska krav", "Mandatory requirements"), new $c_T2("Obligatoriska uppgifter", "Required assignments"), new $c_T2("Of\u00f6r\u00e4nderlig eller f\u00f6r\u00e4ndringsbar?", "Immutable or mutable?"), new $c_T2("Of\u00f6r\u00e4nderlig m\u00e4ngd", "Immutable set"), new $c_T2("Of\u00f6r\u00e4nderlig nyckel-v\u00e4rde-tabell", "Immutable key-value table"), new $c_T2("Olika programmeringsparadigm", "Different programming paradigms"), new $c_T2("Olika sorters fel", "Different types of errors"), new $c_T2("Olika sorters fel?", "Different types of errors?"), new $c_T2("Olika strukturer f\u00f6r att hantera data", "Different structures for handling data"), new $c_T2("Olika s\u00e4tt att allokera objekt", "Different ways to allocate objects"), new $c_T2("Olika s\u00e4tt att begr\u00e4nsa generiska typer", "Different ways to constrain generic types"), new $c_T2("Om ArrayList i Java", "About ArrayList in Java"), new $c_T2("Om din avslutande projektuppgift", "About your final project assignment"), new $c_T2("Om ditt l\u00e4rande", "About your learning"), new $c_T2("Omgivningar", "Environments"), new $c_T2("Operativsystem", "Operating System"), new $c_T2("Option f\u00f6r hantering av ev. saknade v\u00e4rden", "Option for handling possible missing values"), new $c_T2("Optioner som anv\u00e4ndningsdirektiv i magiska kommentarer", "Options as usage directives in 'magic' comments"), new $c_T2("Ordbehandling: Wysiwyg vs. LaTeX", "Word Processing: Wysiwyg vs. LaTeX"), new $c_T2("Orsaka undantag indirekt med require och assert", "Raise exceptions indirectly with require and assert"), new $c_T2("PROJEKT", "PROJECT"), new $c_T2("Paket", "package"), new $c_T2("Paket i REPL", "Packages in REPL"), new $c_T2("Paketering av exekverbar fil med Scala CLI", "Packaging of executable file with Scala CLI"), new $c_T2("Parameter och argument", "Parameters and Arguments"), new $c_T2("Partiella funktioner och metoden collect", "Partial functions and method collect"), new $c_T2("Placera gemensamma delar i bastypen", "Place common parts in the base type"), new $c_T2("Platsh\u00e5llarsyntax f\u00f6r anonyma funktioner", "Placeholder syntax for anonymous functions"), new $c_T2("Plocka is\u00e4r ett objekt i sina best\u00e5ndsdelar med m\u00f6nster", "Separate an object into its components with patterns"), new $c_T2("Plocka is\u00e4r samlingar med djupa m\u00f6nster", "Split collections with deep patterns"), new $c_T2("Polygon med ArrayList i Java", "Polygon with ArrayList in Java"), new $c_T2("Polygon med ArrayList: iterera \u00f6ver alla h\u00f6rnpunkter i draw med foreach-sats", "Polygon with ArrayList: iterate over all vertices in draw using a foreach statement"), new $c_T2("Polygon med ArrayList: iterera \u00f6ver alla h\u00f6rnpunkter i draw med indexering", "Polygon with ArrayList: iterate over all vertices in draw with indexing"), new $c_T2("Polygon med ArrayList: metoderna blir enklare", "Polygon with ArrayList: the methods become simpler"), new $c_T2("Polygon med primitiv array i Java: stoppa in mitt i p\u00e5 angiven plats", "Polygon with primitive array in Java: insert at a specified position"), new $c_T2("Polygon med primitiv array i Java: stoppa in sist och vid behov skapa mer plats", "Polygon with primitive array in Java: add at the end and as needed create more space"), new $c_T2("Predikat, med och utan namn", "Predicate, with and without name"), new $c_T2("Primitiva try-catch-uttryck", "Primitive try-catch expressions"), new $c_T2("Principen om enhetlig access", "The Principle of Uniform Access"), new $c_T2("Prioritetsordning vid framkallning av givna v\u00e4rden", "Priority ordering when invoking given values"), new $c_T2("Problem med initialisering av attribut vid konstruktion", "Problem with initialization of attribute during construction"), new $c_T2("Probleml\u00f6sning: nedbrytning i abstraktioner som kan kombineras", "Problem-solving: breaking down into abstractions that can be combined"), new $c_T2("Procedurer", "Procedures"), new $c_T2("Processer", "Processes"), new $c_T2("Program, kontrollstrukturer, maskinkod", "Program, control structures, machine code"), new $c_T2("Programlistor", "Program Lists"), new $c_T2("Programlistor med listings", "Program lists with listings"), new $c_T2("Programmeringsparadigm", "Programming paradigm"), new $c_T2("Progression", "Progression"), new $c_T2("Projektuppgift", "Project assignment"), new $c_T2("Projektuppgifter", "Project assignments"), new $c_T2("Protected ger synlighet begr\u00e4nsad till subtyper", "Protected visibility is limited to subtypes"), new $c_T2("Pseudo-kod f\u00f6r SEQ-INSERT-COPY", "Pseudocode for SEQ-INSERT-COPY"), new $c_T2("Punktnotation och operatornotation", "Dot notation and operator notation"), new $c_T2("Punktnotation, tillst\u00e5ndsf\u00f6r\u00e4ndring med tilldelning", "Dot notation, state change with assignment"), new $c_T2("REPETITION", "REVIEW"), new $c_T2("Rebase", "Rebase"), new $c_T2("Redovisning av grupplabb", "Submission of group lab assignment"), new $c_T2("Referens saknas: null", "Reference missing: null"), new $c_T2("Referensen this", "Reference this"), new $c_T2("Referenslikhet eller inneh\u00e5llslikhet i Scala och Java", "Reference equality or structural equality in Scala and Java"), new $c_T2("Referenslikhet eller inneh\u00e5llslikhet?", "Reference equality or structural equality?"), new $c_T2("Referenslikhet och egna klasser", "Reference Equality and Your Own Classes"), new $c_T2("Registrering", "Registering"), new $c_T2("Registrering av t\u00e4rningskast i Array", "Registering dice rolls in Array"), new $c_T2("Regler f\u00f6r identifierare", "Rules for Identifiers"), new $c_T2("Regler f\u00f6r \u00f6verskuggning i Java", "Rules for Overriding in Java"), new $c_T2("Rekommenderad l\u00e4sning", "Recommended reading"), new $c_T2("Rekursiva datastrukturer", "Recursive data structures"), new $c_T2("Rekursiva funktioner", "Recursive functions"), new $c_T2("Remote", "Remote"), new $c_T2("Repetera m\u00e5nga satser", "Repeating many statements"), new $c_T2("Repeterade parametrar blir sekvens", "Repeated parameters become a sequence"), new $c_T2("Repetition och tentatips", "Review and Exam Tips"), new $c_T2("Repetition: Den primitiva typen Array i JVM", "Revisiting: The primitive type Array in JVM"), new $c_T2("Repetition: Vad \u00e4r en sekvens?", "Revisiting: What is a sequence?"), new $c_T2("Repetition: default-argument", "Revisiting: default argument"), new $c_T2("Repetition: uppdelade parameterlistor", "Revisiting: split parameter lists"), new $c_T2("Resurstider", "Help Sessions"), new $c_T2("Rubriker", "Headings"), new $c_T2("Samarbetsgrupper", "Collaboration Groups"), new $c_T2("Samarbetskontrakt", "Collaboration Contract"), new $c_T2("Samlingen Range h\u00e5ller reda p\u00e5 intervall", "The collection Range keeps track of intervals"), new $c_T2("Sammanfattning case-klass-godis", "Summary of case-class candy"), new $c_T2("Sammanhanget \u00e4r avg\u00f6rande n\u00e4r du kodar!", "The context is crucial when you code!"), new $c_T2("Scala", "Scala"), new $c_T2("Scala Build Tool sbt", "Scala Build Tool sbt"), new $c_T2("Scala Command Line Interface (CLI)", "Scala Command Line Interface (CLI)"), new $c_T2("Scala Command Line Interface scala-cli", "Scala Command Line Interface scala-cli"), new $c_T2("Scala Read-Evaluate-Print-Loop (REPL)", "Scala Read-Evaluate-Print-Loop (REPL)"), new $c_T2("Scala-2-syntax f\u00f6r kontrollstrukturer fungerar i Scala 3", "Scala-2 syntax for control structures works in Scala 3"), new $c_T2("Scalas case-klass-godis finns inte i Java", "Scala's 'case class-candy' doesn't exist in Java"), new $c_T2("Scalas typhierarki", "Scala type hierarchy"), new $c_T2("Scanna filer och str\u00e4ngar med java.util.Scanner", "Scan files and strings with java.util.Scanner"), new $c_T2("Sekvenser och enumerationer, typs\u00e4ttning", "Sequences and enumerations, typesetting"), new $c_T2("Sekvenssamling som argument till repeterade parametrar", "Sequence collection as argument to repeated parameters"), new $c_T2("Serialisering i modulen introprog.IO", "Serialization in the module introprog.IO"), new $c_T2("Serialisering och deserialisering", "Serialization and Deserialization"), new $c_T2("Singelobjekt j\u00e4mf\u00f6rt med klass", "Singleton object compared to class"), new $c_T2("Singelobjekt \u00e4r lata", "Singleton objects are lazy"), new $c_T2("Skapa din egen kontrollstruktur", "Create your own control structure"), new $c_T2("Skapa dokumentation", "Create documentation"), new $c_T2("Skapa egen najs toString", "Write your own nice toString"), new $c_T2("Skapa en gemensam bastyp med arv", "Create a common base type with inheritance"), new $c_T2("Skapa en gemensam bastyp med trait och extends", "Create a common base type with trait and extends"), new $c_T2("Skapa l\u00f6sningar p\u00e5 sekvensproblem fr\u00e5n grunden", "Create solutions to sequence problems from scratch"), new $c_T2("Skapa ny sekvenssamling eller \u00e4ndra p\u00e5 plats?", "Create a new sequence collection or modify in place?"), new $c_T2("Skapa webb-appar med ScalaJS", "Create web apps with ScalaJS"), new $c_T2("Skriva dokumentationskommentarer", "Writing documentation comments"), new $c_T2("Slumptalsfr\u00f6: f\u00e5 samma slumptal varje g\u00e5ng", "Random seed: get the same random numbers every time"), new $c_T2("Sortera samlingar med given ordning", "Sort collections with the given ordering"), new $c_T2("Sortera samlingar med \u00e4nnu smidigare given ordning", "Sort collections with even more convenient given ordering"), new $c_T2("Sortera till ny samling med godtyckligt ordningspredikat", "Sort a new collection with any ordering predicate"), new $c_T2("Sortera till ny vektor med ins\u00e4ttningssortering: implementation", "Sort the new vector with insertion sorting: implementation"), new $c_T2("Sortera till ny vektor med ins\u00e4ttningssortering: pseudo-kod", "Perform sorting into a new vector with insertion sorting: pseudo-code"), new $c_T2("Sortering", "Sorting"), new $c_T2("Specialregler f\u00f6r wrapper-klasser", "Special rules for wrapper classes"), new $c_T2("Specialtecken", "Special characters"), new $c_T2("Speciella metoder p\u00e5 f\u00f6r\u00e4ndringsbar m\u00e4ngd", "Mutable special methods on set"), new $c_T2("Speciella metoder p\u00e5 f\u00f6r\u00e4ndringsbar tabell", "Mutable Table with Special Methods"), new $c_T2("Statisk och dynamisk typ", "Static and Dynamic Typing"), new $c_T2("Statiska medlemmar i Java", "Static members in Java"), new $c_T2("Stegade funktioner, Curry-funktioner", "Curried functions"), new $c_T2("Stora/sm\u00e5 begynnelsebokst\u00e4ver vid matchning", "Case sensitivity in matching"), new $c_T2("Styra anv\u00e4ndningen av infixa alfanumeriska operatorer", "Control the usage of infix alphanumeric operators"), new $c_T2("Subtypspolymorfism och dynamisk bindning", "Subtype Polymorphism and Dynamic Binding"), new $c_T2("Svenska eller engelska?", "Swedish or English?"), new $c_T2("Symboler, index", "Symbols, indices"), new $c_T2("Syntax f\u00f6r Array i Scala och Java", "Syntax for Array in Scala and Java"), new $c_T2("Syntax f\u00f6r match-uttryck", "Syntax for match expressions"), new $c_T2("Syntax f\u00f6r variabeldeklaration i Scala och Java", "Syntax for variable declaration in Scala and Java"), new $c_T2("S\u00f6kning", "Search"), new $c_T2("Tabeller", "Tables"), new $c_T2("Teori", "Theory"), new $c_T2("Teori datorer och datoranv\u00e4ndning: maskinkod", "Theory of computers and computing: machine code"), new $c_T2("Teori datorer och datoranv\u00e4ndning: operativsystem", "Theory of computers and computing: operating systems"), new $c_T2("Teori datorer och datoranv\u00e4ndning: typs\u00e4ttning", "Theory computers and computer usage: typesetting"), new $c_T2("Teori datorer och datoranv\u00e4ndning: versionshantering", "Theory of computers and computing: version control"), new $c_T2("Teori programmering: introduktion", "Programming theory: introduction"), new $c_T2("Teori programmering: kontrollstrukturer", "Programming theory: control structures"), new $c_T2("Teori programmering: m\u00e4ngder och tabeller", "Programming theory: sets and tables"), new $c_T2("Teori programmering: n\u00e4stlade och generiska strukturer", "Programming theory: nested and generic structures"), new $c_T2("Terminalf\u00f6nster", "Terminal window"), new $c_T2("Terminologi och nyckelord vid arv", "Terminology and Key Terms for Inheritance"), new $c_T2("Testa Java i jshell", "Test Java in jshell"), new $c_T2("Tilldelningssatser \u00e4r inte matematisk likhet", "Assignment statements are not mathematical equality"), new $c_T2("Tillst\u00e5nds\u00e4ndring", "State Change"), new $c_T2("Tips", "Tips"), new $c_T2("Tips f\u00f6r att komma ig\u00e5ng", "Tips for Getting Started"), new $c_T2("Tips och f\u00f6rslag", "Tips and Suggestions"), new $c_T2("Tips och trix med scala i terminalen", "Tips and tricks with scala in the terminal"), new $c_T2("Trait eller abstrakt klass?", "Trait or abstract class?"), new $c_T2("Transparenta typer", "Transparent Types"), new $c_T2("Tupler som parametrar och returv\u00e4rde.", "Tuples as parameters and return values."), new $c_T2("Typ-alias f\u00f6r att abstrahera typnamn", "Type alias for abstracting type names"), new $c_T2("Typalias f\u00f6r att abstrahera typnamn", "Type alias for abstracting type names"), new $c_T2("Typer av versionshanteringssystem (1/2)", "Types of version control systems (1/2)"), new $c_T2("Typer av versionshanteringssystem (2/2)", "Types of version control systems (2/2)"), new $c_T2("Typisk utformning av Java-klass", "Typical Java-class formulation"), new $c_T2("Typjoker: gr\u00e4nsl\u00f6sa typer", "Type wildcard: unbounded types"), new $c_T2("Typparameter, generisk struktur, typkonstruktor", "Type parameter, generic structure, type constructor"), new $c_T2("Typs\u00e4kra argument till ett program med @main", "Type-safe arguments to a program with @main"), new $c_T2("Typtest och typkonvertering", "Type testing and type conversion"), new $c_T2("Typunioner med eller-operator", "Union types with or-operator"), new $c_T2("Undvik undantag om det g\u00e5r", "Avoid exceptions if possible"), new $c_T2("Undvika kodduplicering med hj\u00e4lp av arv", "Avoid code duplication by using inheritance"), new $c_T2("Unix historia", "Unix history"), new $c_T2("Unix-shellalternativ f\u00f6r Windows-anv\u00e4ndare", "Unix shell alternatives for Windows users"), new $c_T2("Uppdaterad sekvens med kraftfulla metoden patch", "Updated sequence with powerful method patch"), new $c_T2("Uppdatering av en f\u00f6r\u00e4ndringsbar n\u00e4stlad struktur", "Updating a mutable nested structure"), new $c_T2("Uppdatering av en of\u00f6r\u00e4nderlig n\u00e4stlad struktur", "Updating an immutable nested structure"), new $c_T2("Uppgifter om s\u00f6kning och sortering", "Tasks on search and sorting"), new $c_T2("Uppgifter om tr\u00e5dar och j\u00e4ml\u00f6pande exekvering", "Tasks on threads and parallel execution"), new $c_T2("Uttryck", "Expression"), new $c_T2("Uttryck eller sats?", "Expression or statement?"), new $c_T2("Utvecklingscykeln", "Development Cycle"), new $c_T2("Utvecklingsverktyg", "Development tools"), new $c_T2("Vad anv\u00e4nds en trait till?", "What is a trait used for?"), new $c_T2("Vad beh\u00f6vs f\u00f6r att kunna bidra?", "What is needed to be able to contribute?"), new $c_T2("Vad best\u00e5r ett program av?", "What does a program consist of?"), new $c_T2("Vad g\u00f6r ett byggverktyg?", "What does a build tool do?"), new $c_T2("Vad g\u00f6r ett dokumentationsverktyg?", "What does a documentation tool do?"), new $c_T2("Vad l\u00e4r du dig?", "What do you learn?"), new $c_T2("Vad rymmer sk\u00f6ldpaddan i Kojo i sitt tillst\u00e5nd?", "What does the turtle in Kojo hold in its state?"), new $c_T2("Vad \u00e4r Kojo?", "What is Kojo?"), new $c_T2("Vad \u00e4r abstraktion?", "What is abstraction?"), new $c_T2("Vad \u00e4r arv?", "What is inheritance?"), new $c_T2("Vad \u00e4r c3pu?", "What is c3pu?"), new $c_T2("Vad \u00e4r classpath?", "What is classpath ?"), new $c_T2("Vad \u00e4r debugging?", "What is debugging?"), new $c_T2("Vad \u00e4r egentligen ett kommando?", "What is a command actually?"), new $c_T2("Vad \u00e4r en Array?", "What is a Array?"), new $c_T2("Vad \u00e4r en Commit?", "What is a Commit?"), new $c_T2("Vad \u00e4r en algebraisk datatyp?", "What is an algebraic data type?"), new $c_T2("Vad \u00e4r en algoritm?", "What is an algorithm?"), new $c_T2("Vad \u00e4r en bugg?", "What is a bug?"), new $c_T2("Vad \u00e4r en datastruktur?", "What is a data structure?"), new $c_T2("Vad \u00e4r en dator?", "What is a computer?"), new $c_T2("Vad \u00e4r en editor?", "What is an editor?"), new $c_T2("Vad \u00e4r en integrerad utvecklingsmilj\u00f6?", "What is an integrated development environment?"), new $c_T2("Vad \u00e4r en jar-fil?", "What is a jar file?"), new $c_T2("Vad \u00e4r en klass?", "What is a class?"), new $c_T2("Vad \u00e4r en kompilator?", "What is a compiler?"), new $c_T2("Vad \u00e4r en konstruktor?", "What is a constructor?"), new $c_T2("Vad \u00e4r en kontrollstruktur?", "What is a control structure?"), new $c_T2("Vad \u00e4r en matris?", "What is a matrix?"), new $c_T2("Vad \u00e4r en m\u00e4ngd?", "What is a set?"), new $c_T2("Vad \u00e4r en nyckel-v\u00e4rde-tabell?", "What is a key-value table?"), new $c_T2("Vad \u00e4r en path/s\u00f6kv\u00e4g?", "What is a path/pathway?"), new $c_T2("Vad \u00e4r en sekvens?", "What is a sequence?"), new $c_T2("Vad \u00e4r en sekvensalgoritm?", "What is a sequence algorithm?"), new $c_T2("Vad \u00e4r en stack trace?", "What is a stack trace?"), new $c_T2("Vad \u00e4r en trait?", "What is a trait?"), new $c_T2("Vad \u00e4r en tupel?", "What is a tuple?"), new $c_T2("Vad \u00e4r en typparameter?", "What is a type parameter?"), new $c_T2("Vad \u00e4r en vektor?", "What is a vector?"), new $c_T2("Vad \u00e4r ett block?", "What is a block?"), new $c_T2("Vad \u00e4r ett bra api?", "What is a good API?"), new $c_T2("Vad \u00e4r ett objekt?", "What is an object?"), new $c_T2("Vad \u00e4r ett singelobjekt?", "What is a singleton object?"), new $c_T2("Vad \u00e4r ett terminalf\u00f6nster?", "What is a terminal window?"), new $c_T2("Vad \u00e4r ett undantag (eng. exception)?", "What is an exception?"), new $c_T2("Vad \u00e4r f\u00f6rdelen med egentyper i st\u00e4llet f\u00f6r arv?", "What is the advantage of self-types instead of inheritance?"), new $c_T2("Vad \u00e4r matchning?", "What is matching?"), new $c_T2("Vad \u00e4r programmering?", "What is programming?"), new $c_T2("Vad \u00e4r skillnaden mellan val, var, def, lazy val?", "What is the difference between val, var, def, lazy val?"), new $c_T2("Vad \u00e4r varians?", "What is variance?"), new $c_T2("Vad \u00e4r versionshantering?", "What is version control?"), new $c_T2("Valbara krav -- varje person ska v\u00e4lja minst ett", "Optional requirements -- each person must choose at least one"), new $c_T2("Valbara krav -- v\u00e4lj minst ett", "Optional requirements -- choose at least one"), new $c_T2("Valfri tentamen", "Optional written exam"), new $c_T2("Valfria uppgifter", "Optional tasks"), new $c_T2("Vanlig merge -- skapar en merge commit", "Normal merge -- creates a merge commit"), new $c_T2("Vanliga sekvensproblem som funktionshuvuden", "Common sequence problems as function headers"), new $c_T2("Varf\u00f6r abstraktion?", "Why abstraction?"), new $c_T2("Varf\u00f6r beh\u00f6vs arv?", "Why is inheritance needed?"), new $c_T2("Varf\u00f6r beh\u00f6vs varians?", "Why is variance needed?"), new $c_T2("Varf\u00f6r grenar (branches)?", "Why branches?"), new $c_T2("Varf\u00f6r kan kodduplicering orsaka problem?", "Why can code duplication cause problems?"), new $c_T2("Varf\u00f6r syns inte gemensam medlem i en typunion?", "Why doesn't a common member appear in a type union?"), new $c_T2("Variabeldeklaration och tilldelningssats", "Variable declaration and assignment statement"), new $c_T2("Variabler", "Variables"), new $c_T2("Variabler som \u00e4ndrar v\u00e4rden kan vara knepiga", "Variables that change values can be tricky"), new $c_T2("Variansproblem -- tack kompilatorn!", "Variance problem -- thanks to the compiler!"), new $c_T2("Veckans labb: life", "Week's lab: life"), new $c_T2("Veckans laboration", "Week's lab"), new $c_T2("Vecko\u00f6versikt", "Weekly overview"), new $c_T2("Versionshantering och kodlagring", "Version control and code storage"), new $c_T2("Versionshanteringssystem", "Version control system"), new $c_T2("Versionshanteringsverktyget Git", "Version control tool Git"), new $c_T2("Vilka problem kan uppst\u00e5?", "What problems can arise?"), new $c_T2("Vilka v\u00e4rden har attribut medan konstruktion p\u00e5g\u00e5r?", "What values does the attribute have during construction?"), new $c_T2("Vilken sekvenssamling ska jag v\u00e4lja?", "Which sequence collection should I choose?"), new $c_T2("Villkorsuttryck i Java", "Conditional expressions in Java"), new $c_T2("Virtuell maskin (VM) == abstrakt h\u00e5rdvara", "Virtual machine (VM) == abstract hardware"), new $c_T2("Visual Studio Code med till\u00e4gget Scala Metals", "Visual Studio Code with the Scala Metals extension"), new $c_T2("V\u00e4lj editor", "Choose editor"), new $c_T2("V\u00e4lkommen till Datorer och datoranv\u00e4ndning (dod)", "Welcome to Computers and Computer Usage (dod)"), new $c_T2("V\u00e4rdeanrop och namnanrop", "Call by Value and Call by Name"), new $c_T2("Wrapper-klassen Integer", "The wrapper class Integer"), new $c_T2("Wrapper-klasser i java.lang", "Wrapper classes in java.lang"), new $c_T2("bash-finesser 1", "bash tricks 1"), new $c_T2("bash-finesser 2", "bash tricks 2"), new $c_T2("scaladoc", "scala doc"), new $c_T2("\u00c4kta funktioner", "Pure functions"), new $c_T2("\u00c4ndra p\u00e5 plats i f\u00f6r\u00e4ndringsbar samling", "Modify in place in a mutable collection"), new $c_T2("\u00c4ndra textens utseende", "Change the text appearance"), new $c_T2("\u00c4nnu smidigare typklass med extensionsmetod", "More convenient type class with extension method"), new $c_T2("\u00c5tg\u00e4rda fel", "Fix error"), new $c_T2("\u00d6ka eller minska avst\u00e5nd", "Increase or decrease distance"), new $c_T2("\u00d6ppen klass signalerar uppmuntrad subtypning", "Open class signals encouragement for subclassing"), new $c_T2("\u00d6ppen k\u00e4llkod p\u00e5 Maven Central", "Open source on Maven Central"), new $c_T2("\u00d6versikt av kursens avslutning", "Overview of the course conclusion"), new $c_T2("\u00d6vning ArrayList: implementera metoden hasVertex", "Exercise ArrayList: implement the hasVertex method"), new $c_T2("\u00d6vning ArrayList: new och add", "Exercise ArrayList: new and add"), new $c_T2("\u00d6vning expressions och labb kojo", "Practice expressions and lab kojo"), new $c_T2("\u00d6vning scalajava och labb javatext", "Practice scalajava and lab javatext"), new $c_T2("\u00d6vning: F\u00f6r\u00e4ndringsbar lokalt, returnera of\u00f6r\u00e4nderlig", "Exercise: Mutable Local, Return Immutable"), new $c_T2("\u00d6vning: Implementera en Multimap", "Exercise: Implement a Multimap"), new $c_T2("\u00d6vning: Klassen Complex", "Exercise: The class Complex"), new $c_T2("\u00d6vning: Multimap", "Exercise: Multimap"), new $c_T2("\u00d6vning: en klass som representerar en person", "Exercise: a class that represents a person"), new $c_T2("\u00d6vning: en l\u00e4skig mutant", "Exercise: a scary mutant"), new $c_T2("\u00d6vning: primitiva versus inpackade typer", "Exercise: Primitive Versus Wrapped Types"), new $c_T2("\u00d6vningar", "Exercises"), new $c_T2("\u00d6vningsexempel: Yatzy", "Exercise Example: Yahtzee"), new $c_T2("\u00d6vre och undre typgr\u00e4ns", "Upper and lower type bound")]))));
+    this.mF = true;
   }
-  return this.mD;
+  return this.mE;
 });
 var $d_Lshared_heading$minustranslate$minusGENERATED$package$ = new $TypeData().i($c_Lshared_heading$minustranslate$minusGENERATED$package$, "shared.heading$minustranslate$minusGENERATED$package$", ({
   hH: 1
@@ -5837,8 +5837,8 @@ function $m_Lshared_heading$minustranslate$minusGENERATED$package$() {
 }
 /** @constructor */
 function $c_Lshared_headings$minusEn$minusGENERATED$package$() {
-  this.mF = null;
-  this.mG = false;
+  this.mG = null;
+  this.mH = false;
 }
 $p = $c_Lshared_headings$minusEn$minusGENERATED$package$.prototype = new $h_O();
 $p.constructor = $c_Lshared_headings$minusEn$minusGENERATED$package$;
@@ -5846,12 +5846,12 @@ $p.constructor = $c_Lshared_headings$minusEn$minusGENERATED$package$;
 function $h_Lshared_headings$minusEn$minusGENERATED$package$() {
 }
 $h_Lshared_headings$minusEn$minusGENERATED$package$.prototype = $p;
-$p.pY = (function() {
-  if ((!this.mG)) {
-    this.mF = $m_sci_Seq$().fA(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T4.r().C)([new $c_T4("Progress Log", "", 3, 3), new $c_T4("Preface", "", 5, 5), new $c_T4("I About the course", "", 1, 30), new $c_T4("Course Architecture", "-2", 2, 31), new $c_T4("Weekly overview", "-2.0.1", 2, 31), new $c_T4("About your learning", "-2.1", 5, 34), new $c_T4("What do you learn?", "-2.1.1", 5, 34), new $c_T4("Progression", "-2.1.2", 5, 34), new $c_T4("How do you learn?", "-2.1.3", 5, 34), new $c_T4("Course components \u2014 why?", "-2.1.4", 6, 35), new $c_T4("A Typical Course Week", "-2.1.5", 7, 36), new $c_T4("Instructions", "-1", 8, 37), new $c_T4("Collaboration Groups", "-1.1", 8, 37), new $c_T4("Collaboration Contract", "-1.1.1", 9, 38), new $c_T4("Group lab assignment", "-1.1.2", 9, 38), new $c_T4("Lectures", "-1.2", 10, 39), new $c_T4("Exercises", "-1.3", 10, 39), new $c_T4("Help Sessions", "-1.4", 12, 41), new $c_T4("Labs", "-1.5", 12, 41), new $c_T4("Project assignment", "-1.6", 14, 43), new $c_T4("Oral exam", "-1.7", 15, 44), new $c_T4("Continuous oral exam training", "-1.7.1", 15, 44), new $c_T4("Optional written exam", "-1.8", 16, 45), new $c_T4("How can you contribute to the course material?", "0", 17, 46), new $c_T4("Contributions are warmly welcome!", "0.1", 17, 46), new $c_T4("Instructions", "0.2", 17, 46), new $c_T4("What is needed to be able to contribute?", "0.2.1", 17, 46), new $c_T4("Swedish or English?", "0.2.2", 17, 46), new $c_T4("Example", "0.3", 18, 47), new $c_T4("II Modules", "", 21, 50), new $c_T4("Introduction", "1", 22, 51), new $c_T4("Programming theory: introduction", "1.1", 23, 52), new $c_T4("How does a computer work?", "1.1.1", 23, 52), new $c_T4("What is programming?", "1.1.2", 23, 52), new $c_T4("What is a compiler?", "1.1.3", 23, 52), new $c_T4("Virtual machine (VM) == abstract hardware", "1.1.4", 24, 53), new $c_T4("What does a program consist of?", "1.1.5", 24, 53), new $c_T4("Examples of programming languages", "1.1.6", 25, 54), new $c_T4("Different programming paradigms", "1.1.7", 25, 54), new $c_T4("Hello, world", "1.1.8", 25, 54), new $c_T4("Development Cycle", "1.1.9", 26, 55), new $c_T4("Development tools", "1.1.10", 26, 55), new $c_T4("Install tools on your own computer", "1.1.11", 27, 56), new $c_T4("Scala Command Line Interface (CLI)", "1.1.12", 27, 56), new $c_T4("Tips and tricks with scala in the terminal", "1.1.13", 27, 56), new $c_T4("Literals", "1.1.14", 28, 57), new $c_T4("Examples of built-in data types in Scala", "1.1.15", 28, 57), new $c_T4("Basic types in Scala", "1.1.16", 28, 57), new $c_T4("Range of the basic types", "1.1.17", 29, 58), new $c_T4("Expression", "1.1.18", 29, 58), new $c_T4("Variables", "1.1.19", 29, 58), new $c_T4("Rules for Identifiers", "1.1.20", 30, 59), new $c_T4("Building strings: concatenation and interpolation", "1.1.21", 30, 59), new $c_T4("Integer Arithmetic", "1.1.22", 31, 60), new $c_T4("Floating-point arithmetic", "1.1.23", 31, 60), new $c_T4("Define names for expressions", "1.1.24", 32, 61), new $c_T4("Function, argument, parameter", "1.1.25", 32, 61), new $c_T4("Ready math functions in the package scala.math", "1.1.26", 33, 62), new $c_T4("Logical expressions", "1.1.27", 33, 62), new $c_T4("De Morgan's laws", "1.1.28", 33, 62), new $c_T4("Alternative with if-expressions", "1.1.29", 34, 63), new $c_T4("Expression or statement?", "1.1.30", 34, 63), new $c_T4("Variable declaration and assignment statement", "1.1.31", 34, 63), new $c_T4("Assignment statements are not mathematical equality", "1.1.32", 35, 64), new $c_T4("Shorthand assignment statements", "1.1.33", 35, 64), new $c_T4("Examples of shorthand assignment statements", "1.1.34", 36, 65), new $c_T4("Variables that change values can be tricky", "1.1.35", 36, 65), new $c_T4("Control structures: alternatives and repetition", "1.1.36", 36, 65), new $c_T4("Scala-2 syntax for control structures works in Scala 3", "1.1.37", 37, 66), new $c_T4("Repeating many statements", "1.1.38", 37, 66), new $c_T4("Procedures", "1.1.39", 37, 66), new $c_T4("Problem-solving: breaking down into abstractions that can be combined", "1.1.40", 38, 67), new $c_T4("Practice expressions and lab kojo", "1.1.41", 38, 67), new $c_T4("Theory of computers and computing: operating systems", "1.2", 39, 68), new $c_T4("Welcome to Computers and Computer Usage (dod)", "1.2.1", 39, 68), new $c_T4("Preparation Lab 1: linux", "1.2.2", 39, 68), new $c_T4("Operating System", "1.2.3", 39, 68), new $c_T4("Unix history", "1.2.4", 40, 69), new $c_T4("Linux and GNU", "1.2.5", 40, 69), new $c_T4("Characteristics of Unix", "1.2.6", 40, 69), new $c_T4("Files in Unix/Linux", "1.2.7", 40, 69), new $c_T4("Directories", "1.2.8", 41, 70), new $c_T4("File names and paths", "1.2.9", 41, 70), new $c_T4("Short File Names", "1.2.10", 42, 71), new $c_T4("Command interpreter (shell) and terminal", "1.2.11", 42, 71), new $c_T4("Command interpreter (shell) and terminal", "1.2.12", 42, 71), new $c_T4("Bash vs. Zsh for Mac Users", "1.2.13", 43, 72), new $c_T4("Unix shell alternatives for Windows users", "1.2.14", 43, 72), new $c_T4("Command format", "1.2.15", 44, 73), new $c_T4("File Handling Commands", "1.2.16", 44, 73), new $c_T4("Directory Management", "1.2.17", 44, 73), new $c_T4("File protection 1/3", "1.2.18", 45, 74), new $c_T4("File protection 2/3", "1.2.19", 45, 74), new $c_T4("File protection 3/3", "1.2.20", 46, 75), new $c_T4("bash tricks 1", "1.2.21", 46, 75), new $c_T4("bash tricks 2", "1.2.22", 46, 75), new $c_T4("Initialization files", "1.2.23", 47, 76), new $c_T4("What is a command actually?", "1.2.24", 47, 76), new $c_T4("Processes", "1.2.25", 48, 77), new $c_T4("Window system, desktop environment", "1.2.26", 48, 77), new $c_T4("Exercise expressions", "", 78, 78), new $c_T4("Basic tasks; preparation for the lab", "1.3.1", 50, 79), new $c_T4("Extra tasks; practice more", "1.3.2", 57, 86), new $c_T4("Advanced tasks; challenges", "1.3.3", 60, 89), new $c_T4("Lab: kojo", "", 92, 92), new $c_T4("Required assignments", "1.4.1", 63, 92), new $c_T4("Control questions", "1.4.2", 66, 95), new $c_T4("Optional extra tasks", "1.4.3", 67, 96), new $c_T4("Lab: linux", "", 102, 102), new $c_T4("Computer Work", "1.5.1", 74, 103), new $c_T4("Program, control structures, machine code", "2", 77, 106), new $c_T4("Programming theory: control structures", "2.1", 78, 107), new $c_T4("What is a data structure?", "2.1.1", 78, 107), new $c_T4("Some collections in scala.collection", "2.1.2", 78, 107), new $c_T4("Different structures for handling data", "2.1.3", 79, 108), new $c_T4("What is a vector?", "2.1.4", 79, 108), new $c_T4("A conceptual image of a vector", "2.1.5", 80, 109), new $c_T4("A collection of strings", "2.1.6", 80, 109), new $c_T4("What is a control structure?", "2.1.7", 80, 109), new $c_T4("Loop through the elements in a vector", "2.1.8", 81, 110), new $c_T4("Build a new collection from an existing one with for-yield-expression", "2.1.9", 81, 110), new $c_T4("The collection Range keeps track of intervals", "2.1.10", 81, 110), new $c_T4("Loop with Range", "2.1.11", 82, 111), new $c_T4("Loop with a Range created with to", "2.1.12", 82, 111), new $c_T4("Loop through a collection with a while statement", "2.1.13", 82, 111), new $c_T4("What is a Array?", "2.1.14", 83, 112), new $c_T4("Some similarities & differences between Vector and Array", "", 112, 112), new $c_T4("A minimal standalone program in Scala", "2.1.16", 84, 113), new $c_T4("Type-safe arguments to a program with @main", "2.1.17", 84, 113), new $c_T4("What is an algorithm?", "2.1.18", 84, 113), new $c_T4("Algorithm example: N-FACTORIAL", "2.1.19", 85, 114), new $c_T4("Algorithm example: MIN", "2.1.20", 85, 114), new $c_T4("Template for function definitions", "2.1.21", 85, 114), new $c_T4("Better many small abstractions that do one thing well", "2.1.22", 86, 115), new $c_T4("What is a block?", "2.1.23", 86, 115), new $c_T4("Name in a block becomes local", "2.1.24", 87, 116), new $c_T4("Parameters and Arguments", "2.1.25", 87, 116), new $c_T4("Procedures", "2.1.26", 87, 116), new $c_T4("``Nothing is actually something in Scala", "2.1.27", 88, 117), new $c_T4("Problem-solving: breaking down into abstractions that can be combined", "2.1.28", 88, 117), new $c_T4("Examples of functional decomposition", "2.1.29", 89, 118), new $c_T4("Why abstraction?", "2.1.30", 89, 118), new $c_T4("From source code to machine code with JVM", "2.1.31", 90, 119), new $c_T4("package", "2.1.32", 90, 119), new $c_T4("import", "2.1.33", 90, 119), new $c_T4("jar-files", "2.1.34", 91, 120), new $c_T4("Theory of computers and computing: machine code", "2.2", 92, 121), new $c_T4("Background", "2.2.1", 92, 121), new $c_T4("What is a computer?", "2.2.2", 92, 121), new $c_T4("Binary Numbers - Introduction", "2.2.3", 92, 121), new $c_T4("Binary numbers - Why?", "2.2.4", 93, 122), new $c_T4("Binary numbers - In Computers", "2.2.5", 93, 122), new $c_T4("Hexadecimal Numbers", "2.2.6", 94, 123), new $c_T4("Central Processing Unit (CPU)", "2.2.7", 94, 123), new $c_T4("Memory in computers", "2.2.8", 94, 123), new $c_T4("Machine code -- definition and properties", "2.2.9", 95, 124), new $c_T4("Machine instructions", "2.2.10", 95, 124), new $c_T4("Assembly language", "2.2.11", 95, 124), new $c_T4("Example of an assembly instruction", "2.2.12", 96, 125), new $c_T4("Instruction Set Architecture (ISA)", "2.2.13", 96, 125), new $c_T4("Machine code vs. High-level languages", "2.2.14", 96, 125), new $c_T4("Lab -- c3pu", "2.2.15", 97, 126), new $c_T4("What is c3pu?", "2.2.16", 97, 126), new $c_T4("Exercise programs", "", 127, 127), new $c_T4("Basic tasks", "2.3.1", 98, 127), new $c_T4("Extra tasks; practice more", "2.3.2", 103, 132), new $c_T4("Advanced tasks; challenges", "2.3.3", 105, 134), new $c_T4("Lab: c3pu", "", 136, 136), new $c_T4("Short theory on machine code", "2.4.1", 108, 137), new $c_T4("Computer Work", "2.4.2", 109, 138), new $c_T4("Optional Exercises", "2.4.3", 112, 141), new $c_T4("Functions and Abstraction", "3", 115, 144), new $c_T4("Theory", "3.1", 116, 145), new $c_T4("What is abstraction?", "3.1.1", 116, 145), new $c_T4("Examples of abstraction mechanisms in computer science", "3.1.2", 116, 145), new $c_T4("Function: declaration and invocation", "3.1.3", 116, 145), new $c_T4("Declare functions, overloading", "3.1.4", 117, 146), new $c_T4("Functions with Default Arguments", "3.1.5", 117, 146), new $c_T4("Functions with Named Arguments", "3.1.6", 117, 146), new $c_T4("Uniform access", "3.1.7", 118, 147), new $c_T4("Call Stack and Object Heap", "3.1.8", 118, 147), new $c_T4("Call Stack and Activation Records", "3.1.9", 119, 148), new $c_T4("What is a stack trace?", "3.1.10", 119, 148), new $c_T4("How to read a stack trace?", "3.1.11", 119, 148), new $c_T4("Local functions", "3.1.12", 120, 149), new $c_T4("Functions are first-class values in Scala", "3.1.13", 120, 149), new $c_T4("Function values can be arguments", "3.1.14", 121, 150), new $c_T4("Apply functions to elements in collections with map", "3.1.15", 121, 150), new $c_T4("Apply functions to elements in collections with map", "3.1.16", 121, 150), new $c_T4("Pure functions", "3.1.17", 122, 151), new $c_T4("Examples of impure functions: random numbers", "3.1.18", 122, 151), new $c_T4("Random seed: get the same random numbers every time", "3.1.19", 123, 152), new $c_T4("Anonymous functions", "3.1.20", 123, 152), new $c_T4("Apply anonymous functions to elements in collections", "3.1.21", 124, 153), new $c_T4("Placeholder syntax for anonymous functions", "3.1.22", 124, 153), new $c_T4("Example of placeholder syntax with reduceLeft", "3.1.23", 124, 153), new $c_T4("Predicate, with and without name", "3.1.24", 125, 154), new $c_T4("Function value with empty parameter list: use 'thunk'", "3.1.25", 125, 154), new $c_T4("How does repeat actually work in Kojo?", "3.1.26", 126, 155), new $c_T4("Multiple parameter lists", "3.1.27", 126, 155), new $c_T4("Call by Value and Call by Name", "3.1.28", 126, 155), new $c_T4("Curly braces around a single parameter", "3.1.29", 127, 156), new $c_T4("Create your own control structure", "3.1.30", 127, 156), new $c_T4("Colon after single parameter", "3.1.31", 127, 156), new $c_T4("Curried functions", "3.1.32", 128, 157), new $c_T4("Function with captured variable scope: closure", "3.1.33", 128, 157), new $c_T4("Recursive functions", "3.1.34", 128, 157), new $c_T4("Loop with recursion", "3.1.35", 129, 158), new $c_T4("Recursive data structures", "3.1.36", 129, 158), new $c_T4("Recompile what has changed at each save", "3.1.37", 130, 159), new $c_T4("Exercise functions", "", 160, 160), new $c_T4("Basic tasks; preparation for the lab", "3.2.1", 131, 160), new $c_T4("Extra tasks; practice more", "3.2.2", 135, 164), new $c_T4("Advanced tasks; challenges", "3.2.3", 138, 167), new $c_T4("Lab: irritext", "", 170, 170), new $c_T4("Requirements", "3.3.1", 141, 170), new $c_T4("Tips for Getting Started", "3.3.2", 141, 170), new $c_T4("Inspiration", "3.3.3", 142, 171), new $c_T4("Objects and Encapsulation", "4", 144, 173), new $c_T4("Theory", "4.1", 145, 174), new $c_T4("What does the turtle in Kojo hold in its state?", "4.1.1", 145, 174), new $c_T4("What is an object?", "4.1.2", 145, 174), new $c_T4("Declare, allocate, reference", "4.1.3", 145, 174), new $c_T4("Different ways to allocate objects", "4.1.4", 146, 175), new $c_T4("What is a singleton object?", "4.1.5", 146, 175), new $c_T4("Allocation: memory is reserved with space for data", "4.1.6", 147, 176), new $c_T4("Dot notation, state change with assignment", "4.1.7", 147, 176), new $c_T4("Dot notation and operator notation", "4.1.8", 147, 176), new $c_T4("Namespace and Shadowing", "4.1.9", 148, 177), new $c_T4("Encapsulation: hiding internal parts", "4.1.10", 148, 177), new $c_T4("Idiom: Private variables with underscore prefix", "4.1.11", 149, 178), new $c_T4("The Principle of Uniform Access", "4.1.12", 149, 178), new $c_T4("Example: singleton object with mutable state", "4.1.13", 149, 178), new $c_T4("Example: state, attribute", "4.1.14", 150, 179), new $c_T4("State Change", "4.1.15", 150, 179), new $c_T4("Module", "4.1.16", 150, 179), new $c_T4("Declare package", "4.1.17", 151, 180), new $c_T4("Compile package", "4.1.18", 151, 180), new $c_T4("Packages in REPL", "4.1.19", 152, 181), new $c_T4("What is a tuple?", "4.1.20", 152, 181), new $c_T4("Tuples as parameters and return values.", "4.1.21", 152, 181), new $c_T4("A convenient way to create 2-tuples with the method ->", "4.1.22", 153, 182), new $c_T4("Type alias for abstracting type names", "4.1.23", 153, 182), new $c_T4("Lazy variables with delayed initialization", "4.1.24", 153, 182), new $c_T4("Singleton objects are lazy", "4.1.25", 154, 183), new $c_T4("What is the difference between val, var, def, lazy val?", "4.1.26", 154, 183), new $c_T4("Trap: initialization order and default values", "4.1.27", 154, 183), new $c_T4("Programming paradigm", "4.1.28", 155, 184), new $c_T4("Functions are true objects in Scala", "4.1.29", 155, 184), new $c_T4("Deep dive: Genuine function objects have a function type", "4.1.30", 155, 184), new $c_T4("What is a class?", "4.1.31", 156, 185), new $c_T4("What is a class?", "4.1.32", 156, 185), new $c_T4("Using the class Color", "4.1.33", 156, 185), new $c_T4("Add methods later with extension", "4.1.34", 157, 186), new $c_T4("Collective extension methods", "4.1.35", 157, 186), new $c_T4("Import of all names in a certain module", "4.1.36", 157, 186), new $c_T4("Renaming on import", "4.1.37", 158, 187), new $c_T4("Exclude (hide) names during import", "4.1.38", 158, 187), new $c_T4("Local import declaration", "4.1.39", 158, 187), new $c_T4("export", "4.1.40", 159, 188), new $c_T4("Using documentation for ready-made classes.", "4.1.41", 159, 188), new $c_T4("What is a jar file?", "4.1.42", 160, 189), new $c_T4("Open source on Maven Central", "4.1.43", 160, 189), new $c_T4("What is classpath ?", "4.1.44", 160, 189), new $c_T4("Ready graphical methods in the class PixelWindow", "4.1.45", 160, 189), new $c_T4("Automatic dependencies with Scala CLI in REPL:", "4.1.46", 161, 190), new $c_T4("Run programs + libraries with Scala CLI", "4.1.47", 161, 190), new $c_T4("Compile again after each change", "4.1.48", 161, 190), new $c_T4("Exercise objects", "", 192, 192), new $c_T4("Basic tasks; preparation for the lab", "4.2.1", 163, 192), new $c_T4("Extra tasks; practice more", "4.2.2", 170, 199), new $c_T4("Advanced tasks; challenges", "4.2.3", 171, 200), new $c_T4("Lab: blockmole", "", 203, 203), new $c_T4("Background", "4.3.1", 174, 203), new $c_T4("Required assignments", "4.3.2", 174, 203), new $c_T4("Control questions", "4.3.3", 179, 208), new $c_T4("Optional extra tasks", "4.3.4", 179, 208), new $c_T4("Classes and Data Modeling", "5", 183, 212), new $c_T4("Theory", "5.1", 184, 213), new $c_T4("A metaphor for class: Stamp", "5.1.1", 184, 213), new $c_T4("What is a class?", "5.1.2", 184, 213), new $c_T4("Data modeling", "5.1.3", 184, 213), new $c_T4("Singleton object compared to class", "5.1.4", 185, 214), new $c_T4("Change of an object's state", "5.1.5", 185, 214), new $c_T4("Better to initialize using class parameters", "5.1.6", 186, 215), new $c_T4("Class declarations and instantiation", "5.1.7", 186, 215), new $c_T4("Exercise: a class that represents a person", "5.1.8", 186, 215), new $c_T4("Solution: the class Person", "5.1.9", 187, 216), new $c_T4("Write your own nice toString", "5.1.10", 187, 216), new $c_T4("Instance-private class parameters", "5.1.11", 188, 217), new $c_T4("Case classes are like regular classes with extra goodies", "5.1.12", 188, 217), new $c_T4("Deep dive: Controlling visibility with private[X]", "5.1.13", 189, 218), new $c_T4("Control the usage of infix alphanumeric operators", "5.1.14", 189, 218), new $c_T4("Exercise: The class Complex", "5.1.15", 189, 218), new $c_T4("Example: The class Complex", "5.1.16", 190, 219), new $c_T4("Example: The Principle of Uniform Access", "5.1.17", 190, 219), new $c_T4("Instantiation with direct usage of new", "5.1.18", 191, 220), new $c_T4("Indirect instantiation with factory methods", "5.1.19", 191, 220), new $c_T4("How to prevent direct instantiation?", "5.1.20", 191, 220), new $c_T4("Companion object with indirect instantiation", "5.1.21", 192, 221), new $c_T4("Usage of companion objects with factory methods", "5.1.22", 192, 221), new $c_T4("Alternative direct instantiation with default arguments", "5.1.23", 193, 222), new $c_T4("Alternative ways to instantiate with factory method", "5.1.24", 193, 222), new $c_T4("Members that are needed in only a single copy", "5.1.25", 193, 222), new $c_T4("Members in a singleton object are statically allocated", "5.1.26", 194, 223), new $c_T4("Attributes in the companion object are used for what is shared among all instances", "5.1.27", 194, 223), new $c_T4("Exercise: a scary mutant", "5.1.28", 195, 224), new $c_T4("case classes", "5.1.29", 195, 224), new $c_T4("Example: immutable case class Point", "5.1.30", 195, 224), new $c_T4("What is a constructor?", "5.1.31", 196, 225), new $c_T4("Deep dive: Auxiliary constructors in Scala (uncommon)", "5.1.32", 196, 225), new $c_T4("Deep dive: Using auxiliary constructors", "5.1.33", 196, 225), new $c_T4("Reference missing: null", "5.1.34", 197, 226), new $c_T4("Example: null", "5.1.35", 197, 226), new $c_T4("Default values during ongoing construction", "5.1.36", 198, 227), new $c_T4("Problem with initialization of attribute during construction", "5.1.37", 198, 227), new $c_T4("What values does the attribute have during construction?", "5.1.38", 198, 227), new $c_T4("How to avoid initialization issues during construction?", "5.1.39", 199, 228), new $c_T4("Let the compiler warn about initialization issues", "5.1.40", 199, 228), new $c_T4("Let the compiler give more good warnings", "5.1.41", 200, 229), new $c_T4("Reference this", "5.1.42", 200, 229), new $c_T4("Getters and setters", "5.1.43", 201, 230), new $c_T4("Java example: The class JPerson", "5.1.44", 201, 230), new $c_T4("Corresponding JPerson in Scala", "5.1.45", 202, 231), new $c_T4("Prevent invalid attribute values with setters", "5.1.46", 202, 231), new $c_T4("Getters and setters in Scala", "5.1.47", 202, 231), new $c_T4("Reference equality or structural equality?", "5.1.48", 203, 232), new $c_T4("Example: reference equality and structural equality", "5.1.49", 203, 232), new $c_T4("Reference Equality and Your Own Classes", "5.1.50", 204, 233), new $c_T4("Case classes provide structural equality", "5.1.51", 204, 233), new $c_T4("Equality and Case Classes", "5.1.52", 204, 233), new $c_T4("Summary of case-class candy", "5.1.53", 204, 233), new $c_T4("Implementation is missing: ???", "5.1.54", 205, 234), new $c_T4("Example: unfinished code", "5.1.55", 205, 234), new $c_T4("Exercise classes", "", 235, 235), new $c_T4("Basic tasks; preparation for the lab", "5.2.1", 206, 235), new $c_T4("Extra tasks; practice more", "5.2.2", 212, 241), new $c_T4("Advanced tasks; challenges", "5.2.3", 216, 245), new $c_T4("Lab: blockbattle0", "", 250, 250), new $c_T4("Patterns and Error Handling", "6", 222, 251), new $c_T4("Theory", "6.1", 223, 252), new $c_T4("The base type for all types: Any", "6.1.1", 223, 252), new $c_T4("All types are subtypes of Any", "6.1.2", 223, 252), new $c_T4("Your own reference types are subtypes of AnyRef", "6.1.3", 223, 252), new $c_T4("What is matching?", "6.1.4", 224, 253), new $c_T4("Separate an object into its components with patterns", "6.1.5", 224, 253), new $c_T4("Check with nested if expressions", "6.1.6", 225, 254), new $c_T4("Checking for a match with match expressions", "6.1.7", 225, 254), new $c_T4("Syntax for match expressions", "6.1.8", 225, 254), new $c_T4("Matching with guard", "6.1.9", 226, 255), new $c_T4("Matching with variable pattern", "6.1.10", 226, 255), new $c_T4("Matching with or-patterns", "6.1.11", 227, 256), new $c_T4("Matching with Typed Patterns", "6.1.12", 227, 256), new $c_T4("Deep dive: Union Types and the Type Matchable", "6.1.13", 227, 256), new $c_T4("Constructor patterns with case classes", "6.1.14", 228, 257), new $c_T4("Split collections with deep patterns", "6.1.15", 228, 257), new $c_T4("Matching on Tuples", "6.1.16", 229, 258), new $c_T4("Pattern matching and enumeration with case objects", "6.1.17", 229, 258), new $c_T4("Pattern Matching and Sealed Types", "6.1.18", 229, 258), new $c_T4("Pattern match on enumeration", "6.1.19", 230, 259), new $c_T4("Case sensitivity in matching", "6.1.20", 230, 259), new $c_T4("Case sensitivity in matching", "6.1.21", 231, 260), new $c_T4("Patterns elsewhere than in match", "6.1.22", 231, 260), new $c_T4("Patterns and variable number of arguments", "6.1.23", 231, 260), new $c_T4("Partial functions and method collect", "6.1.24", 232, 261), new $c_T4("Deep dive: the method unapply", "6.1.25", 232, 261), new $c_T4("How to handle missing values?", "6.1.26", 232, 261), new $c_T4("A common base type for a value that may be missing", "6.1.27", 233, 262), new $c_T4("Option for handling possible missing values", "6.1.28", 233, 262), new $c_T4("Some handy methods for Option", "6.1.29", 234, 263), new $c_T4("Some collection methods that give a Option, exercise", "6.1.30", 234, 263), new $c_T4("Some collection methods that give a Option, response", "6.1.31", 235, 264), new $c_T4("What is an exception?", "6.1.32", 235, 264), new $c_T4("Raise exceptions indirectly with require and assert", "6.1.33", 235, 264), new $c_T4("Throw exceptions directly with the primitive throw", "6.1.34", 236, 265), new $c_T4("A common base type for something that can fail", "6.1.35", 236, 265), new $c_T4("Handle exceptions as a value with Try", "6.1.36", 236, 265), new $c_T4("Primitive try-catch expressions", "6.1.37", 237, 266), new $c_T4("Avoid exceptions if possible", "6.1.38", 237, 266), new $c_T4("Deep dive: Checked Exceptions", "6.1.39", 238, 267), new $c_T4("Deep dive: Implement equals with match", "6.1.40", 238, 267), new $c_T4("Deep dive: equals that works for final classes", "6.1.41", 239, 268), new $c_T4("Deep dive: 8-step recipe for inheritance-safe equals", "6.1.42", 239, 268), new $c_T4("Deep dive: Safer Equality Tests in Scala 3", "6.1.43", 240, 269), new $c_T4("Exercise patterns", "", 270, 270), new $c_T4("Basic tasks; preparation for the lab", "6.2.1", 241, 270), new $c_T4("Advanced tasks; challenges", "6.2.2", 246, 275), new $c_T4("Lab: blockbattle1", "", 281, 281), new $c_T4("Background", "6.3.1", 253, 282), new $c_T4("Mandatory requirements", "6.3.2", 253, 282), new $c_T4("Optional requirements -- choose at least one", "6.3.3", 254, 283), new $c_T4("Preparations for Reporting", "6.3.4", 254, 283), new $c_T4("Tips and Suggestions", "6.3.5", 254, 283), new $c_T4("Sequences and enumerations, typesetting", "7", 257, 286), new $c_T4("Theory", "7.1", 258, 287), new $c_T4("What is a sequence?", "7.1.1", 258, 287), new $c_T4("Example: A string is a sequence of characters", "7.1.2", 258, 287), new $c_T4("Iterate over elements in a sequence", "7.1.3", 258, 287), new $c_T4("Add at the beginning and end of a sequence", "7.1.4", 259, 288), new $c_T4("Properties of Some Sequence Collections in Scala", "7.1.5", 259, 288), new $c_T4("Which sequence collection should I choose?", "7.1.6", 260, 289), new $c_T4("Some Oddities with Array", "7.1.7", 260, 289), new $c_T4("Immutable or mutable?", "7.1.8", 261, 290), new $c_T4("What is a sequence algorithm?", "7.1.9", 261, 290), new $c_T4("Using ready-made sequence collection methods", "7.1.10", 261, 290), new $c_T4("Some useful collection methods for implementing sequence algorithms", "7.1.11", 262, 291), new $c_T4("Updated sequence with powerful method patch", "7.1.12", 262, 291), new $c_T4("Using for-expressions for filtering with a guard", "7.1.13", 263, 292), new $c_T4("Using the collection method filter for filtering", "7.1.14", 263, 292), new $c_T4("Common sequence problems as function headers", "7.1.15", 263, 292), new $c_T4("Implementation of sequence problems with for expressions or ready-made collection methods", "7.1.16", 264, 293), new $c_T4("Implementation of sequence problems with map, filter", "7.1.17", 264, 293), new $c_T4("Hierarchy of collection types in scala.collection v2.13", "7.1.18", 264, 293), new $c_T4("Leave it open: use Seq", "7.1.19", 265, 294), new $c_T4("Implementation with generic functions", "7.1.20", 265, 294), new $c_T4("Deep dive: Using Java Collections in Scala with CollectionConverters", "7.1.21", 266, 295), new $c_T4("Deep dive: Create a Generic Array", "7.1.22", 266, 295), new $c_T4("Repeated parameters become a sequence", "7.1.23", 266, 295), new $c_T4("Sequence collection as argument to repeated parameters", "7.1.24", 267, 296), new $c_T4("Enumerations have an ordering", "7.1.25", 267, 296), new $c_T4("Enumerations can have parameters and members", "7.1.26", 268, 297), new $c_T4("Enums can correspond to fully-fledged case classes", "7.1.27", 268, 297), new $c_T4("Enumerations and Pattern Matching", "7.1.28", 269, 298), new $c_T4("Advantages of enum compared to enumeration with integers", "7.1.29", 269, 298), new $c_T4("Registering", "7.1.30", 269, 298), new $c_T4("Registering dice rolls in Array", "7.1.31", 270, 299), new $c_T4("Registering dice rolls in Array", "7.1.32", 270, 299), new $c_T4("Create solutions to sequence problems from scratch", "7.1.33", 271, 300), new $c_T4("Create a new sequence collection or modify in place?", "7.1.34", 271, 300), new $c_T4("Algorithm: SEQ-COPY", "7.1.35", 271, 300), new $c_T4("Implementation of SEQ-COPY with while", "7.1.36", 271, 300), new $c_T4("Type alias for abstracting type names", "7.1.37", 272, 301), new $c_T4("Example: SEQ-INSERT/REMOVE-COPY", "7.1.38", 272, 301), new $c_T4("Pseudocode for SEQ-INSERT-COPY", "7.1.39", 273, 302), new $c_T4("Insertion/deletion in copy of primitive Array", "7.1.40", 273, 302), new $c_T4("Example: PolygonWindow", "7.1.41", 274, 303), new $c_T4("Implement Polygon", "7.1.42", 274, 303), new $c_T4("Example: PolygonArray, in-place modification", "7.1.43", 274, 303), new $c_T4("Example: PolygonVector, variable reference to immutable data structure", "7.1.44", 275, 304), new $c_T4("Example: Polygon as immutable case class", "7.1.45", 275, 304), new $c_T4("Sorting and comparing strings lexicographically", "7.1.46", 276, 305), new $c_T4("Compare strings: equality", "7.1.47", 276, 305), new $c_T4("Algorithm examples: string similarity, pseudocode", "7.1.48", 277, 306), new $c_T4("Algorithm examples: string similarity, implementation", "7.1.49", 277, 306), new $c_T4("Compare strings: ``less than", "7.1.50", 277, 306), new $c_T4("Compare strings: ``less than", "7.1.51", 278, 307), new $c_T4("Compare strings: ``less than", "7.1.52", 278, 307), new $c_T4("Search", "7.1.53", 278, 307), new $c_T4("Linear search algorithm: find the index for element x", "7.1.54", 279, 308), new $c_T4("Sorting", "7.1.55", 279, 308), new $c_T4("Algorithmic Complexity", "7.1.56", 280, 309), new $c_T4("There are many different sorting algorithms", "7.1.57", 280, 309), new $c_T4("Bogo sort", "7.1.58", 280, 309), new $c_T4("Perform sorting into a new vector with insertion sorting: pseudo-code", "7.1.59", 281, 310), new $c_T4("Sort the new vector with insertion sorting: implementation", "7.1.60", 281, 310), new $c_T4("Sort a new collection with any ordering predicate", "7.1.61", 281, 310), new $c_T4("In-place Insertion Sorting -- pseudocode", "7.1.62", 282, 311), new $c_T4("In-place insertion sorting -- implementation", "7.1.63", 282, 311), new $c_T4("Exercise sequences", "", 312, 312), new $c_T4("Basic tasks; preparation for the lab", "7.2.1", 283, 312), new $c_T4("Extra tasks; practice more", "7.2.2", 292, 321), new $c_T4("Advanced tasks; challenges", "7.2.3", 295, 324), new $c_T4("Lab: shuffle", "", 329, 329), new $c_T4("Background", "7.3.1", 300, 329), new $c_T4("Given code", "7.3.2", 301, 330), new $c_T4("Required assignments", "7.3.3", 301, 330), new $c_T4("Optional extra tasks", "7.3.4", 305, 334), new $c_T4("Images with examples of different poker hands", "7.3.5", 305, 334), new $c_T4("Nested and Generic Structures", "8", 308, 337), new $c_T4("Programming theory: nested and generic structures", "8.1", 309, 338), new $c_T4("Week's lab: life", "8.1.1", 309, 338), new $c_T4("What is a matrix?", "8.1.2", 309, 338), new $c_T4("Indexing in a matrix", "8.1.3", 309, 338), new $c_T4("How to create matrices?", "8.1.4", 310, 339), new $c_T4("How to Index into Matrices?", "8.1.5", 310, 339), new $c_T4("How to Index into Matrices?", "8.1.6", 311, 340), new $c_T4("Updating a mutable nested structure", "8.1.7", 311, 340), new $c_T4("Updating a mutable nested structure", "8.1.8", 311, 340), new $c_T4("Several ways to create mutable matrices", "8.1.9", 312, 341), new $c_T4("Example of creating an immutable nested structure", "8.1.10", 312, 341), new $c_T4("Example of creating an immutable nested structure", "8.1.11", 313, 342), new $c_T4("Updating an immutable nested structure", "8.1.12", 313, 342), new $c_T4("Updating an immutable nested structure", "8.1.13", 313, 342), new $c_T4("Iterate over nested structure", "8.1.14", 314, 343), new $c_T4("Iterate over nested structure", "8.1.15", 314, 343), new $c_T4("Exercise Example: Yahtzee", "8.1.16", 315, 344), new $c_T4("Exercise Example: Yahtzee", "8.1.17", 315, 344), new $c_T4("Iterate over nested structure: for statement", "8.1.18", 315, 344), new $c_T4("Iterate over nested structure: for statement", "8.1.19", 316, 345), new $c_T4("Nested for-expressions", "8.1.20", 316, 345), new $c_T4("Nested for-expressions", "8.1.21", 316, 345), new $c_T4("Nested map expressions", "8.1.22", 317, 346), new $c_T4("Nested map expressions", "8.1.23", 317, 346), new $c_T4("Trap: equality of array", "8.1.24", 317, 346), new $c_T4("Check equality between two integer matrices (reinventing the wheel)", "8.1.25", 317, 346), new $c_T4("Do not use sameElements on nested arrays", "8.1.26", 318, 347), new $c_T4("Checking structural equality between nested arrays", "8.1.27", 318, 347), new $c_T4("Example: Non-generic case class with integer matrix", "8.1.28", 319, 348), new $c_T4("Example: Generic case class with general matrix", "8.1.29", 319, 348), new $c_T4("What is a type parameter?", "8.1.30", 319, 348), new $c_T4("Example: Generic Function", "8.1.31", 320, 349), new $c_T4("Example: Generic case class", "8.1.32", 320, 349), new $c_T4("Trap: TypeMismatch", "8.1.33", 321, 350), new $c_T4("Debugging -- Appendix D", "8.1.34", 321, 350), new $c_T4("The first bug", "8.1.35", 321, 350), new $c_T4("Different types of errors?", "8.1.36", 322, 351), new $c_T4("When are errors discovered?", "8.1.37", 322, 351), new $c_T4("Prevent Errors", "8.1.38", 323, 352), new $c_T4("Find the cause of the error: debugging", "8.1.39", 323, 352), new $c_T4("Fix error", "8.1.40", 323, 352), new $c_T4("Using a debugger", "8.1.41", 324, 353), new $c_T4("Theory computers and computer usage: typesetting", "8.2", 325, 354), new $c_T4("Word Processing: Wysiwyg vs. LaTeX", "8.2.1", 325, 354), new $c_T4("LaTeX - Workflows and Examples", "", 354, 354), new $c_T4("A larger example", "8.2.3", 325, 354), new $c_T4("Interactive Demonstration", "8.2.4", 325, 354), new $c_T4("LaTeX-history", "", 355, 355), new $c_T4("Work with LaTeX", "", 355, 355), new $c_T4("Advantages of LaTeX", "", 355, 355), new $c_T4("Time to jump into LaTeX!", "", 355, 355), new $c_T4("Using Commands in LaTeX", "8.2.9", 327, 356), new $c_T4("Example", "8.2.10", 327, 356), new $c_T4("Document classes", "8.2.11", 327, 356), new $c_T4("Environments", "8.2.12", 328, 357), new $c_T4("Running text", "8.2.13", 328, 357), new $c_T4("Headings", "8.2.14", 329, 358), new $c_T4("Change the text appearance", "8.2.15", 329, 358), new $c_T4("Special characters", "8.2.16", 329, 358), new $c_T4("Footnotes", "8.2.17", 329, 358), new $c_T4("Quotation marks (1/2)", "8.2.18", 330, 359), new $c_T4("Quotation marks (2/2)", "8.2.19", 330, 359), new $c_T4("Lists", "8.2.20", 330, 359), new $c_T4("Definitions", "8.2.21", 331, 360), new $c_T4("Tables", "8.2.22", 331, 360), new $c_T4("Floating tables", "8.2.23", 331, 360), new $c_T4("Referencing labels", "8.2.24", 332, 361), new $c_T4("Program Lists", "8.2.25", 332, 361), new $c_T4("Program lists with listings", "8.2.26", 332, 361), new $c_T4("Increase or decrease distance", "8.2.27", 333, 362), new $c_T4("Mathematical formulas", "8.2.28", 333, 362), new $c_T4("Simple Formulas", "8.2.29", 333, 362), new $c_T4("Symbols, indices", "8.2.30", 334, 363), new $c_T4("Exponents, roots", "8.2.31", 334, 363), new $c_T4("Integrals, sums", "8.2.32", 334, 363), new $c_T4("Functions", "8.2.33", 334, 363), new $c_T4("matrices, parentheses", "8.2.34", 335, 364), new $c_T4("Images", "8.2.35", 335, 364), new $c_T4("Images with figure environment", "8.2.36", 335, 364), new $c_T4("Own Commands", "8.2.37", 335, 364), new $c_T4("LaTeX on your own computer", "", 365, 365), new $c_T4("Exercise matrices", "", 366, 366), new $c_T4("Basic tasks; preparation for the lab", "8.3.1", 337, 366), new $c_T4("Extra tasks; practice more", "8.3.2", 341, 370), new $c_T4("Advanced tasks; challenges", "8.3.3", 343, 372), new $c_T4("Lab: life", "", 374, 374), new $c_T4("Background", "8.4.1", 345, 374), new $c_T4("Mandatory requirements", "8.4.2", 346, 375), new $c_T4("Optional requirements -- choose at least one", "8.4.3", 347, 376), new $c_T4("Tips and Suggestions", "8.4.4", 348, 377), new $c_T4("Lab: latex", "", 379, 379), new $c_T4("Computer Work", "8.5.1", 350, 379), new $c_T4("Report typed with LaTeX", "", 381, 381), new $c_T4("Sets and Tables, Version Control", "9", 356, 385), new $c_T4("Programming theory: sets and tables", "9.1", 357, 386), new $c_T4("Hierarchy of collection types in scala.collection v2.13", "9.1.1", 357, 386), new $c_T4("The method iterator gives a ``single-use iterator", "9.1.2", 357, 386), new $c_T4("More specific collection types in scala.collection", "9.1.3", 357, 386), new $c_T4("Some immutable and mutable sequence collections", "9.1.4", 358, 387), new $c_T4("Some useful methods on collections", "9.1.5", 359, 388), new $c_T4("Modify in place in a mutable collection", "9.1.6", 359, 388), new $c_T4("Revisiting: What is a sequence?", "9.1.7", 360, 389), new $c_T4("A string is also a IndexedSeq[Char]", "9.1.8", 360, 389), new $c_T4("Convert between different collection types", "9.1.9", 361, 390), new $c_T4("What is a set?", "9.1.10", 361, 390), new $c_T4("Immutable set", "9.1.11", 361, 390), new $c_T4("The Mystery of the Missing Elements", "9.1.12", 362, 391), new $c_T4("Mutable set", "9.1.13", 362, 391), new $c_T4("Mutable special methods on set", "9.1.14", 363, 392), new $c_T4("What is a key-value table?", "9.1.15", 363, 392), new $c_T4("The fantastic key-value table Map", "9.1.16", 363, 392), new $c_T4("Immutable key-value table", "9.1.17", 364, 393), new $c_T4("More example key-value table", "9.1.18", 364, 393), new $c_T4("From sequence of pairs to table", "9.1.19", 365, 394), new $c_T4("Exercise: Implement a Multimap", "9.1.20", 365, 394), new $c_T4("Exercise: Multimap", "9.1.21", 365, 394), new $c_T4("Solution: Multimap", "9.1.22", 366, 395), new $c_T4("Mutable Table with Special Methods", "9.1.23", 366, 395), new $c_T4("Deep dive: groupMap, groupMapReduce", "9.1.24", 366, 395), new $c_T4("Exercise: Mutable Local, Return Immutable", "9.1.25", 367, 396), new $c_T4("Exercise: Mutable Local, Return Immutable", "9.1.26", 367, 396), new $c_T4("Solution: Mutable local, return immutable", "9.1.27", 367, 396), new $c_T4("Method sliding", "9.1.28", 368, 397), new $c_T4("The methods zipWithIndex and groupBy", "9.1.29", 368, 397), new $c_T4("More Useful Collection Methods", "9.1.30", 368, 397), new $c_T4("Serialization and Deserialization", "9.1.31", 369, 398), new $c_T4("Reading text from a file and webpage", "9.1.32", 369, 398), new $c_T4("Serialization in the module introprog.IO", "9.1.33", 369, 398), new $c_T4("Theory of computers and computing: version control", "9.2", 371, 400), new $c_T4("What is version control?", "9.2.1", 371, 400), new $c_T4("Version control system", "9.2.2", 371, 400), new $c_T4("Types of version control systems (1/2)", "9.2.3", 371, 400), new $c_T4("Centralized version control", "9.2.4", 372, 401), new $c_T4("Types of version control systems (2/2)", "9.2.5", 372, 401), new $c_T4("Distributed version control", "9.2.6", 373, 402), new $c_T4("Introduction to Git", "9.2.7", 373, 402), new $c_T4("Git vs. GitHub: What is the difference?", "9.2.8", 373, 402), new $c_T4("Basic Git Commands", "9.2.9", 374, 403), new $c_T4("Git model", "9.2.10", 374, 403), new $c_T4("What is a Commit?", "9.2.11", 375, 404), new $c_T4("Branches", "9.2.12", 375, 404), new $c_T4("Why branches?", "9.2.13", 375, 404), new $c_T4("What problems can arise?", "9.2.14", 375, 404), new $c_T4("Example: Merge conflict in source code", "9.2.15", 376, 405), new $c_T4("A larger example", "9.2.16", 376, 405), new $c_T4("Work distributed with Git", "9.2.17", 377, 406), new $c_T4("Remote", "9.2.18", 377, 406), new $c_T4("Git Reset", "9.2.19", 377, 406), new $c_T4("Local vs Remote: commit and push", "9.2.20", 378, 407), new $c_T4("Local vs Remote: fetch and merge", "9.2.21", 378, 407), new $c_T4("Both at the same time!? -- push", "9.2.22", 379, 408), new $c_T4("Both at the same time!? -- fetch", "9.2.23", 379, 408), new $c_T4("Both at the same time!? -- merge after fetch", "9.2.24", 380, 409), new $c_T4("Merging situations", "9.2.25", 380, 409), new $c_T4("Fast-forward merge", "9.2.26", 381, 410), new $c_T4("Normal merge -- creates a merge commit", "9.2.27", 382, 411), new $c_T4("Merge conflict", "9.2.28", 382, 411), new $c_T4("Rebase", "9.2.29", 383, 412), new $c_T4("Good to know", "9.2.30", 383, 412), new $c_T4("Week's lab", "9.2.31", 383, 412), new $c_T4("Recommended reading", "9.2.32", 384, 413), new $c_T4("Exercise lookup", "", 414, 414), new $c_T4("Basic tasks; preparation for the lab", "9.3.1", 385, 414), new $c_T4("Extra tasks; practice more", "9.3.2", 389, 418), new $c_T4("Advanced tasks; challenges", "9.3.3", 390, 419), new $c_T4("Lab: words", "", 421, 421), new $c_T4("Background", "9.4.1", 392, 421), new $c_T4("Required assignments", "9.4.2", 392, 421), new $c_T4("Control questions", "9.4.3", 397, 426), new $c_T4("Voluntary exercises", "9.4.4", 398, 427), new $c_T4("Lab: git", "", 429, 429), new $c_T4("Computer Work", "9.5.1", 401, 430), new $c_T4("Git commands", "9.5.2", 410, 439), new $c_T4("Inheritance and composition, project information", "10", 411, 440), new $c_T4("Theory", "10.1", 412, 441), new $c_T4("What is inheritance?", "10.1.1", 412, 441), new $c_T4("Why is inheritance needed?", "10.1.2", 412, 441), new $c_T4("Class diagram with UML (Unified Modeling Language)", "10.1.3", 413, 442), new $c_T4("Example: Robot as a base type for two subtypes", "10.1.4", 413, 442), new $c_T4("Alternatives to inheritance: composition", "10.1.5", 413, 442), new $c_T4("Example of composition in snake-lab", "10.1.6", 414, 443), new $c_T4("The need for a common base type", "10.1.7", 414, 443), new $c_T4("Why doesn't a common member appear in a type union?", "10.1.8", 414, 443), new $c_T4("Create a common base type with inheritance", "10.1.9", 415, 444), new $c_T4("Create a common base type with trait and extends", "10.1.10", 415, 444), new $c_T4("A common base type with shared parts", "10.1.11", 416, 445), new $c_T4("Place common parts in the base type", "10.1.12", 416, 445), new $c_T4("Scala type hierarchy", "10.1.13", 416, 445), new $c_T4("Implicit supertypes for your own classes", "10.1.14", 417, 446), new $c_T4("What is a trait?", "10.1.15", 417, 446), new $c_T4("What is a trait used for?", "10.1.16", 417, 446), new $c_T4("A trait can have abstract members", "10.1.17", 418, 447), new $c_T4("A trait can have parameters", "10.1.18", 418, 447), new $c_T4("Abstract and concrete members", "10.1.19", 419, 448), new $c_T4("Avoid code duplication by using inheritance", "10.1.20", 419, 448), new $c_T4("Why can code duplication cause problems?", "10.1.21", 420, 449), new $c_T4("Subtype Polymorphism and Dynamic Binding", "10.1.22", 420, 449), new $c_T4("Example: Overriding and override", "10.1.23", 421, 450), new $c_T4("A final member cannot be overridden", "10.1.24", 421, 450), new $c_T4("Protected visibility is limited to subtypes", "10.1.25", 421, 450), new $c_T4("File name rules and conventions", "10.1.26", 422, 451), new $c_T4("Classes, Inheritance, and Class Parameters", "10.1.27", 422, 451), new $c_T4("Static and Dynamic Typing", "10.1.28", 423, 452), new $c_T4("mixin", "10.1.29", 423, 452), new $c_T4("Runtime type at mixin", "10.1.30", 424, 453), new $c_T4("Anonymous class", "10.1.31", 424, 453), new $c_T4("How to prevent subtyping?", "10.1.32", 425, 454), new $c_T4("Sealed types with sealed", "10.1.33", 425, 454), new $c_T4("Open class signals encouragement for subclassing", "10.1.34", 426, 455), new $c_T4("Trait or abstract class?", "10.1.35", 426, 455), new $c_T4("A trait cannot forward parameters", "10.1.36", 427, 456), new $c_T4("Members, Inheritance, and Overriding", "10.1.37", 427, 456), new $c_T4("Deep dive: Detailed Rules for Override", "10.1.38", 428, 457), new $c_T4("Deep dive: overriding var with var", "10.1.39", 428, 457), new $c_T4("Deep dive: overriding def with var", "10.1.40", 429, 458), new $c_T4("To distinguish my own and yours with super", "10.1.41", 429, 458), new $c_T4("Terminology and Key Terms for Inheritance", "10.1.42", 430, 459), new $c_T4("What is an algebraic data type?", "10.1.43", 430, 459), new $c_T4("A case class is a product.", "10.1.44", 431, 460), new $c_T4("Algebraic data type, combined product and sum", "10.1.45", 431, 460), new $c_T4("Algebraic data type with type parameter", "10.1.46", 432, 461), new $c_T4("Algebraic data type with type parameter", "10.1.47", 432, 461), new $c_T4("Exercise inheritance", "", 462, 462), new $c_T4("Basic tasks; preparation for the lab", "10.2.1", 433, 462), new $c_T4("Extra tasks; practice more", "10.2.2", 439, 468), new $c_T4("Advanced tasks; challenges", "10.2.3", 439, 468), new $c_T4("Group lab assignment: snake0", "", 473, 473), new $c_T4("Background", "10.3.1", 444, 473), new $c_T4("Mandatory functional requirements", "10.3.2", 445, 474), new $c_T4("Mandatory design requirements", "10.3.3", 446, 475), new $c_T4("Optional requirements -- each person must choose at least one", "10.3.4", 450, 479), new $c_T4("Tips and Suggestions", "10.3.5", 451, 480), new $c_T4("Deep dive: Variance, context parameters, info about the optional exam", "11", 454, 483), new $c_T4("Theory", "11.1", 455, 484), new $c_T4("Type parameter, generic structure, type constructor", "11.1.1", 455, 484), new $c_T4("Different ways to constrain generic types", "11.1.2", 455, 484), new $c_T4("Upper and lower type bound", "11.1.3", 456, 485), new $c_T4("Example of upper and lower type bound", "11.1.4", 456, 485), new $c_T4("What is variance?", "11.1.5", 457, 486), new $c_T4("Why is variance needed?", "11.1.6", 457, 486), new $c_T4("Covariance", "11.1.7", 457, 486), new $c_T4("Contravariance", "11.1.8", 458, 487), new $c_T4("Contravariance", "11.1.9", 458, 487), new $c_T4("Variance problem -- thanks to the compiler!", "11.1.10", 459, 488), new $c_T4("When to use which variance?", "11.1.11", 459, 488), new $c_T4("Invariance with Mutability", "11.1.12", 460, 489), new $c_T4("Type wildcard: unbounded types", "11.1.13", 460, 489), new $c_T4("More on variance for the curious", "11.1.14", 461, 490), new $c_T4("Self type + anonymous class for injecting dependencies", "11.1.15", 461, 490), new $c_T4("What is the advantage of self-types instead of inheritance?", "11.1.16", 461, 490), new $c_T4("Union types with or-operator", "11.1.17", 462, 491), new $c_T4("Intersection type with and-operator", "11.1.18", 462, 491), new $c_T4("Transparent Types", "11.1.19", 462, 491), new $c_T4("What is a good API?", "11.1.20", 463, 492), new $c_T4("API Design with Scala", "11.1.21", 463, 492), new $c_T4("The context is crucial when you code!", "11.1.22", 464, 493), new $c_T4("Revisiting: default argument", "11.1.23", 464, 493), new $c_T4("Revisiting: split parameter lists", "11.1.24", 465, 494), new $c_T4("Given values + context parameter", "11.1.25", 465, 494), new $c_T4("Is it not just as good to have a global variable?", "11.1.26", 465, 494), new $c_T4("Import of context parameter", "11.1.27", 466, 495), new $c_T4("Summon a value with summon", "11.1.28", 466, 495), new $c_T4("Priority ordering when invoking given values", "11.1.29", 467, 496), new $c_T4("Ad hoc polymorphism", "11.1.30", 467, 496), new $c_T4("How to make the type class Parser work for more types?", "11.1.31", 468, 497), new $c_T4("The names of context parameters can be omitted", "11.1.32", 468, 497), new $c_T4("Context bound", "11.1.33", 468, 497), new $c_T4("More convenient type class with extension method", "11.1.34", 469, 498), new $c_T4("Sort collections with the given ordering", "11.1.35", 469, 498), new $c_T4("Sort collections with even more convenient given ordering", "11.1.36", 469, 498), new $c_T4("Context parameters in the snake lab", "11.1.37", 470, 499), new $c_T4("Overview of the course conclusion", "11.1.38", 470, 499), new $c_T4("Exercise context", "", 500, 500), new $c_T4("Basic tasks; preparation for the lab", "11.2.1", 471, 500), new $c_T4("Extra tasks; practice more", "11.2.2", 472, 501), new $c_T4("Advanced tasks; challenges", "11.2.3", 473, 502), new $c_T4("Lab: snake1", "", 507, 507), new $c_T4("Submission of group lab assignment", "11.3.1", 478, 507), new $c_T4("PROJECT", "12", 479, 508), new $c_T4("Project assignment", "12.1", 480, 509), new $c_T4("About your final project assignment", "12.1.1", 480, 509), new $c_T4("Project assignments", "12.1.2", 480, 509), new $c_T4("Create documentation", "12.1.3", 480, 509), new $c_T4("Documentation Comments", "12.1.4", 481, 510), new $c_T4("Exercise extra", "", 511, 511), new $c_T4("Tasks on search and sorting", "12.2.1", 482, 511), new $c_T4("Tasks on threads and parallel execution", "12.2.2", 489, 518), new $c_T4("Project assignment: bank", "", 527, 527), new $c_T4("Focus", "12.3.1", 498, 527), new $c_T4("Background", "12.3.2", 498, 527), new $c_T4("Requirements", "12.3.3", 498, 527), new $c_T4("Design", "12.3.4", 499, 528), new $c_T4("Tips", "12.3.5", 501, 530), new $c_T4("Required assignments", "12.3.6", 502, 531), new $c_T4("Optional extra tasks", "12.3.7", 502, 531), new $c_T4("Example of history file", "12.3.8", 503, 532), new $c_T4("Example of running the program", "12.3.9", 503, 532), new $c_T4("Project assignment: music", "", 535, 535), new $c_T4("Background", "12.4.1", 506, 535), new $c_T4("Domain model", "12.4.2", 506, 535), new $c_T4("Optional tasks", "12.4.3", 513, 542), new $c_T4("Project assignment: photo", "", 543, 543), new $c_T4("Background", "12.5.1", 514, 543), new $c_T4("Preparations", "", 49, 543), new $c_T4("Matrix with values of type Short", "12.5.3", 514, 543), new $c_T4("User interface", "12.5.4", 515, 544), new $c_T4("Filter", "12.5.5", 517, 546), new $c_T4("Optional extra tasks", "12.5.6", 522, 551), new $c_T4("REVIEW", "13", 525, 554), new $c_T4("Review and Exam Tips", "13.1", 526, 555), new $c_T4("Exercise examprep", "", 556, 556), new $c_T4("ORAL EXAM", "14", 528, 557), new $c_T4("Continuous oral exam training", "14.0.1", 528, 557), new $c_T4("III Appendix", "", 529, 558), new $c_T4("Kojo", "A", 530, 559), new $c_T4("What is Kojo?", "A.1", 530, 559), new $c_T4("Using the graphics library in Kojo", "A.2", 531, 560), new $c_T4("Kojo Desktop", "A.3", 532, 561), new $c_T4("Kojo in the Browser", "A.4", 532, 561), new $c_T4("More about Kojo", "A.5", 532, 561), new $c_T4("Terminal window", "B", 535, 564), new $c_T4("What is a terminal window?", "B.1", 535, 564), new $c_T4("What is a path/pathway?", "B.2", 537, 566), new $c_T4("Some important terminal commands", "B.3", 538, 567), new $c_T4("Edit, compile, and execute", "C", 539, 568), new $c_T4("What is an editor?", "C.1", 539, 568), new $c_T4("Choose editor", "C.1.1", 540, 569), new $c_T4("What is a compiler?", "C.2", 541, 570), new $c_T4("Java JDK", "C.3", 541, 570), new $c_T4("Scala", "C.4", 542, 571), new $c_T4("Check if you have JDK installed", "C.3.1", 542, 571), new $c_T4("Install JDK", "C.3.2", 542, 571), new $c_T4("Install Scala", "C.4.1", 543, 572), new $c_T4("Scala Read-Evaluate-Print-Loop (REPL)", "C.4.2", 543, 572), new $c_T4("Compile and run with the Scala Command Line Interface", "C.4.3", 544, 573), new $c_T4("Fix bugs", "D", 546, 575), new $c_T4("What is a bug?", "D.1", 546, 575), new $c_T4("Different types of errors", "D.1.1", 547, 576), new $c_T4("Preventing Errors", "D.2", 550, 579), new $c_T4("What is debugging?", "D.3", 551, 580), new $c_T4("Fix error", "D.4", 552, 581), new $c_T4("How is the cause of the error found?", "D.3.1", 552, 581), new $c_T4("Using a debugger", "D.5", 553, 582), new $c_T4("Documentation", "E", 555, 584), new $c_T4("What does a documentation tool do?", "E.1", 556, 585), new $c_T4("scala doc", "E.2", 556, 585), new $c_T4("Using documentation from scaladoc", "E.2.1", 556, 585), new $c_T4("Writing documentation comments", "E.2.2", 561, 590), new $c_T4("Generate documentation", "E.2.3", 562, 591), new $c_T4("Build tools", "F", 563, 592), new $c_T4("What does a build tool do?", "F.1", 563, 592), new $c_T4("Scala Command Line Interface scala-cli", "F.2", 565, 594), new $c_T4("Example of using Scala CLI", "F.2.1", 565, 594), new $c_T4("Basic build features in Scala CLI", "F.2.2", 566, 595), new $c_T4("Using options to control Scala CLI", "F.2.3", 566, 595), new $c_T4("Generate documentation with Scala CLI", "F.2.4", 567, 596), new $c_T4("Packaging of executable file with Scala CLI", "F.2.5", 567, 596), new $c_T4("Options as usage directives in 'magic' comments", "F.2.6", 568, 597), new $c_T4("Scala Build Tool sbt", "F.3", 569, 598), new $c_T4("Install sbt", "F.3.1", 569, 598), new $c_T4("Using sbt", "F.3.2", 569, 598), new $c_T4("Version control and code storage", "G", 573, 602), new $c_T4("What is version control?", "G.1", 573, 602), new $c_T4("Version control tool Git", "G.2", 573, 602), new $c_T4("Install git", "G.2.1", 574, 603), new $c_T4("Configure Git", "G.2.2", 574, 603), new $c_T4("Using git", "G.2.3", 575, 604), new $c_T4("Online code hosting platforms", "G.3", 577, 606), new $c_T4("Integrated development environment", "H", 579, 608), new $c_T4("What is an integrated development environment?", "H.1", 579, 608), new $c_T4("Visual Studio Code with the Scala Metals extension", "H.2", 580, 609), new $c_T4("Install VS Code and Metals", "H.2.1", 580, 609), new $c_T4("Run programs in VS Code", "H.2.2", 580, 609), new $c_T4("Using the debugger in VS Code", "H.2.3", 582, 611), new $c_T4("IntelliJ IDEA by JetBrains with Scala plugin", "H.3", 583, 612), new $c_T4("Install IntelliJ IDEA", "H.3.1", 585, 614), new $c_T4("Create web apps with ScalaJS", "I", 586, 615), new $c_T4("Introduction to Java", "J", 587, 616), new $c_T4("Theory", "J.1", 588, 617), new $c_T4("Practice scalajava and lab javatext", "J.1.1", 588, 617), new $c_T4("Many new features in later Java versions", "J.1.2", 588, 617), new $c_T4("Test Java in jshell", "J.1.3", 589, 618), new $c_T4("Basic similarities and differences Java--Scala", "J.1.4", 589, 618), new $c_T4("Main program in Scala and Java", "J.1.5", 589, 618), new $c_T4("Loop through the arguments in a Java main program", "J.1.6", 590, 619), new $c_T4("Highscore implemented in Java", "J.1.7", 590, 619), new $c_T4("Some things that exist in Java but not in Scala", "J.1.8", 591, 620), new $c_T4("Some things that exist in Scala but not in Java (yet...)", "J.1.9", 591, 620), new $c_T4("Limitations of functional programming in Java", "J.1.10", 592, 621), new $c_T4("Basic types in Scala and primitive types in Java", "J.1.11", 593, 622), new $c_T4("Java's switch statement", "J.1.12", 593, 622), new $c_T4("Java's switch statement without break", "J.1.13", 594, 623), new $c_T4("Java's switch statement with omitted break", "J.1.14", 594, 623), new $c_T4("Syntax for variable declaration in Scala and Java", "J.1.15", 596, 625), new $c_T4("for statement in Scala and Java", "J.1.16", 596, 625), new $c_T4("For statement in Scala with indices", "J.1.17", 597, 626), new $c_T4("for statements and arrays in Java", "J.1.18", 597, 626), new $c_T4("SEQ-COPY in Java with a for statement", "J.1.19", 598, 627), new $c_T4("Element by element with a specific for-each statement in Java", "J.1.20", 598, 627), new $c_T4("Typical Java-class formulation", "J.1.21", 598, 627), new $c_T4("Static members in Java", "J.1.22", 599, 628), new $c_T4("Example: immutable class in Scala and Java", "J.1.23", 599, 628), new $c_T4("Example: Scala class Complex", "J.1.24", 600, 629), new $c_T4("Example: Corresponding Java class JComplex", "J.1.25", 600, 629), new $c_T4("Example: Using JComplex in Scala code", "J.1.26", 601, 630), new $c_T4("Example: Using JComplex in Java code", "J.1.27", 601, 630), new $c_T4("Example: Mutable Class in Scala and Java", "J.1.28", 602, 631), new $c_T4("Scala's 'case class-candy' doesn't exist in Java", "J.1.29", 604, 633), new $c_T4("Revisiting: The primitive type Array in JVM", "J.1.30", 604, 633), new $c_T4("Syntax for Array in Scala and Java", "J.1.31", 604, 633), new $c_T4("Example: Polygon with primitive array in Java", "J.1.32", 605, 634), new $c_T4("Polygon with primitive array in Java: add at the end and as needed create more space", "J.1.33", 605, 634), new $c_T4("Polygon with primitive array in Java: insert at a specified position", "J.1.34", 606, 635), new $c_T4("Scan files and strings with java.util.Scanner", "J.1.35", 606, 635), new $c_T4("Example: Scanner", "J.1.36", 607, 636), new $c_T4("Using Java collections in Scala with CollectionConverters", "J.1.37", 607, 636), new $c_T4("Generic collections in Java", "J.1.38", 607, 636), new $c_T4("About ArrayList in Java", "J.1.39", 608, 637), new $c_T4("Polygon with ArrayList in Java", "J.1.40", 608, 637), new $c_T4("Some important operations on ArrayList<E>", "J.1.41", 608, 637), new $c_T4("Exercise ArrayList: new and add", "J.1.42", 609, 638), new $c_T4("For-each statements in Java:", "J.1.43", 609, 638), new $c_T4("Polygon with ArrayList: the methods become simpler", "J.1.44", 610, 639), new $c_T4("Polygon with ArrayList: iterate over all vertices in draw with indexing", "J.1.45", 610, 639), new $c_T4("Polygon with ArrayList: iterate over all vertices in draw using a foreach statement", "J.1.46", 610, 639), new $c_T4("Exercise ArrayList: implement the hasVertex method", "J.1.47", 611, 640), new $c_T4("Solution ArrayList: implement the hasVertex method", "J.1.48", 611, 640), new $c_T4("For-each statement with array", "J.1.49", 611, 640), new $c_T4("Generic classes (e.g., ArrayList) with primitive types", "J.1.50", 612, 641), new $c_T4("The wrapper class Integer", "J.1.51", 612, 641), new $c_T4("Wrapper classes in java.lang", "J.1.52", 613, 642), new $c_T4("Exercise: Primitive Versus Wrapped Types", "J.1.53", 613, 642), new $c_T4("Example: List of Integers without Autoboxing", "J.1.54", 613, 642), new $c_T4("Special rules for wrapper classes", "J.1.55", 614, 643), new $c_T4("Example: List of Integers and Autoboxing", "J.1.56", 614, 643), new $c_T4("Trapdoors with Autoboxing", "J.1.57", 615, 643), new $c_T4("Reference equality or structural equality in Scala and Java", "J.1.58", 615, 644), new $c_T4("Trap with collections: the contains method requires an implementation of equals", "J.1.59", 615, 644), new $c_T4("Complete recipe for equals", "J.1.60", 616, 645), new $c_T4("Conditional expressions in Java", "J.1.61", 616, 645), new $c_T4("Type testing and type conversion", "J.1.62", 616, 645), new $c_T4("Rules for Overriding in Java", "J.1.63", 616, 645), new $c_T4("Catch exceptions in Scala and Java", "J.1.64", 616, 645), new $c_T4("The interface List in Java", "J.1.65", 617, 646), new $c_T4("It is not possible to create a generic Array in Java", "J.1.66", 617, 646), new $c_T4("Compare strings in Java", "J.1.67", 618, 647), new $c_T4("Comparing strings in Java: example", "J.1.68", 618, 647), new $c_T4("Exercise java", "", 649, 649), new $c_T4("Basic tasks; preparation for the lab", "J.2.1", 620, 649), new $c_T4("Lab: java", "", 669, 669), new $c_T4("Requirements", "J.3.1", 640, 669), new $c_T4("Optional extra tasks", "J.3.2", 641, 670), new $c_T4("Inspiration and tips", "J.3.3", 641, 670), new $c_T4("IV Solutions", "", 642, 671), new $c_T4("Solutions to Exercises", "L", 643, 672), new $c_T4("Solution expressions", "", 673, 673), new $c_T4("Basic tasks; preparation for the lab", "L.1.1", 645, 674), new $c_T4("Extra tasks; practice more", "L.1.2", 652, 681), new $c_T4("Advanced tasks; challenges", "L.1.3", 656, 685), new $c_T4("Solution programs", "", 689, 689), new $c_T4("Basic tasks", "L.2.1", 660, 689), new $c_T4("Extra tasks; practice more", "L.2.2", 665, 694), new $c_T4("Advanced tasks; challenges", "L.2.3", 667, 696), new $c_T4("Solution functions", "", 698, 698), new $c_T4("Extra tasks; practice more", "L.3.1", 672, 701), new $c_T4("Advanced tasks; challenges", "L.3.2", 674, 703), new $c_T4("Solution objects", "", 706, 706), new $c_T4("Basic tasks; preparation for the lab", "L.4.1", 677, 706), new $c_T4("Extra tasks; practice more", "L.4.2", 684, 713), new $c_T4("Advanced tasks; challenges", "L.4.3", 685, 714), new $c_T4("Solution classes", "", 717, 717), new $c_T4("Basic tasks; preparation for the lab", "L.5.1", 688, 717), new $c_T4("Extra tasks; practice more", "L.5.2", 691, 720), new $c_T4("Advanced tasks; challenges", "L.5.3", 694, 723), new $c_T4("Solution patterns", "", 729, 729), new $c_T4("Basic tasks; preparation for the lab", "L.6.1", 700, 729), new $c_T4("Advanced tasks; challenges", "L.6.2", 706, 735), new $c_T4("Solution sequences", "", 740, 740), new $c_T4("Basic tasks; preparation for the lab", "L.7.1", 711, 740), new $c_T4("Extra tasks; practice more", "L.7.2", 719, 748), new $c_T4("Advanced tasks; challenges", "L.7.3", 723, 752), new $c_T4("Solution matrices", "", 756, 756), new $c_T4("Basic tasks; preparation for the lab", "L.8.1", 727, 756), new $c_T4("Extra tasks; practice more", "L.8.2", 730, 759), new $c_T4("Advanced tasks; challenges", "L.8.3", 732, 761), new $c_T4("Solution lookup", "", 763, 763), new $c_T4("Basic tasks; preparation for the lab", "L.9.1", 734, 763), new $c_T4("Extra tasks; practice more", "L.9.2", 738, 767), new $c_T4("Advanced tasks; challenges", "L.9.3", 738, 767), new $c_T4("Solution inheritance", "", 769, 769), new $c_T4("Basic tasks; preparation for the lab", "L.10.1", 740, 769), new $c_T4("Extra tasks; practice more", "L.10.2", 745, 774), new $c_T4("Advanced tasks; challenges", "L.10.3", 746, 775), new $c_T4("Solution context", "", 778, 778), new $c_T4("Basic tasks; preparation for the lab", "L.11.1", 749, 778), new $c_T4("Extra tasks; practice more", "L.11.2", 752, 781), new $c_T4("Advanced tasks; challenges", "L.11.3", 752, 781), new $c_T4("Solution extra", "", 787, 787), new $c_T4("Tasks on search and sorting", "L.12.1", 758, 787), new $c_T4("Tasks on threads and parallel execution", "L.12.2", 763, 792), new $c_T4("Extra tasks; practice more", "L.12.3", 764, 793), new $c_T4("Solution examprep", "", 797, 797), new $c_T4("Solution java", "", 798, 798), new $c_T4("Basic tasks; preparation for the lab", "L.14.1", 769, 798)]))));
-    this.mG = true;
+$p.pZ = (function() {
+  if ((!this.mH)) {
+    this.mG = $m_sci_Seq$().fA(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T4.r().C)([new $c_T4("Progress Log", "", 3, 3), new $c_T4("Preface", "", 5, 5), new $c_T4("I About the course", "", 1, 30), new $c_T4("Course Architecture", "-2", 2, 31), new $c_T4("Weekly overview", "-2.0.1", 2, 31), new $c_T4("About your learning", "-2.1", 5, 34), new $c_T4("What do you learn?", "-2.1.1", 5, 34), new $c_T4("Progression", "-2.1.2", 5, 34), new $c_T4("How do you learn?", "-2.1.3", 5, 34), new $c_T4("Course components \u2014 why?", "-2.1.4", 6, 35), new $c_T4("A Typical Course Week", "-2.1.5", 7, 36), new $c_T4("Instructions", "-1", 8, 37), new $c_T4("Collaboration Groups", "-1.1", 8, 37), new $c_T4("Collaboration Contract", "-1.1.1", 9, 38), new $c_T4("Group lab assignment", "-1.1.2", 9, 38), new $c_T4("Lectures", "-1.2", 10, 39), new $c_T4("Exercises", "-1.3", 10, 39), new $c_T4("Help Sessions", "-1.4", 12, 41), new $c_T4("Labs", "-1.5", 12, 41), new $c_T4("Project assignment", "-1.6", 14, 43), new $c_T4("Oral exam", "-1.7", 15, 44), new $c_T4("Continuous oral exam training", "-1.7.1", 15, 44), new $c_T4("Optional written exam", "-1.8", 16, 45), new $c_T4("How can you contribute to the course material?", "0", 17, 46), new $c_T4("Contributions are warmly welcome!", "0.1", 17, 46), new $c_T4("Instructions", "0.2", 17, 46), new $c_T4("What is needed to be able to contribute?", "0.2.1", 17, 46), new $c_T4("Swedish or English?", "0.2.2", 17, 46), new $c_T4("Example", "0.3", 18, 47), new $c_T4("II Modules", "", 21, 50), new $c_T4("Introduction", "1", 22, 51), new $c_T4("Programming theory: introduction", "1.1", 23, 52), new $c_T4("How does a computer work?", "1.1.1", 23, 52), new $c_T4("What is programming?", "1.1.2", 23, 52), new $c_T4("What is a compiler?", "1.1.3", 23, 52), new $c_T4("Virtual machine (VM) == abstract hardware", "1.1.4", 24, 53), new $c_T4("What does a program consist of?", "1.1.5", 24, 53), new $c_T4("Examples of programming languages", "1.1.6", 25, 54), new $c_T4("Different programming paradigms", "1.1.7", 25, 54), new $c_T4("Hello, world", "1.1.8", 25, 54), new $c_T4("Development Cycle", "1.1.9", 26, 55), new $c_T4("Development tools", "1.1.10", 26, 55), new $c_T4("Install tools on your own computer", "1.1.11", 27, 56), new $c_T4("Scala Command Line Interface (CLI)", "1.1.12", 27, 56), new $c_T4("Tips and tricks with scala in the terminal", "1.1.13", 27, 56), new $c_T4("Literals", "1.1.14", 28, 57), new $c_T4("Examples of built-in data types in Scala", "1.1.15", 28, 57), new $c_T4("Basic types in Scala", "1.1.16", 28, 57), new $c_T4("Range of the basic types", "1.1.17", 29, 58), new $c_T4("Expression", "1.1.18", 29, 58), new $c_T4("Variables", "1.1.19", 29, 58), new $c_T4("Rules for Identifiers", "1.1.20", 30, 59), new $c_T4("Building strings: concatenation and interpolation", "1.1.21", 30, 59), new $c_T4("Integer Arithmetic", "1.1.22", 31, 60), new $c_T4("Floating-point arithmetic", "1.1.23", 31, 60), new $c_T4("Define names for expressions", "1.1.24", 32, 61), new $c_T4("Function, argument, parameter", "1.1.25", 32, 61), new $c_T4("Ready math functions in the package scala.math", "1.1.26", 33, 62), new $c_T4("Logical expressions", "1.1.27", 33, 62), new $c_T4("De Morgan's laws", "1.1.28", 33, 62), new $c_T4("Alternative with if-expressions", "1.1.29", 34, 63), new $c_T4("Expression or statement?", "1.1.30", 34, 63), new $c_T4("Variable declaration and assignment statement", "1.1.31", 34, 63), new $c_T4("Assignment statements are not mathematical equality", "1.1.32", 35, 64), new $c_T4("Shorthand assignment statements", "1.1.33", 35, 64), new $c_T4("Examples of shorthand assignment statements", "1.1.34", 36, 65), new $c_T4("Variables that change values can be tricky", "1.1.35", 36, 65), new $c_T4("Control structures: alternatives and repetition", "1.1.36", 36, 65), new $c_T4("Scala-2 syntax for control structures works in Scala 3", "1.1.37", 37, 66), new $c_T4("Repeating many statements", "1.1.38", 37, 66), new $c_T4("Procedures", "1.1.39", 37, 66), new $c_T4("Problem-solving: breaking down into abstractions that can be combined", "1.1.40", 38, 67), new $c_T4("Practice expressions and lab kojo", "1.1.41", 38, 67), new $c_T4("Theory of computers and computing: operating systems", "1.2", 39, 68), new $c_T4("Welcome to Computers and Computer Usage (dod)", "1.2.1", 39, 68), new $c_T4("Preparation Lab 1: linux", "1.2.2", 39, 68), new $c_T4("Operating System", "1.2.3", 39, 68), new $c_T4("Unix history", "1.2.4", 40, 69), new $c_T4("Linux and GNU", "1.2.5", 40, 69), new $c_T4("Characteristics of Unix", "1.2.6", 40, 69), new $c_T4("Files in Unix/Linux", "1.2.7", 40, 69), new $c_T4("Directories", "1.2.8", 41, 70), new $c_T4("File names and paths", "1.2.9", 41, 70), new $c_T4("Short File Names", "1.2.10", 42, 71), new $c_T4("Command interpreter (shell) and terminal", "1.2.11", 42, 71), new $c_T4("Command interpreter (shell) and terminal", "1.2.12", 42, 71), new $c_T4("Bash vs. Zsh for Mac Users", "1.2.13", 43, 72), new $c_T4("Unix shell alternatives for Windows users", "1.2.14", 43, 72), new $c_T4("Command format", "1.2.15", 44, 73), new $c_T4("File Handling Commands", "1.2.16", 44, 73), new $c_T4("Directory Management", "1.2.17", 44, 73), new $c_T4("File protection 1/3", "1.2.18", 45, 74), new $c_T4("File protection 2/3", "1.2.19", 45, 74), new $c_T4("File protection 3/3", "1.2.20", 46, 75), new $c_T4("bash tricks 1", "1.2.21", 46, 75), new $c_T4("bash tricks 2", "1.2.22", 46, 75), new $c_T4("Initialization files", "1.2.23", 47, 76), new $c_T4("What is a command actually?", "1.2.24", 47, 76), new $c_T4("Processes", "1.2.25", 48, 77), new $c_T4("Window system, desktop environment", "1.2.26", 48, 77), new $c_T4("Exercise expressions", "", 78, 78), new $c_T4("Basic tasks; preparation for the lab", "1.3.1", 50, 79), new $c_T4("Extra tasks; practice more", "1.3.2", 57, 86), new $c_T4("Advanced tasks; challenges", "1.3.3", 60, 89), new $c_T4("Lab: kojo", "", 92, 92), new $c_T4("Required assignments", "1.4.1", 63, 92), new $c_T4("Control questions", "1.4.2", 66, 95), new $c_T4("Optional extra tasks", "1.4.3", 67, 96), new $c_T4("Lab: linux", "", 102, 102), new $c_T4("Computer Work", "1.5.1", 74, 103), new $c_T4("Program, control structures, machine code", "2", 77, 106), new $c_T4("Programming theory: control structures", "2.1", 78, 107), new $c_T4("What is a data structure?", "2.1.1", 78, 107), new $c_T4("Some collections in scala.collection", "2.1.2", 78, 107), new $c_T4("Different structures for handling data", "2.1.3", 79, 108), new $c_T4("What is a vector?", "2.1.4", 79, 108), new $c_T4("A conceptual image of a vector", "2.1.5", 80, 109), new $c_T4("A collection of strings", "2.1.6", 80, 109), new $c_T4("What is a control structure?", "2.1.7", 80, 109), new $c_T4("Loop through the elements in a vector", "2.1.8", 81, 110), new $c_T4("Build a new collection from an existing one with for-yield-expression", "2.1.9", 81, 110), new $c_T4("The collection Range keeps track of intervals", "2.1.10", 81, 110), new $c_T4("Loop with Range", "2.1.11", 82, 111), new $c_T4("Loop with a Range created with to", "2.1.12", 82, 111), new $c_T4("Loop through a collection with a while statement", "2.1.13", 82, 111), new $c_T4("What is a Array?", "2.1.14", 83, 112), new $c_T4("Some similarities & differences between Vector and Array", "", 112, 112), new $c_T4("A minimal standalone program in Scala", "2.1.16", 84, 113), new $c_T4("Type-safe arguments to a program with @main", "2.1.17", 84, 113), new $c_T4("What is an algorithm?", "2.1.18", 84, 113), new $c_T4("Algorithm example: N-FACTORIAL", "2.1.19", 85, 114), new $c_T4("Algorithm example: MIN", "2.1.20", 85, 114), new $c_T4("Template for function definitions", "2.1.21", 85, 114), new $c_T4("Better many small abstractions that do one thing well", "2.1.22", 86, 115), new $c_T4("What is a block?", "2.1.23", 86, 115), new $c_T4("Name in a block becomes local", "2.1.24", 87, 116), new $c_T4("Parameters and Arguments", "2.1.25", 87, 116), new $c_T4("Procedures", "2.1.26", 87, 116), new $c_T4("``Nothing is actually something in Scala", "2.1.27", 88, 117), new $c_T4("Problem-solving: breaking down into abstractions that can be combined", "2.1.28", 88, 117), new $c_T4("Examples of functional decomposition", "2.1.29", 89, 118), new $c_T4("Why abstraction?", "2.1.30", 89, 118), new $c_T4("From source code to machine code with JVM", "2.1.31", 90, 119), new $c_T4("package", "2.1.32", 90, 119), new $c_T4("import", "2.1.33", 90, 119), new $c_T4("jar-files", "2.1.34", 91, 120), new $c_T4("Theory of computers and computing: machine code", "2.2", 92, 121), new $c_T4("Background", "2.2.1", 92, 121), new $c_T4("What is a computer?", "2.2.2", 92, 121), new $c_T4("Binary Numbers - Introduction", "2.2.3", 92, 121), new $c_T4("Binary numbers - Why?", "2.2.4", 93, 122), new $c_T4("Binary numbers - In Computers", "2.2.5", 93, 122), new $c_T4("Hexadecimal Numbers", "2.2.6", 94, 123), new $c_T4("Central Processing Unit (CPU)", "2.2.7", 94, 123), new $c_T4("Memory in computers", "2.2.8", 94, 123), new $c_T4("Machine code -- definition and properties", "2.2.9", 95, 124), new $c_T4("Machine instructions", "2.2.10", 95, 124), new $c_T4("Assembly language", "2.2.11", 95, 124), new $c_T4("Example of an assembly instruction", "2.2.12", 96, 125), new $c_T4("Instruction Set Architecture (ISA)", "2.2.13", 96, 125), new $c_T4("Machine code vs. High-level languages", "2.2.14", 96, 125), new $c_T4("Lab -- c3pu", "2.2.15", 97, 126), new $c_T4("What is c3pu?", "2.2.16", 97, 126), new $c_T4("Exercise programs", "", 127, 127), new $c_T4("Basic tasks", "2.3.1", 98, 127), new $c_T4("Extra tasks; practice more", "2.3.2", 103, 132), new $c_T4("Advanced tasks; challenges", "2.3.3", 105, 134), new $c_T4("Lab: c3pu", "", 136, 136), new $c_T4("Short theory on machine code", "2.4.1", 108, 137), new $c_T4("Computer Work", "2.4.2", 109, 138), new $c_T4("Optional Exercises", "2.4.3", 112, 141), new $c_T4("Functions and Abstraction", "3", 115, 144), new $c_T4("Theory", "3.1", 116, 145), new $c_T4("What is abstraction?", "3.1.1", 116, 145), new $c_T4("Examples of abstraction mechanisms in computer science", "3.1.2", 116, 145), new $c_T4("Function: declaration and invocation", "3.1.3", 116, 145), new $c_T4("Declare functions, overloading", "3.1.4", 117, 146), new $c_T4("Functions with Default Arguments", "3.1.5", 117, 146), new $c_T4("Functions with Named Arguments", "3.1.6", 117, 146), new $c_T4("Uniform access", "3.1.7", 118, 147), new $c_T4("Call Stack and Object Heap", "3.1.8", 118, 147), new $c_T4("Call Stack and Activation Records", "3.1.9", 119, 148), new $c_T4("What is a stack trace?", "3.1.10", 119, 148), new $c_T4("How to read a stack trace?", "3.1.11", 119, 148), new $c_T4("Local functions", "3.1.12", 120, 149), new $c_T4("Functions are first-class values in Scala", "3.1.13", 120, 149), new $c_T4("Function values can be arguments", "3.1.14", 121, 150), new $c_T4("Apply functions to elements in collections with map", "3.1.15", 121, 150), new $c_T4("Apply functions to elements in collections with map", "3.1.16", 121, 150), new $c_T4("Pure functions", "3.1.17", 122, 151), new $c_T4("Examples of impure functions: random numbers", "3.1.18", 122, 151), new $c_T4("Random seed: get the same random numbers every time", "3.1.19", 123, 152), new $c_T4("Anonymous functions", "3.1.20", 123, 152), new $c_T4("Apply anonymous functions to elements in collections", "3.1.21", 124, 153), new $c_T4("Placeholder syntax for anonymous functions", "3.1.22", 124, 153), new $c_T4("Example of placeholder syntax with reduceLeft", "3.1.23", 124, 153), new $c_T4("Predicate, with and without name", "3.1.24", 125, 154), new $c_T4("Function value with empty parameter list: use 'thunk'", "3.1.25", 125, 154), new $c_T4("How does repeat actually work in Kojo?", "3.1.26", 126, 155), new $c_T4("Multiple parameter lists", "3.1.27", 126, 155), new $c_T4("Call by Value and Call by Name", "3.1.28", 126, 155), new $c_T4("Curly braces around a single parameter", "3.1.29", 127, 156), new $c_T4("Create your own control structure", "3.1.30", 127, 156), new $c_T4("Colon after single parameter", "3.1.31", 127, 156), new $c_T4("Curried functions", "3.1.32", 128, 157), new $c_T4("Function with captured variable scope: closure", "3.1.33", 128, 157), new $c_T4("Recursive functions", "3.1.34", 128, 157), new $c_T4("Loop with recursion", "3.1.35", 129, 158), new $c_T4("Recursive data structures", "3.1.36", 129, 158), new $c_T4("Recompile what has changed at each save", "3.1.37", 130, 159), new $c_T4("Exercise functions", "", 160, 160), new $c_T4("Basic tasks; preparation for the lab", "3.2.1", 131, 160), new $c_T4("Extra tasks; practice more", "3.2.2", 135, 164), new $c_T4("Advanced tasks; challenges", "3.2.3", 138, 167), new $c_T4("Lab: irritext", "", 170, 170), new $c_T4("Requirements", "3.3.1", 141, 170), new $c_T4("Tips for Getting Started", "3.3.2", 141, 170), new $c_T4("Inspiration", "3.3.3", 142, 171), new $c_T4("Objects and Encapsulation", "4", 144, 173), new $c_T4("Theory", "4.1", 145, 174), new $c_T4("What does the turtle in Kojo hold in its state?", "4.1.1", 145, 174), new $c_T4("What is an object?", "4.1.2", 145, 174), new $c_T4("Declare, allocate, reference", "4.1.3", 145, 174), new $c_T4("Different ways to allocate objects", "4.1.4", 146, 175), new $c_T4("What is a singleton object?", "4.1.5", 146, 175), new $c_T4("Allocation: memory is reserved with space for data", "4.1.6", 147, 176), new $c_T4("Dot notation, state change with assignment", "4.1.7", 147, 176), new $c_T4("Dot notation and operator notation", "4.1.8", 147, 176), new $c_T4("Namespace and Shadowing", "4.1.9", 148, 177), new $c_T4("Encapsulation: hiding internal parts", "4.1.10", 148, 177), new $c_T4("Idiom: Private variables with underscore prefix", "4.1.11", 149, 178), new $c_T4("The Principle of Uniform Access", "4.1.12", 149, 178), new $c_T4("Example: singleton object with mutable state", "4.1.13", 149, 178), new $c_T4("Example: state, attribute", "4.1.14", 150, 179), new $c_T4("State Change", "4.1.15", 150, 179), new $c_T4("Module", "4.1.16", 150, 179), new $c_T4("Declare package", "4.1.17", 151, 180), new $c_T4("Compile package", "4.1.18", 151, 180), new $c_T4("Packages in REPL", "4.1.19", 152, 181), new $c_T4("What is a tuple?", "4.1.20", 152, 181), new $c_T4("Tuples as parameters and return values.", "4.1.21", 152, 181), new $c_T4("A convenient way to create 2-tuples with the method ->", "4.1.22", 153, 182), new $c_T4("Type alias for abstracting type names", "4.1.23", 153, 182), new $c_T4("Lazy variables with delayed initialization", "4.1.24", 153, 182), new $c_T4("Singleton objects are lazy", "4.1.25", 154, 183), new $c_T4("What is the difference between val, var, def, lazy val?", "4.1.26", 154, 183), new $c_T4("Trap: initialization order and default values", "4.1.27", 154, 183), new $c_T4("Programming paradigm", "4.1.28", 155, 184), new $c_T4("Functions are true objects in Scala", "4.1.29", 155, 184), new $c_T4("Deep dive: Genuine function objects have a function type", "4.1.30", 155, 184), new $c_T4("What is a class?", "4.1.31", 156, 185), new $c_T4("What is a class?", "4.1.32", 156, 185), new $c_T4("Using the class Color", "4.1.33", 156, 185), new $c_T4("Add methods later with extension", "4.1.34", 157, 186), new $c_T4("Collective extension methods", "4.1.35", 157, 186), new $c_T4("Import of all names in a certain module", "4.1.36", 157, 186), new $c_T4("Renaming on import", "4.1.37", 158, 187), new $c_T4("Exclude (hide) names during import", "4.1.38", 158, 187), new $c_T4("Local import declaration", "4.1.39", 158, 187), new $c_T4("export", "4.1.40", 159, 188), new $c_T4("Using documentation for ready-made classes.", "4.1.41", 159, 188), new $c_T4("What is a jar file?", "4.1.42", 160, 189), new $c_T4("Open source on Maven Central", "4.1.43", 160, 189), new $c_T4("What is classpath ?", "4.1.44", 160, 189), new $c_T4("Ready graphical methods in the class PixelWindow", "4.1.45", 160, 189), new $c_T4("Automatic dependencies with Scala CLI in REPL:", "4.1.46", 161, 190), new $c_T4("Run programs + libraries with Scala CLI", "4.1.47", 161, 190), new $c_T4("Compile again after each change", "4.1.48", 161, 190), new $c_T4("Exercise objects", "", 192, 192), new $c_T4("Basic tasks; preparation for the lab", "4.2.1", 163, 192), new $c_T4("Extra tasks; practice more", "4.2.2", 170, 199), new $c_T4("Advanced tasks; challenges", "4.2.3", 171, 200), new $c_T4("Lab: blockmole", "", 203, 203), new $c_T4("Background", "4.3.1", 174, 203), new $c_T4("Required assignments", "4.3.2", 174, 203), new $c_T4("Control questions", "4.3.3", 179, 208), new $c_T4("Optional extra tasks", "4.3.4", 179, 208), new $c_T4("Classes and Data Modeling", "5", 183, 212), new $c_T4("Theory", "5.1", 184, 213), new $c_T4("A metaphor for class: Stamp", "5.1.1", 184, 213), new $c_T4("What is a class?", "5.1.2", 184, 213), new $c_T4("Data modeling", "5.1.3", 184, 213), new $c_T4("Singleton object compared to class", "5.1.4", 185, 214), new $c_T4("Change of an object's state", "5.1.5", 185, 214), new $c_T4("Better to initialize using class parameters", "5.1.6", 186, 215), new $c_T4("Class declarations and instantiation", "5.1.7", 186, 215), new $c_T4("Exercise: a class that represents a person", "5.1.8", 186, 215), new $c_T4("Solution: the class Person", "5.1.9", 187, 216), new $c_T4("Write your own nice toString", "5.1.10", 187, 216), new $c_T4("Instance-private class parameters", "5.1.11", 188, 217), new $c_T4("Case classes are like regular classes with extra goodies", "5.1.12", 188, 217), new $c_T4("Deep dive: Controlling visibility with private[X]", "5.1.13", 189, 218), new $c_T4("Control the usage of infix alphanumeric operators", "5.1.14", 189, 218), new $c_T4("Exercise: The class Complex", "5.1.15", 189, 218), new $c_T4("Example: The class Complex", "5.1.16", 190, 219), new $c_T4("Example: The Principle of Uniform Access", "5.1.17", 190, 219), new $c_T4("Instantiation with direct usage of new", "5.1.18", 191, 220), new $c_T4("Indirect instantiation with factory methods", "5.1.19", 191, 220), new $c_T4("How to prevent direct instantiation?", "5.1.20", 191, 220), new $c_T4("Companion object with indirect instantiation", "5.1.21", 192, 221), new $c_T4("Usage of companion objects with factory methods", "5.1.22", 192, 221), new $c_T4("Alternative direct instantiation with default arguments", "5.1.23", 193, 222), new $c_T4("Alternative ways to instantiate with factory method", "5.1.24", 193, 222), new $c_T4("Members that are needed in only a single copy", "5.1.25", 193, 222), new $c_T4("Members in a singleton object are statically allocated", "5.1.26", 194, 223), new $c_T4("Attributes in the companion object are used for what is shared among all instances", "5.1.27", 194, 223), new $c_T4("Exercise: a scary mutant", "5.1.28", 195, 224), new $c_T4("case classes", "5.1.29", 195, 224), new $c_T4("Example: immutable case class Point", "5.1.30", 195, 224), new $c_T4("What is a constructor?", "5.1.31", 196, 225), new $c_T4("Deep dive: Auxiliary constructors in Scala (uncommon)", "5.1.32", 196, 225), new $c_T4("Deep dive: Using auxiliary constructors", "5.1.33", 196, 225), new $c_T4("Reference missing: null", "5.1.34", 197, 226), new $c_T4("Example: null", "5.1.35", 197, 226), new $c_T4("Default values during ongoing construction", "5.1.36", 198, 227), new $c_T4("Problem with initialization of attribute during construction", "5.1.37", 198, 227), new $c_T4("What values does the attribute have during construction?", "5.1.38", 198, 227), new $c_T4("How to avoid initialization issues during construction?", "5.1.39", 199, 228), new $c_T4("Let the compiler warn about initialization issues", "5.1.40", 199, 228), new $c_T4("Let the compiler give more good warnings", "5.1.41", 200, 229), new $c_T4("Reference this", "5.1.42", 200, 229), new $c_T4("Getters and setters", "5.1.43", 201, 230), new $c_T4("Java example: The class JPerson", "5.1.44", 201, 230), new $c_T4("Corresponding JPerson in Scala", "5.1.45", 202, 231), new $c_T4("Prevent invalid attribute values with setters", "5.1.46", 202, 231), new $c_T4("Getters and setters in Scala", "5.1.47", 202, 231), new $c_T4("Reference equality or structural equality?", "5.1.48", 203, 232), new $c_T4("Example: reference equality and structural equality", "5.1.49", 203, 232), new $c_T4("Reference Equality and Your Own Classes", "5.1.50", 204, 233), new $c_T4("Case classes provide structural equality", "5.1.51", 204, 233), new $c_T4("Equality and Case Classes", "5.1.52", 204, 233), new $c_T4("Summary of case-class candy", "5.1.53", 204, 233), new $c_T4("Implementation is missing: ???", "5.1.54", 205, 234), new $c_T4("Example: unfinished code", "5.1.55", 205, 234), new $c_T4("Exercise classes", "", 235, 235), new $c_T4("Basic tasks; preparation for the lab", "5.2.1", 206, 235), new $c_T4("Extra tasks; practice more", "5.2.2", 212, 241), new $c_T4("Advanced tasks; challenges", "5.2.3", 216, 245), new $c_T4("Lab: blockbattle0", "", 250, 250), new $c_T4("Patterns and Error Handling", "6", 222, 251), new $c_T4("Theory", "6.1", 223, 252), new $c_T4("The base type for all types: Any", "6.1.1", 223, 252), new $c_T4("All types are subtypes of Any", "6.1.2", 223, 252), new $c_T4("Your own reference types are subtypes of AnyRef", "6.1.3", 223, 252), new $c_T4("What is matching?", "6.1.4", 224, 253), new $c_T4("Separate an object into its components with patterns", "6.1.5", 224, 253), new $c_T4("Check with nested if expressions", "6.1.6", 225, 254), new $c_T4("Checking for a match with match expressions", "6.1.7", 225, 254), new $c_T4("Syntax for match expressions", "6.1.8", 225, 254), new $c_T4("Matching with guard", "6.1.9", 226, 255), new $c_T4("Matching with variable pattern", "6.1.10", 226, 255), new $c_T4("Matching with or-patterns", "6.1.11", 227, 256), new $c_T4("Matching with Typed Patterns", "6.1.12", 227, 256), new $c_T4("Deep dive: Union Types and the Type Matchable", "6.1.13", 227, 256), new $c_T4("Constructor patterns with case classes", "6.1.14", 228, 257), new $c_T4("Split collections with deep patterns", "6.1.15", 228, 257), new $c_T4("Matching on Tuples", "6.1.16", 229, 258), new $c_T4("Pattern matching and enumeration with case objects", "6.1.17", 229, 258), new $c_T4("Pattern Matching and Sealed Types", "6.1.18", 229, 258), new $c_T4("Pattern match on enumeration", "6.1.19", 230, 259), new $c_T4("Case sensitivity in matching", "6.1.20", 230, 259), new $c_T4("Case sensitivity in matching", "6.1.21", 231, 260), new $c_T4("Patterns elsewhere than in match", "6.1.22", 231, 260), new $c_T4("Patterns and variable number of arguments", "6.1.23", 231, 260), new $c_T4("Partial functions and method collect", "6.1.24", 232, 261), new $c_T4("Deep dive: the method unapply", "6.1.25", 232, 261), new $c_T4("How to handle missing values?", "6.1.26", 232, 261), new $c_T4("A common base type for a value that may be missing", "6.1.27", 233, 262), new $c_T4("Option for handling possible missing values", "6.1.28", 233, 262), new $c_T4("Some handy methods for Option", "6.1.29", 234, 263), new $c_T4("Some collection methods that give a Option, exercise", "6.1.30", 234, 263), new $c_T4("Some collection methods that give a Option, response", "6.1.31", 235, 264), new $c_T4("What is an exception?", "6.1.32", 235, 264), new $c_T4("Raise exceptions indirectly with require and assert", "6.1.33", 235, 264), new $c_T4("Throw exceptions directly with the primitive throw", "6.1.34", 236, 265), new $c_T4("A common base type for something that can fail", "6.1.35", 236, 265), new $c_T4("Handle exceptions as a value with Try", "6.1.36", 236, 265), new $c_T4("Primitive try-catch expressions", "6.1.37", 237, 266), new $c_T4("Avoid exceptions if possible", "6.1.38", 237, 266), new $c_T4("Deep dive: Checked Exceptions", "6.1.39", 238, 267), new $c_T4("Deep dive: Implement equals with match", "6.1.40", 238, 267), new $c_T4("Deep dive: equals that works for final classes", "6.1.41", 239, 268), new $c_T4("Deep dive: 8-step recipe for inheritance-safe equals", "6.1.42", 239, 268), new $c_T4("Deep dive: Safer Equality Tests in Scala 3", "6.1.43", 240, 269), new $c_T4("Exercise patterns", "", 270, 270), new $c_T4("Basic tasks; preparation for the lab", "6.2.1", 241, 270), new $c_T4("Advanced tasks; challenges", "6.2.2", 246, 275), new $c_T4("Lab: blockbattle1", "", 281, 281), new $c_T4("Background", "6.3.1", 253, 282), new $c_T4("Mandatory requirements", "6.3.2", 253, 282), new $c_T4("Optional requirements -- choose at least one", "6.3.3", 254, 283), new $c_T4("Preparations for Reporting", "6.3.4", 254, 283), new $c_T4("Tips and Suggestions", "6.3.5", 254, 283), new $c_T4("Sequences and enumerations, typesetting", "7", 257, 286), new $c_T4("Theory", "7.1", 258, 287), new $c_T4("What is a sequence?", "7.1.1", 258, 287), new $c_T4("Example: A string is a sequence of characters", "7.1.2", 258, 287), new $c_T4("Iterate over elements in a sequence", "7.1.3", 258, 287), new $c_T4("Add at the beginning and end of a sequence", "7.1.4", 259, 288), new $c_T4("Properties of Some Sequence Collections in Scala", "7.1.5", 259, 288), new $c_T4("Which sequence collection should I choose?", "7.1.6", 260, 289), new $c_T4("Some Oddities with Array", "7.1.7", 260, 289), new $c_T4("Immutable or mutable?", "7.1.8", 261, 290), new $c_T4("What is a sequence algorithm?", "7.1.9", 261, 290), new $c_T4("Using ready-made sequence collection methods", "7.1.10", 261, 290), new $c_T4("Some useful collection methods for implementing sequence algorithms", "7.1.11", 262, 291), new $c_T4("Updated sequence with powerful method patch", "7.1.12", 262, 291), new $c_T4("Using for-expressions for filtering with a guard", "7.1.13", 263, 292), new $c_T4("Using the collection method filter for filtering", "7.1.14", 263, 292), new $c_T4("Common sequence problems as function headers", "7.1.15", 263, 292), new $c_T4("Implementation of sequence problems with for expressions or ready-made collection methods", "7.1.16", 264, 293), new $c_T4("Implementation of sequence problems with map, filter", "7.1.17", 264, 293), new $c_T4("Hierarchy of collection types in scala.collection v2.13", "7.1.18", 264, 293), new $c_T4("Leave it open: use Seq", "7.1.19", 265, 294), new $c_T4("Implementation with generic functions", "7.1.20", 265, 294), new $c_T4("Deep dive: Using Java Collections in Scala with CollectionConverters", "7.1.21", 266, 295), new $c_T4("Deep dive: Create a Generic Array", "7.1.22", 266, 295), new $c_T4("Repeated parameters become a sequence", "7.1.23", 266, 295), new $c_T4("Sequence collection as argument to repeated parameters", "7.1.24", 267, 296), new $c_T4("Enumerations have an ordering", "7.1.25", 267, 296), new $c_T4("Enumerations can have parameters and members", "7.1.26", 268, 297), new $c_T4("Enums can correspond to fully-fledged case classes", "7.1.27", 268, 297), new $c_T4("Enumerations and Pattern Matching", "7.1.28", 269, 298), new $c_T4("Advantages of enum compared to enumeration with integers", "7.1.29", 269, 298), new $c_T4("Registering", "7.1.30", 269, 298), new $c_T4("Registering dice rolls in Array", "7.1.31", 270, 299), new $c_T4("Registering dice rolls in Array", "7.1.32", 270, 299), new $c_T4("Create solutions to sequence problems from scratch", "7.1.33", 271, 300), new $c_T4("Create a new sequence collection or modify in place?", "7.1.34", 271, 300), new $c_T4("Algorithm: SEQ-COPY", "7.1.35", 271, 300), new $c_T4("Implementation of SEQ-COPY with while", "7.1.36", 271, 300), new $c_T4("Type alias for abstracting type names", "7.1.37", 272, 301), new $c_T4("Example: SEQ-INSERT/REMOVE-COPY", "7.1.38", 272, 301), new $c_T4("Pseudocode for SEQ-INSERT-COPY", "7.1.39", 273, 302), new $c_T4("Insertion/deletion in copy of primitive Array", "7.1.40", 273, 302), new $c_T4("Example: PolygonWindow", "7.1.41", 274, 303), new $c_T4("Implement Polygon", "7.1.42", 274, 303), new $c_T4("Example: PolygonArray, in-place modification", "7.1.43", 274, 303), new $c_T4("Example: PolygonVector, variable reference to immutable data structure", "7.1.44", 275, 304), new $c_T4("Example: Polygon as immutable case class", "7.1.45", 275, 304), new $c_T4("Sorting and comparing strings lexicographically", "7.1.46", 276, 305), new $c_T4("Compare strings: equality", "7.1.47", 276, 305), new $c_T4("Algorithm examples: string similarity, pseudocode", "7.1.48", 277, 306), new $c_T4("Algorithm examples: string similarity, implementation", "7.1.49", 277, 306), new $c_T4("Compare strings: ``less than", "7.1.50", 277, 306), new $c_T4("Compare strings: ``less than", "7.1.51", 278, 307), new $c_T4("Compare strings: ``less than", "7.1.52", 278, 307), new $c_T4("Search", "7.1.53", 278, 307), new $c_T4("Linear search algorithm: find the index for element x", "7.1.54", 279, 308), new $c_T4("Sorting", "7.1.55", 279, 308), new $c_T4("Algorithmic Complexity", "7.1.56", 280, 309), new $c_T4("There are many different sorting algorithms", "7.1.57", 280, 309), new $c_T4("Bogo sort", "7.1.58", 280, 309), new $c_T4("Perform sorting into a new vector with insertion sorting: pseudo-code", "7.1.59", 281, 310), new $c_T4("Sort the new vector with insertion sorting: implementation", "7.1.60", 281, 310), new $c_T4("Sort a new collection with any ordering predicate", "7.1.61", 281, 310), new $c_T4("In-place Insertion Sorting -- pseudocode", "7.1.62", 282, 311), new $c_T4("In-place insertion sorting -- implementation", "7.1.63", 282, 311), new $c_T4("Exercise sequences", "", 312, 312), new $c_T4("Basic tasks; preparation for the lab", "7.2.1", 283, 312), new $c_T4("Extra tasks; practice more", "7.2.2", 292, 321), new $c_T4("Advanced tasks; challenges", "7.2.3", 295, 324), new $c_T4("Lab: shuffle", "", 329, 329), new $c_T4("Background", "7.3.1", 300, 329), new $c_T4("Given code", "7.3.2", 301, 330), new $c_T4("Required assignments", "7.3.3", 301, 330), new $c_T4("Optional extra tasks", "7.3.4", 305, 334), new $c_T4("Images with examples of different poker hands", "7.3.5", 305, 334), new $c_T4("Nested and Generic Structures", "8", 308, 337), new $c_T4("Programming theory: nested and generic structures", "8.1", 309, 338), new $c_T4("Week's lab: life", "8.1.1", 309, 338), new $c_T4("What is a matrix?", "8.1.2", 309, 338), new $c_T4("Indexing in a matrix", "8.1.3", 309, 338), new $c_T4("How to create matrices?", "8.1.4", 310, 339), new $c_T4("How to Index into Matrices?", "8.1.5", 310, 339), new $c_T4("How to Index into Matrices?", "8.1.6", 311, 340), new $c_T4("Updating a mutable nested structure", "8.1.7", 311, 340), new $c_T4("Updating a mutable nested structure", "8.1.8", 311, 340), new $c_T4("Several ways to create mutable matrices", "8.1.9", 312, 341), new $c_T4("Example of creating an immutable nested structure", "8.1.10", 312, 341), new $c_T4("Example of creating an immutable nested structure", "8.1.11", 313, 342), new $c_T4("Updating an immutable nested structure", "8.1.12", 313, 342), new $c_T4("Updating an immutable nested structure", "8.1.13", 313, 342), new $c_T4("Iterate over nested structure", "8.1.14", 314, 343), new $c_T4("Iterate over nested structure", "8.1.15", 314, 343), new $c_T4("Exercise Example: Yahtzee", "8.1.16", 315, 344), new $c_T4("Exercise Example: Yahtzee", "8.1.17", 315, 344), new $c_T4("Iterate over nested structure: for statement", "8.1.18", 315, 344), new $c_T4("Iterate over nested structure: for statement", "8.1.19", 316, 345), new $c_T4("Nested for-expressions", "8.1.20", 316, 345), new $c_T4("Nested for-expressions", "8.1.21", 316, 345), new $c_T4("Nested map expressions", "8.1.22", 317, 346), new $c_T4("Nested map expressions", "8.1.23", 317, 346), new $c_T4("Trap: equality of array", "8.1.24", 317, 346), new $c_T4("Check equality between two integer matrices (reinventing the wheel)", "8.1.25", 317, 346), new $c_T4("Do not use sameElements on nested arrays", "8.1.26", 318, 347), new $c_T4("Checking structural equality between nested arrays", "8.1.27", 318, 347), new $c_T4("Example: Non-generic case class with integer matrix", "8.1.28", 319, 348), new $c_T4("Example: Generic case class with general matrix", "8.1.29", 319, 348), new $c_T4("What is a type parameter?", "8.1.30", 319, 348), new $c_T4("Example: Generic Function", "8.1.31", 320, 349), new $c_T4("Example: Generic case class", "8.1.32", 320, 349), new $c_T4("Trap: TypeMismatch", "8.1.33", 321, 350), new $c_T4("Debugging -- Appendix D", "8.1.34", 321, 350), new $c_T4("The first bug", "8.1.35", 321, 350), new $c_T4("Different types of errors?", "8.1.36", 322, 351), new $c_T4("When are errors discovered?", "8.1.37", 322, 351), new $c_T4("Prevent Errors", "8.1.38", 323, 352), new $c_T4("Find the cause of the error: debugging", "8.1.39", 323, 352), new $c_T4("Fix error", "8.1.40", 323, 352), new $c_T4("Using a debugger", "8.1.41", 324, 353), new $c_T4("Theory computers and computer usage: typesetting", "8.2", 325, 354), new $c_T4("Word Processing: Wysiwyg vs. LaTeX", "8.2.1", 325, 354), new $c_T4("LaTeX - Workflows and Examples", "", 354, 354), new $c_T4("A larger example", "8.2.3", 325, 354), new $c_T4("Interactive Demonstration", "8.2.4", 325, 354), new $c_T4("LaTeX-history", "", 355, 355), new $c_T4("Work with LaTeX", "", 355, 355), new $c_T4("Advantages of LaTeX", "", 355, 355), new $c_T4("Time to jump into LaTeX!", "", 355, 355), new $c_T4("Using Commands in LaTeX", "8.2.9", 327, 356), new $c_T4("Example", "8.2.10", 327, 356), new $c_T4("Document classes", "8.2.11", 327, 356), new $c_T4("Environments", "8.2.12", 328, 357), new $c_T4("Running text", "8.2.13", 328, 357), new $c_T4("Headings", "8.2.14", 329, 358), new $c_T4("Change the text appearance", "8.2.15", 329, 358), new $c_T4("Special characters", "8.2.16", 329, 358), new $c_T4("Footnotes", "8.2.17", 329, 358), new $c_T4("Quotation marks (1/2)", "8.2.18", 330, 359), new $c_T4("Quotation marks (2/2)", "8.2.19", 330, 359), new $c_T4("Lists", "8.2.20", 330, 359), new $c_T4("Definitions", "8.2.21", 331, 360), new $c_T4("Tables", "8.2.22", 331, 360), new $c_T4("Floating tables", "8.2.23", 331, 360), new $c_T4("Referencing labels", "8.2.24", 332, 361), new $c_T4("Program Lists", "8.2.25", 332, 361), new $c_T4("Program lists with listings", "8.2.26", 332, 361), new $c_T4("Increase or decrease distance", "8.2.27", 333, 362), new $c_T4("Mathematical formulas", "8.2.28", 333, 362), new $c_T4("Simple Formulas", "8.2.29", 333, 362), new $c_T4("Symbols, indices", "8.2.30", 334, 363), new $c_T4("Exponents, roots", "8.2.31", 334, 363), new $c_T4("Integrals, sums", "8.2.32", 334, 363), new $c_T4("Functions", "8.2.33", 334, 363), new $c_T4("matrices, parentheses", "8.2.34", 335, 364), new $c_T4("Images", "8.2.35", 335, 364), new $c_T4("Images with figure environment", "8.2.36", 335, 364), new $c_T4("Own Commands", "8.2.37", 335, 364), new $c_T4("LaTeX on your own computer", "", 365, 365), new $c_T4("Exercise matrices", "", 366, 366), new $c_T4("Basic tasks; preparation for the lab", "8.3.1", 337, 366), new $c_T4("Extra tasks; practice more", "8.3.2", 341, 370), new $c_T4("Advanced tasks; challenges", "8.3.3", 343, 372), new $c_T4("Lab: life", "", 374, 374), new $c_T4("Background", "8.4.1", 345, 374), new $c_T4("Mandatory requirements", "8.4.2", 346, 375), new $c_T4("Optional requirements -- choose at least one", "8.4.3", 347, 376), new $c_T4("Tips and Suggestions", "8.4.4", 348, 377), new $c_T4("Lab: latex", "", 379, 379), new $c_T4("Computer Work", "8.5.1", 350, 379), new $c_T4("Report typed with LaTeX", "", 381, 381), new $c_T4("Sets and Tables, Version Control", "9", 356, 385), new $c_T4("Programming theory: sets and tables", "9.1", 357, 386), new $c_T4("Hierarchy of collection types in scala.collection v2.13", "9.1.1", 357, 386), new $c_T4("The method iterator gives a ``single-use iterator", "9.1.2", 357, 386), new $c_T4("More specific collection types in scala.collection", "9.1.3", 357, 386), new $c_T4("Some immutable and mutable sequence collections", "9.1.4", 358, 387), new $c_T4("Some useful methods on collections", "9.1.5", 359, 388), new $c_T4("Modify in place in a mutable collection", "9.1.6", 359, 388), new $c_T4("Revisiting: What is a sequence?", "9.1.7", 360, 389), new $c_T4("A string is also a IndexedSeq[Char]", "9.1.8", 360, 389), new $c_T4("Convert between different collection types", "9.1.9", 361, 390), new $c_T4("What is a set?", "9.1.10", 361, 390), new $c_T4("Immutable set", "9.1.11", 361, 390), new $c_T4("The Mystery of the Missing Elements", "9.1.12", 362, 391), new $c_T4("Mutable set", "9.1.13", 362, 391), new $c_T4("Mutable special methods on set", "9.1.14", 363, 392), new $c_T4("What is a key-value table?", "9.1.15", 363, 392), new $c_T4("The fantastic key-value table Map", "9.1.16", 363, 392), new $c_T4("Immutable key-value table", "9.1.17", 364, 393), new $c_T4("More example key-value table", "9.1.18", 364, 393), new $c_T4("From sequence of pairs to table", "9.1.19", 365, 394), new $c_T4("Exercise: Implement a Multimap", "9.1.20", 365, 394), new $c_T4("Exercise: Multimap", "9.1.21", 365, 394), new $c_T4("Solution: Multimap", "9.1.22", 366, 395), new $c_T4("Mutable Table with Special Methods", "9.1.23", 366, 395), new $c_T4("Deep dive: groupMap, groupMapReduce", "9.1.24", 366, 395), new $c_T4("Exercise: Mutable Local, Return Immutable", "9.1.25", 367, 396), new $c_T4("Exercise: Mutable Local, Return Immutable", "9.1.26", 367, 396), new $c_T4("Solution: Mutable local, return immutable", "9.1.27", 367, 396), new $c_T4("Method sliding", "9.1.28", 368, 397), new $c_T4("The methods zipWithIndex and groupBy", "9.1.29", 368, 397), new $c_T4("More Useful Collection Methods", "9.1.30", 368, 397), new $c_T4("Serialization and Deserialization", "9.1.31", 369, 398), new $c_T4("Reading text from a file and webpage", "9.1.32", 369, 398), new $c_T4("Serialization in the module introprog.IO", "9.1.33", 369, 398), new $c_T4("Theory of computers and computing: version control", "9.2", 371, 400), new $c_T4("What is version control?", "9.2.1", 371, 400), new $c_T4("Version control system", "9.2.2", 371, 400), new $c_T4("Types of version control systems (1/2)", "9.2.3", 371, 400), new $c_T4("Centralized version control", "9.2.4", 372, 401), new $c_T4("Types of version control systems (2/2)", "9.2.5", 372, 401), new $c_T4("Distributed version control", "9.2.6", 373, 402), new $c_T4("Introduction to Git", "9.2.7", 373, 402), new $c_T4("Git vs. GitHub: What is the difference?", "9.2.8", 373, 402), new $c_T4("Basic Git Commands", "9.2.9", 374, 403), new $c_T4("Git model", "9.2.10", 374, 403), new $c_T4("What is a Commit?", "9.2.11", 375, 404), new $c_T4("Branches", "9.2.12", 375, 404), new $c_T4("Why branches?", "9.2.13", 375, 404), new $c_T4("What problems can arise?", "9.2.14", 375, 404), new $c_T4("Example: Merge conflict in source code", "9.2.15", 376, 405), new $c_T4("A larger example", "9.2.16", 376, 405), new $c_T4("Work distributed with Git", "9.2.17", 377, 406), new $c_T4("Remote", "9.2.18", 377, 406), new $c_T4("Git Reset", "9.2.19", 377, 406), new $c_T4("Local vs Remote: commit and push", "9.2.20", 378, 407), new $c_T4("Local vs Remote: fetch and merge", "9.2.21", 378, 407), new $c_T4("Both at the same time!? -- push", "9.2.22", 379, 408), new $c_T4("Both at the same time!? -- fetch", "9.2.23", 379, 408), new $c_T4("Both at the same time!? -- merge after fetch", "9.2.24", 380, 409), new $c_T4("Merging situations", "9.2.25", 380, 409), new $c_T4("Fast-forward merge", "9.2.26", 381, 410), new $c_T4("Normal merge -- creates a merge commit", "9.2.27", 382, 411), new $c_T4("Merge conflict", "9.2.28", 382, 411), new $c_T4("Rebase", "9.2.29", 383, 412), new $c_T4("Good to know", "9.2.30", 383, 412), new $c_T4("Week's lab", "9.2.31", 383, 412), new $c_T4("Recommended reading", "9.2.32", 384, 413), new $c_T4("Exercise lookup", "", 414, 414), new $c_T4("Basic tasks; preparation for the lab", "9.3.1", 385, 414), new $c_T4("Extra tasks; practice more", "9.3.2", 389, 418), new $c_T4("Advanced tasks; challenges", "9.3.3", 390, 419), new $c_T4("Lab: words", "", 421, 421), new $c_T4("Background", "9.4.1", 392, 421), new $c_T4("Required assignments", "9.4.2", 392, 421), new $c_T4("Control questions", "9.4.3", 397, 426), new $c_T4("Voluntary exercises", "9.4.4", 398, 427), new $c_T4("Lab: git", "", 429, 429), new $c_T4("Computer Work", "9.5.1", 401, 430), new $c_T4("Git commands", "9.5.2", 410, 439), new $c_T4("Inheritance and composition, project information", "10", 411, 440), new $c_T4("Theory", "10.1", 412, 441), new $c_T4("What is inheritance?", "10.1.1", 412, 441), new $c_T4("Why is inheritance needed?", "10.1.2", 412, 441), new $c_T4("Class diagram with UML (Unified Modeling Language)", "10.1.3", 413, 442), new $c_T4("Example: Robot as a base type for two subtypes", "10.1.4", 413, 442), new $c_T4("Alternatives to inheritance: composition", "10.1.5", 413, 442), new $c_T4("Example of composition in snake-lab", "10.1.6", 414, 443), new $c_T4("The need for a common base type", "10.1.7", 414, 443), new $c_T4("Why doesn't a common member appear in a type union?", "10.1.8", 414, 443), new $c_T4("Create a common base type with inheritance", "10.1.9", 415, 444), new $c_T4("Create a common base type with trait and extends", "10.1.10", 415, 444), new $c_T4("A common base type with shared parts", "10.1.11", 416, 445), new $c_T4("Place common parts in the base type", "10.1.12", 416, 445), new $c_T4("Scala type hierarchy", "10.1.13", 416, 445), new $c_T4("Implicit supertypes for your own classes", "10.1.14", 417, 446), new $c_T4("What is a trait?", "10.1.15", 417, 446), new $c_T4("What is a trait used for?", "10.1.16", 417, 446), new $c_T4("A trait can have abstract members", "10.1.17", 418, 447), new $c_T4("A trait can have parameters", "10.1.18", 418, 447), new $c_T4("Abstract and concrete members", "10.1.19", 419, 448), new $c_T4("Avoid code duplication by using inheritance", "10.1.20", 419, 448), new $c_T4("Why can code duplication cause problems?", "10.1.21", 420, 449), new $c_T4("Subtype Polymorphism and Dynamic Binding", "10.1.22", 420, 449), new $c_T4("Example: Overriding and override", "10.1.23", 421, 450), new $c_T4("A final member cannot be overridden", "10.1.24", 421, 450), new $c_T4("Protected visibility is limited to subtypes", "10.1.25", 421, 450), new $c_T4("File name rules and conventions", "10.1.26", 422, 451), new $c_T4("Classes, Inheritance, and Class Parameters", "10.1.27", 422, 451), new $c_T4("Static and Dynamic Typing", "10.1.28", 423, 452), new $c_T4("mixin", "10.1.29", 423, 452), new $c_T4("Runtime type at mixin", "10.1.30", 424, 453), new $c_T4("Anonymous class", "10.1.31", 424, 453), new $c_T4("How to prevent subtyping?", "10.1.32", 425, 454), new $c_T4("Sealed types with sealed", "10.1.33", 425, 454), new $c_T4("Open class signals encouragement for subclassing", "10.1.34", 426, 455), new $c_T4("Trait or abstract class?", "10.1.35", 426, 455), new $c_T4("A trait cannot forward parameters", "10.1.36", 427, 456), new $c_T4("Members, Inheritance, and Overriding", "10.1.37", 427, 456), new $c_T4("Deep dive: Detailed Rules for Override", "10.1.38", 428, 457), new $c_T4("Deep dive: overriding var with var", "10.1.39", 428, 457), new $c_T4("Deep dive: overriding def with var", "10.1.40", 429, 458), new $c_T4("To distinguish my own and yours with super", "10.1.41", 429, 458), new $c_T4("Terminology and Key Terms for Inheritance", "10.1.42", 430, 459), new $c_T4("What is an algebraic data type?", "10.1.43", 430, 459), new $c_T4("A case class is a product.", "10.1.44", 431, 460), new $c_T4("Algebraic data type, combined product and sum", "10.1.45", 431, 460), new $c_T4("Algebraic data type with type parameter", "10.1.46", 432, 461), new $c_T4("Algebraic data type with type parameter", "10.1.47", 432, 461), new $c_T4("Exercise inheritance", "", 462, 462), new $c_T4("Basic tasks; preparation for the lab", "10.2.1", 433, 462), new $c_T4("Extra tasks; practice more", "10.2.2", 439, 468), new $c_T4("Advanced tasks; challenges", "10.2.3", 439, 468), new $c_T4("Group lab assignment: snake0", "", 473, 473), new $c_T4("Background", "10.3.1", 444, 473), new $c_T4("Mandatory functional requirements", "10.3.2", 445, 474), new $c_T4("Mandatory design requirements", "10.3.3", 446, 475), new $c_T4("Optional requirements -- each person must choose at least one", "10.3.4", 450, 479), new $c_T4("Tips and Suggestions", "10.3.5", 451, 480), new $c_T4("Deep dive: Variance, context parameters, info about the optional exam", "11", 454, 483), new $c_T4("Theory", "11.1", 455, 484), new $c_T4("Type parameter, generic structure, type constructor", "11.1.1", 455, 484), new $c_T4("Different ways to constrain generic types", "11.1.2", 455, 484), new $c_T4("Upper and lower type bound", "11.1.3", 456, 485), new $c_T4("Example of upper and lower type bound", "11.1.4", 456, 485), new $c_T4("What is variance?", "11.1.5", 457, 486), new $c_T4("Why is variance needed?", "11.1.6", 457, 486), new $c_T4("Covariance", "11.1.7", 457, 486), new $c_T4("Contravariance", "11.1.8", 458, 487), new $c_T4("Contravariance", "11.1.9", 458, 487), new $c_T4("Variance problem -- thanks to the compiler!", "11.1.10", 459, 488), new $c_T4("When to use which variance?", "11.1.11", 459, 488), new $c_T4("Invariance with Mutability", "11.1.12", 460, 489), new $c_T4("Type wildcard: unbounded types", "11.1.13", 460, 489), new $c_T4("More on variance for the curious", "11.1.14", 461, 490), new $c_T4("Self type + anonymous class for injecting dependencies", "11.1.15", 461, 490), new $c_T4("What is the advantage of self-types instead of inheritance?", "11.1.16", 461, 490), new $c_T4("Union types with or-operator", "11.1.17", 462, 491), new $c_T4("Intersection type with and-operator", "11.1.18", 462, 491), new $c_T4("Transparent Types", "11.1.19", 462, 491), new $c_T4("What is a good API?", "11.1.20", 463, 492), new $c_T4("API Design with Scala", "11.1.21", 463, 492), new $c_T4("The context is crucial when you code!", "11.1.22", 464, 493), new $c_T4("Revisiting: default argument", "11.1.23", 464, 493), new $c_T4("Revisiting: split parameter lists", "11.1.24", 465, 494), new $c_T4("Given values + context parameter", "11.1.25", 465, 494), new $c_T4("Is it not just as good to have a global variable?", "11.1.26", 465, 494), new $c_T4("Import of context parameter", "11.1.27", 466, 495), new $c_T4("Summon a value with summon", "11.1.28", 466, 495), new $c_T4("Priority ordering when invoking given values", "11.1.29", 467, 496), new $c_T4("Ad hoc polymorphism", "11.1.30", 467, 496), new $c_T4("How to make the type class Parser work for more types?", "11.1.31", 468, 497), new $c_T4("The names of context parameters can be omitted", "11.1.32", 468, 497), new $c_T4("Context bound", "11.1.33", 468, 497), new $c_T4("More convenient type class with extension method", "11.1.34", 469, 498), new $c_T4("Sort collections with the given ordering", "11.1.35", 469, 498), new $c_T4("Sort collections with even more convenient given ordering", "11.1.36", 469, 498), new $c_T4("Context parameters in the snake lab", "11.1.37", 470, 499), new $c_T4("Overview of the course conclusion", "11.1.38", 470, 499), new $c_T4("Exercise context", "", 500, 500), new $c_T4("Basic tasks; preparation for the lab", "11.2.1", 471, 500), new $c_T4("Extra tasks; practice more", "11.2.2", 472, 501), new $c_T4("Advanced tasks; challenges", "11.2.3", 473, 502), new $c_T4("Lab: snake1", "", 507, 507), new $c_T4("Submission of group lab assignment", "11.3.1", 478, 507), new $c_T4("PROJECT", "12", 479, 508), new $c_T4("Project assignment", "12.1", 480, 509), new $c_T4("About your final project assignment", "12.1.1", 480, 509), new $c_T4("Project assignments", "12.1.2", 480, 509), new $c_T4("Create documentation", "12.1.3", 480, 509), new $c_T4("Documentation Comments", "12.1.4", 481, 510), new $c_T4("Exercise extra", "", 511, 511), new $c_T4("Tasks on search and sorting", "12.2.1", 482, 511), new $c_T4("Tasks on threads and parallel execution", "12.2.2", 489, 518), new $c_T4("Project assignment: bank", "", 527, 527), new $c_T4("Focus", "12.3.1", 498, 527), new $c_T4("Background", "12.3.2", 498, 527), new $c_T4("Requirements", "12.3.3", 498, 527), new $c_T4("Design", "12.3.4", 499, 528), new $c_T4("Tips", "12.3.5", 501, 530), new $c_T4("Required assignments", "12.3.6", 502, 531), new $c_T4("Optional extra tasks", "12.3.7", 502, 531), new $c_T4("Example of history file", "12.3.8", 503, 532), new $c_T4("Example of running the program", "12.3.9", 503, 532), new $c_T4("Project assignment: music", "", 535, 535), new $c_T4("Background", "12.4.1", 506, 535), new $c_T4("Domain model", "12.4.2", 506, 535), new $c_T4("Optional tasks", "12.4.3", 513, 542), new $c_T4("Project assignment: photo", "", 543, 543), new $c_T4("Background", "12.5.1", 514, 543), new $c_T4("Preparations", "", 49, 543), new $c_T4("Matrix with values of type Short", "12.5.3", 514, 543), new $c_T4("User interface", "12.5.4", 515, 544), new $c_T4("Filter", "12.5.5", 517, 546), new $c_T4("Optional extra tasks", "12.5.6", 522, 551), new $c_T4("REVIEW", "13", 525, 554), new $c_T4("Review and Exam Tips", "13.1", 526, 555), new $c_T4("Exercise examprep", "", 556, 556), new $c_T4("ORAL EXAM", "14", 528, 557), new $c_T4("Continuous oral exam training", "14.0.1", 528, 557), new $c_T4("III Appendix", "", 529, 558), new $c_T4("Kojo", "A", 530, 559), new $c_T4("What is Kojo?", "A.1", 530, 559), new $c_T4("Using the graphics library in Kojo", "A.2", 531, 560), new $c_T4("Kojo Desktop", "A.3", 532, 561), new $c_T4("Kojo in the Browser", "A.4", 532, 561), new $c_T4("More about Kojo", "A.5", 532, 561), new $c_T4("Terminal window", "B", 535, 564), new $c_T4("What is a terminal window?", "B.1", 535, 564), new $c_T4("What is a path/pathway?", "B.2", 537, 566), new $c_T4("Some important terminal commands", "B.3", 538, 567), new $c_T4("Edit, compile, and execute", "C", 539, 568), new $c_T4("What is an editor?", "C.1", 539, 568), new $c_T4("Choose editor", "C.1.1", 540, 569), new $c_T4("What is a compiler?", "C.2", 541, 570), new $c_T4("Java JDK", "C.3", 541, 570), new $c_T4("Scala", "C.4", 542, 571), new $c_T4("Check if you have JDK installed", "C.3.1", 542, 571), new $c_T4("Install JDK", "C.3.2", 542, 571), new $c_T4("Install Scala", "C.4.1", 543, 572), new $c_T4("Scala Read-Evaluate-Print-Loop (REPL)", "C.4.2", 543, 572), new $c_T4("Compile and run with the Scala Command Line Interface", "C.4.3", 544, 573), new $c_T4("Fix bugs", "D", 546, 575), new $c_T4("What is a bug?", "D.1", 546, 575), new $c_T4("Different types of errors", "D.1.1", 547, 576), new $c_T4("Preventing Errors", "D.2", 550, 579), new $c_T4("What is debugging?", "D.3", 551, 580), new $c_T4("Fix error", "D.4", 552, 581), new $c_T4("How is the cause of the error found?", "D.3.1", 552, 581), new $c_T4("Using a debugger", "D.5", 553, 582), new $c_T4("Documentation", "E", 555, 584), new $c_T4("What does a documentation tool do?", "E.1", 556, 585), new $c_T4("scala doc", "E.2", 556, 585), new $c_T4("Using documentation from scaladoc", "E.2.1", 556, 585), new $c_T4("Writing documentation comments", "E.2.2", 561, 590), new $c_T4("Generate documentation", "E.2.3", 562, 591), new $c_T4("Build tools", "F", 563, 592), new $c_T4("What does a build tool do?", "F.1", 563, 592), new $c_T4("Scala Command Line Interface scala-cli", "F.2", 565, 594), new $c_T4("Example of using Scala CLI", "F.2.1", 565, 594), new $c_T4("Basic build features in Scala CLI", "F.2.2", 566, 595), new $c_T4("Using options to control Scala CLI", "F.2.3", 566, 595), new $c_T4("Generate documentation with Scala CLI", "F.2.4", 567, 596), new $c_T4("Packaging of executable file with Scala CLI", "F.2.5", 567, 596), new $c_T4("Options as usage directives in 'magic' comments", "F.2.6", 568, 597), new $c_T4("Scala Build Tool sbt", "F.3", 569, 598), new $c_T4("Install sbt", "F.3.1", 569, 598), new $c_T4("Using sbt", "F.3.2", 569, 598), new $c_T4("Version control and code storage", "G", 573, 602), new $c_T4("What is version control?", "G.1", 573, 602), new $c_T4("Version control tool Git", "G.2", 573, 602), new $c_T4("Install git", "G.2.1", 574, 603), new $c_T4("Configure Git", "G.2.2", 574, 603), new $c_T4("Using git", "G.2.3", 575, 604), new $c_T4("Online code hosting platforms", "G.3", 577, 606), new $c_T4("Integrated development environment", "H", 579, 608), new $c_T4("What is an integrated development environment?", "H.1", 579, 608), new $c_T4("Visual Studio Code with the Scala Metals extension", "H.2", 580, 609), new $c_T4("Install VS Code and Metals", "H.2.1", 580, 609), new $c_T4("Run programs in VS Code", "H.2.2", 580, 609), new $c_T4("Using the debugger in VS Code", "H.2.3", 582, 611), new $c_T4("IntelliJ IDEA by JetBrains with Scala plugin", "H.3", 583, 612), new $c_T4("Install IntelliJ IDEA", "H.3.1", 585, 614), new $c_T4("Create web apps with ScalaJS", "I", 586, 615), new $c_T4("Introduction to Java", "J", 587, 616), new $c_T4("Theory", "J.1", 588, 617), new $c_T4("Practice scalajava and lab javatext", "J.1.1", 588, 617), new $c_T4("Many new features in later Java versions", "J.1.2", 588, 617), new $c_T4("Test Java in jshell", "J.1.3", 589, 618), new $c_T4("Basic similarities and differences Java--Scala", "J.1.4", 589, 618), new $c_T4("Main program in Scala and Java", "J.1.5", 589, 618), new $c_T4("Loop through the arguments in a Java main program", "J.1.6", 590, 619), new $c_T4("Highscore implemented in Java", "J.1.7", 590, 619), new $c_T4("Some things that exist in Java but not in Scala", "J.1.8", 591, 620), new $c_T4("Some things that exist in Scala but not in Java (yet...)", "J.1.9", 591, 620), new $c_T4("Limitations of functional programming in Java", "J.1.10", 592, 621), new $c_T4("Basic types in Scala and primitive types in Java", "J.1.11", 593, 622), new $c_T4("Java's switch statement", "J.1.12", 593, 622), new $c_T4("Java's switch statement without break", "J.1.13", 594, 623), new $c_T4("Java's switch statement with omitted break", "J.1.14", 594, 623), new $c_T4("Syntax for variable declaration in Scala and Java", "J.1.15", 596, 625), new $c_T4("for statement in Scala and Java", "J.1.16", 596, 625), new $c_T4("For statement in Scala with indices", "J.1.17", 597, 626), new $c_T4("for statements and arrays in Java", "J.1.18", 597, 626), new $c_T4("SEQ-COPY in Java with a for statement", "J.1.19", 598, 627), new $c_T4("Element by element with a specific for-each statement in Java", "J.1.20", 598, 627), new $c_T4("Typical Java-class formulation", "J.1.21", 598, 627), new $c_T4("Static members in Java", "J.1.22", 599, 628), new $c_T4("Example: immutable class in Scala and Java", "J.1.23", 599, 628), new $c_T4("Example: Scala class Complex", "J.1.24", 600, 629), new $c_T4("Example: Corresponding Java class JComplex", "J.1.25", 600, 629), new $c_T4("Example: Using JComplex in Scala code", "J.1.26", 601, 630), new $c_T4("Example: Using JComplex in Java code", "J.1.27", 601, 630), new $c_T4("Example: Mutable Class in Scala and Java", "J.1.28", 602, 631), new $c_T4("Scala's 'case class-candy' doesn't exist in Java", "J.1.29", 604, 633), new $c_T4("Revisiting: The primitive type Array in JVM", "J.1.30", 604, 633), new $c_T4("Syntax for Array in Scala and Java", "J.1.31", 604, 633), new $c_T4("Example: Polygon with primitive array in Java", "J.1.32", 605, 634), new $c_T4("Polygon with primitive array in Java: add at the end and as needed create more space", "J.1.33", 605, 634), new $c_T4("Polygon with primitive array in Java: insert at a specified position", "J.1.34", 606, 635), new $c_T4("Scan files and strings with java.util.Scanner", "J.1.35", 606, 635), new $c_T4("Example: Scanner", "J.1.36", 607, 636), new $c_T4("Using Java collections in Scala with CollectionConverters", "J.1.37", 607, 636), new $c_T4("Generic collections in Java", "J.1.38", 607, 636), new $c_T4("About ArrayList in Java", "J.1.39", 608, 637), new $c_T4("Polygon with ArrayList in Java", "J.1.40", 608, 637), new $c_T4("Some important operations on ArrayList<E>", "J.1.41", 608, 637), new $c_T4("Exercise ArrayList: new and add", "J.1.42", 609, 638), new $c_T4("For-each statements in Java:", "J.1.43", 609, 638), new $c_T4("Polygon with ArrayList: the methods become simpler", "J.1.44", 610, 639), new $c_T4("Polygon with ArrayList: iterate over all vertices in draw with indexing", "J.1.45", 610, 639), new $c_T4("Polygon with ArrayList: iterate over all vertices in draw using a foreach statement", "J.1.46", 610, 639), new $c_T4("Exercise ArrayList: implement the hasVertex method", "J.1.47", 611, 640), new $c_T4("Solution ArrayList: implement the hasVertex method", "J.1.48", 611, 640), new $c_T4("For-each statement with array", "J.1.49", 611, 640), new $c_T4("Generic classes (e.g., ArrayList) with primitive types", "J.1.50", 612, 641), new $c_T4("The wrapper class Integer", "J.1.51", 612, 641), new $c_T4("Wrapper classes in java.lang", "J.1.52", 613, 642), new $c_T4("Exercise: Primitive Versus Wrapped Types", "J.1.53", 613, 642), new $c_T4("Example: List of Integers without Autoboxing", "J.1.54", 613, 642), new $c_T4("Special rules for wrapper classes", "J.1.55", 614, 643), new $c_T4("Example: List of Integers and Autoboxing", "J.1.56", 614, 643), new $c_T4("Trapdoors with Autoboxing", "J.1.57", 615, 643), new $c_T4("Reference equality or structural equality in Scala and Java", "J.1.58", 615, 644), new $c_T4("Trap with collections: the contains method requires an implementation of equals", "J.1.59", 615, 644), new $c_T4("Complete recipe for equals", "J.1.60", 616, 645), new $c_T4("Conditional expressions in Java", "J.1.61", 616, 645), new $c_T4("Type testing and type conversion", "J.1.62", 616, 645), new $c_T4("Rules for Overriding in Java", "J.1.63", 616, 645), new $c_T4("Catch exceptions in Scala and Java", "J.1.64", 616, 645), new $c_T4("The interface List in Java", "J.1.65", 617, 646), new $c_T4("It is not possible to create a generic Array in Java", "J.1.66", 617, 646), new $c_T4("Compare strings in Java", "J.1.67", 618, 647), new $c_T4("Comparing strings in Java: example", "J.1.68", 618, 647), new $c_T4("Exercise java", "", 649, 649), new $c_T4("Basic tasks; preparation for the lab", "J.2.1", 620, 649), new $c_T4("Lab: java", "", 669, 669), new $c_T4("Requirements", "J.3.1", 640, 669), new $c_T4("Optional extra tasks", "J.3.2", 641, 670), new $c_T4("Inspiration and tips", "J.3.3", 641, 670), new $c_T4("IV Solutions", "", 642, 671), new $c_T4("Solutions to Exercises", "L", 643, 672), new $c_T4("Solution expressions", "", 673, 673), new $c_T4("Basic tasks; preparation for the lab", "L.1.1", 645, 674), new $c_T4("Extra tasks; practice more", "L.1.2", 652, 681), new $c_T4("Advanced tasks; challenges", "L.1.3", 656, 685), new $c_T4("Solution programs", "", 689, 689), new $c_T4("Basic tasks", "L.2.1", 660, 689), new $c_T4("Extra tasks; practice more", "L.2.2", 665, 694), new $c_T4("Advanced tasks; challenges", "L.2.3", 667, 696), new $c_T4("Solution functions", "", 698, 698), new $c_T4("Extra tasks; practice more", "L.3.1", 672, 701), new $c_T4("Advanced tasks; challenges", "L.3.2", 674, 703), new $c_T4("Solution objects", "", 706, 706), new $c_T4("Basic tasks; preparation for the lab", "L.4.1", 677, 706), new $c_T4("Extra tasks; practice more", "L.4.2", 684, 713), new $c_T4("Advanced tasks; challenges", "L.4.3", 685, 714), new $c_T4("Solution classes", "", 717, 717), new $c_T4("Basic tasks; preparation for the lab", "L.5.1", 688, 717), new $c_T4("Extra tasks; practice more", "L.5.2", 691, 720), new $c_T4("Advanced tasks; challenges", "L.5.3", 694, 723), new $c_T4("Solution patterns", "", 729, 729), new $c_T4("Basic tasks; preparation for the lab", "L.6.1", 700, 729), new $c_T4("Advanced tasks; challenges", "L.6.2", 706, 735), new $c_T4("Solution sequences", "", 740, 740), new $c_T4("Basic tasks; preparation for the lab", "L.7.1", 711, 740), new $c_T4("Extra tasks; practice more", "L.7.2", 719, 748), new $c_T4("Advanced tasks; challenges", "L.7.3", 723, 752), new $c_T4("Solution matrices", "", 756, 756), new $c_T4("Basic tasks; preparation for the lab", "L.8.1", 727, 756), new $c_T4("Extra tasks; practice more", "L.8.2", 730, 759), new $c_T4("Advanced tasks; challenges", "L.8.3", 732, 761), new $c_T4("Solution lookup", "", 763, 763), new $c_T4("Basic tasks; preparation for the lab", "L.9.1", 734, 763), new $c_T4("Extra tasks; practice more", "L.9.2", 738, 767), new $c_T4("Advanced tasks; challenges", "L.9.3", 738, 767), new $c_T4("Solution inheritance", "", 769, 769), new $c_T4("Basic tasks; preparation for the lab", "L.10.1", 740, 769), new $c_T4("Extra tasks; practice more", "L.10.2", 745, 774), new $c_T4("Advanced tasks; challenges", "L.10.3", 746, 775), new $c_T4("Solution context", "", 778, 778), new $c_T4("Basic tasks; preparation for the lab", "L.11.1", 749, 778), new $c_T4("Extra tasks; practice more", "L.11.2", 752, 781), new $c_T4("Advanced tasks; challenges", "L.11.3", 752, 781), new $c_T4("Solution extra", "", 787, 787), new $c_T4("Tasks on search and sorting", "L.12.1", 758, 787), new $c_T4("Tasks on threads and parallel execution", "L.12.2", 763, 792), new $c_T4("Extra tasks; practice more", "L.12.3", 764, 793), new $c_T4("Solution examprep", "", 797, 797), new $c_T4("Solution java", "", 798, 798), new $c_T4("Basic tasks; preparation for the lab", "L.14.1", 769, 798)]))));
+    this.mH = true;
   }
-  return this.mF;
+  return this.mG;
 });
 var $d_Lshared_headings$minusEn$minusGENERATED$package$ = new $TypeData().i($c_Lshared_headings$minusEn$minusGENERATED$package$, "shared.headings$minusEn$minusGENERATED$package$", ({
   hI: 1
@@ -5865,8 +5865,8 @@ function $m_Lshared_headings$minusEn$minusGENERATED$package$() {
 }
 /** @constructor */
 function $c_Lshared_headings$minusGENERATED$package$() {
-  this.mH = null;
-  this.mI = false;
+  this.mI = null;
+  this.mJ = false;
 }
 $p = $c_Lshared_headings$minusGENERATED$package$.prototype = new $h_O();
 $p.constructor = $c_Lshared_headings$minusGENERATED$package$;
@@ -5874,12 +5874,12 @@ $p.constructor = $c_Lshared_headings$minusGENERATED$package$;
 function $h_Lshared_headings$minusGENERATED$package$() {
 }
 $h_Lshared_headings$minusGENERATED$package$.prototype = $p;
-$p.pX = (function() {
-  if ((!this.mI)) {
-    this.mH = $m_sci_Seq$().fA(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T4.r().C)([new $c_T4("Framstegsprotokoll", "", 3, 3), new $c_T4("F\u00f6rord", "", 5, 5), new $c_T4("I Om kursen", "", 1, 30), new $c_T4("Kursens arkitektur", "-2", 2, 31), new $c_T4("Vecko\u00f6versikt", "-2.0.1", 2, 31), new $c_T4("Om ditt l\u00e4rande", "-2.1", 5, 34), new $c_T4("Vad l\u00e4r du dig?", "-2.1.1", 5, 34), new $c_T4("Progression", "-2.1.2", 5, 34), new $c_T4("Hur l\u00e4r du dig?", "-2.1.3", 5, 34), new $c_T4("Kursmoment \u2014 varf\u00f6r?", "-2.1.4", 6, 35), new $c_T4("En typisk kursvecka", "-2.1.5", 7, 36), new $c_T4("Anvisningar", "-1", 8, 37), new $c_T4("Samarbetsgrupper", "-1.1", 8, 37), new $c_T4("Samarbetskontrakt", "-1.1.1", 9, 38), new $c_T4("Grupplaboration", "-1.1.2", 9, 38), new $c_T4("F\u00f6rel\u00e4sningar", "-1.2", 10, 39), new $c_T4("\u00d6vningar", "-1.3", 10, 39), new $c_T4("Resurstider", "-1.4", 12, 41), new $c_T4("Laborationer", "-1.5", 12, 41), new $c_T4("Projektuppgift", "-1.6", 14, 43), new $c_T4("Muntligt prov", "-1.7", 15, 44), new $c_T4("Kontinuerlig muntatr\u00e4ning", "-1.7.1", 15, 44), new $c_T4("Valfri tentamen", "-1.8", 16, 45), new $c_T4("Hur bidra till kursmaterialet?", "0", 17, 46), new $c_T4("Bidrag \u00e4r varmt v\u00e4lkomna!", "0.1", 17, 46), new $c_T4("Instruktioner", "0.2", 17, 46), new $c_T4("Vad beh\u00f6vs f\u00f6r att kunna bidra?", "0.2.1", 17, 46), new $c_T4("Svenska eller engelska?", "0.2.2", 17, 46), new $c_T4("Exempel", "0.3", 18, 47), new $c_T4("II Moduler", "", 21, 50), new $c_T4("Introduktion", "1", 22, 51), new $c_T4("Teori programmering: introduktion", "1.1", 23, 52), new $c_T4("Hur fungerar en dator?", "1.1.1", 23, 52), new $c_T4("Vad \u00e4r programmering?", "1.1.2", 23, 52), new $c_T4("Vad \u00e4r en kompilator?", "1.1.3", 23, 52), new $c_T4("Virtuell maskin (VM) == abstrakt h\u00e5rdvara", "1.1.4", 24, 53), new $c_T4("Vad best\u00e5r ett program av?", "1.1.5", 24, 53), new $c_T4("Exempel p\u00e5 programmeringsspr\u00e5k", "1.1.6", 25, 54), new $c_T4("Olika programmeringsparadigm", "1.1.7", 25, 54), new $c_T4("Hello world", "1.1.8", 25, 54), new $c_T4("Utvecklingscykeln", "1.1.9", 26, 55), new $c_T4("Utvecklingsverktyg", "1.1.10", 26, 55), new $c_T4("Installera verktyg p\u00e5 din egen dator", "1.1.11", 27, 56), new $c_T4("Scala Command Line Interface (CLI)", "1.1.12", 27, 56), new $c_T4("Tips och trix med scala i terminalen", "1.1.13", 27, 56), new $c_T4("Litteraler", "1.1.14", 28, 57), new $c_T4("Exempel p\u00e5 inbyggda datatyper i Scala", "1.1.15", 28, 57), new $c_T4("Grundtyper i Scala", "1.1.16", 28, 57), new $c_T4("Grundtypernas omf\u00e5ng", "1.1.17", 29, 58), new $c_T4("Uttryck", "1.1.18", 29, 58), new $c_T4("Variabler", "1.1.19", 30, 59), new $c_T4("Regler f\u00f6r identifierare", "1.1.20", 30, 59), new $c_T4("Att bygga str\u00e4ngar: konkatenering och interpolering", "1.1.21", 31, 60), new $c_T4("Heltalsaritmetik", "1.1.22", 31, 60), new $c_T4("Flyttalsaritmetik", "1.1.23", 32, 61), new $c_T4("Definiera namn p\u00e5 uttryck", "1.1.24", 32, 61), new $c_T4("Funktion, argument, parameter", "1.1.25", 32, 61), new $c_T4("F\u00e4rdiga matte-funktioner i paketet scala.math", "1.1.26", 33, 62), new $c_T4("Logiska uttryck", "1.1.27", 33, 62), new $c_T4("De Morgans lagar", "1.1.28", 34, 63), new $c_T4("Alternativ med if-uttryck", "1.1.29", 34, 63), new $c_T4("Uttryck eller sats?", "1.1.30", 34, 63), new $c_T4("Variabeldeklaration och tilldelningssats", "1.1.31", 35, 64), new $c_T4("Tilldelningssatser \u00e4r inte matematisk likhet", "1.1.32", 35, 64), new $c_T4("F\u00f6rkortade tilldelningssatser", "1.1.33", 35, 64), new $c_T4("Exempel p\u00e5 f\u00f6rkortade tilldelningssatser", "1.1.34", 36, 65), new $c_T4("Variabler som \u00e4ndrar v\u00e4rden kan vara knepiga", "1.1.35", 36, 65), new $c_T4("Kontrollstrukturer: alternativ och repetition", "1.1.36", 36, 65), new $c_T4("Scala-2-syntax f\u00f6r kontrollstrukturer fungerar i Scala 3", "1.1.37", 37, 66), new $c_T4("Repetera m\u00e5nga satser", "1.1.38", 37, 66), new $c_T4("Procedurer", "1.1.39", 38, 67), new $c_T4("Probleml\u00f6sning: nedbrytning i abstraktioner som kan kombineras", "1.1.40", 38, 67), new $c_T4("\u00d6vning expressions och labb kojo", "1.1.41", 38, 67), new $c_T4("Teori datorer och datoranv\u00e4ndning: operativsystem", "1.2", 40, 69), new $c_T4("V\u00e4lkommen till Datorer och datoranv\u00e4ndning (dod)", "1.2.1", 40, 69), new $c_T4("F\u00f6rberedelse Lab 1: linux", "1.2.2", 40, 69), new $c_T4("Operativsystem", "1.2.3", 40, 69), new $c_T4("Unix historia", "1.2.4", 41, 70), new $c_T4("Linux och GNU", "1.2.5", 41, 70), new $c_T4("K\u00e4nnetecken f\u00f6r Unix", "1.2.6", 41, 70), new $c_T4("Filer i Unix/Linux", "1.2.7", 41, 70), new $c_T4("Kataloger", "1.2.8", 42, 71), new $c_T4("Filnamn och s\u00f6kv\u00e4gar", "1.2.9", 42, 71), new $c_T4("F\u00f6rkortade filnamn", "1.2.10", 43, 72), new $c_T4("Kommandotolk (shell, skal) och terminal", "1.2.11", 43, 72), new $c_T4("Kommandotolk (shell, skal) och terminal", "1.2.12", 43, 72), new $c_T4("Bash vs. Zsh f\u00f6r Mac-anv\u00e4ndare", "1.2.13", 44, 73), new $c_T4("Unix-shellalternativ f\u00f6r Windows-anv\u00e4ndare", "1.2.14", 44, 73), new $c_T4("Kommandoformat", "1.2.15", 45, 74), new $c_T4("Kommandon f\u00f6r filhantering", "1.2.16", 45, 74), new $c_T4("Kataloghantering", "1.2.17", 45, 74), new $c_T4("Filskydd 1/3", "1.2.18", 46, 75), new $c_T4("Filskydd 2/3", "1.2.19", 46, 75), new $c_T4("Filskydd 3/3", "1.2.20", 47, 76), new $c_T4("bash-finesser 1", "1.2.21", 47, 76), new $c_T4("bash-finesser 2", "1.2.22", 47, 76), new $c_T4("Initieringsfiler", "1.2.23", 48, 77), new $c_T4("Vad \u00e4r egentligen ett kommando?", "1.2.24", 48, 77), new $c_T4("Processer", "1.2.25", 49, 78), new $c_T4("F\u00f6nstersystem, skrivbordsmilj\u00f6", "1.2.26", 49, 78), new $c_T4("\u00d6vning expressions", "", 79, 79), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "1.3.1", 51, 80), new $c_T4("Extrauppgifter; tr\u00e4na mer", "1.3.2", 58, 87), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "1.3.3", 61, 90), new $c_T4("Laboration: kojo", "", 93, 93), new $c_T4("Obligatoriska uppgifter", "1.4.1", 64, 93), new $c_T4("Kontrollfr\u00e5gor", "1.4.2", 67, 96), new $c_T4("Frivilliga extrauppgifter", "1.4.3", 68, 97), new $c_T4("Laboration: linux", "", 103, 103), new $c_T4("Datorarbete", "1.5.1", 75, 104), new $c_T4("Program, kontrollstrukturer, maskinkod", "2", 78, 107), new $c_T4("Teori programmering: kontrollstrukturer", "2.1", 79, 108), new $c_T4("Vad \u00e4r en datastruktur?", "2.1.1", 79, 108), new $c_T4("N\u00e5gra samlingar i scala.collection", "2.1.2", 79, 108), new $c_T4("Olika strukturer f\u00f6r att hantera data", "2.1.3", 80, 109), new $c_T4("Vad \u00e4r en vektor?", "2.1.4", 80, 109), new $c_T4("En konceptuell bild av en vektor", "2.1.5", 81, 110), new $c_T4("En samling str\u00e4ngar", "2.1.6", 81, 110), new $c_T4("Vad \u00e4r en kontrollstruktur?", "2.1.7", 81, 110), new $c_T4("Loopa genom elementen i en vektor", "2.1.8", 82, 111), new $c_T4("Bygg ny samling fr\u00e5n befintlig med for-yield-uttryck", "2.1.9", 82, 111), new $c_T4("Samlingen Range h\u00e5ller reda p\u00e5 intervall", "2.1.10", 82, 111), new $c_T4("Loopa med Range", "2.1.11", 83, 112), new $c_T4("Loopa med Range skapad med to", "2.1.12", 83, 112), new $c_T4("Loopa genom en samling med en while-sats", "2.1.13", 83, 112), new $c_T4("Vad \u00e4r en Array?", "2.1.14", 84, 113), new $c_T4("N\u00e5gra likheter & skillnader mellan Vector och Array", "", 113, 113), new $c_T4("Ett minimalt frist\u00e5ende program i Scala", "2.1.16", 85, 114), new $c_T4("Typs\u00e4kra argument till ett program med @main", "2.1.17", 85, 114), new $c_T4("Vad \u00e4r en algoritm?", "2.1.18", 85, 114), new $c_T4("Algoritmexempel: N-FAKULTET", "2.1.19", 86, 115), new $c_T4("Algoritmexempel: MIN", "2.1.20", 86, 115), new $c_T4("Mall f\u00f6r funktionsdefinitioner", "2.1.21", 86, 115), new $c_T4("B\u00e4ttre m\u00e5nga sm\u00e5 abstraktioner som g\u00f6r en sak var", "2.1.22", 87, 116), new $c_T4("Vad \u00e4r ett block?", "2.1.23", 87, 116), new $c_T4("Namn i block blir lokala", "2.1.24", 88, 117), new $c_T4("Parameter och argument", "2.1.25", 88, 117), new $c_T4("Procedurer", "2.1.26", 88, 117), new $c_T4("Ingenting \u00e4r faktiskt n\u00e5gonting i Scala", "2.1.27", 89, 118), new $c_T4("Probleml\u00f6sning: nedbrytning i abstraktioner som kan kombineras", "2.1.28", 89, 118), new $c_T4("Exempel p\u00e5 funktionell nedbrytning", "2.1.29", 90, 119), new $c_T4("Varf\u00f6r abstraktion?", "2.1.30", 90, 119), new $c_T4("Fr\u00e5n k\u00e4llkod till maskinkod med JVM", "2.1.31", 91, 120), new $c_T4("Paket", "2.1.32", 91, 120), new $c_T4("Import", "2.1.33", 91, 120), new $c_T4("Jar-filer", "2.1.34", 92, 121), new $c_T4("Teori datorer och datoranv\u00e4ndning: maskinkod", "2.2", 93, 122), new $c_T4("Bakgrund", "2.2.1", 93, 122), new $c_T4("Vad \u00e4r en dator?", "2.2.2", 93, 122), new $c_T4("Bin\u00e4ra tal - Introduktion", "2.2.3", 93, 122), new $c_T4("Bin\u00e4ra tal - Varf\u00f6r?", "2.2.4", 94, 123), new $c_T4("Bin\u00e4ra tal - I Datorer", "2.2.5", 94, 123), new $c_T4("Hexadecimala Tal", "2.2.6", 95, 124), new $c_T4("Central Processing Unit (CPU)", "2.2.7", 95, 124), new $c_T4("Minne i datorer", "2.2.8", 95, 124), new $c_T4("Maskinkod -- definition och egenskaper", "2.2.9", 96, 125), new $c_T4("Maskininstruktioner", "2.2.10", 96, 125), new $c_T4("Assembly-spr\u00e5k", "2.2.11", 96, 125), new $c_T4("Exempel p\u00e5 en assembly-instruktion", "2.2.12", 97, 126), new $c_T4("Instruktionsupps\u00e4ttningsarkitektur (ISA)", "2.2.13", 97, 126), new $c_T4("Maskinkod vs. H\u00f6gniv\u00e5spr\u00e5k", "2.2.14", 97, 126), new $c_T4("Laboration -- c3pu", "2.2.15", 98, 127), new $c_T4("Vad \u00e4r c3pu?", "2.2.16", 98, 127), new $c_T4("\u00d6vning programs", "", 128, 128), new $c_T4("Grunduppgifter", "2.3.1", 99, 128), new $c_T4("Extrauppgifter; tr\u00e4na mer", "2.3.2", 105, 134), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "2.3.3", 107, 136), new $c_T4("Laboration: c3pu", "", 138, 138), new $c_T4("Kort teori om maskinkod", "2.4.1", 110, 139), new $c_T4("Datorarbete", "2.4.2", 111, 140), new $c_T4("Extrauppgifter (frivilliga)", "2.4.3", 114, 143), new $c_T4("Funktioner och abstraktion", "3", 117, 146), new $c_T4("Teori", "3.1", 118, 147), new $c_T4("Vad \u00e4r abstraktion?", "3.1.1", 118, 147), new $c_T4("Exempel p\u00e5 abstraktionsmekanismer inom datavetenskapen", "3.1.2", 118, 147), new $c_T4("Funktion: deklaration och anrop", "3.1.3", 118, 147), new $c_T4("Deklarera funktioner, \u00f6verlagring", "3.1.4", 119, 148), new $c_T4("Funktioner med defaultargument", "3.1.5", 119, 148), new $c_T4("Funktioner med namngivna argument", "3.1.6", 119, 148), new $c_T4("Enhetlig access", "3.1.7", 120, 149), new $c_T4("Anropsstacken och objektheapen", "3.1.8", 120, 149), new $c_T4("Anropsstacken och aktiveringsposter", "3.1.9", 121, 150), new $c_T4("Vad \u00e4r en stack trace?", "3.1.10", 121, 150), new $c_T4("Hur l\u00e4sa en stack trace?", "3.1.11", 121, 150), new $c_T4("Lokala funktioner", "3.1.12", 122, 151), new $c_T4("Funktioner \u00e4r \u00e4kta v\u00e4rden i Scala", "3.1.13", 122, 151), new $c_T4("Funktionsv\u00e4rden kan vara argument", "3.1.14", 123, 152), new $c_T4("Applicera funktioner p\u00e5 element i samlingar med map", "3.1.15", 123, 152), new $c_T4("Applicera funktioner p\u00e5 element i samlingar med map", "3.1.16", 124, 153), new $c_T4("\u00c4kta funktioner", "3.1.17", 124, 153), new $c_T4("Exempel p\u00e5 o\u00e4kta funktioner: slumptal", "3.1.18", 124, 153), new $c_T4("Slumptalsfr\u00f6: f\u00e5 samma slumptal varje g\u00e5ng", "3.1.19", 125, 154), new $c_T4("Anonyma funktioner", "3.1.20", 125, 154), new $c_T4("Applicera anonyma funktioner p\u00e5 element i samlingar", "3.1.21", 126, 155), new $c_T4("Platsh\u00e5llarsyntax f\u00f6r anonyma funktioner", "3.1.22", 126, 155), new $c_T4("Exempel p\u00e5 platsh\u00e5llarsyntax med reduceLeft", "3.1.23", 126, 155), new $c_T4("Predikat, med och utan namn", "3.1.24", 127, 156), new $c_T4("Funktionsv\u00e4rde vid tom parameterlista: anv\u00e4nd thunk", "3.1.25", 127, 156), new $c_T4("Hur fungerar egentligen upprepa i Kojo?", "3.1.26", 128, 157), new $c_T4("Multipla parameterlistor", "3.1.27", 128, 157), new $c_T4("V\u00e4rdeanrop och namnanrop", "3.1.28", 128, 157), new $c_T4("Klammerparenteser vid ensam parameter", "3.1.29", 129, 158), new $c_T4("Skapa din egen kontrollstruktur", "3.1.30", 129, 158), new $c_T4("Kolon vid ensam parameter", "3.1.31", 130, 159), new $c_T4("Stegade funktioner, Curry-funktioner", "3.1.32", 130, 159), new $c_T4("Funktion med f\u00e5ngad variabelrymd: closure", "3.1.33", 130, 159), new $c_T4("Rekursiva funktioner", "3.1.34", 131, 160), new $c_T4("Loopa med rekursion", "3.1.35", 131, 160), new $c_T4("Rekursiva datastrukturer", "3.1.36", 131, 160), new $c_T4("Kompilera om det som \u00e4ndrats vid varje sparning", "3.1.37", 132, 161), new $c_T4("\u00d6vning functions", "", 162, 162), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "3.2.1", 133, 162), new $c_T4("Extrauppgifter; tr\u00e4na mer", "3.2.2", 137, 166), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "3.2.3", 140, 169), new $c_T4("Laboration: irritext", "", 172, 172), new $c_T4("Krav", "3.3.1", 143, 172), new $c_T4("Tips f\u00f6r att komma ig\u00e5ng", "3.3.2", 143, 172), new $c_T4("Inspiration", "3.3.3", 144, 173), new $c_T4("Objekt och inkapsling", "4", 146, 175), new $c_T4("Teori", "4.1", 147, 176), new $c_T4("Vad rymmer sk\u00f6ldpaddan i Kojo i sitt tillst\u00e5nd?", "4.1.1", 147, 176), new $c_T4("Vad \u00e4r ett objekt?", "4.1.2", 147, 176), new $c_T4("Deklarera, allokera, referera", "4.1.3", 147, 176), new $c_T4("Olika s\u00e4tt att allokera objekt", "4.1.4", 148, 177), new $c_T4("Vad \u00e4r ett singelobjekt?", "4.1.5", 148, 177), new $c_T4("Allokering: minne reserveras med plats f\u00f6r data", "4.1.6", 149, 178), new $c_T4("Punktnotation, tillst\u00e5ndsf\u00f6r\u00e4ndring med tilldelning", "4.1.7", 149, 178), new $c_T4("Punktnotation och operatornotation", "4.1.8", 149, 178), new $c_T4("Namnrymd och skuggning", "4.1.9", 150, 179), new $c_T4("Inkapsling: att d\u00f6lja interna delar", "4.1.10", 150, 179), new $c_T4("Idiom: Privata variabler med understreck vid krock", "4.1.11", 151, 180), new $c_T4("Principen om enhetlig access", "4.1.12", 151, 180), new $c_T4("Exempel: singelobjektet med f\u00f6r\u00e4ndringsbart tillst\u00e5nd", "4.1.13", 151, 180), new $c_T4("Exempel: tillst\u00e5nd, attribut", "4.1.14", 152, 181), new $c_T4("Tillst\u00e5nds\u00e4ndring", "4.1.15", 152, 181), new $c_T4("Modul", "4.1.16", 152, 181), new $c_T4("Deklarera paket", "4.1.17", 153, 182), new $c_T4("Kompilera paket", "4.1.18", 153, 182), new $c_T4("Paket i REPL", "4.1.19", 154, 183), new $c_T4("Vad \u00e4r en tupel?", "4.1.20", 154, 183), new $c_T4("Tupler som parametrar och returv\u00e4rde.", "4.1.21", 154, 183), new $c_T4("Ett smidigt s\u00e4tt att skapa 2-tupler med metoden ->", "4.1.22", 155, 184), new $c_T4("Typalias f\u00f6r att abstrahera typnamn", "4.1.23", 155, 184), new $c_T4("Lata variabler med f\u00f6rdr\u00f6jd initialisering", "4.1.24", 155, 184), new $c_T4("Singelobjekt \u00e4r lata", "4.1.25", 156, 185), new $c_T4("Vad \u00e4r skillnaden mellan val, var, def, lazy val?", "4.1.26", 156, 185), new $c_T4("Fallgrop: initialiseringsordning och defaultv\u00e4rden", "4.1.27", 156, 185), new $c_T4("Programmeringsparadigm", "4.1.28", 157, 186), new $c_T4("Funktioner \u00e4r \u00e4kta objekt i Scala", "4.1.29", 157, 186), new $c_T4("F\u00f6rdjupning: \u00c4kta funktionsobjekt \u00e4r av funktionstyp", "4.1.30", 157, 186), new $c_T4("Vad \u00e4r en klass?", "4.1.31", 158, 187), new $c_T4("Vad \u00e4r en klass?", "4.1.32", 158, 187), new $c_T4("Anv\u00e4nda klassen Color", "4.1.33", 158, 187), new $c_T4("L\u00e4gg till metoder i efterhand med extension", "4.1.34", 159, 188), new $c_T4("Kollektiva extensionsmetoder", "4.1.35", 159, 188), new $c_T4("Import av alla namn i en viss modul", "4.1.36", 160, 189), new $c_T4("Namnbyte vid import", "4.1.37", 160, 189), new $c_T4("Exkludera (g\u00f6mma) namn vid import", "4.1.38", 160, 189), new $c_T4("Lokal import-deklaration", "4.1.39", 161, 190), new $c_T4("Export", "4.1.40", 161, 190), new $c_T4("Anv\u00e4nda dokumentation f\u00f6r f\u00e4rdiga klasser.", "4.1.41", 161, 190), new $c_T4("Vad \u00e4r en jar-fil?", "4.1.42", 162, 191), new $c_T4("\u00d6ppen k\u00e4llkod p\u00e5 Maven Central", "4.1.43", 162, 191), new $c_T4("Vad \u00e4r classpath?", "4.1.44", 162, 191), new $c_T4("F\u00e4rdiga grafikmetoder i klassen PixelWindow", "4.1.45", 162, 191), new $c_T4("Automatiska beroenden med Scala CLI i REPL:", "4.1.46", 163, 192), new $c_T4("K\u00f6ra program + kodbibliotek med Scala CLI", "4.1.47", 163, 192), new $c_T4("Kompilera om vid varje \u00e4ndring", "4.1.48", 164, 193), new $c_T4("\u00d6vning objects", "", 194, 194), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "4.2.1", 165, 194), new $c_T4("Extrauppgifter; tr\u00e4na mer", "4.2.2", 172, 201), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "4.2.3", 173, 202), new $c_T4("Laboration: blockmole", "", 205, 205), new $c_T4("Bakgrund", "4.3.1", 176, 205), new $c_T4("Obligatoriska uppgifter", "4.3.2", 176, 205), new $c_T4("Kontrollfr\u00e5gor", "4.3.3", 181, 210), new $c_T4("Frivilliga extrauppgifter", "4.3.4", 181, 210), new $c_T4("Klasser och datamodellering", "5", 185, 214), new $c_T4("Teori", "5.1", 186, 215), new $c_T4("En metafor f\u00f6r klass: St\u00e4mpel", "5.1.1", 186, 215), new $c_T4("Vad \u00e4r en klass?", "5.1.2", 186, 215), new $c_T4("Datamodellering", "5.1.3", 186, 215), new $c_T4("Singelobjekt j\u00e4mf\u00f6rt med klass", "5.1.4", 187, 216), new $c_T4("F\u00f6r\u00e4ndring av objektets tillst\u00e5nd", "5.1.5", 187, 216), new $c_T4("B\u00e4ttre att initialisera med hj\u00e4lp av klassparametrar", "5.1.6", 187, 216), new $c_T4("Klassdeklarationer och instansiering", "5.1.7", 188, 217), new $c_T4("\u00d6vning: en klass som representerar en person", "5.1.8", 188, 217), new $c_T4("L\u00f6sning: klassen Person", "5.1.9", 189, 218), new $c_T4("Skapa egen najs toString", "5.1.10", 189, 218), new $c_T4("Instansprivata klassparametrar", "5.1.11", 190, 219), new $c_T4("Case-klasser \u00e4r som vanliga klasser med extra godis", "5.1.12", 190, 219), new $c_T4("F\u00f6rdjupning: Styra synlighet med private[X]", "5.1.13", 191, 220), new $c_T4("Styra anv\u00e4ndningen av infixa alfanumeriska operatorer", "5.1.14", 191, 220), new $c_T4("\u00d6vning: Klassen Complex", "5.1.15", 191, 220), new $c_T4("Exempel: Klassen Complex", "5.1.16", 192, 221), new $c_T4("Exempel: Principen om enhetlig access", "5.1.17", 192, 221), new $c_T4("Instansiering med direkt anv\u00e4ndning av new", "5.1.18", 193, 222), new $c_T4("Indirekt instansiering med fabriksmetoder", "5.1.19", 193, 222), new $c_T4("Hur f\u00f6rhindra direkt instansiering?", "5.1.20", 193, 222), new $c_T4("Kompanjonsobjekt med indirekt instansiering", "5.1.21", 194, 223), new $c_T4("Anv\u00e4ndning av kompanjonsobjekt med fabriksmetoder", "5.1.22", 194, 223), new $c_T4("Alternativa direktinstansieringar med default-argument", "5.1.23", 195, 224), new $c_T4("Alternativa s\u00e4tt att instansiera med fabriksmetod", "5.1.24", 195, 224), new $c_T4("Medlemmar som bara beh\u00f6vs i en enda upplaga", "5.1.25", 195, 224), new $c_T4("Medlemmar i singelobjekt \u00e4r statiskt allokerade", "5.1.26", 196, 225), new $c_T4("Attribut i kompanjonsobjekt anv\u00e4nds f\u00f6r s\u00e5dant som \u00e4r gemensamt f\u00f6r alla instanser", "5.1.27", 196, 225), new $c_T4("\u00d6vning: en l\u00e4skig mutant", "5.1.28", 197, 226), new $c_T4("Case-klasser", "5.1.29", 197, 226), new $c_T4("Exempel: of\u00f6r\u00e4nderliga case-klassen Point", "5.1.30", 197, 226), new $c_T4("Vad \u00e4r en konstruktor?", "5.1.31", 198, 227), new $c_T4("F\u00f6rdjupning: Hj\u00e4lpkonstruktorer i Scala (ovanliga)", "5.1.32", 198, 227), new $c_T4("F\u00f6rdjupning: Anv\u00e4ndning av hj\u00e4lpkonstruktor", "5.1.33", 198, 227), new $c_T4("Referens saknas: null", "5.1.34", 199, 228), new $c_T4("Exempel: null", "5.1.35", 199, 228), new $c_T4("Defaultv\u00e4rden under p\u00e5g\u00e5ende konstruktion", "5.1.36", 200, 229), new $c_T4("Problem med initialisering av attribut vid konstruktion", "5.1.37", 200, 229), new $c_T4("Vilka v\u00e4rden har attribut medan konstruktion p\u00e5g\u00e5r?", "5.1.38", 200, 229), new $c_T4("Hur undvika initialiseringsproblem vid konstruktion?", "5.1.39", 201, 230), new $c_T4("Be kompilatorn att varna vid initialiseringsproblem", "5.1.40", 201, 230), new $c_T4("Be kompilatorn ge fler bra varningar", "5.1.41", 202, 231), new $c_T4("Referensen this", "5.1.42", 202, 231), new $c_T4("Getters och setters", "5.1.43", 203, 232), new $c_T4("Java-exempel: Klassen JPerson", "5.1.44", 203, 232), new $c_T4("Motsvarande JPerson i Scala", "5.1.45", 204, 233), new $c_T4("F\u00f6rhindra felaktiga attributv\u00e4rden med setters", "5.1.46", 204, 233), new $c_T4("Getters och setters i Scala", "5.1.47", 204, 233), new $c_T4("Referenslikhet eller inneh\u00e5llslikhet?", "5.1.48", 205, 234), new $c_T4("Exempel: referenslikhet och inneh\u00e5llslikhet", "5.1.49", 205, 234), new $c_T4("Referenslikhet och egna klasser", "5.1.50", 206, 235), new $c_T4("Case-klasser ger inneh\u00e5llslikhet", "5.1.51", 206, 235), new $c_T4("Likhet och case-klasser", "5.1.52", 206, 235), new $c_T4("Sammanfattning case-klass-godis", "5.1.53", 206, 235), new $c_T4("Implementation saknas: ???", "5.1.54", 207, 236), new $c_T4("Exempel: of\u00e4rdig kod", "5.1.55", 207, 236), new $c_T4("\u00d6vning classes", "", 237, 237), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "5.2.1", 208, 237), new $c_T4("Extrauppgifter; tr\u00e4na mer", "5.2.2", 214, 243), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "5.2.3", 218, 247), new $c_T4("Laboration: blockbattle0", "", 252, 252), new $c_T4("M\u00f6nster och felhantering", "6", 224, 253), new $c_T4("Teori", "6.1", 225, 254), new $c_T4("Bastypen f\u00f6r alla typer: Any", "6.1.1", 225, 254), new $c_T4("Alla typer \u00e4r subtyper till Any", "6.1.2", 225, 254), new $c_T4("Dina egna referenstyper \u00e4r subtyper till AnyRef", "6.1.3", 225, 254), new $c_T4("Vad \u00e4r matchning?", "6.1.4", 226, 255), new $c_T4("Plocka is\u00e4r ett objekt i sina best\u00e5ndsdelar med m\u00f6nster", "6.1.5", 226, 255), new $c_T4("Kolla om det passar med n\u00e4stlade if-uttryck", "6.1.6", 227, 256), new $c_T4("Kolla om det passar med match-uttryck", "6.1.7", 227, 256), new $c_T4("Syntax f\u00f6r match-uttryck", "6.1.8", 227, 256), new $c_T4("Matchning med gard", "6.1.9", 228, 257), new $c_T4("Matchning med variabelm\u00f6nster", "6.1.10", 228, 257), new $c_T4("Matchning med eller-m\u00f6nster", "6.1.11", 228, 257), new $c_T4("Matchning med typade m\u00f6nster", "6.1.12", 229, 258), new $c_T4("F\u00f6rdjupning: Unionstyper och typen Matchable", "6.1.13", 229, 258), new $c_T4("Konstruktorm\u00f6nster med case-klasser", "6.1.14", 230, 259), new $c_T4("Plocka is\u00e4r samlingar med djupa m\u00f6nster", "6.1.15", 230, 259), new $c_T4("Matchning p\u00e5 tupler", "6.1.16", 231, 260), new $c_T4("M\u00f6nstermatchning och uppr\u00e4kning med case-objekt", "6.1.17", 231, 260), new $c_T4("M\u00f6nstermatchning och f\u00f6rseglade typer", "6.1.18", 231, 260), new $c_T4("M\u00f6nstermatcha enumeration", "6.1.19", 232, 261), new $c_T4("Stora/sm\u00e5 begynnelsebokst\u00e4ver vid matchning", "6.1.20", 232, 261), new $c_T4("Stora/sm\u00e5 begynnelsebokst\u00e4ver vid matchning", "6.1.21", 233, 262), new $c_T4("M\u00f6nster p\u00e5 andra st\u00e4llen \u00e4n i match", "6.1.22", 233, 262), new $c_T4("M\u00f6nsterdelar och variabelt antal argument", "6.1.23", 233, 262), new $c_T4("Partiella funktioner och metoden collect", "6.1.24", 234, 263), new $c_T4("F\u00f6rdjupning: metoden unapply", "6.1.25", 234, 263), new $c_T4("Hur hantera saknade v\u00e4rden?", "6.1.26", 234, 263), new $c_T4("En gemensam bastyp f\u00f6r ett v\u00e4rde som kanske saknas", "6.1.27", 235, 264), new $c_T4("Option f\u00f6r hantering av ev. saknade v\u00e4rden", "6.1.28", 235, 264), new $c_T4("N\u00e5gra smidiga metoder p\u00e5 Option", "6.1.29", 236, 265), new $c_T4("N\u00e5gra samlingsmetoder som ger en Option, \u00f6vning", "6.1.30", 236, 265), new $c_T4("N\u00e5gra samlingsmetoder som ger en Option, svar", "6.1.31", 236, 265), new $c_T4("Vad \u00e4r ett undantag (eng. exception)?", "6.1.32", 237, 266), new $c_T4("Orsaka undantag indirekt med require och assert", "6.1.33", 237, 266), new $c_T4("Kasta undantag direkt med primitiva throw", "6.1.34", 238, 267), new $c_T4("En gemensam bastyp f\u00f6r n\u00e5got som kan misslyckas", "6.1.35", 238, 267), new $c_T4("Hantera undantag som ett v\u00e4rde med Try", "6.1.36", 238, 267), new $c_T4("Primitiva try-catch-uttryck", "6.1.37", 239, 268), new $c_T4("Undvik undantag om det g\u00e5r", "6.1.38", 239, 268), new $c_T4("F\u00f6rdjupning: Kontrollerade undantag", "6.1.39", 240, 269), new $c_T4("F\u00f6rdjupning: Implementera equals med match", "6.1.40", 240, 269), new $c_T4("F\u00f6rdjupning: equals som fungerar f\u00f6r finala klasser", "6.1.41", 241, 270), new $c_T4("F\u00f6rdjupning: Recept i 8 steg f\u00f6r arvss\u00e4ker equals", "6.1.42", 241, 270), new $c_T4("F\u00f6rdjupning: S\u00e4krare likhetstest i Scala 3", "6.1.43", 242, 271), new $c_T4("\u00d6vning patterns", "", 272, 272), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "6.2.1", 243, 272), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "6.2.2", 248, 277), new $c_T4("Laboration: blockbattle1", "", 283, 283), new $c_T4("Bakgrund", "6.3.1", 255, 284), new $c_T4("Obligatoriska krav", "6.3.2", 255, 284), new $c_T4("Valbara krav -- v\u00e4lj minst ett", "6.3.3", 256, 285), new $c_T4("F\u00f6rberedelser inf\u00f6r redovisningen", "6.3.4", 256, 285), new $c_T4("Tips och f\u00f6rslag", "6.3.5", 256, 285), new $c_T4("Sekvenser och enumerationer, typs\u00e4ttning", "7", 259, 288), new $c_T4("Teori", "7.1", 260, 289), new $c_T4("Vad \u00e4r en sekvens?", "7.1.1", 260, 289), new $c_T4("Exempel: En str\u00e4ng \u00e4r en sekvens av tecken", "7.1.2", 260, 289), new $c_T4("Iterera \u00f6ver element i en sekvens", "7.1.3", 260, 289), new $c_T4("L\u00e4gg till i b\u00f6rjan och i slutet av en sekvens", "7.1.4", 261, 290), new $c_T4("Egenskaper hos n\u00e5gra sekvenssamlingar i Scala", "7.1.5", 261, 290), new $c_T4("Vilken sekvenssamling ska jag v\u00e4lja?", "7.1.6", 262, 291), new $c_T4("N\u00e5gra konstigheter med Array", "7.1.7", 262, 291), new $c_T4("Of\u00f6r\u00e4nderlig eller f\u00f6r\u00e4ndringsbar?", "7.1.8", 263, 292), new $c_T4("Vad \u00e4r en sekvensalgoritm?", "7.1.9", 263, 292), new $c_T4("Anv\u00e4nda f\u00e4rdiga sekvenssamlingsmetoder", "7.1.10", 263, 292), new $c_T4("N\u00e5gra anv\u00e4ndbara samlingsmetoder vid implementation av sekvensalgoritmer", "7.1.11", 264, 293), new $c_T4("Uppdaterad sekvens med kraftfulla metoden patch", "7.1.12", 264, 293), new $c_T4("Anv\u00e4nda for-uttryck f\u00f6r filtrering med hj\u00e4lp av gard", "7.1.13", 265, 294), new $c_T4("Anv\u00e4nda samlingsmetoden filter f\u00f6r filtrering", "7.1.14", 265, 294), new $c_T4("Vanliga sekvensproblem som funktionshuvuden", "7.1.15", 265, 294), new $c_T4("Implementation av sekvensproblem med for-uttryck eller f\u00e4rdiga samlingsmetoder", "7.1.16", 266, 295), new $c_T4("Implementation av sekvensproblem med map, filter", "7.1.17", 266, 295), new $c_T4("Hierarki av samlingstyper i scala.collection v2.13", "7.1.18", 266, 295), new $c_T4("L\u00e4mna det \u00f6ppet: anv\u00e4nd Seq", "7.1.19", 267, 296), new $c_T4("Implementation med generiska funktioner", "7.1.20", 267, 296), new $c_T4("F\u00f6rdjupning: Anv\u00e4nda Java-samlingar i Scala med CollectionConverters", "7.1.21", 268, 297), new $c_T4("F\u00f6rdjupning: Skapa generisk Array", "7.1.22", 268, 297), new $c_T4("Repeterade parametrar blir sekvens", "7.1.23", 268, 297), new $c_T4("Sekvenssamling som argument till repeterade parametrar", "7.1.24", 269, 298), new $c_T4("Enumerationer har en ordning", "7.1.25", 269, 298), new $c_T4("Enumerationer kan ha parametrar och medlemmar", "7.1.26", 270, 299), new $c_T4("Enum kan motsvara fullfj\u00e4drade case-klasser", "7.1.27", 270, 299), new $c_T4("Enum och m\u00f6nster-matchning", "7.1.28", 271, 300), new $c_T4("F\u00f6rdelar med enum j\u00e4mf\u00f6rt med uppr\u00e4kning med heltal", "7.1.29", 271, 300), new $c_T4("Registrering", "7.1.30", 271, 300), new $c_T4("Registrering av t\u00e4rningskast i Array", "7.1.31", 272, 301), new $c_T4("Registrering av t\u00e4rningskast i Array", "7.1.32", 272, 301), new $c_T4("Skapa l\u00f6sningar p\u00e5 sekvensproblem fr\u00e5n grunden", "7.1.33", 273, 302), new $c_T4("Skapa ny sekvenssamling eller \u00e4ndra p\u00e5 plats?", "7.1.34", 273, 302), new $c_T4("Algoritm: SEQ-COPY", "7.1.35", 273, 302), new $c_T4("Implementation av SEQ-COPY med while", "7.1.36", 273, 302), new $c_T4("Typ-alias f\u00f6r att abstrahera typnamn", "7.1.37", 274, 303), new $c_T4("Exempel: SEQ-INSERT/REMOVE-COPY", "7.1.38", 274, 303), new $c_T4("Pseudo-kod f\u00f6r SEQ-INSERT-COPY", "7.1.39", 275, 304), new $c_T4("Ins\u00e4ttning/borttagning i kopia av primitiv Array", "7.1.40", 275, 304), new $c_T4("Exempel: PolygonWindow", "7.1.41", 276, 305), new $c_T4("Implementera Polygon", "7.1.42", 276, 305), new $c_T4("Exempel: PolygonArray, \u00e4ndring p\u00e5 plats", "7.1.43", 276, 305), new $c_T4("Exempel: PolygonVector, variabel referens till of\u00f6r\u00e4nderlig datastruktur", "7.1.44", 277, 306), new $c_T4("Exempel: Polygon som of\u00f6r\u00e4nderlig case class", "7.1.45", 277, 306), new $c_T4("Att sortera och j\u00e4mf\u00f6ra str\u00e4ngar lexikografiskt", "7.1.46", 278, 307), new $c_T4("J\u00e4mf\u00f6ra str\u00e4ngar: likhet", "7.1.47", 278, 307), new $c_T4("Algoritmexempel: str\u00e4nglikhet, pseudokod", "7.1.48", 279, 308), new $c_T4("Algoritmexempel: str\u00e4nglikhet, implementation", "7.1.49", 279, 308), new $c_T4("J\u00e4mf\u00f6ra str\u00e4ngar: mindre \u00e4n", "7.1.50", 279, 308), new $c_T4("J\u00e4mf\u00f6ra str\u00e4ngar: mindre \u00e4n", "7.1.51", 280, 309), new $c_T4("J\u00e4mf\u00f6ra str\u00e4ngar: mindre \u00e4n", "7.1.52", 280, 309), new $c_T4("S\u00f6kning", "7.1.53", 280, 309), new $c_T4("Linj\u00e4rs\u00f6kning: hitta index f\u00f6r elementet x", "7.1.54", 281, 310), new $c_T4("Sortering", "7.1.55", 281, 310), new $c_T4("Algoritmisk komplexitet", "7.1.56", 282, 311), new $c_T4("Det finns m\u00e5nga olika sorteringsalgoritmer", "7.1.57", 282, 311), new $c_T4("Bogo sort", "7.1.58", 282, 311), new $c_T4("Sortera till ny vektor med ins\u00e4ttningssortering: pseudo-kod", "7.1.59", 283, 312), new $c_T4("Sortera till ny vektor med ins\u00e4ttningssortering: implementation", "7.1.60", 283, 312), new $c_T4("Sortera till ny samling med godtyckligt ordningspredikat", "7.1.61", 283, 312), new $c_T4("Ins\u00e4ttningssortering p\u00e5 plats -- pseudo-kod", "7.1.62", 284, 313), new $c_T4("Ins\u00e4ttningssortering p\u00e5 plats -- implementation", "7.1.63", 284, 313), new $c_T4("\u00d6vning sequences", "", 314, 314), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "7.2.1", 285, 314), new $c_T4("Extrauppgifter; tr\u00e4na mer", "7.2.2", 294, 323), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "7.2.3", 297, 326), new $c_T4("Laboration: shuffle", "", 331, 331), new $c_T4("Bakgrund", "7.3.1", 302, 331), new $c_T4("Given kod", "7.3.2", 303, 332), new $c_T4("Obligatoriska uppgifter", "7.3.3", 303, 332), new $c_T4("Frivilliga extrauppgifter", "7.3.4", 308, 337), new $c_T4("Bilder med exempel p\u00e5 olika pokerh\u00e4nder", "7.3.5", 308, 337), new $c_T4("N\u00e4stlade och generiska strukturer", "8", 310, 339), new $c_T4("Teori programmering: n\u00e4stlade och generiska strukturer", "8.1", 311, 340), new $c_T4("Veckans labb: life", "8.1.1", 311, 340), new $c_T4("Vad \u00e4r en matris?", "8.1.2", 311, 340), new $c_T4("Indexering i en matris", "8.1.3", 311, 340), new $c_T4("Hur skapa matriser?", "8.1.4", 312, 341), new $c_T4("Hur indexera i matriser?", "8.1.5", 312, 341), new $c_T4("Hur indexera i matriser?", "8.1.6", 313, 342), new $c_T4("Uppdatering av en f\u00f6r\u00e4ndringsbar n\u00e4stlad struktur", "8.1.7", 313, 342), new $c_T4("Uppdatering av en f\u00f6r\u00e4ndringsbar n\u00e4stlad struktur", "8.1.8", 313, 342), new $c_T4("N\u00e5gra olika s\u00e4tt att skapa f\u00f6r\u00e4ndringsbara matriser", "8.1.9", 314, 343), new $c_T4("Exempel p\u00e5 skapande av of\u00f6r\u00e4nderlig n\u00e4stlad struktur", "8.1.10", 314, 343), new $c_T4("Exempel p\u00e5 skapande av of\u00f6r\u00e4nderlig n\u00e4stlad struktur", "8.1.11", 315, 344), new $c_T4("Uppdatering av en of\u00f6r\u00e4nderlig n\u00e4stlad struktur", "8.1.12", 315, 344), new $c_T4("Uppdatering av en of\u00f6r\u00e4nderlig n\u00e4stlad struktur", "8.1.13", 315, 344), new $c_T4("Iterera \u00f6ver n\u00e4stlad struktur", "8.1.14", 316, 345), new $c_T4("Iterera \u00f6ver n\u00e4stlad struktur", "8.1.15", 316, 345), new $c_T4("\u00d6vningsexempel: Yatzy", "8.1.16", 317, 346), new $c_T4("\u00d6vningsexempel: Yatzy", "8.1.17", 317, 346), new $c_T4("Iterera \u00f6ver n\u00e4stlad struktur: for-sats", "8.1.18", 317, 346), new $c_T4("Iterera \u00f6ver n\u00e4stlad struktur: for-sats", "8.1.19", 318, 347), new $c_T4("N\u00e4stlade for-uttryck", "8.1.20", 318, 347), new $c_T4("N\u00e4stlade for-uttryck", "8.1.21", 318, 347), new $c_T4("N\u00e4stlade map-uttryck", "8.1.22", 319, 348), new $c_T4("N\u00e4stlade map-uttryck", "8.1.23", 319, 348), new $c_T4("Fallgrop: likhet av array", "8.1.24", 319, 348), new $c_T4("Kolla likhet mellan tv\u00e5 heltalsmatriser (uppfinner hjulet)", "8.1.25", 319, 348), new $c_T4("Anv\u00e4nd INTE sameElements p\u00e5 n\u00e4stlade arrayer", "8.1.26", 320, 349), new $c_T4("Kontroll av inneh\u00e5llslikhet mellan n\u00e4stlade arrayer", "8.1.27", 320, 349), new $c_T4("Exempel: Icke-generisk case-klass med heltalsmatris", "8.1.28", 321, 350), new $c_T4("Exempel: Generisk case-klass med generell matris", "8.1.29", 321, 350), new $c_T4("Vad \u00e4r en typparameter?", "8.1.30", 321, 350), new $c_T4("Exempel: Generisk funktion", "8.1.31", 322, 351), new $c_T4("Exempel: Generisk case-klass", "8.1.32", 322, 351), new $c_T4("Fallgrop: Typradering (eng. type erasure)", "8.1.33", 323, 352), new $c_T4("Debugging -- Appendix D", "8.1.34", 323, 352), new $c_T4("Den f\u00f6rsta buggen", "8.1.35", 323, 352), new $c_T4("Olika sorters fel?", "8.1.36", 324, 353), new $c_T4("N\u00e4r uppt\u00e4cks fel?", "8.1.37", 324, 353), new $c_T4("F\u00f6rebygga fel", "8.1.38", 325, 354), new $c_T4("Hitta felorsaken: debugging (avlusning)", "8.1.39", 325, 354), new $c_T4("\u00c5tg\u00e4rda fel", "8.1.40", 325, 354), new $c_T4("Anv\u00e4nda en debugger", "8.1.41", 326, 355), new $c_T4("Teori datorer och datoranv\u00e4ndning: typs\u00e4ttning", "8.2", 327, 356), new $c_T4("Ordbehandling: Wysiwyg vs. LaTeX", "8.2.1", 327, 356), new $c_T4("LaTeX - Arbetss\u00e4tt och Exempel", "", 356, 356), new $c_T4("Ett st\u00f6rre exempel", "8.2.3", 327, 356), new $c_T4("Interaktiv Demonstration", "8.2.4", 327, 356), new $c_T4("LaTeX-historik", "", 357, 357), new $c_T4("Arbeta med LaTeX", "", 357, 357), new $c_T4("F\u00f6rdelar med LaTeX", "", 357, 357), new $c_T4("Dags att hoppa in i LaTeX!", "", 357, 357), new $c_T4("Anv\u00e4nda Kommandon i LaTeX", "8.2.9", 329, 358), new $c_T4("Exempel", "8.2.10", 329, 358), new $c_T4("Dokumentklasser", "8.2.11", 329, 358), new $c_T4("Omgivningar", "8.2.12", 330, 359), new $c_T4("L\u00f6pande text", "8.2.13", 330, 359), new $c_T4("Rubriker", "8.2.14", 331, 360), new $c_T4("\u00c4ndra textens utseende", "8.2.15", 331, 360), new $c_T4("Specialtecken", "8.2.16", 331, 360), new $c_T4("Fotnoter", "8.2.17", 331, 360), new $c_T4("Citationstecken (1/2)", "8.2.18", 332, 361), new $c_T4("Citationstecken (2/2)", "8.2.19", 332, 361), new $c_T4("Listor", "8.2.20", 332, 361), new $c_T4("Definitioner", "8.2.21", 333, 362), new $c_T4("Tabeller", "8.2.22", 333, 362), new $c_T4("Flytande tabeller", "8.2.23", 333, 362), new $c_T4("Att referera till etiketter", "8.2.24", 334, 363), new $c_T4("Programlistor", "8.2.25", 334, 363), new $c_T4("Programlistor med listings", "8.2.26", 334, 363), new $c_T4("\u00d6ka eller minska avst\u00e5nd", "8.2.27", 335, 364), new $c_T4("Matematiska formler", "8.2.28", 335, 364), new $c_T4("Enkla formler", "8.2.29", 335, 364), new $c_T4("Symboler, index", "8.2.30", 336, 365), new $c_T4("Exponenter, r\u00f6tter", "8.2.31", 336, 365), new $c_T4("Integraler, summor", "8.2.32", 336, 365), new $c_T4("Funktioner", "8.2.33", 336, 365), new $c_T4("Matriser, parenteser", "8.2.34", 337, 366), new $c_T4("Bilder", "8.2.35", 337, 366), new $c_T4("Bilder med figurmilj\u00f6", "8.2.36", 337, 366), new $c_T4("Egna kommandon", "8.2.37", 337, 366), new $c_T4("LaTeX p\u00e5 egen dator", "", 367, 367), new $c_T4("\u00d6vning matrices", "", 368, 368), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "8.3.1", 339, 368), new $c_T4("Extrauppgifter; tr\u00e4na mer", "8.3.2", 343, 372), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "8.3.3", 345, 374), new $c_T4("Laboration: life", "", 376, 376), new $c_T4("Bakgrund", "8.4.1", 347, 376), new $c_T4("Obligatoriska krav", "8.4.2", 348, 377), new $c_T4("Valbara krav -- v\u00e4lj minst ett", "8.4.3", 349, 378), new $c_T4("Tips och f\u00f6rslag", "8.4.4", 350, 379), new $c_T4("Laboration: latex", "", 381, 381), new $c_T4("Datorarbete", "8.5.1", 352, 381), new $c_T4("Rapport typsatt med LaTeX", "", 383, 383), new $c_T4("M\u00e4ngder och tabeller, versionshantering", "9", 358, 387), new $c_T4("Teori programmering: m\u00e4ngder och tabeller", "9.1", 359, 388), new $c_T4("Hierarki av samlingstyper i scala.collection v2.13", "9.1.1", 359, 388), new $c_T4("Metoden iterator ger en eng\u00e5ngs-iterator", "9.1.2", 359, 388), new $c_T4("Mer specifika samlingstyper i scala.collection", "9.1.3", 359, 388), new $c_T4("N\u00e5gra of\u00f6r\u00e4nderliga och f\u00f6r\u00e4ndringsbara sekvenssamlingar", "9.1.4", 360, 389), new $c_T4("N\u00e5gra anv\u00e4ndbara metoder p\u00e5 samlingar", "9.1.5", 361, 390), new $c_T4("\u00c4ndra p\u00e5 plats i f\u00f6r\u00e4ndringsbar samling", "9.1.6", 361, 390), new $c_T4("Repetition: Vad \u00e4r en sekvens?", "9.1.7", 362, 391), new $c_T4("En str\u00e4ng \u00e4r ocks\u00e5 en IndexedSeq[Char]", "9.1.8", 362, 391), new $c_T4("Konvertera mellan olika samlingstyper", "9.1.9", 363, 392), new $c_T4("Vad \u00e4r en m\u00e4ngd?", "9.1.10", 363, 392), new $c_T4("Of\u00f6r\u00e4nderlig m\u00e4ngd", "9.1.11", 363, 392), new $c_T4("Mysteriet med de f\u00f6rsvunna elementen", "9.1.12", 364, 393), new $c_T4("F\u00f6r\u00e4ndringsbar m\u00e4ngd", "9.1.13", 364, 393), new $c_T4("Speciella metoder p\u00e5 f\u00f6r\u00e4ndringsbar m\u00e4ngd", "9.1.14", 365, 394), new $c_T4("Vad \u00e4r en nyckel-v\u00e4rde-tabell?", "9.1.15", 365, 394), new $c_T4("Den fantastiska nyckel-v\u00e4rde-tabellen Map", "9.1.16", 365, 394), new $c_T4("Of\u00f6r\u00e4nderlig nyckel-v\u00e4rde-tabell", "9.1.17", 366, 395), new $c_T4("Fler exempel nyckel-v\u00e4rde-tabell", "9.1.18", 366, 395), new $c_T4("Fr\u00e5n sekvens av par till tabell", "9.1.19", 367, 396), new $c_T4("\u00d6vning: Implementera en Multimap", "9.1.20", 367, 396), new $c_T4("\u00d6vning: Multimap", "9.1.21", 367, 396), new $c_T4("L\u00f6sning: Multimap", "9.1.22", 368, 397), new $c_T4("Speciella metoder p\u00e5 f\u00f6r\u00e4ndringsbar tabell", "9.1.23", 368, 397), new $c_T4("F\u00f6rdjupning: groupMap, groupMapReduce", "9.1.24", 368, 397), new $c_T4("\u00d6vning: F\u00f6r\u00e4ndringsbar lokalt, returnera of\u00f6r\u00e4nderlig", "9.1.25", 369, 398), new $c_T4("\u00d6vning: F\u00f6r\u00e4ndringsbar lokalt, returnera of\u00f6r\u00e4nderlig", "9.1.26", 369, 398), new $c_T4("L\u00f6sning: F\u00f6r\u00e4ndringsbar lokalt, returnera of\u00f6r\u00e4nderlig", "9.1.27", 369, 398), new $c_T4("Metoden sliding", "9.1.28", 370, 399), new $c_T4("Metoderna zipWithIndex, groupBy", "9.1.29", 370, 399), new $c_T4("Fler anv\u00e4ndbara samlingsmetoder", "9.1.30", 370, 399), new $c_T4("Serialisering och deserialisering", "9.1.31", 371, 400), new $c_T4("L\u00e4sa text fr\u00e5n fil och webbsida", "9.1.32", 371, 400), new $c_T4("Serialisering i modulen introprog.IO", "9.1.33", 371, 400), new $c_T4("Teori datorer och datoranv\u00e4ndning: versionshantering", "9.2", 373, 402), new $c_T4("Vad \u00e4r versionshantering?", "9.2.1", 373, 402), new $c_T4("Versionshanteringssystem", "9.2.2", 373, 402), new $c_T4("Typer av versionshanteringssystem (1/2)", "9.2.3", 373, 402), new $c_T4("Centraliserad versionshantering", "9.2.4", 374, 403), new $c_T4("Typer av versionshanteringssystem (2/2)", "9.2.5", 374, 403), new $c_T4("Distribuerad versionshantering", "9.2.6", 375, 404), new $c_T4("Introduktion till Git", "9.2.7", 375, 404), new $c_T4("Git vs. GitHub: Vad \u00e4r skillnaden?", "9.2.8", 375, 404), new $c_T4("Grundl\u00e4ggande Git-kommandon", "9.2.9", 376, 405), new $c_T4("Git-modellen", "9.2.10", 376, 405), new $c_T4("Vad \u00e4r en Commit?", "9.2.11", 377, 406), new $c_T4("Grenar (Branches)", "9.2.12", 377, 406), new $c_T4("Varf\u00f6r grenar (branches)?", "9.2.13", 377, 406), new $c_T4("Vilka problem kan uppst\u00e5?", "9.2.14", 377, 406), new $c_T4("Exempel: Merge-konflikt i k\u00e4llkoden", "9.2.15", 378, 407), new $c_T4("Ett st\u00f6rre exempel", "9.2.16", 378, 407), new $c_T4("Arbeta distribuerat med Git", "9.2.17", 379, 408), new $c_T4("Remote", "9.2.18", 379, 408), new $c_T4("Git Reset", "9.2.19", 379, 408), new $c_T4("Local vs remote: commit och push", "9.2.20", 380, 409), new $c_T4("Local vs remote: fetch och merge", "9.2.21", 380, 409), new $c_T4("B\u00e5da samtidigt!? -- push", "9.2.22", 381, 410), new $c_T4("B\u00e5da samtidigt!? -- fetch", "9.2.23", 381, 410), new $c_T4("B\u00e5da samtidigt!? -- merge efter fetch", "9.2.24", 382, 411), new $c_T4("Merge-situationer", "9.2.25", 382, 411), new $c_T4("Fast-forward merge", "9.2.26", 383, 412), new $c_T4("Vanlig merge -- skapar en merge commit", "9.2.27", 384, 413), new $c_T4("Mergekonflikt", "9.2.28", 384, 413), new $c_T4("Rebase", "9.2.29", 385, 414), new $c_T4("Bra att veta", "9.2.30", 385, 414), new $c_T4("Veckans laboration", "9.2.31", 385, 414), new $c_T4("Rekommenderad l\u00e4sning", "9.2.32", 386, 415), new $c_T4("\u00d6vning lookup", "", 416, 416), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "9.3.1", 387, 416), new $c_T4("Extrauppgifter; tr\u00e4na mer", "9.3.2", 391, 420), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "9.3.3", 392, 421), new $c_T4("Laboration: words", "", 423, 423), new $c_T4("Bakgrund", "9.4.1", 394, 423), new $c_T4("Obligatoriska uppgifter", "9.4.2", 394, 423), new $c_T4("Kontrollfr\u00e5gor", "9.4.3", 399, 428), new $c_T4("Frivilliga uppgifter", "9.4.4", 400, 429), new $c_T4("Laboration: git", "", 431, 431), new $c_T4("Datorarbete", "9.5.1", 403, 432), new $c_T4("Git-kommandon", "9.5.2", 412, 441), new $c_T4("Arv och komposition, info om projektet", "10", 413, 442), new $c_T4("Teori", "10.1", 414, 443), new $c_T4("Vad \u00e4r arv?", "10.1.1", 414, 443), new $c_T4("Varf\u00f6r beh\u00f6vs arv?", "10.1.2", 414, 443), new $c_T4("Klassdiagram med UML (Unified Modeling Language)", "10.1.3", 415, 444), new $c_T4("Exempel: Robot som bastyp f\u00f6r tv\u00e5 subtyper", "10.1.4", 415, 444), new $c_T4("Alternativ till arv: komposition", "10.1.5", 415, 444), new $c_T4("Exempel p\u00e5 komposition i snake-labben", "10.1.6", 416, 445), new $c_T4("Behovet av gemensam bastyp", "10.1.7", 416, 445), new $c_T4("Varf\u00f6r syns inte gemensam medlem i en typunion?", "10.1.8", 416, 445), new $c_T4("Skapa en gemensam bastyp med arv", "10.1.9", 417, 446), new $c_T4("Skapa en gemensam bastyp med trait och extends", "10.1.10", 417, 446), new $c_T4("En gemensam bastyp med gemensamma delar", "10.1.11", 418, 447), new $c_T4("Placera gemensamma delar i bastypen", "10.1.12", 418, 447), new $c_T4("Scalas typhierarki", "10.1.13", 418, 447), new $c_T4("Implicita supertyper till dina egna klasser", "10.1.14", 419, 448), new $c_T4("Vad \u00e4r en trait?", "10.1.15", 419, 448), new $c_T4("Vad anv\u00e4nds en trait till?", "10.1.16", 420, 449), new $c_T4("En trait kan ha abstrakta medlemmar", "10.1.17", 420, 449), new $c_T4("En trait kan ha parametrar", "10.1.18", 420, 449), new $c_T4("Abstrakta och konkreta medlemmar", "10.1.19", 421, 450), new $c_T4("Undvika kodduplicering med hj\u00e4lp av arv", "10.1.20", 421, 450), new $c_T4("Varf\u00f6r kan kodduplicering orsaka problem?", "10.1.21", 422, 451), new $c_T4("Subtypspolymorfism och dynamisk bindning", "10.1.22", 422, 451), new $c_T4("Exempel: \u00d6verskuggning och override", "10.1.23", 423, 452), new $c_T4("En final medlem kan ej \u00f6verskuggas", "10.1.24", 423, 452), new $c_T4("Protected ger synlighet begr\u00e4nsad till subtyper", "10.1.25", 424, 453), new $c_T4("Filnamnsregler och -konventioner", "10.1.26", 424, 453), new $c_T4("Klasser, arv och klassparametrar", "10.1.27", 425, 454), new $c_T4("Statisk och dynamisk typ", "10.1.28", 425, 454), new $c_T4("Inmixning", "10.1.29", 426, 455), new $c_T4("K\u00f6rtidstyp vid inmixning", "10.1.30", 426, 455), new $c_T4("Anonym klass", "10.1.31", 427, 456), new $c_T4("Hur f\u00f6rhindra subtypning?", "10.1.32", 427, 456), new $c_T4("F\u00f6rseglade typer med sealed", "10.1.33", 428, 457), new $c_T4("\u00d6ppen klass signalerar uppmuntrad subtypning", "10.1.34", 428, 457), new $c_T4("Trait eller abstrakt klass?", "10.1.35", 428, 457), new $c_T4("En trait f\u00e5r ej vidarebefordra parametrar", "10.1.36", 429, 458), new $c_T4("Medlemmar, arv och \u00f6verskuggning", "10.1.37", 429, 458), new $c_T4("F\u00f6rdjupning: Detaljerade regler f\u00f6r override", "10.1.38", 430, 459), new $c_T4("F\u00f6rdjupning: override av var med var", "10.1.39", 430, 459), new $c_T4("F\u00f6rdjupning: override av def med var", "10.1.40", 431, 460), new $c_T4("Att skilja p\u00e5 mitt och ditt med super", "10.1.41", 431, 460), new $c_T4("Terminologi och nyckelord vid arv", "10.1.42", 432, 461), new $c_T4("Vad \u00e4r en algebraisk datatyp?", "10.1.43", 432, 461), new $c_T4("En case-klass \u00e4r en produkt.", "10.1.44", 433, 462), new $c_T4("Algebraisk datatyp, kombinerad produkt och summa", "10.1.45", 433, 462), new $c_T4("Algebraisk datatyp med typparameter", "10.1.46", 434, 463), new $c_T4("Algebraisk datatyp med typparameter", "10.1.47", 434, 463), new $c_T4("\u00d6vning inheritance", "", 464, 464), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "10.2.1", 435, 464), new $c_T4("Extrauppgifter; tr\u00e4na mer", "10.2.2", 441, 470), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "10.2.3", 441, 470), new $c_T4("Grupplaboration: snake0", "", 475, 475), new $c_T4("Bakgrund", "10.3.1", 446, 475), new $c_T4("Obligatoriska funktionella krav", "10.3.2", 447, 476), new $c_T4("Obligatoriska design-krav", "10.3.3", 448, 477), new $c_T4("Valbara krav -- varje person ska v\u00e4lja minst ett", "10.3.4", 452, 481), new $c_T4("Tips och f\u00f6rslag", "10.3.5", 452, 481), new $c_T4("F\u00f6rdjupning: Varians, kontextparametrar, info om valfri tenta", "11", 456, 485), new $c_T4("Teori", "11.1", 457, 486), new $c_T4("Typparameter, generisk struktur, typkonstruktor", "11.1.1", 457, 486), new $c_T4("Olika s\u00e4tt att begr\u00e4nsa generiska typer", "11.1.2", 457, 486), new $c_T4("\u00d6vre och undre typgr\u00e4ns", "11.1.3", 458, 487), new $c_T4("Exempel p\u00e5 \u00f6vre och undre typgr\u00e4ns", "11.1.4", 458, 487), new $c_T4("Vad \u00e4r varians?", "11.1.5", 459, 488), new $c_T4("Varf\u00f6r beh\u00f6vs varians?", "11.1.6", 459, 488), new $c_T4("Kovarians (eng. covariance)", "11.1.7", 459, 488), new $c_T4("Kontravarians", "11.1.8", 460, 489), new $c_T4("Kontravarians (eng. contravariance)", "11.1.9", 460, 489), new $c_T4("Variansproblem -- tack kompilatorn!", "11.1.10", 461, 490), new $c_T4("N\u00e4r anv\u00e4nda vilken slags varians?", "11.1.11", 461, 490), new $c_T4("Invarians vid f\u00f6r\u00e4ndringsbarhet", "11.1.12", 462, 491), new $c_T4("Typjoker: gr\u00e4nsl\u00f6sa typer", "11.1.13", 462, 491), new $c_T4("Mer om varians f\u00f6r den nyfikne", "11.1.14", 463, 492), new $c_T4("Egentyp + anonym klass f\u00f6r att injektera beroenden", "11.1.15", 463, 492), new $c_T4("Vad \u00e4r f\u00f6rdelen med egentyper i st\u00e4llet f\u00f6r arv?", "11.1.16", 463, 492), new $c_T4("Typunioner med eller-operator", "11.1.17", 464, 493), new $c_T4("Intersektionstyp med och-operator", "11.1.18", 464, 493), new $c_T4("Transparenta typer", "11.1.19", 464, 493), new $c_T4("Vad \u00e4r ett bra api?", "11.1.20", 465, 494), new $c_T4("Api-design med Scala", "11.1.21", 465, 494), new $c_T4("Sammanhanget \u00e4r avg\u00f6rande n\u00e4r du kodar!", "11.1.22", 466, 495), new $c_T4("Repetition: default-argument", "11.1.23", 466, 495), new $c_T4("Repetition: uppdelade parameterlistor", "11.1.24", 467, 496), new $c_T4("Givna v\u00e4rden + kontextparameter", "11.1.25", 467, 496), new $c_T4("G\u00e5r det inte lika bra att ha en global variabel?", "11.1.26", 467, 496), new $c_T4("Import av kontextparameter", "11.1.27", 468, 497), new $c_T4("Framkalla v\u00e4rde med summon", "11.1.28", 468, 497), new $c_T4("Prioritetsordning vid framkallning av givna v\u00e4rden", "11.1.29", 469, 498), new $c_T4("Ad hoc polymorfism", "11.1.30", 469, 498), new $c_T4("Hur f\u00e5 typklassen Parser att funka f\u00f6r fler typer?", "11.1.31", 470, 499), new $c_T4("Namnet p\u00e5 kontextparametrar kan utel\u00e4mnas", "11.1.32", 470, 499), new $c_T4("Kontextgr\u00e4ns", "11.1.33", 470, 499), new $c_T4("\u00c4nnu smidigare typklass med extensionsmetod", "11.1.34", 471, 500), new $c_T4("Sortera samlingar med given ordning", "11.1.35", 471, 500), new $c_T4("Sortera samlingar med \u00e4nnu smidigare given ordning", "11.1.36", 472, 501), new $c_T4("Kontextparameter i snake-labben", "11.1.37", 472, 501), new $c_T4("\u00d6versikt av kursens avslutning", "11.1.38", 472, 501), new $c_T4("\u00d6vning context", "", 503, 503), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "11.2.1", 474, 503), new $c_T4("Extrauppgifter; tr\u00e4na mer", "11.2.2", 475, 504), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "11.2.3", 476, 505), new $c_T4("Laboration: snake1", "", 510, 510), new $c_T4("Redovisning av grupplabb", "11.3.1", 481, 510), new $c_T4("PROJEKT", "12", 482, 511), new $c_T4("Projektuppgift", "12.1", 483, 512), new $c_T4("Om din avslutande projektuppgift", "12.1.1", 483, 512), new $c_T4("Projektuppgifter", "12.1.2", 483, 512), new $c_T4("Skapa dokumentation", "12.1.3", 483, 512), new $c_T4("Dokumentationskommentarer", "12.1.4", 484, 513), new $c_T4("\u00d6vning extra", "", 514, 514), new $c_T4("Uppgifter om s\u00f6kning och sortering", "12.2.1", 485, 514), new $c_T4("Uppgifter om tr\u00e5dar och j\u00e4ml\u00f6pande exekvering", "12.2.2", 492, 521), new $c_T4("Projektuppgift: bank", "", 530, 530), new $c_T4("Fokus", "12.3.1", 501, 530), new $c_T4("Bakgrund", "12.3.2", 501, 530), new $c_T4("Krav", "12.3.3", 501, 530), new $c_T4("Design", "12.3.4", 503, 532), new $c_T4("Tips", "12.3.5", 504, 533), new $c_T4("Obligatoriska uppgifter", "12.3.6", 505, 534), new $c_T4("Frivilliga extrauppgifter", "12.3.7", 506, 535), new $c_T4("Exempel p\u00e5 historikfil", "12.3.8", 506, 535), new $c_T4("Exempel p\u00e5 k\u00f6rning av programmet", "12.3.9", 506, 535), new $c_T4("Projektuppgift: music", "", 538, 538), new $c_T4("Bakgrund", "12.4.1", 509, 538), new $c_T4("Dom\u00e4nmodell", "12.4.2", 509, 538), new $c_T4("Valfria uppgifter", "12.4.3", 516, 545), new $c_T4("Projektuppgift: photo", "", 546, 546), new $c_T4("Bakgrund", "12.5.1", 517, 546), new $c_T4("F\u00f6rberedelser", "", 50, 546), new $c_T4("Matris med v\u00e4rden av typen Short", "12.5.3", 517, 546), new $c_T4("Anv\u00e4ndargr\u00e4nssnitt", "12.5.4", 518, 547), new $c_T4("Filter", "12.5.5", 520, 549), new $c_T4("Frivilliga extrauppgifter", "12.5.6", 526, 555), new $c_T4("REPETITION", "13", 528, 557), new $c_T4("Repetition och tentatips", "13.1", 529, 558), new $c_T4("\u00d6vning examprep", "", 559, 559), new $c_T4("MUNTLIGT PROV", "14", 531, 560), new $c_T4("Kontinuerlig muntatr\u00e4ning", "14.0.1", 531, 560), new $c_T4("III Appendix", "", 532, 561), new $c_T4("Kojo", "A", 533, 562), new $c_T4("Vad \u00e4r Kojo?", "A.1", 533, 562), new $c_T4("Anv\u00e4nda grafikbiblioteket i Kojo", "A.2", 534, 563), new $c_T4("Kojo Desktop", "A.3", 535, 564), new $c_T4("Kojo i Webbl\u00e4saren", "A.4", 535, 564), new $c_T4("Mer om Kojo", "A.5", 535, 564), new $c_T4("Terminalf\u00f6nster", "B", 538, 567), new $c_T4("Vad \u00e4r ett terminalf\u00f6nster?", "B.1", 538, 567), new $c_T4("Vad \u00e4r en path/s\u00f6kv\u00e4g?", "B.2", 540, 569), new $c_T4("N\u00e5gra viktiga terminalkommando", "B.3", 541, 570), new $c_T4("Editera, kompilera och exekvera", "C", 542, 571), new $c_T4("Vad \u00e4r en editor?", "C.1", 542, 571), new $c_T4("V\u00e4lj editor", "C.1.1", 543, 572), new $c_T4("Vad \u00e4r en kompilator?", "C.2", 544, 573), new $c_T4("Java JDK", "C.3", 544, 573), new $c_T4("Scala", "C.4", 545, 574), new $c_T4("Kontrollera om du har JDK installerat", "C.3.1", 545, 574), new $c_T4("Installera JDK", "C.3.2", 545, 574), new $c_T4("Installera Scala", "C.4.1", 546, 575), new $c_T4("Scala Read-Evaluate-Print-Loop (REPL)", "C.4.2", 546, 575), new $c_T4("Kompilera och k\u00f6r med Scala Command Line Interface", "C.4.3", 547, 576), new $c_T4("Fixa buggar", "D", 549, 578), new $c_T4("Vad \u00e4r en bugg?", "D.1", 549, 578), new $c_T4("Olika sorters fel", "D.1.1", 550, 579), new $c_T4("Att f\u00f6rebygga fel", "D.2", 553, 582), new $c_T4("Vad \u00e4r debugging?", "D.3", 555, 584), new $c_T4("Hur hittas felorsaken?", "D.3.1", 555, 584), new $c_T4("\u00c5tg\u00e4rda fel", "D.4", 556, 585), new $c_T4("Anv\u00e4nda en debugger", "D.5", 556, 585), new $c_T4("Dokumentation", "E", 558, 587), new $c_T4("Vad g\u00f6r ett dokumentationsverktyg?", "E.1", 559, 588), new $c_T4("scaladoc", "E.2", 559, 588), new $c_T4("Anv\u00e4nda dokumentation fr\u00e5n scaladoc", "E.2.1", 559, 588), new $c_T4("Skriva dokumentationskommentarer", "E.2.2", 564, 593), new $c_T4("Generera dokumentation", "E.2.3", 565, 594), new $c_T4("Byggverktyg", "F", 566, 595), new $c_T4("Vad g\u00f6r ett byggverktyg?", "F.1", 566, 595), new $c_T4("Scala Command Line Interface scala-cli", "F.2", 568, 597), new $c_T4("Exempel p\u00e5 anv\u00e4ndning av Scala CLI", "F.2.1", 568, 597), new $c_T4("Grundl\u00e4ggande byggfunktioner i Scala CLI", "F.2.2", 569, 598), new $c_T4("Anv\u00e4nda optioner f\u00f6r att styra Scala CLI", "F.2.3", 569, 598), new $c_T4("Generera dokumentation med Scala CLI", "F.2.4", 570, 599), new $c_T4("Paketering av exekverbar fil med Scala CLI", "F.2.5", 570, 599), new $c_T4("Optioner som anv\u00e4ndningsdirektiv i magiska kommentarer", "F.2.6", 571, 600), new $c_T4("Scala Build Tool sbt", "F.3", 572, 601), new $c_T4("Installera sbt", "F.3.1", 572, 601), new $c_T4("Anv\u00e4nda sbt", "F.3.2", 572, 601), new $c_T4("Versionshantering och kodlagring", "G", 576, 605), new $c_T4("Vad \u00e4r versionshantering?", "G.1", 576, 605), new $c_T4("Versionshanteringsverktyget Git", "G.2", 576, 605), new $c_T4("Installera git", "G.2.1", 577, 606), new $c_T4("Anpassa Git", "G.2.2", 578, 607), new $c_T4("Anv\u00e4nda git", "G.2.3", 578, 607), new $c_T4("Kodlagringsplatser p\u00e5 n\u00e4tet", "G.3", 580, 609), new $c_T4("Integrerad utvecklingsmilj\u00f6", "H", 582, 611), new $c_T4("Vad \u00e4r en integrerad utvecklingsmilj\u00f6?", "H.1", 582, 611), new $c_T4("Visual Studio Code med till\u00e4gget Scala Metals", "H.2", 583, 612), new $c_T4("Installera VS Code och Metals", "H.2.1", 583, 612), new $c_T4("K\u00f6ra program i VS Code", "H.2.2", 583, 612), new $c_T4("Anv\u00e4nda debuggern i VS Code", "H.2.3", 585, 614), new $c_T4("JetBrains IntelliJ IDEA med Scala-plugin", "H.3", 586, 615), new $c_T4("Installera IntelliJ IDEA", "H.3.1", 588, 617), new $c_T4("Skapa webb-appar med ScalaJS", "I", 589, 618), new $c_T4("Introduktion till Java", "J", 590, 619), new $c_T4("Teori", "J.1", 591, 620), new $c_T4("\u00d6vning scalajava och labb javatext", "J.1.1", 591, 620), new $c_T4("M\u00e5nga nyheter i senare Java-versioner", "J.1.2", 591, 620), new $c_T4("Testa Java i jshell", "J.1.3", 592, 621), new $c_T4("Grundl\u00e4ggande likheter och skillnader Java--Scala", "J.1.4", 592, 621), new $c_T4("Huvudprogram i Scala och Java", "J.1.5", 592, 621), new $c_T4("Loopa genom argumenten i ett Java-huvudprogram", "J.1.6", 593, 622), new $c_T4("HIGHSCORE implementerad i Java", "J.1.7", 593, 622), new $c_T4("N\u00e5gra saker som finns i Java men inte i Scala", "J.1.8", 594, 623), new $c_T4("N\u00e5gra saker som finns i Scala men inte i Java (\u00e4nnu...)", "J.1.9", 594, 623), new $c_T4("Begr\u00e4nsningar med funktionsprogrammering i Java", "J.1.10", 595, 624), new $c_T4("Grundtyper i Scala och primitiva typer Java", "J.1.11", 596, 625), new $c_T4("Javas switch-sats", "J.1.12", 596, 625), new $c_T4("Javas switch-sats utan break", "J.1.13", 597, 626), new $c_T4("Javas switch-sats med gl\u00f6md break", "J.1.14", 597, 626), new $c_T4("Syntax f\u00f6r variabeldeklaration i Scala och Java", "J.1.15", 599, 628), new $c_T4("For-sats i Scala och Java", "J.1.16", 599, 628), new $c_T4("For-sats i Scala med indices", "J.1.17", 600, 629), new $c_T4("For-satser och arrayer i Java", "J.1.18", 600, 629), new $c_T4("Implementation av SEQ-COPY i Java med for-sats", "J.1.19", 601, 630), new $c_T4("Element f\u00f6r element med speciell for-each-sats i Java", "J.1.20", 601, 630), new $c_T4("Typisk utformning av Java-klass", "J.1.21", 601, 630), new $c_T4("Statiska medlemmar i Java", "J.1.22", 602, 631), new $c_T4("Exempel: of\u00f6r\u00e4nderlig klass i Scala och Java", "J.1.23", 602, 631), new $c_T4("Exempel: Scala-klassen Complex", "J.1.24", 603, 632), new $c_T4("Exempel: Motsvarande Java-klassen JComplex", "J.1.25", 603, 632), new $c_T4("Exempel: Anv\u00e4nda JComplex i Scala-kod", "J.1.26", 604, 633), new $c_T4("Exempel: Anv\u00e4nda JComplex i Java-kod", "J.1.27", 604, 633), new $c_T4("Exempel: F\u00f6r\u00e4ndringsbar klass i Scala och Java", "J.1.28", 605, 634), new $c_T4("Scalas case-klass-godis finns inte i Java", "J.1.29", 607, 636), new $c_T4("Repetition: Den primitiva typen Array i JVM", "J.1.30", 607, 636), new $c_T4("Syntax f\u00f6r Array i Scala och Java", "J.1.31", 608, 637), new $c_T4("Exempel: Polygon med primitiv array i Java", "J.1.32", 608, 637), new $c_T4("Polygon med primitiv array i Java: stoppa in sist och vid behov skapa mer plats", "J.1.33", 608, 637), new $c_T4("Polygon med primitiv array i Java: stoppa in mitt i p\u00e5 angiven plats", "J.1.34", 609, 638), new $c_T4("Scanna filer och str\u00e4ngar med java.util.Scanner", "J.1.35", 609, 638), new $c_T4("Exempel: Scanner", "J.1.36", 610, 639), new $c_T4("Anv\u00e4nda Java-samlingar i Scala med CollectionConverters", "J.1.37", 610, 639), new $c_T4("Generiska samlingar i Java", "J.1.38", 610, 639), new $c_T4("Om ArrayList i Java", "J.1.39", 611, 640), new $c_T4("Polygon med ArrayList i Java", "J.1.40", 611, 640), new $c_T4("N\u00e5gra viktiga operationer p\u00e5 ArrayList<E>", "J.1.41", 611, 640), new $c_T4("\u00d6vning ArrayList: new och add", "J.1.42", 612, 641), new $c_T4("For-each-sats i Java:", "J.1.43", 612, 641), new $c_T4("Polygon med ArrayList: metoderna blir enklare", "J.1.44", 613, 642), new $c_T4("Polygon med ArrayList: iterera \u00f6ver alla h\u00f6rnpunkter i draw med indexering", "J.1.45", 613, 642), new $c_T4("Polygon med ArrayList: iterera \u00f6ver alla h\u00f6rnpunkter i draw med foreach-sats", "J.1.46", 613, 642), new $c_T4("\u00d6vning ArrayList: implementera metoden hasVertex", "J.1.47", 614, 643), new $c_T4("L\u00f6sning ArrayList: implementera metoden hasVertex", "J.1.48", 614, 643), new $c_T4("For-each-sats med array", "J.1.49", 614, 643), new $c_T4("Generiska klasser (t.ex. ArrayList) med primitiva typer", "J.1.50", 615, 644), new $c_T4("Wrapper-klassen Integer", "J.1.51", 615, 644), new $c_T4("Wrapper-klasser i java.lang", "J.1.52", 616, 645), new $c_T4("\u00d6vning: primitiva versus inpackade typer", "J.1.53", 616, 645), new $c_T4("Exempel: Lista med heltal utan autoboxning", "J.1.54", 616, 645), new $c_T4("Specialregler f\u00f6r wrapper-klasser", "J.1.55", 617, 646), new $c_T4("Exempel: Lista med heltal och autoboxning", "J.1.56", 617, 646), new $c_T4("Fallgropar vid autoboxning", "J.1.57", 618, 646), new $c_T4("Referenslikhet eller inneh\u00e5llslikhet i Scala och Java", "J.1.58", 618, 647), new $c_T4("Fallgrop med samlingar: metoden contains kr\u00e4ver implementation av equals", "J.1.59", 618, 647), new $c_T4("Fullst\u00e4ndigt recept f\u00f6r equals", "J.1.60", 619, 648), new $c_T4("Villkorsuttryck i Java", "J.1.61", 619, 648), new $c_T4("Typtest och typkonvertering", "J.1.62", 619, 648), new $c_T4("Regler f\u00f6r \u00f6verskuggning i Java", "J.1.63", 619, 648), new $c_T4("F\u00e5nga undantag i Scala och Java", "J.1.64", 619, 648), new $c_T4("Gr\u00e4nssnittet List i Java", "J.1.65", 620, 649), new $c_T4("Det g\u00e5r inte att skapa generisk Array i Java", "J.1.66", 620, 649), new $c_T4("J\u00e4mf\u00f6ra str\u00e4ngar i Java", "J.1.67", 621, 650), new $c_T4("J\u00e4mf\u00f6ra str\u00e4ngar i Java: exempel", "J.1.68", 621, 650), new $c_T4("\u00d6vning java", "", 652, 652), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "J.2.1", 623, 652), new $c_T4("Laboration: java", "", 672, 672), new $c_T4("Krav", "J.3.1", 643, 672), new $c_T4("Frivilliga extrauppgifter", "J.3.2", 644, 673), new $c_T4("Inspiration och tips", "J.3.3", 644, 673), new $c_T4("IV L\u00f6sningar", "", 645, 674), new $c_T4("L\u00f6sningar till \u00f6vningarna", "L", 646, 675), new $c_T4("L\u00f6sning expressions", "", 676, 676), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.1.1", 648, 677), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.1.2", 654, 683), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.1.3", 658, 687), new $c_T4("L\u00f6sning programs", "", 691, 691), new $c_T4("Grunduppgifter", "L.2.1", 662, 691), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.2.2", 667, 696), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.2.3", 669, 698), new $c_T4("L\u00f6sning functions", "", 700, 700), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.3.1", 674, 703), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.3.2", 676, 705), new $c_T4("L\u00f6sning objects", "", 708, 708), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.4.1", 679, 708), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.4.2", 686, 715), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.4.3", 687, 716), new $c_T4("L\u00f6sning classes", "", 719, 719), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.5.1", 690, 719), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.5.2", 693, 722), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.5.3", 696, 725), new $c_T4("L\u00f6sning patterns", "", 731, 731), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.6.1", 702, 731), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.6.2", 708, 737), new $c_T4("L\u00f6sning sequences", "", 742, 742), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.7.1", 713, 742), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.7.2", 721, 750), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.7.3", 725, 754), new $c_T4("L\u00f6sning matrices", "", 758, 758), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.8.1", 729, 758), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.8.2", 732, 761), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.8.3", 734, 763), new $c_T4("L\u00f6sning lookup", "", 765, 765), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.9.1", 736, 765), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.9.2", 740, 769), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.9.3", 740, 769), new $c_T4("L\u00f6sning inheritance", "", 771, 771), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.10.1", 742, 771), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.10.2", 747, 776), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.10.3", 748, 777), new $c_T4("L\u00f6sning context", "", 780, 780), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.11.1", 751, 780), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.11.2", 754, 783), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.11.3", 754, 783), new $c_T4("L\u00f6sning extra", "", 789, 789), new $c_T4("Uppgifter om s\u00f6kning och sortering", "L.12.1", 760, 789), new $c_T4("Uppgifter om tr\u00e5dar och j\u00e4ml\u00f6pande exekvering", "L.12.2", 765, 794), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.12.3", 766, 795), new $c_T4("L\u00f6sning examprep", "", 799, 799), new $c_T4("L\u00f6sning java", "", 800, 800), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.14.1", 771, 800)]))));
-    this.mI = true;
+$p.pY = (function() {
+  if ((!this.mJ)) {
+    this.mI = $m_sci_Seq$().fA(new $c_sjsr_WrappedVarArgs($m_sjsr_package$().s(new ($d_T4.r().C)([new $c_T4("Framstegsprotokoll", "", 3, 3), new $c_T4("F\u00f6rord", "", 5, 5), new $c_T4("I Om kursen", "", 1, 30), new $c_T4("Kursens arkitektur", "-2", 2, 31), new $c_T4("Vecko\u00f6versikt", "-2.0.1", 2, 31), new $c_T4("Om ditt l\u00e4rande", "-2.1", 5, 34), new $c_T4("Vad l\u00e4r du dig?", "-2.1.1", 5, 34), new $c_T4("Progression", "-2.1.2", 5, 34), new $c_T4("Hur l\u00e4r du dig?", "-2.1.3", 5, 34), new $c_T4("Kursmoment \u2014 varf\u00f6r?", "-2.1.4", 6, 35), new $c_T4("En typisk kursvecka", "-2.1.5", 7, 36), new $c_T4("Anvisningar", "-1", 8, 37), new $c_T4("Samarbetsgrupper", "-1.1", 8, 37), new $c_T4("Samarbetskontrakt", "-1.1.1", 9, 38), new $c_T4("Grupplaboration", "-1.1.2", 9, 38), new $c_T4("F\u00f6rel\u00e4sningar", "-1.2", 10, 39), new $c_T4("\u00d6vningar", "-1.3", 10, 39), new $c_T4("Resurstider", "-1.4", 12, 41), new $c_T4("Laborationer", "-1.5", 12, 41), new $c_T4("Projektuppgift", "-1.6", 14, 43), new $c_T4("Muntligt prov", "-1.7", 15, 44), new $c_T4("Kontinuerlig muntatr\u00e4ning", "-1.7.1", 15, 44), new $c_T4("Valfri tentamen", "-1.8", 16, 45), new $c_T4("Hur bidra till kursmaterialet?", "0", 17, 46), new $c_T4("Bidrag \u00e4r varmt v\u00e4lkomna!", "0.1", 17, 46), new $c_T4("Instruktioner", "0.2", 17, 46), new $c_T4("Vad beh\u00f6vs f\u00f6r att kunna bidra?", "0.2.1", 17, 46), new $c_T4("Svenska eller engelska?", "0.2.2", 17, 46), new $c_T4("Exempel", "0.3", 18, 47), new $c_T4("II Moduler", "", 21, 50), new $c_T4("Introduktion", "1", 22, 51), new $c_T4("Teori programmering: introduktion", "1.1", 23, 52), new $c_T4("Hur fungerar en dator?", "1.1.1", 23, 52), new $c_T4("Vad \u00e4r programmering?", "1.1.2", 23, 52), new $c_T4("Vad \u00e4r en kompilator?", "1.1.3", 23, 52), new $c_T4("Virtuell maskin (VM) == abstrakt h\u00e5rdvara", "1.1.4", 24, 53), new $c_T4("Vad best\u00e5r ett program av?", "1.1.5", 24, 53), new $c_T4("Exempel p\u00e5 programmeringsspr\u00e5k", "1.1.6", 25, 54), new $c_T4("Olika programmeringsparadigm", "1.1.7", 25, 54), new $c_T4("Hello world", "1.1.8", 25, 54), new $c_T4("Utvecklingscykeln", "1.1.9", 26, 55), new $c_T4("Utvecklingsverktyg", "1.1.10", 26, 55), new $c_T4("Installera verktyg p\u00e5 din egen dator", "1.1.11", 27, 56), new $c_T4("Scala Command Line Interface (CLI)", "1.1.12", 27, 56), new $c_T4("Tips och trix med scala i terminalen", "1.1.13", 27, 56), new $c_T4("Litteraler", "1.1.14", 28, 57), new $c_T4("Exempel p\u00e5 inbyggda datatyper i Scala", "1.1.15", 28, 57), new $c_T4("Grundtyper i Scala", "1.1.16", 28, 57), new $c_T4("Grundtypernas omf\u00e5ng", "1.1.17", 29, 58), new $c_T4("Uttryck", "1.1.18", 29, 58), new $c_T4("Variabler", "1.1.19", 30, 59), new $c_T4("Regler f\u00f6r identifierare", "1.1.20", 30, 59), new $c_T4("Att bygga str\u00e4ngar: konkatenering och interpolering", "1.1.21", 31, 60), new $c_T4("Heltalsaritmetik", "1.1.22", 31, 60), new $c_T4("Flyttalsaritmetik", "1.1.23", 32, 61), new $c_T4("Definiera namn p\u00e5 uttryck", "1.1.24", 32, 61), new $c_T4("Funktion, argument, parameter", "1.1.25", 32, 61), new $c_T4("F\u00e4rdiga matte-funktioner i paketet scala.math", "1.1.26", 33, 62), new $c_T4("Logiska uttryck", "1.1.27", 33, 62), new $c_T4("De Morgans lagar", "1.1.28", 34, 63), new $c_T4("Alternativ med if-uttryck", "1.1.29", 34, 63), new $c_T4("Uttryck eller sats?", "1.1.30", 34, 63), new $c_T4("Variabeldeklaration och tilldelningssats", "1.1.31", 35, 64), new $c_T4("Tilldelningssatser \u00e4r inte matematisk likhet", "1.1.32", 35, 64), new $c_T4("F\u00f6rkortade tilldelningssatser", "1.1.33", 35, 64), new $c_T4("Exempel p\u00e5 f\u00f6rkortade tilldelningssatser", "1.1.34", 36, 65), new $c_T4("Variabler som \u00e4ndrar v\u00e4rden kan vara knepiga", "1.1.35", 36, 65), new $c_T4("Kontrollstrukturer: alternativ och repetition", "1.1.36", 36, 65), new $c_T4("Scala-2-syntax f\u00f6r kontrollstrukturer fungerar i Scala 3", "1.1.37", 37, 66), new $c_T4("Repetera m\u00e5nga satser", "1.1.38", 37, 66), new $c_T4("Procedurer", "1.1.39", 38, 67), new $c_T4("Probleml\u00f6sning: nedbrytning i abstraktioner som kan kombineras", "1.1.40", 38, 67), new $c_T4("\u00d6vning expressions och labb kojo", "1.1.41", 38, 67), new $c_T4("Teori datorer och datoranv\u00e4ndning: operativsystem", "1.2", 40, 69), new $c_T4("V\u00e4lkommen till Datorer och datoranv\u00e4ndning (dod)", "1.2.1", 40, 69), new $c_T4("F\u00f6rberedelse Lab 1: linux", "1.2.2", 40, 69), new $c_T4("Operativsystem", "1.2.3", 40, 69), new $c_T4("Unix historia", "1.2.4", 41, 70), new $c_T4("Linux och GNU", "1.2.5", 41, 70), new $c_T4("K\u00e4nnetecken f\u00f6r Unix", "1.2.6", 41, 70), new $c_T4("Filer i Unix/Linux", "1.2.7", 41, 70), new $c_T4("Kataloger", "1.2.8", 42, 71), new $c_T4("Filnamn och s\u00f6kv\u00e4gar", "1.2.9", 42, 71), new $c_T4("F\u00f6rkortade filnamn", "1.2.10", 43, 72), new $c_T4("Kommandotolk (shell, skal) och terminal", "1.2.11", 43, 72), new $c_T4("Kommandotolk (shell, skal) och terminal", "1.2.12", 43, 72), new $c_T4("Bash vs. Zsh f\u00f6r Mac-anv\u00e4ndare", "1.2.13", 44, 73), new $c_T4("Unix-shellalternativ f\u00f6r Windows-anv\u00e4ndare", "1.2.14", 44, 73), new $c_T4("Kommandoformat", "1.2.15", 45, 74), new $c_T4("Kommandon f\u00f6r filhantering", "1.2.16", 45, 74), new $c_T4("Kataloghantering", "1.2.17", 45, 74), new $c_T4("Filskydd 1/3", "1.2.18", 46, 75), new $c_T4("Filskydd 2/3", "1.2.19", 46, 75), new $c_T4("Filskydd 3/3", "1.2.20", 47, 76), new $c_T4("bash-finesser 1", "1.2.21", 47, 76), new $c_T4("bash-finesser 2", "1.2.22", 47, 76), new $c_T4("Initieringsfiler", "1.2.23", 48, 77), new $c_T4("Vad \u00e4r egentligen ett kommando?", "1.2.24", 48, 77), new $c_T4("Processer", "1.2.25", 49, 78), new $c_T4("F\u00f6nstersystem, skrivbordsmilj\u00f6", "1.2.26", 49, 78), new $c_T4("\u00d6vning expressions", "", 79, 79), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "1.3.1", 51, 80), new $c_T4("Extrauppgifter; tr\u00e4na mer", "1.3.2", 58, 87), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "1.3.3", 61, 90), new $c_T4("Laboration: kojo", "", 93, 93), new $c_T4("Obligatoriska uppgifter", "1.4.1", 64, 93), new $c_T4("Kontrollfr\u00e5gor", "1.4.2", 67, 96), new $c_T4("Frivilliga extrauppgifter", "1.4.3", 68, 97), new $c_T4("Laboration: linux", "", 103, 103), new $c_T4("Datorarbete", "1.5.1", 75, 104), new $c_T4("Program, kontrollstrukturer, maskinkod", "2", 78, 107), new $c_T4("Teori programmering: kontrollstrukturer", "2.1", 79, 108), new $c_T4("Vad \u00e4r en datastruktur?", "2.1.1", 79, 108), new $c_T4("N\u00e5gra samlingar i scala.collection", "2.1.2", 79, 108), new $c_T4("Olika strukturer f\u00f6r att hantera data", "2.1.3", 80, 109), new $c_T4("Vad \u00e4r en vektor?", "2.1.4", 80, 109), new $c_T4("En konceptuell bild av en vektor", "2.1.5", 81, 110), new $c_T4("En samling str\u00e4ngar", "2.1.6", 81, 110), new $c_T4("Vad \u00e4r en kontrollstruktur?", "2.1.7", 81, 110), new $c_T4("Loopa genom elementen i en vektor", "2.1.8", 82, 111), new $c_T4("Bygg ny samling fr\u00e5n befintlig med for-yield-uttryck", "2.1.9", 82, 111), new $c_T4("Samlingen Range h\u00e5ller reda p\u00e5 intervall", "2.1.10", 82, 111), new $c_T4("Loopa med Range", "2.1.11", 83, 112), new $c_T4("Loopa med Range skapad med to", "2.1.12", 83, 112), new $c_T4("Loopa genom en samling med en while-sats", "2.1.13", 83, 112), new $c_T4("Vad \u00e4r en Array?", "2.1.14", 84, 113), new $c_T4("N\u00e5gra likheter & skillnader mellan Vector och Array", "", 113, 113), new $c_T4("Ett minimalt frist\u00e5ende program i Scala", "2.1.16", 85, 114), new $c_T4("Typs\u00e4kra argument till ett program med @main", "2.1.17", 85, 114), new $c_T4("Vad \u00e4r en algoritm?", "2.1.18", 85, 114), new $c_T4("Algoritmexempel: N-FAKULTET", "2.1.19", 86, 115), new $c_T4("Algoritmexempel: MIN", "2.1.20", 86, 115), new $c_T4("Mall f\u00f6r funktionsdefinitioner", "2.1.21", 86, 115), new $c_T4("B\u00e4ttre m\u00e5nga sm\u00e5 abstraktioner som g\u00f6r en sak var", "2.1.22", 87, 116), new $c_T4("Vad \u00e4r ett block?", "2.1.23", 87, 116), new $c_T4("Namn i block blir lokala", "2.1.24", 88, 117), new $c_T4("Parameter och argument", "2.1.25", 88, 117), new $c_T4("Procedurer", "2.1.26", 88, 117), new $c_T4("Ingenting \u00e4r faktiskt n\u00e5gonting i Scala", "2.1.27", 89, 118), new $c_T4("Probleml\u00f6sning: nedbrytning i abstraktioner som kan kombineras", "2.1.28", 89, 118), new $c_T4("Exempel p\u00e5 funktionell nedbrytning", "2.1.29", 90, 119), new $c_T4("Varf\u00f6r abstraktion?", "2.1.30", 90, 119), new $c_T4("Fr\u00e5n k\u00e4llkod till maskinkod med JVM", "2.1.31", 91, 120), new $c_T4("Paket", "2.1.32", 91, 120), new $c_T4("Import", "2.1.33", 91, 120), new $c_T4("Jar-filer", "2.1.34", 92, 121), new $c_T4("Teori datorer och datoranv\u00e4ndning: maskinkod", "2.2", 93, 122), new $c_T4("Bakgrund", "2.2.1", 93, 122), new $c_T4("Vad \u00e4r en dator?", "2.2.2", 93, 122), new $c_T4("Bin\u00e4ra tal - Introduktion", "2.2.3", 93, 122), new $c_T4("Bin\u00e4ra tal - Varf\u00f6r?", "2.2.4", 94, 123), new $c_T4("Bin\u00e4ra tal - I Datorer", "2.2.5", 94, 123), new $c_T4("Hexadecimala Tal", "2.2.6", 95, 124), new $c_T4("Central Processing Unit (CPU)", "2.2.7", 95, 124), new $c_T4("Minne i datorer", "2.2.8", 95, 124), new $c_T4("Maskinkod -- definition och egenskaper", "2.2.9", 96, 125), new $c_T4("Maskininstruktioner", "2.2.10", 96, 125), new $c_T4("Assembly-spr\u00e5k", "2.2.11", 96, 125), new $c_T4("Exempel p\u00e5 en assembly-instruktion", "2.2.12", 97, 126), new $c_T4("Instruktionsupps\u00e4ttningsarkitektur (ISA)", "2.2.13", 97, 126), new $c_T4("Maskinkod vs. H\u00f6gniv\u00e5spr\u00e5k", "2.2.14", 97, 126), new $c_T4("Laboration -- c3pu", "2.2.15", 98, 127), new $c_T4("Vad \u00e4r c3pu?", "2.2.16", 98, 127), new $c_T4("\u00d6vning programs", "", 128, 128), new $c_T4("Grunduppgifter", "2.3.1", 99, 128), new $c_T4("Extrauppgifter; tr\u00e4na mer", "2.3.2", 105, 134), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "2.3.3", 107, 136), new $c_T4("Laboration: c3pu", "", 138, 138), new $c_T4("Kort teori om maskinkod", "2.4.1", 110, 139), new $c_T4("Datorarbete", "2.4.2", 111, 140), new $c_T4("Extrauppgifter (frivilliga)", "2.4.3", 114, 143), new $c_T4("Funktioner och abstraktion", "3", 117, 146), new $c_T4("Teori", "3.1", 118, 147), new $c_T4("Vad \u00e4r abstraktion?", "3.1.1", 118, 147), new $c_T4("Exempel p\u00e5 abstraktionsmekanismer inom datavetenskapen", "3.1.2", 118, 147), new $c_T4("Funktion: deklaration och anrop", "3.1.3", 118, 147), new $c_T4("Deklarera funktioner, \u00f6verlagring", "3.1.4", 119, 148), new $c_T4("Funktioner med defaultargument", "3.1.5", 119, 148), new $c_T4("Funktioner med namngivna argument", "3.1.6", 119, 148), new $c_T4("Enhetlig access", "3.1.7", 120, 149), new $c_T4("Anropsstacken och objektheapen", "3.1.8", 120, 149), new $c_T4("Anropsstacken och aktiveringsposter", "3.1.9", 121, 150), new $c_T4("Vad \u00e4r en stack trace?", "3.1.10", 121, 150), new $c_T4("Hur l\u00e4sa en stack trace?", "3.1.11", 121, 150), new $c_T4("Lokala funktioner", "3.1.12", 122, 151), new $c_T4("Funktioner \u00e4r \u00e4kta v\u00e4rden i Scala", "3.1.13", 122, 151), new $c_T4("Funktionsv\u00e4rden kan vara argument", "3.1.14", 123, 152), new $c_T4("Applicera funktioner p\u00e5 element i samlingar med map", "3.1.15", 123, 152), new $c_T4("Applicera funktioner p\u00e5 element i samlingar med map", "3.1.16", 124, 153), new $c_T4("\u00c4kta funktioner", "3.1.17", 124, 153), new $c_T4("Exempel p\u00e5 o\u00e4kta funktioner: slumptal", "3.1.18", 124, 153), new $c_T4("Slumptalsfr\u00f6: f\u00e5 samma slumptal varje g\u00e5ng", "3.1.19", 125, 154), new $c_T4("Anonyma funktioner", "3.1.20", 125, 154), new $c_T4("Applicera anonyma funktioner p\u00e5 element i samlingar", "3.1.21", 126, 155), new $c_T4("Platsh\u00e5llarsyntax f\u00f6r anonyma funktioner", "3.1.22", 126, 155), new $c_T4("Exempel p\u00e5 platsh\u00e5llarsyntax med reduceLeft", "3.1.23", 126, 155), new $c_T4("Predikat, med och utan namn", "3.1.24", 127, 156), new $c_T4("Funktionsv\u00e4rde vid tom parameterlista: anv\u00e4nd thunk", "3.1.25", 127, 156), new $c_T4("Hur fungerar egentligen upprepa i Kojo?", "3.1.26", 128, 157), new $c_T4("Multipla parameterlistor", "3.1.27", 128, 157), new $c_T4("V\u00e4rdeanrop och namnanrop", "3.1.28", 128, 157), new $c_T4("Klammerparenteser vid ensam parameter", "3.1.29", 129, 158), new $c_T4("Skapa din egen kontrollstruktur", "3.1.30", 129, 158), new $c_T4("Kolon vid ensam parameter", "3.1.31", 130, 159), new $c_T4("Stegade funktioner, Curry-funktioner", "3.1.32", 130, 159), new $c_T4("Funktion med f\u00e5ngad variabelrymd: closure", "3.1.33", 130, 159), new $c_T4("Rekursiva funktioner", "3.1.34", 131, 160), new $c_T4("Loopa med rekursion", "3.1.35", 131, 160), new $c_T4("Rekursiva datastrukturer", "3.1.36", 131, 160), new $c_T4("Kompilera om det som \u00e4ndrats vid varje sparning", "3.1.37", 132, 161), new $c_T4("\u00d6vning functions", "", 162, 162), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "3.2.1", 133, 162), new $c_T4("Extrauppgifter; tr\u00e4na mer", "3.2.2", 137, 166), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "3.2.3", 140, 169), new $c_T4("Laboration: irritext", "", 172, 172), new $c_T4("Krav", "3.3.1", 143, 172), new $c_T4("Tips f\u00f6r att komma ig\u00e5ng", "3.3.2", 143, 172), new $c_T4("Inspiration", "3.3.3", 144, 173), new $c_T4("Objekt och inkapsling", "4", 146, 175), new $c_T4("Teori", "4.1", 147, 176), new $c_T4("Vad rymmer sk\u00f6ldpaddan i Kojo i sitt tillst\u00e5nd?", "4.1.1", 147, 176), new $c_T4("Vad \u00e4r ett objekt?", "4.1.2", 147, 176), new $c_T4("Deklarera, allokera, referera", "4.1.3", 147, 176), new $c_T4("Olika s\u00e4tt att allokera objekt", "4.1.4", 148, 177), new $c_T4("Vad \u00e4r ett singelobjekt?", "4.1.5", 148, 177), new $c_T4("Allokering: minne reserveras med plats f\u00f6r data", "4.1.6", 149, 178), new $c_T4("Punktnotation, tillst\u00e5ndsf\u00f6r\u00e4ndring med tilldelning", "4.1.7", 149, 178), new $c_T4("Punktnotation och operatornotation", "4.1.8", 149, 178), new $c_T4("Namnrymd och skuggning", "4.1.9", 150, 179), new $c_T4("Inkapsling: att d\u00f6lja interna delar", "4.1.10", 150, 179), new $c_T4("Idiom: Privata variabler med understreck vid krock", "4.1.11", 151, 180), new $c_T4("Principen om enhetlig access", "4.1.12", 151, 180), new $c_T4("Exempel: singelobjektet med f\u00f6r\u00e4ndringsbart tillst\u00e5nd", "4.1.13", 151, 180), new $c_T4("Exempel: tillst\u00e5nd, attribut", "4.1.14", 152, 181), new $c_T4("Tillst\u00e5nds\u00e4ndring", "4.1.15", 152, 181), new $c_T4("Modul", "4.1.16", 152, 181), new $c_T4("Deklarera paket", "4.1.17", 153, 182), new $c_T4("Kompilera paket", "4.1.18", 153, 182), new $c_T4("Paket i REPL", "4.1.19", 154, 183), new $c_T4("Vad \u00e4r en tupel?", "4.1.20", 154, 183), new $c_T4("Tupler som parametrar och returv\u00e4rde.", "4.1.21", 154, 183), new $c_T4("Ett smidigt s\u00e4tt att skapa 2-tupler med metoden ->", "4.1.22", 155, 184), new $c_T4("Typalias f\u00f6r att abstrahera typnamn", "4.1.23", 155, 184), new $c_T4("Lata variabler med f\u00f6rdr\u00f6jd initialisering", "4.1.24", 155, 184), new $c_T4("Singelobjekt \u00e4r lata", "4.1.25", 156, 185), new $c_T4("Vad \u00e4r skillnaden mellan val, var, def, lazy val?", "4.1.26", 156, 185), new $c_T4("Fallgrop: initialiseringsordning och defaultv\u00e4rden", "4.1.27", 156, 185), new $c_T4("Programmeringsparadigm", "4.1.28", 157, 186), new $c_T4("Funktioner \u00e4r \u00e4kta objekt i Scala", "4.1.29", 157, 186), new $c_T4("F\u00f6rdjupning: \u00c4kta funktionsobjekt \u00e4r av funktionstyp", "4.1.30", 157, 186), new $c_T4("Vad \u00e4r en klass?", "4.1.31", 158, 187), new $c_T4("Vad \u00e4r en klass?", "4.1.32", 158, 187), new $c_T4("Anv\u00e4nda klassen Color", "4.1.33", 158, 187), new $c_T4("L\u00e4gg till metoder i efterhand med extension", "4.1.34", 159, 188), new $c_T4("Kollektiva extensionsmetoder", "4.1.35", 159, 188), new $c_T4("Import av alla namn i en viss modul", "4.1.36", 160, 189), new $c_T4("Namnbyte vid import", "4.1.37", 160, 189), new $c_T4("Exkludera (g\u00f6mma) namn vid import", "4.1.38", 160, 189), new $c_T4("Lokal import-deklaration", "4.1.39", 161, 190), new $c_T4("Export", "4.1.40", 161, 190), new $c_T4("Anv\u00e4nda dokumentation f\u00f6r f\u00e4rdiga klasser.", "4.1.41", 161, 190), new $c_T4("Vad \u00e4r en jar-fil?", "4.1.42", 162, 191), new $c_T4("\u00d6ppen k\u00e4llkod p\u00e5 Maven Central", "4.1.43", 162, 191), new $c_T4("Vad \u00e4r classpath?", "4.1.44", 162, 191), new $c_T4("F\u00e4rdiga grafikmetoder i klassen PixelWindow", "4.1.45", 162, 191), new $c_T4("Automatiska beroenden med Scala CLI i REPL:", "4.1.46", 163, 192), new $c_T4("K\u00f6ra program + kodbibliotek med Scala CLI", "4.1.47", 163, 192), new $c_T4("Kompilera om vid varje \u00e4ndring", "4.1.48", 164, 193), new $c_T4("\u00d6vning objects", "", 194, 194), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "4.2.1", 165, 194), new $c_T4("Extrauppgifter; tr\u00e4na mer", "4.2.2", 172, 201), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "4.2.3", 173, 202), new $c_T4("Laboration: blockmole", "", 205, 205), new $c_T4("Bakgrund", "4.3.1", 176, 205), new $c_T4("Obligatoriska uppgifter", "4.3.2", 176, 205), new $c_T4("Kontrollfr\u00e5gor", "4.3.3", 181, 210), new $c_T4("Frivilliga extrauppgifter", "4.3.4", 181, 210), new $c_T4("Klasser och datamodellering", "5", 185, 214), new $c_T4("Teori", "5.1", 186, 215), new $c_T4("En metafor f\u00f6r klass: St\u00e4mpel", "5.1.1", 186, 215), new $c_T4("Vad \u00e4r en klass?", "5.1.2", 186, 215), new $c_T4("Datamodellering", "5.1.3", 186, 215), new $c_T4("Singelobjekt j\u00e4mf\u00f6rt med klass", "5.1.4", 187, 216), new $c_T4("F\u00f6r\u00e4ndring av objektets tillst\u00e5nd", "5.1.5", 187, 216), new $c_T4("B\u00e4ttre att initialisera med hj\u00e4lp av klassparametrar", "5.1.6", 187, 216), new $c_T4("Klassdeklarationer och instansiering", "5.1.7", 188, 217), new $c_T4("\u00d6vning: en klass som representerar en person", "5.1.8", 188, 217), new $c_T4("L\u00f6sning: klassen Person", "5.1.9", 189, 218), new $c_T4("Skapa egen najs toString", "5.1.10", 189, 218), new $c_T4("Instansprivata klassparametrar", "5.1.11", 190, 219), new $c_T4("Case-klasser \u00e4r som vanliga klasser med extra godis", "5.1.12", 190, 219), new $c_T4("F\u00f6rdjupning: Styra synlighet med private[X]", "5.1.13", 191, 220), new $c_T4("Styra anv\u00e4ndningen av infixa alfanumeriska operatorer", "5.1.14", 191, 220), new $c_T4("\u00d6vning: Klassen Complex", "5.1.15", 191, 220), new $c_T4("Exempel: Klassen Complex", "5.1.16", 192, 221), new $c_T4("Exempel: Principen om enhetlig access", "5.1.17", 192, 221), new $c_T4("Instansiering med direkt anv\u00e4ndning av new", "5.1.18", 193, 222), new $c_T4("Indirekt instansiering med fabriksmetoder", "5.1.19", 193, 222), new $c_T4("Hur f\u00f6rhindra direkt instansiering?", "5.1.20", 193, 222), new $c_T4("Kompanjonsobjekt med indirekt instansiering", "5.1.21", 194, 223), new $c_T4("Anv\u00e4ndning av kompanjonsobjekt med fabriksmetoder", "5.1.22", 194, 223), new $c_T4("Alternativa direktinstansieringar med default-argument", "5.1.23", 195, 224), new $c_T4("Alternativa s\u00e4tt att instansiera med fabriksmetod", "5.1.24", 195, 224), new $c_T4("Medlemmar som bara beh\u00f6vs i en enda upplaga", "5.1.25", 195, 224), new $c_T4("Medlemmar i singelobjekt \u00e4r statiskt allokerade", "5.1.26", 196, 225), new $c_T4("Attribut i kompanjonsobjekt anv\u00e4nds f\u00f6r s\u00e5dant som \u00e4r gemensamt f\u00f6r alla instanser", "5.1.27", 196, 225), new $c_T4("\u00d6vning: en l\u00e4skig mutant", "5.1.28", 197, 226), new $c_T4("Case-klasser", "5.1.29", 197, 226), new $c_T4("Exempel: of\u00f6r\u00e4nderliga case-klassen Point", "5.1.30", 197, 226), new $c_T4("Vad \u00e4r en konstruktor?", "5.1.31", 198, 227), new $c_T4("F\u00f6rdjupning: Hj\u00e4lpkonstruktorer i Scala (ovanliga)", "5.1.32", 198, 227), new $c_T4("F\u00f6rdjupning: Anv\u00e4ndning av hj\u00e4lpkonstruktor", "5.1.33", 198, 227), new $c_T4("Referens saknas: null", "5.1.34", 199, 228), new $c_T4("Exempel: null", "5.1.35", 199, 228), new $c_T4("Defaultv\u00e4rden under p\u00e5g\u00e5ende konstruktion", "5.1.36", 200, 229), new $c_T4("Problem med initialisering av attribut vid konstruktion", "5.1.37", 200, 229), new $c_T4("Vilka v\u00e4rden har attribut medan konstruktion p\u00e5g\u00e5r?", "5.1.38", 200, 229), new $c_T4("Hur undvika initialiseringsproblem vid konstruktion?", "5.1.39", 201, 230), new $c_T4("Be kompilatorn att varna vid initialiseringsproblem", "5.1.40", 201, 230), new $c_T4("Be kompilatorn ge fler bra varningar", "5.1.41", 202, 231), new $c_T4("Referensen this", "5.1.42", 202, 231), new $c_T4("Getters och setters", "5.1.43", 203, 232), new $c_T4("Java-exempel: Klassen JPerson", "5.1.44", 203, 232), new $c_T4("Motsvarande JPerson i Scala", "5.1.45", 204, 233), new $c_T4("F\u00f6rhindra felaktiga attributv\u00e4rden med setters", "5.1.46", 204, 233), new $c_T4("Getters och setters i Scala", "5.1.47", 204, 233), new $c_T4("Referenslikhet eller inneh\u00e5llslikhet?", "5.1.48", 205, 234), new $c_T4("Exempel: referenslikhet och inneh\u00e5llslikhet", "5.1.49", 205, 234), new $c_T4("Referenslikhet och egna klasser", "5.1.50", 206, 235), new $c_T4("Case-klasser ger inneh\u00e5llslikhet", "5.1.51", 206, 235), new $c_T4("Likhet och case-klasser", "5.1.52", 206, 235), new $c_T4("Sammanfattning case-klass-godis", "5.1.53", 206, 235), new $c_T4("Implementation saknas: ???", "5.1.54", 207, 236), new $c_T4("Exempel: of\u00e4rdig kod", "5.1.55", 207, 236), new $c_T4("\u00d6vning classes", "", 237, 237), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "5.2.1", 208, 237), new $c_T4("Extrauppgifter; tr\u00e4na mer", "5.2.2", 214, 243), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "5.2.3", 218, 247), new $c_T4("Laboration: blockbattle0", "", 252, 252), new $c_T4("M\u00f6nster och felhantering", "6", 224, 253), new $c_T4("Teori", "6.1", 225, 254), new $c_T4("Bastypen f\u00f6r alla typer: Any", "6.1.1", 225, 254), new $c_T4("Alla typer \u00e4r subtyper till Any", "6.1.2", 225, 254), new $c_T4("Dina egna referenstyper \u00e4r subtyper till AnyRef", "6.1.3", 225, 254), new $c_T4("Vad \u00e4r matchning?", "6.1.4", 226, 255), new $c_T4("Plocka is\u00e4r ett objekt i sina best\u00e5ndsdelar med m\u00f6nster", "6.1.5", 226, 255), new $c_T4("Kolla om det passar med n\u00e4stlade if-uttryck", "6.1.6", 227, 256), new $c_T4("Kolla om det passar med match-uttryck", "6.1.7", 227, 256), new $c_T4("Syntax f\u00f6r match-uttryck", "6.1.8", 227, 256), new $c_T4("Matchning med gard", "6.1.9", 228, 257), new $c_T4("Matchning med variabelm\u00f6nster", "6.1.10", 228, 257), new $c_T4("Matchning med eller-m\u00f6nster", "6.1.11", 228, 257), new $c_T4("Matchning med typade m\u00f6nster", "6.1.12", 229, 258), new $c_T4("F\u00f6rdjupning: Unionstyper och typen Matchable", "6.1.13", 229, 258), new $c_T4("Konstruktorm\u00f6nster med case-klasser", "6.1.14", 230, 259), new $c_T4("Plocka is\u00e4r samlingar med djupa m\u00f6nster", "6.1.15", 230, 259), new $c_T4("Matchning p\u00e5 tupler", "6.1.16", 231, 260), new $c_T4("M\u00f6nstermatchning och uppr\u00e4kning med case-objekt", "6.1.17", 231, 260), new $c_T4("M\u00f6nstermatchning och f\u00f6rseglade typer", "6.1.18", 231, 260), new $c_T4("M\u00f6nstermatcha enumeration", "6.1.19", 232, 261), new $c_T4("Stora/sm\u00e5 begynnelsebokst\u00e4ver vid matchning", "6.1.20", 232, 261), new $c_T4("Stora/sm\u00e5 begynnelsebokst\u00e4ver vid matchning", "6.1.21", 233, 262), new $c_T4("M\u00f6nster p\u00e5 andra st\u00e4llen \u00e4n i match", "6.1.22", 233, 262), new $c_T4("M\u00f6nsterdelar och variabelt antal argument", "6.1.23", 233, 262), new $c_T4("Partiella funktioner och metoden collect", "6.1.24", 234, 263), new $c_T4("F\u00f6rdjupning: metoden unapply", "6.1.25", 234, 263), new $c_T4("Hur hantera saknade v\u00e4rden?", "6.1.26", 234, 263), new $c_T4("En gemensam bastyp f\u00f6r ett v\u00e4rde som kanske saknas", "6.1.27", 235, 264), new $c_T4("Option f\u00f6r hantering av ev. saknade v\u00e4rden", "6.1.28", 235, 264), new $c_T4("N\u00e5gra smidiga metoder p\u00e5 Option", "6.1.29", 236, 265), new $c_T4("N\u00e5gra samlingsmetoder som ger en Option, \u00f6vning", "6.1.30", 236, 265), new $c_T4("N\u00e5gra samlingsmetoder som ger en Option, svar", "6.1.31", 236, 265), new $c_T4("Vad \u00e4r ett undantag (eng. exception)?", "6.1.32", 237, 266), new $c_T4("Orsaka undantag indirekt med require och assert", "6.1.33", 237, 266), new $c_T4("Kasta undantag direkt med primitiva throw", "6.1.34", 238, 267), new $c_T4("En gemensam bastyp f\u00f6r n\u00e5got som kan misslyckas", "6.1.35", 238, 267), new $c_T4("Hantera undantag som ett v\u00e4rde med Try", "6.1.36", 238, 267), new $c_T4("Primitiva try-catch-uttryck", "6.1.37", 239, 268), new $c_T4("Undvik undantag om det g\u00e5r", "6.1.38", 239, 268), new $c_T4("F\u00f6rdjupning: Kontrollerade undantag", "6.1.39", 240, 269), new $c_T4("F\u00f6rdjupning: Implementera equals med match", "6.1.40", 240, 269), new $c_T4("F\u00f6rdjupning: equals som fungerar f\u00f6r finala klasser", "6.1.41", 241, 270), new $c_T4("F\u00f6rdjupning: Recept i 8 steg f\u00f6r arvss\u00e4ker equals", "6.1.42", 241, 270), new $c_T4("F\u00f6rdjupning: S\u00e4krare likhetstest i Scala 3", "6.1.43", 242, 271), new $c_T4("\u00d6vning patterns", "", 272, 272), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "6.2.1", 243, 272), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "6.2.2", 248, 277), new $c_T4("Laboration: blockbattle1", "", 283, 283), new $c_T4("Bakgrund", "6.3.1", 255, 284), new $c_T4("Obligatoriska krav", "6.3.2", 255, 284), new $c_T4("Valbara krav -- v\u00e4lj minst ett", "6.3.3", 256, 285), new $c_T4("F\u00f6rberedelser inf\u00f6r redovisningen", "6.3.4", 256, 285), new $c_T4("Tips och f\u00f6rslag", "6.3.5", 256, 285), new $c_T4("Sekvenser och enumerationer, typs\u00e4ttning", "7", 259, 288), new $c_T4("Teori", "7.1", 260, 289), new $c_T4("Vad \u00e4r en sekvens?", "7.1.1", 260, 289), new $c_T4("Exempel: En str\u00e4ng \u00e4r en sekvens av tecken", "7.1.2", 260, 289), new $c_T4("Iterera \u00f6ver element i en sekvens", "7.1.3", 260, 289), new $c_T4("L\u00e4gg till i b\u00f6rjan och i slutet av en sekvens", "7.1.4", 261, 290), new $c_T4("Egenskaper hos n\u00e5gra sekvenssamlingar i Scala", "7.1.5", 261, 290), new $c_T4("Vilken sekvenssamling ska jag v\u00e4lja?", "7.1.6", 262, 291), new $c_T4("N\u00e5gra konstigheter med Array", "7.1.7", 262, 291), new $c_T4("Of\u00f6r\u00e4nderlig eller f\u00f6r\u00e4ndringsbar?", "7.1.8", 263, 292), new $c_T4("Vad \u00e4r en sekvensalgoritm?", "7.1.9", 263, 292), new $c_T4("Anv\u00e4nda f\u00e4rdiga sekvenssamlingsmetoder", "7.1.10", 263, 292), new $c_T4("N\u00e5gra anv\u00e4ndbara samlingsmetoder vid implementation av sekvensalgoritmer", "7.1.11", 264, 293), new $c_T4("Uppdaterad sekvens med kraftfulla metoden patch", "7.1.12", 264, 293), new $c_T4("Anv\u00e4nda for-uttryck f\u00f6r filtrering med hj\u00e4lp av gard", "7.1.13", 265, 294), new $c_T4("Anv\u00e4nda samlingsmetoden filter f\u00f6r filtrering", "7.1.14", 265, 294), new $c_T4("Vanliga sekvensproblem som funktionshuvuden", "7.1.15", 265, 294), new $c_T4("Implementation av sekvensproblem med for-uttryck eller f\u00e4rdiga samlingsmetoder", "7.1.16", 266, 295), new $c_T4("Implementation av sekvensproblem med map, filter", "7.1.17", 266, 295), new $c_T4("Hierarki av samlingstyper i scala.collection v2.13", "7.1.18", 266, 295), new $c_T4("L\u00e4mna det \u00f6ppet: anv\u00e4nd Seq", "7.1.19", 267, 296), new $c_T4("Implementation med generiska funktioner", "7.1.20", 267, 296), new $c_T4("F\u00f6rdjupning: Anv\u00e4nda Java-samlingar i Scala med CollectionConverters", "7.1.21", 268, 297), new $c_T4("F\u00f6rdjupning: Skapa generisk Array", "7.1.22", 268, 297), new $c_T4("Repeterade parametrar blir sekvens", "7.1.23", 268, 297), new $c_T4("Sekvenssamling som argument till repeterade parametrar", "7.1.24", 269, 298), new $c_T4("Enumerationer har en ordning", "7.1.25", 269, 298), new $c_T4("Enumerationer kan ha parametrar och medlemmar", "7.1.26", 270, 299), new $c_T4("Enum kan motsvara fullfj\u00e4drade case-klasser", "7.1.27", 270, 299), new $c_T4("Enum och m\u00f6nster-matchning", "7.1.28", 271, 300), new $c_T4("F\u00f6rdelar med enum j\u00e4mf\u00f6rt med uppr\u00e4kning med heltal", "7.1.29", 271, 300), new $c_T4("Registrering", "7.1.30", 271, 300), new $c_T4("Registrering av t\u00e4rningskast i Array", "7.1.31", 272, 301), new $c_T4("Registrering av t\u00e4rningskast i Array", "7.1.32", 272, 301), new $c_T4("Skapa l\u00f6sningar p\u00e5 sekvensproblem fr\u00e5n grunden", "7.1.33", 273, 302), new $c_T4("Skapa ny sekvenssamling eller \u00e4ndra p\u00e5 plats?", "7.1.34", 273, 302), new $c_T4("Algoritm: SEQ-COPY", "7.1.35", 273, 302), new $c_T4("Implementation av SEQ-COPY med while", "7.1.36", 273, 302), new $c_T4("Typ-alias f\u00f6r att abstrahera typnamn", "7.1.37", 274, 303), new $c_T4("Exempel: SEQ-INSERT/REMOVE-COPY", "7.1.38", 274, 303), new $c_T4("Pseudo-kod f\u00f6r SEQ-INSERT-COPY", "7.1.39", 275, 304), new $c_T4("Ins\u00e4ttning/borttagning i kopia av primitiv Array", "7.1.40", 275, 304), new $c_T4("Exempel: PolygonWindow", "7.1.41", 276, 305), new $c_T4("Implementera Polygon", "7.1.42", 276, 305), new $c_T4("Exempel: PolygonArray, \u00e4ndring p\u00e5 plats", "7.1.43", 276, 305), new $c_T4("Exempel: PolygonVector, variabel referens till of\u00f6r\u00e4nderlig datastruktur", "7.1.44", 277, 306), new $c_T4("Exempel: Polygon som of\u00f6r\u00e4nderlig case class", "7.1.45", 277, 306), new $c_T4("Att sortera och j\u00e4mf\u00f6ra str\u00e4ngar lexikografiskt", "7.1.46", 278, 307), new $c_T4("J\u00e4mf\u00f6ra str\u00e4ngar: likhet", "7.1.47", 278, 307), new $c_T4("Algoritmexempel: str\u00e4nglikhet, pseudokod", "7.1.48", 279, 308), new $c_T4("Algoritmexempel: str\u00e4nglikhet, implementation", "7.1.49", 279, 308), new $c_T4("J\u00e4mf\u00f6ra str\u00e4ngar: mindre \u00e4n", "7.1.50", 279, 308), new $c_T4("J\u00e4mf\u00f6ra str\u00e4ngar: mindre \u00e4n", "7.1.51", 280, 309), new $c_T4("J\u00e4mf\u00f6ra str\u00e4ngar: mindre \u00e4n", "7.1.52", 280, 309), new $c_T4("S\u00f6kning", "7.1.53", 280, 309), new $c_T4("Linj\u00e4rs\u00f6kning: hitta index f\u00f6r elementet x", "7.1.54", 281, 310), new $c_T4("Sortering", "7.1.55", 281, 310), new $c_T4("Algoritmisk komplexitet", "7.1.56", 282, 311), new $c_T4("Det finns m\u00e5nga olika sorteringsalgoritmer", "7.1.57", 282, 311), new $c_T4("Bogo sort", "7.1.58", 282, 311), new $c_T4("Sortera till ny vektor med ins\u00e4ttningssortering: pseudo-kod", "7.1.59", 283, 312), new $c_T4("Sortera till ny vektor med ins\u00e4ttningssortering: implementation", "7.1.60", 283, 312), new $c_T4("Sortera till ny samling med godtyckligt ordningspredikat", "7.1.61", 283, 312), new $c_T4("Ins\u00e4ttningssortering p\u00e5 plats -- pseudo-kod", "7.1.62", 284, 313), new $c_T4("Ins\u00e4ttningssortering p\u00e5 plats -- implementation", "7.1.63", 284, 313), new $c_T4("\u00d6vning sequences", "", 314, 314), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "7.2.1", 285, 314), new $c_T4("Extrauppgifter; tr\u00e4na mer", "7.2.2", 294, 323), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "7.2.3", 297, 326), new $c_T4("Laboration: shuffle", "", 331, 331), new $c_T4("Bakgrund", "7.3.1", 302, 331), new $c_T4("Given kod", "7.3.2", 303, 332), new $c_T4("Obligatoriska uppgifter", "7.3.3", 303, 332), new $c_T4("Frivilliga extrauppgifter", "7.3.4", 308, 337), new $c_T4("Bilder med exempel p\u00e5 olika pokerh\u00e4nder", "7.3.5", 308, 337), new $c_T4("N\u00e4stlade och generiska strukturer", "8", 310, 339), new $c_T4("Teori programmering: n\u00e4stlade och generiska strukturer", "8.1", 311, 340), new $c_T4("Veckans labb: life", "8.1.1", 311, 340), new $c_T4("Vad \u00e4r en matris?", "8.1.2", 311, 340), new $c_T4("Indexering i en matris", "8.1.3", 311, 340), new $c_T4("Hur skapa matriser?", "8.1.4", 312, 341), new $c_T4("Hur indexera i matriser?", "8.1.5", 312, 341), new $c_T4("Hur indexera i matriser?", "8.1.6", 313, 342), new $c_T4("Uppdatering av en f\u00f6r\u00e4ndringsbar n\u00e4stlad struktur", "8.1.7", 313, 342), new $c_T4("Uppdatering av en f\u00f6r\u00e4ndringsbar n\u00e4stlad struktur", "8.1.8", 313, 342), new $c_T4("N\u00e5gra olika s\u00e4tt att skapa f\u00f6r\u00e4ndringsbara matriser", "8.1.9", 314, 343), new $c_T4("Exempel p\u00e5 skapande av of\u00f6r\u00e4nderlig n\u00e4stlad struktur", "8.1.10", 314, 343), new $c_T4("Exempel p\u00e5 skapande av of\u00f6r\u00e4nderlig n\u00e4stlad struktur", "8.1.11", 315, 344), new $c_T4("Uppdatering av en of\u00f6r\u00e4nderlig n\u00e4stlad struktur", "8.1.12", 315, 344), new $c_T4("Uppdatering av en of\u00f6r\u00e4nderlig n\u00e4stlad struktur", "8.1.13", 315, 344), new $c_T4("Iterera \u00f6ver n\u00e4stlad struktur", "8.1.14", 316, 345), new $c_T4("Iterera \u00f6ver n\u00e4stlad struktur", "8.1.15", 316, 345), new $c_T4("\u00d6vningsexempel: Yatzy", "8.1.16", 317, 346), new $c_T4("\u00d6vningsexempel: Yatzy", "8.1.17", 317, 346), new $c_T4("Iterera \u00f6ver n\u00e4stlad struktur: for-sats", "8.1.18", 317, 346), new $c_T4("Iterera \u00f6ver n\u00e4stlad struktur: for-sats", "8.1.19", 318, 347), new $c_T4("N\u00e4stlade for-uttryck", "8.1.20", 318, 347), new $c_T4("N\u00e4stlade for-uttryck", "8.1.21", 318, 347), new $c_T4("N\u00e4stlade map-uttryck", "8.1.22", 319, 348), new $c_T4("N\u00e4stlade map-uttryck", "8.1.23", 319, 348), new $c_T4("Fallgrop: likhet av array", "8.1.24", 319, 348), new $c_T4("Kolla likhet mellan tv\u00e5 heltalsmatriser (uppfinner hjulet)", "8.1.25", 319, 348), new $c_T4("Anv\u00e4nd INTE sameElements p\u00e5 n\u00e4stlade arrayer", "8.1.26", 320, 349), new $c_T4("Kontroll av inneh\u00e5llslikhet mellan n\u00e4stlade arrayer", "8.1.27", 320, 349), new $c_T4("Exempel: Icke-generisk case-klass med heltalsmatris", "8.1.28", 321, 350), new $c_T4("Exempel: Generisk case-klass med generell matris", "8.1.29", 321, 350), new $c_T4("Vad \u00e4r en typparameter?", "8.1.30", 321, 350), new $c_T4("Exempel: Generisk funktion", "8.1.31", 322, 351), new $c_T4("Exempel: Generisk case-klass", "8.1.32", 322, 351), new $c_T4("Fallgrop: Typradering (eng. type erasure)", "8.1.33", 323, 352), new $c_T4("Debugging -- Appendix D", "8.1.34", 323, 352), new $c_T4("Den f\u00f6rsta buggen", "8.1.35", 323, 352), new $c_T4("Olika sorters fel?", "8.1.36", 324, 353), new $c_T4("N\u00e4r uppt\u00e4cks fel?", "8.1.37", 324, 353), new $c_T4("F\u00f6rebygga fel", "8.1.38", 325, 354), new $c_T4("Hitta felorsaken: debugging (avlusning)", "8.1.39", 325, 354), new $c_T4("\u00c5tg\u00e4rda fel", "8.1.40", 325, 354), new $c_T4("Anv\u00e4nda en debugger", "8.1.41", 326, 355), new $c_T4("Teori datorer och datoranv\u00e4ndning: typs\u00e4ttning", "8.2", 327, 356), new $c_T4("Ordbehandling: Wysiwyg vs. LaTeX", "8.2.1", 327, 356), new $c_T4("LaTeX - Arbetss\u00e4tt och Exempel", "", 356, 356), new $c_T4("Ett st\u00f6rre exempel", "8.2.3", 327, 356), new $c_T4("Interaktiv Demonstration", "8.2.4", 327, 356), new $c_T4("LaTeX-historik", "", 357, 357), new $c_T4("Arbeta med LaTeX", "", 357, 357), new $c_T4("F\u00f6rdelar med LaTeX", "", 357, 357), new $c_T4("Dags att hoppa in i LaTeX!", "", 357, 357), new $c_T4("Anv\u00e4nda Kommandon i LaTeX", "8.2.9", 329, 358), new $c_T4("Exempel", "8.2.10", 329, 358), new $c_T4("Dokumentklasser", "8.2.11", 329, 358), new $c_T4("Omgivningar", "8.2.12", 330, 359), new $c_T4("L\u00f6pande text", "8.2.13", 330, 359), new $c_T4("Rubriker", "8.2.14", 331, 360), new $c_T4("\u00c4ndra textens utseende", "8.2.15", 331, 360), new $c_T4("Specialtecken", "8.2.16", 331, 360), new $c_T4("Fotnoter", "8.2.17", 331, 360), new $c_T4("Citationstecken (1/2)", "8.2.18", 332, 361), new $c_T4("Citationstecken (2/2)", "8.2.19", 332, 361), new $c_T4("Listor", "8.2.20", 332, 361), new $c_T4("Definitioner", "8.2.21", 333, 362), new $c_T4("Tabeller", "8.2.22", 333, 362), new $c_T4("Flytande tabeller", "8.2.23", 333, 362), new $c_T4("Att referera till etiketter", "8.2.24", 334, 363), new $c_T4("Programlistor", "8.2.25", 334, 363), new $c_T4("Programlistor med listings", "8.2.26", 334, 363), new $c_T4("\u00d6ka eller minska avst\u00e5nd", "8.2.27", 335, 364), new $c_T4("Matematiska formler", "8.2.28", 335, 364), new $c_T4("Enkla formler", "8.2.29", 335, 364), new $c_T4("Symboler, index", "8.2.30", 336, 365), new $c_T4("Exponenter, r\u00f6tter", "8.2.31", 336, 365), new $c_T4("Integraler, summor", "8.2.32", 336, 365), new $c_T4("Funktioner", "8.2.33", 336, 365), new $c_T4("Matriser, parenteser", "8.2.34", 337, 366), new $c_T4("Bilder", "8.2.35", 337, 366), new $c_T4("Bilder med figurmilj\u00f6", "8.2.36", 337, 366), new $c_T4("Egna kommandon", "8.2.37", 337, 366), new $c_T4("LaTeX p\u00e5 egen dator", "", 367, 367), new $c_T4("\u00d6vning matrices", "", 368, 368), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "8.3.1", 339, 368), new $c_T4("Extrauppgifter; tr\u00e4na mer", "8.3.2", 343, 372), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "8.3.3", 345, 374), new $c_T4("Laboration: life", "", 376, 376), new $c_T4("Bakgrund", "8.4.1", 347, 376), new $c_T4("Obligatoriska krav", "8.4.2", 348, 377), new $c_T4("Valbara krav -- v\u00e4lj minst ett", "8.4.3", 349, 378), new $c_T4("Tips och f\u00f6rslag", "8.4.4", 350, 379), new $c_T4("Laboration: latex", "", 381, 381), new $c_T4("Datorarbete", "8.5.1", 352, 381), new $c_T4("Rapport typsatt med LaTeX", "", 383, 383), new $c_T4("M\u00e4ngder och tabeller, versionshantering", "9", 358, 387), new $c_T4("Teori programmering: m\u00e4ngder och tabeller", "9.1", 359, 388), new $c_T4("Hierarki av samlingstyper i scala.collection v2.13", "9.1.1", 359, 388), new $c_T4("Metoden iterator ger en eng\u00e5ngs-iterator", "9.1.2", 359, 388), new $c_T4("Mer specifika samlingstyper i scala.collection", "9.1.3", 359, 388), new $c_T4("N\u00e5gra of\u00f6r\u00e4nderliga och f\u00f6r\u00e4ndringsbara sekvenssamlingar", "9.1.4", 360, 389), new $c_T4("N\u00e5gra anv\u00e4ndbara metoder p\u00e5 samlingar", "9.1.5", 361, 390), new $c_T4("\u00c4ndra p\u00e5 plats i f\u00f6r\u00e4ndringsbar samling", "9.1.6", 361, 390), new $c_T4("Repetition: Vad \u00e4r en sekvens?", "9.1.7", 362, 391), new $c_T4("En str\u00e4ng \u00e4r ocks\u00e5 en IndexedSeq[Char]", "9.1.8", 362, 391), new $c_T4("Konvertera mellan olika samlingstyper", "9.1.9", 363, 392), new $c_T4("Vad \u00e4r en m\u00e4ngd?", "9.1.10", 363, 392), new $c_T4("Of\u00f6r\u00e4nderlig m\u00e4ngd", "9.1.11", 363, 392), new $c_T4("Mysteriet med de f\u00f6rsvunna elementen", "9.1.12", 364, 393), new $c_T4("F\u00f6r\u00e4ndringsbar m\u00e4ngd", "9.1.13", 364, 393), new $c_T4("Speciella metoder p\u00e5 f\u00f6r\u00e4ndringsbar m\u00e4ngd", "9.1.14", 365, 394), new $c_T4("Vad \u00e4r en nyckel-v\u00e4rde-tabell?", "9.1.15", 365, 394), new $c_T4("Den fantastiska nyckel-v\u00e4rde-tabellen Map", "9.1.16", 365, 394), new $c_T4("Of\u00f6r\u00e4nderlig nyckel-v\u00e4rde-tabell", "9.1.17", 366, 395), new $c_T4("Fler exempel nyckel-v\u00e4rde-tabell", "9.1.18", 366, 395), new $c_T4("Fr\u00e5n sekvens av par till tabell", "9.1.19", 367, 396), new $c_T4("\u00d6vning: Implementera en Multimap", "9.1.20", 367, 396), new $c_T4("\u00d6vning: Multimap", "9.1.21", 367, 396), new $c_T4("L\u00f6sning: Multimap", "9.1.22", 368, 397), new $c_T4("Speciella metoder p\u00e5 f\u00f6r\u00e4ndringsbar tabell", "9.1.23", 368, 397), new $c_T4("F\u00f6rdjupning: groupMap, groupMapReduce", "9.1.24", 368, 397), new $c_T4("\u00d6vning: F\u00f6r\u00e4ndringsbar lokalt, returnera of\u00f6r\u00e4nderlig", "9.1.25", 369, 398), new $c_T4("\u00d6vning: F\u00f6r\u00e4ndringsbar lokalt, returnera of\u00f6r\u00e4nderlig", "9.1.26", 369, 398), new $c_T4("L\u00f6sning: F\u00f6r\u00e4ndringsbar lokalt, returnera of\u00f6r\u00e4nderlig", "9.1.27", 369, 398), new $c_T4("Metoden sliding", "9.1.28", 370, 399), new $c_T4("Metoderna zipWithIndex, groupBy", "9.1.29", 370, 399), new $c_T4("Fler anv\u00e4ndbara samlingsmetoder", "9.1.30", 370, 399), new $c_T4("Serialisering och deserialisering", "9.1.31", 371, 400), new $c_T4("L\u00e4sa text fr\u00e5n fil och webbsida", "9.1.32", 371, 400), new $c_T4("Serialisering i modulen introprog.IO", "9.1.33", 371, 400), new $c_T4("Teori datorer och datoranv\u00e4ndning: versionshantering", "9.2", 373, 402), new $c_T4("Vad \u00e4r versionshantering?", "9.2.1", 373, 402), new $c_T4("Versionshanteringssystem", "9.2.2", 373, 402), new $c_T4("Typer av versionshanteringssystem (1/2)", "9.2.3", 373, 402), new $c_T4("Centraliserad versionshantering", "9.2.4", 374, 403), new $c_T4("Typer av versionshanteringssystem (2/2)", "9.2.5", 374, 403), new $c_T4("Distribuerad versionshantering", "9.2.6", 375, 404), new $c_T4("Introduktion till Git", "9.2.7", 375, 404), new $c_T4("Git vs. GitHub: Vad \u00e4r skillnaden?", "9.2.8", 375, 404), new $c_T4("Grundl\u00e4ggande Git-kommandon", "9.2.9", 376, 405), new $c_T4("Git-modellen", "9.2.10", 376, 405), new $c_T4("Vad \u00e4r en Commit?", "9.2.11", 377, 406), new $c_T4("Grenar (Branches)", "9.2.12", 377, 406), new $c_T4("Varf\u00f6r grenar (branches)?", "9.2.13", 377, 406), new $c_T4("Vilka problem kan uppst\u00e5?", "9.2.14", 377, 406), new $c_T4("Exempel: Merge-konflikt i k\u00e4llkoden", "9.2.15", 378, 407), new $c_T4("Ett st\u00f6rre exempel", "9.2.16", 378, 407), new $c_T4("Arbeta distribuerat med Git", "9.2.17", 379, 408), new $c_T4("Remote", "9.2.18", 379, 408), new $c_T4("Git Reset", "9.2.19", 379, 408), new $c_T4("Local vs remote: commit och push", "9.2.20", 380, 409), new $c_T4("Local vs remote: fetch och merge", "9.2.21", 380, 409), new $c_T4("B\u00e5da samtidigt!? -- push", "9.2.22", 381, 410), new $c_T4("B\u00e5da samtidigt!? -- fetch", "9.2.23", 381, 410), new $c_T4("B\u00e5da samtidigt!? -- merge efter fetch", "9.2.24", 382, 411), new $c_T4("Merge-situationer", "9.2.25", 382, 411), new $c_T4("Fast-forward merge", "9.2.26", 383, 412), new $c_T4("Vanlig merge -- skapar en merge commit", "9.2.27", 384, 413), new $c_T4("Mergekonflikt", "9.2.28", 384, 413), new $c_T4("Rebase", "9.2.29", 385, 414), new $c_T4("Bra att veta", "9.2.30", 385, 414), new $c_T4("Veckans laboration", "9.2.31", 385, 414), new $c_T4("Rekommenderad l\u00e4sning", "9.2.32", 386, 415), new $c_T4("\u00d6vning lookup", "", 416, 416), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "9.3.1", 387, 416), new $c_T4("Extrauppgifter; tr\u00e4na mer", "9.3.2", 391, 420), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "9.3.3", 392, 421), new $c_T4("Laboration: words", "", 423, 423), new $c_T4("Bakgrund", "9.4.1", 394, 423), new $c_T4("Obligatoriska uppgifter", "9.4.2", 394, 423), new $c_T4("Kontrollfr\u00e5gor", "9.4.3", 399, 428), new $c_T4("Frivilliga uppgifter", "9.4.4", 400, 429), new $c_T4("Laboration: git", "", 431, 431), new $c_T4("Datorarbete", "9.5.1", 403, 432), new $c_T4("Git-kommandon", "9.5.2", 412, 441), new $c_T4("Arv och komposition, info om projektet", "10", 413, 442), new $c_T4("Teori", "10.1", 414, 443), new $c_T4("Vad \u00e4r arv?", "10.1.1", 414, 443), new $c_T4("Varf\u00f6r beh\u00f6vs arv?", "10.1.2", 414, 443), new $c_T4("Klassdiagram med UML (Unified Modeling Language)", "10.1.3", 415, 444), new $c_T4("Exempel: Robot som bastyp f\u00f6r tv\u00e5 subtyper", "10.1.4", 415, 444), new $c_T4("Alternativ till arv: komposition", "10.1.5", 415, 444), new $c_T4("Exempel p\u00e5 komposition i snake-labben", "10.1.6", 416, 445), new $c_T4("Behovet av gemensam bastyp", "10.1.7", 416, 445), new $c_T4("Varf\u00f6r syns inte gemensam medlem i en typunion?", "10.1.8", 416, 445), new $c_T4("Skapa en gemensam bastyp med arv", "10.1.9", 417, 446), new $c_T4("Skapa en gemensam bastyp med trait och extends", "10.1.10", 417, 446), new $c_T4("En gemensam bastyp med gemensamma delar", "10.1.11", 418, 447), new $c_T4("Placera gemensamma delar i bastypen", "10.1.12", 418, 447), new $c_T4("Scalas typhierarki", "10.1.13", 418, 447), new $c_T4("Implicita supertyper till dina egna klasser", "10.1.14", 419, 448), new $c_T4("Vad \u00e4r en trait?", "10.1.15", 419, 448), new $c_T4("Vad anv\u00e4nds en trait till?", "10.1.16", 420, 449), new $c_T4("En trait kan ha abstrakta medlemmar", "10.1.17", 420, 449), new $c_T4("En trait kan ha parametrar", "10.1.18", 420, 449), new $c_T4("Abstrakta och konkreta medlemmar", "10.1.19", 421, 450), new $c_T4("Undvika kodduplicering med hj\u00e4lp av arv", "10.1.20", 421, 450), new $c_T4("Varf\u00f6r kan kodduplicering orsaka problem?", "10.1.21", 422, 451), new $c_T4("Subtypspolymorfism och dynamisk bindning", "10.1.22", 422, 451), new $c_T4("Exempel: \u00d6verskuggning och override", "10.1.23", 423, 452), new $c_T4("En final medlem kan ej \u00f6verskuggas", "10.1.24", 423, 452), new $c_T4("Protected ger synlighet begr\u00e4nsad till subtyper", "10.1.25", 424, 453), new $c_T4("Filnamnsregler och -konventioner", "10.1.26", 424, 453), new $c_T4("Klasser, arv och klassparametrar", "10.1.27", 425, 454), new $c_T4("Statisk och dynamisk typ", "10.1.28", 425, 454), new $c_T4("Inmixning", "10.1.29", 426, 455), new $c_T4("K\u00f6rtidstyp vid inmixning", "10.1.30", 426, 455), new $c_T4("Anonym klass", "10.1.31", 427, 456), new $c_T4("Hur f\u00f6rhindra subtypning?", "10.1.32", 427, 456), new $c_T4("F\u00f6rseglade typer med sealed", "10.1.33", 428, 457), new $c_T4("\u00d6ppen klass signalerar uppmuntrad subtypning", "10.1.34", 428, 457), new $c_T4("Trait eller abstrakt klass?", "10.1.35", 428, 457), new $c_T4("En trait f\u00e5r ej vidarebefordra parametrar", "10.1.36", 429, 458), new $c_T4("Medlemmar, arv och \u00f6verskuggning", "10.1.37", 429, 458), new $c_T4("F\u00f6rdjupning: Detaljerade regler f\u00f6r override", "10.1.38", 430, 459), new $c_T4("F\u00f6rdjupning: override av var med var", "10.1.39", 430, 459), new $c_T4("F\u00f6rdjupning: override av def med var", "10.1.40", 431, 460), new $c_T4("Att skilja p\u00e5 mitt och ditt med super", "10.1.41", 431, 460), new $c_T4("Terminologi och nyckelord vid arv", "10.1.42", 432, 461), new $c_T4("Vad \u00e4r en algebraisk datatyp?", "10.1.43", 432, 461), new $c_T4("En case-klass \u00e4r en produkt.", "10.1.44", 433, 462), new $c_T4("Algebraisk datatyp, kombinerad produkt och summa", "10.1.45", 433, 462), new $c_T4("Algebraisk datatyp med typparameter", "10.1.46", 434, 463), new $c_T4("Algebraisk datatyp med typparameter", "10.1.47", 434, 463), new $c_T4("\u00d6vning inheritance", "", 464, 464), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "10.2.1", 435, 464), new $c_T4("Extrauppgifter; tr\u00e4na mer", "10.2.2", 441, 470), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "10.2.3", 441, 470), new $c_T4("Grupplaboration: snake0", "", 475, 475), new $c_T4("Bakgrund", "10.3.1", 446, 475), new $c_T4("Obligatoriska funktionella krav", "10.3.2", 447, 476), new $c_T4("Obligatoriska design-krav", "10.3.3", 448, 477), new $c_T4("Valbara krav -- varje person ska v\u00e4lja minst ett", "10.3.4", 452, 481), new $c_T4("Tips och f\u00f6rslag", "10.3.5", 452, 481), new $c_T4("F\u00f6rdjupning: Varians, kontextparametrar, info om valfri tenta", "11", 456, 485), new $c_T4("Teori", "11.1", 457, 486), new $c_T4("Typparameter, generisk struktur, typkonstruktor", "11.1.1", 457, 486), new $c_T4("Olika s\u00e4tt att begr\u00e4nsa generiska typer", "11.1.2", 457, 486), new $c_T4("\u00d6vre och undre typgr\u00e4ns", "11.1.3", 458, 487), new $c_T4("Exempel p\u00e5 \u00f6vre och undre typgr\u00e4ns", "11.1.4", 458, 487), new $c_T4("Vad \u00e4r varians?", "11.1.5", 459, 488), new $c_T4("Varf\u00f6r beh\u00f6vs varians?", "11.1.6", 459, 488), new $c_T4("Kovarians (eng. covariance)", "11.1.7", 459, 488), new $c_T4("Kontravarians", "11.1.8", 460, 489), new $c_T4("Kontravarians (eng. contravariance)", "11.1.9", 460, 489), new $c_T4("Variansproblem -- tack kompilatorn!", "11.1.10", 461, 490), new $c_T4("N\u00e4r anv\u00e4nda vilken slags varians?", "11.1.11", 461, 490), new $c_T4("Invarians vid f\u00f6r\u00e4ndringsbarhet", "11.1.12", 462, 491), new $c_T4("Typjoker: gr\u00e4nsl\u00f6sa typer", "11.1.13", 462, 491), new $c_T4("Mer om varians f\u00f6r den nyfikne", "11.1.14", 463, 492), new $c_T4("Egentyp + anonym klass f\u00f6r att injektera beroenden", "11.1.15", 463, 492), new $c_T4("Vad \u00e4r f\u00f6rdelen med egentyper i st\u00e4llet f\u00f6r arv?", "11.1.16", 463, 492), new $c_T4("Typunioner med eller-operator", "11.1.17", 464, 493), new $c_T4("Intersektionstyp med och-operator", "11.1.18", 464, 493), new $c_T4("Transparenta typer", "11.1.19", 464, 493), new $c_T4("Vad \u00e4r ett bra api?", "11.1.20", 465, 494), new $c_T4("Api-design med Scala", "11.1.21", 465, 494), new $c_T4("Sammanhanget \u00e4r avg\u00f6rande n\u00e4r du kodar!", "11.1.22", 466, 495), new $c_T4("Repetition: default-argument", "11.1.23", 466, 495), new $c_T4("Repetition: uppdelade parameterlistor", "11.1.24", 467, 496), new $c_T4("Givna v\u00e4rden + kontextparameter", "11.1.25", 467, 496), new $c_T4("G\u00e5r det inte lika bra att ha en global variabel?", "11.1.26", 467, 496), new $c_T4("Import av kontextparameter", "11.1.27", 468, 497), new $c_T4("Framkalla v\u00e4rde med summon", "11.1.28", 468, 497), new $c_T4("Prioritetsordning vid framkallning av givna v\u00e4rden", "11.1.29", 469, 498), new $c_T4("Ad hoc polymorfism", "11.1.30", 469, 498), new $c_T4("Hur f\u00e5 typklassen Parser att funka f\u00f6r fler typer?", "11.1.31", 470, 499), new $c_T4("Namnet p\u00e5 kontextparametrar kan utel\u00e4mnas", "11.1.32", 470, 499), new $c_T4("Kontextgr\u00e4ns", "11.1.33", 470, 499), new $c_T4("\u00c4nnu smidigare typklass med extensionsmetod", "11.1.34", 471, 500), new $c_T4("Sortera samlingar med given ordning", "11.1.35", 471, 500), new $c_T4("Sortera samlingar med \u00e4nnu smidigare given ordning", "11.1.36", 472, 501), new $c_T4("Kontextparameter i snake-labben", "11.1.37", 472, 501), new $c_T4("\u00d6versikt av kursens avslutning", "11.1.38", 472, 501), new $c_T4("\u00d6vning context", "", 503, 503), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "11.2.1", 474, 503), new $c_T4("Extrauppgifter; tr\u00e4na mer", "11.2.2", 475, 504), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "11.2.3", 476, 505), new $c_T4("Laboration: snake1", "", 510, 510), new $c_T4("Redovisning av grupplabb", "11.3.1", 481, 510), new $c_T4("PROJEKT", "12", 482, 511), new $c_T4("Projektuppgift", "12.1", 483, 512), new $c_T4("Om din avslutande projektuppgift", "12.1.1", 483, 512), new $c_T4("Projektuppgifter", "12.1.2", 483, 512), new $c_T4("Skapa dokumentation", "12.1.3", 483, 512), new $c_T4("Dokumentationskommentarer", "12.1.4", 484, 513), new $c_T4("\u00d6vning extra", "", 514, 514), new $c_T4("Uppgifter om s\u00f6kning och sortering", "12.2.1", 485, 514), new $c_T4("Uppgifter om tr\u00e5dar och j\u00e4ml\u00f6pande exekvering", "12.2.2", 492, 521), new $c_T4("Projektuppgift: bank", "", 530, 530), new $c_T4("Fokus", "12.3.1", 501, 530), new $c_T4("Bakgrund", "12.3.2", 501, 530), new $c_T4("Krav", "12.3.3", 501, 530), new $c_T4("Design", "12.3.4", 503, 532), new $c_T4("Tips", "12.3.5", 504, 533), new $c_T4("Obligatoriska uppgifter", "12.3.6", 505, 534), new $c_T4("Frivilliga extrauppgifter", "12.3.7", 506, 535), new $c_T4("Exempel p\u00e5 historikfil", "12.3.8", 506, 535), new $c_T4("Exempel p\u00e5 k\u00f6rning av programmet", "12.3.9", 506, 535), new $c_T4("Projektuppgift: music", "", 538, 538), new $c_T4("Bakgrund", "12.4.1", 509, 538), new $c_T4("Dom\u00e4nmodell", "12.4.2", 509, 538), new $c_T4("Valfria uppgifter", "12.4.3", 516, 545), new $c_T4("Projektuppgift: photo", "", 546, 546), new $c_T4("Bakgrund", "12.5.1", 517, 546), new $c_T4("F\u00f6rberedelser", "", 50, 546), new $c_T4("Matris med v\u00e4rden av typen Short", "12.5.3", 517, 546), new $c_T4("Anv\u00e4ndargr\u00e4nssnitt", "12.5.4", 518, 547), new $c_T4("Filter", "12.5.5", 520, 549), new $c_T4("Frivilliga extrauppgifter", "12.5.6", 526, 555), new $c_T4("REPETITION", "13", 528, 557), new $c_T4("Repetition och tentatips", "13.1", 529, 558), new $c_T4("\u00d6vning examprep", "", 559, 559), new $c_T4("MUNTLIGT PROV", "14", 531, 560), new $c_T4("Kontinuerlig muntatr\u00e4ning", "14.0.1", 531, 560), new $c_T4("III Appendix", "", 532, 561), new $c_T4("Kojo", "A", 533, 562), new $c_T4("Vad \u00e4r Kojo?", "A.1", 533, 562), new $c_T4("Anv\u00e4nda grafikbiblioteket i Kojo", "A.2", 534, 563), new $c_T4("Kojo Desktop", "A.3", 535, 564), new $c_T4("Kojo i Webbl\u00e4saren", "A.4", 535, 564), new $c_T4("Mer om Kojo", "A.5", 535, 564), new $c_T4("Terminalf\u00f6nster", "B", 538, 567), new $c_T4("Vad \u00e4r ett terminalf\u00f6nster?", "B.1", 538, 567), new $c_T4("Vad \u00e4r en path/s\u00f6kv\u00e4g?", "B.2", 540, 569), new $c_T4("N\u00e5gra viktiga terminalkommando", "B.3", 541, 570), new $c_T4("Editera, kompilera och exekvera", "C", 542, 571), new $c_T4("Vad \u00e4r en editor?", "C.1", 542, 571), new $c_T4("V\u00e4lj editor", "C.1.1", 543, 572), new $c_T4("Vad \u00e4r en kompilator?", "C.2", 544, 573), new $c_T4("Java JDK", "C.3", 544, 573), new $c_T4("Scala", "C.4", 545, 574), new $c_T4("Kontrollera om du har JDK installerat", "C.3.1", 545, 574), new $c_T4("Installera JDK", "C.3.2", 545, 574), new $c_T4("Installera Scala", "C.4.1", 546, 575), new $c_T4("Scala Read-Evaluate-Print-Loop (REPL)", "C.4.2", 546, 575), new $c_T4("Kompilera och k\u00f6r med Scala Command Line Interface", "C.4.3", 547, 576), new $c_T4("Fixa buggar", "D", 549, 578), new $c_T4("Vad \u00e4r en bugg?", "D.1", 549, 578), new $c_T4("Olika sorters fel", "D.1.1", 550, 579), new $c_T4("Att f\u00f6rebygga fel", "D.2", 553, 582), new $c_T4("Vad \u00e4r debugging?", "D.3", 555, 584), new $c_T4("Hur hittas felorsaken?", "D.3.1", 555, 584), new $c_T4("\u00c5tg\u00e4rda fel", "D.4", 556, 585), new $c_T4("Anv\u00e4nda en debugger", "D.5", 556, 585), new $c_T4("Dokumentation", "E", 558, 587), new $c_T4("Vad g\u00f6r ett dokumentationsverktyg?", "E.1", 559, 588), new $c_T4("scaladoc", "E.2", 559, 588), new $c_T4("Anv\u00e4nda dokumentation fr\u00e5n scaladoc", "E.2.1", 559, 588), new $c_T4("Skriva dokumentationskommentarer", "E.2.2", 564, 593), new $c_T4("Generera dokumentation", "E.2.3", 565, 594), new $c_T4("Byggverktyg", "F", 566, 595), new $c_T4("Vad g\u00f6r ett byggverktyg?", "F.1", 566, 595), new $c_T4("Scala Command Line Interface scala-cli", "F.2", 568, 597), new $c_T4("Exempel p\u00e5 anv\u00e4ndning av Scala CLI", "F.2.1", 568, 597), new $c_T4("Grundl\u00e4ggande byggfunktioner i Scala CLI", "F.2.2", 569, 598), new $c_T4("Anv\u00e4nda optioner f\u00f6r att styra Scala CLI", "F.2.3", 569, 598), new $c_T4("Generera dokumentation med Scala CLI", "F.2.4", 570, 599), new $c_T4("Paketering av exekverbar fil med Scala CLI", "F.2.5", 570, 599), new $c_T4("Optioner som anv\u00e4ndningsdirektiv i magiska kommentarer", "F.2.6", 571, 600), new $c_T4("Scala Build Tool sbt", "F.3", 572, 601), new $c_T4("Installera sbt", "F.3.1", 572, 601), new $c_T4("Anv\u00e4nda sbt", "F.3.2", 572, 601), new $c_T4("Versionshantering och kodlagring", "G", 576, 605), new $c_T4("Vad \u00e4r versionshantering?", "G.1", 576, 605), new $c_T4("Versionshanteringsverktyget Git", "G.2", 576, 605), new $c_T4("Installera git", "G.2.1", 577, 606), new $c_T4("Anpassa Git", "G.2.2", 578, 607), new $c_T4("Anv\u00e4nda git", "G.2.3", 578, 607), new $c_T4("Kodlagringsplatser p\u00e5 n\u00e4tet", "G.3", 580, 609), new $c_T4("Integrerad utvecklingsmilj\u00f6", "H", 582, 611), new $c_T4("Vad \u00e4r en integrerad utvecklingsmilj\u00f6?", "H.1", 582, 611), new $c_T4("Visual Studio Code med till\u00e4gget Scala Metals", "H.2", 583, 612), new $c_T4("Installera VS Code och Metals", "H.2.1", 583, 612), new $c_T4("K\u00f6ra program i VS Code", "H.2.2", 583, 612), new $c_T4("Anv\u00e4nda debuggern i VS Code", "H.2.3", 585, 614), new $c_T4("JetBrains IntelliJ IDEA med Scala-plugin", "H.3", 586, 615), new $c_T4("Installera IntelliJ IDEA", "H.3.1", 588, 617), new $c_T4("Skapa webb-appar med ScalaJS", "I", 589, 618), new $c_T4("Introduktion till Java", "J", 590, 619), new $c_T4("Teori", "J.1", 591, 620), new $c_T4("\u00d6vning scalajava och labb javatext", "J.1.1", 591, 620), new $c_T4("M\u00e5nga nyheter i senare Java-versioner", "J.1.2", 591, 620), new $c_T4("Testa Java i jshell", "J.1.3", 592, 621), new $c_T4("Grundl\u00e4ggande likheter och skillnader Java--Scala", "J.1.4", 592, 621), new $c_T4("Huvudprogram i Scala och Java", "J.1.5", 592, 621), new $c_T4("Loopa genom argumenten i ett Java-huvudprogram", "J.1.6", 593, 622), new $c_T4("HIGHSCORE implementerad i Java", "J.1.7", 593, 622), new $c_T4("N\u00e5gra saker som finns i Java men inte i Scala", "J.1.8", 594, 623), new $c_T4("N\u00e5gra saker som finns i Scala men inte i Java (\u00e4nnu...)", "J.1.9", 594, 623), new $c_T4("Begr\u00e4nsningar med funktionsprogrammering i Java", "J.1.10", 595, 624), new $c_T4("Grundtyper i Scala och primitiva typer Java", "J.1.11", 596, 625), new $c_T4("Javas switch-sats", "J.1.12", 596, 625), new $c_T4("Javas switch-sats utan break", "J.1.13", 597, 626), new $c_T4("Javas switch-sats med gl\u00f6md break", "J.1.14", 597, 626), new $c_T4("Syntax f\u00f6r variabeldeklaration i Scala och Java", "J.1.15", 599, 628), new $c_T4("For-sats i Scala och Java", "J.1.16", 599, 628), new $c_T4("For-sats i Scala med indices", "J.1.17", 600, 629), new $c_T4("For-satser och arrayer i Java", "J.1.18", 600, 629), new $c_T4("Implementation av SEQ-COPY i Java med for-sats", "J.1.19", 601, 630), new $c_T4("Element f\u00f6r element med speciell for-each-sats i Java", "J.1.20", 601, 630), new $c_T4("Typisk utformning av Java-klass", "J.1.21", 601, 630), new $c_T4("Statiska medlemmar i Java", "J.1.22", 602, 631), new $c_T4("Exempel: of\u00f6r\u00e4nderlig klass i Scala och Java", "J.1.23", 602, 631), new $c_T4("Exempel: Scala-klassen Complex", "J.1.24", 603, 632), new $c_T4("Exempel: Motsvarande Java-klassen JComplex", "J.1.25", 603, 632), new $c_T4("Exempel: Anv\u00e4nda JComplex i Scala-kod", "J.1.26", 604, 633), new $c_T4("Exempel: Anv\u00e4nda JComplex i Java-kod", "J.1.27", 604, 633), new $c_T4("Exempel: F\u00f6r\u00e4ndringsbar klass i Scala och Java", "J.1.28", 605, 634), new $c_T4("Scalas case-klass-godis finns inte i Java", "J.1.29", 607, 636), new $c_T4("Repetition: Den primitiva typen Array i JVM", "J.1.30", 607, 636), new $c_T4("Syntax f\u00f6r Array i Scala och Java", "J.1.31", 608, 637), new $c_T4("Exempel: Polygon med primitiv array i Java", "J.1.32", 608, 637), new $c_T4("Polygon med primitiv array i Java: stoppa in sist och vid behov skapa mer plats", "J.1.33", 608, 637), new $c_T4("Polygon med primitiv array i Java: stoppa in mitt i p\u00e5 angiven plats", "J.1.34", 609, 638), new $c_T4("Scanna filer och str\u00e4ngar med java.util.Scanner", "J.1.35", 609, 638), new $c_T4("Exempel: Scanner", "J.1.36", 610, 639), new $c_T4("Anv\u00e4nda Java-samlingar i Scala med CollectionConverters", "J.1.37", 610, 639), new $c_T4("Generiska samlingar i Java", "J.1.38", 610, 639), new $c_T4("Om ArrayList i Java", "J.1.39", 611, 640), new $c_T4("Polygon med ArrayList i Java", "J.1.40", 611, 640), new $c_T4("N\u00e5gra viktiga operationer p\u00e5 ArrayList<E>", "J.1.41", 611, 640), new $c_T4("\u00d6vning ArrayList: new och add", "J.1.42", 612, 641), new $c_T4("For-each-sats i Java:", "J.1.43", 612, 641), new $c_T4("Polygon med ArrayList: metoderna blir enklare", "J.1.44", 613, 642), new $c_T4("Polygon med ArrayList: iterera \u00f6ver alla h\u00f6rnpunkter i draw med indexering", "J.1.45", 613, 642), new $c_T4("Polygon med ArrayList: iterera \u00f6ver alla h\u00f6rnpunkter i draw med foreach-sats", "J.1.46", 613, 642), new $c_T4("\u00d6vning ArrayList: implementera metoden hasVertex", "J.1.47", 614, 643), new $c_T4("L\u00f6sning ArrayList: implementera metoden hasVertex", "J.1.48", 614, 643), new $c_T4("For-each-sats med array", "J.1.49", 614, 643), new $c_T4("Generiska klasser (t.ex. ArrayList) med primitiva typer", "J.1.50", 615, 644), new $c_T4("Wrapper-klassen Integer", "J.1.51", 615, 644), new $c_T4("Wrapper-klasser i java.lang", "J.1.52", 616, 645), new $c_T4("\u00d6vning: primitiva versus inpackade typer", "J.1.53", 616, 645), new $c_T4("Exempel: Lista med heltal utan autoboxning", "J.1.54", 616, 645), new $c_T4("Specialregler f\u00f6r wrapper-klasser", "J.1.55", 617, 646), new $c_T4("Exempel: Lista med heltal och autoboxning", "J.1.56", 617, 646), new $c_T4("Fallgropar vid autoboxning", "J.1.57", 618, 646), new $c_T4("Referenslikhet eller inneh\u00e5llslikhet i Scala och Java", "J.1.58", 618, 647), new $c_T4("Fallgrop med samlingar: metoden contains kr\u00e4ver implementation av equals", "J.1.59", 618, 647), new $c_T4("Fullst\u00e4ndigt recept f\u00f6r equals", "J.1.60", 619, 648), new $c_T4("Villkorsuttryck i Java", "J.1.61", 619, 648), new $c_T4("Typtest och typkonvertering", "J.1.62", 619, 648), new $c_T4("Regler f\u00f6r \u00f6verskuggning i Java", "J.1.63", 619, 648), new $c_T4("F\u00e5nga undantag i Scala och Java", "J.1.64", 619, 648), new $c_T4("Gr\u00e4nssnittet List i Java", "J.1.65", 620, 649), new $c_T4("Det g\u00e5r inte att skapa generisk Array i Java", "J.1.66", 620, 649), new $c_T4("J\u00e4mf\u00f6ra str\u00e4ngar i Java", "J.1.67", 621, 650), new $c_T4("J\u00e4mf\u00f6ra str\u00e4ngar i Java: exempel", "J.1.68", 621, 650), new $c_T4("\u00d6vning java", "", 652, 652), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "J.2.1", 623, 652), new $c_T4("Laboration: java", "", 672, 672), new $c_T4("Krav", "J.3.1", 643, 672), new $c_T4("Frivilliga extrauppgifter", "J.3.2", 644, 673), new $c_T4("Inspiration och tips", "J.3.3", 644, 673), new $c_T4("IV L\u00f6sningar", "", 645, 674), new $c_T4("L\u00f6sningar till \u00f6vningarna", "L", 646, 675), new $c_T4("L\u00f6sning expressions", "", 676, 676), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.1.1", 648, 677), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.1.2", 654, 683), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.1.3", 658, 687), new $c_T4("L\u00f6sning programs", "", 691, 691), new $c_T4("Grunduppgifter", "L.2.1", 662, 691), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.2.2", 667, 696), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.2.3", 669, 698), new $c_T4("L\u00f6sning functions", "", 700, 700), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.3.1", 674, 703), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.3.2", 676, 705), new $c_T4("L\u00f6sning objects", "", 708, 708), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.4.1", 679, 708), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.4.2", 686, 715), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.4.3", 687, 716), new $c_T4("L\u00f6sning classes", "", 719, 719), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.5.1", 690, 719), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.5.2", 693, 722), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.5.3", 696, 725), new $c_T4("L\u00f6sning patterns", "", 731, 731), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.6.1", 702, 731), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.6.2", 708, 737), new $c_T4("L\u00f6sning sequences", "", 742, 742), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.7.1", 713, 742), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.7.2", 721, 750), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.7.3", 725, 754), new $c_T4("L\u00f6sning matrices", "", 758, 758), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.8.1", 729, 758), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.8.2", 732, 761), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.8.3", 734, 763), new $c_T4("L\u00f6sning lookup", "", 765, 765), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.9.1", 736, 765), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.9.2", 740, 769), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.9.3", 740, 769), new $c_T4("L\u00f6sning inheritance", "", 771, 771), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.10.1", 742, 771), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.10.2", 747, 776), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.10.3", 748, 777), new $c_T4("L\u00f6sning context", "", 780, 780), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.11.1", 751, 780), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.11.2", 754, 783), new $c_T4("F\u00f6rdjupningsuppgifter; utmaningar", "L.11.3", 754, 783), new $c_T4("L\u00f6sning extra", "", 789, 789), new $c_T4("Uppgifter om s\u00f6kning och sortering", "L.12.1", 760, 789), new $c_T4("Uppgifter om tr\u00e5dar och j\u00e4ml\u00f6pande exekvering", "L.12.2", 765, 794), new $c_T4("Extrauppgifter; tr\u00e4na mer", "L.12.3", 766, 795), new $c_T4("L\u00f6sning examprep", "", 799, 799), new $c_T4("L\u00f6sning java", "", 800, 800), new $c_T4("Grunduppgifter; f\u00f6rberedelse inf\u00f6r laboration", "L.14.1", 771, 800)]))));
+    this.mJ = true;
   }
-  return this.mH;
+  return this.mI;
 });
 var $d_Lshared_headings$minusGENERATED$package$ = new $TypeData().i($c_Lshared_headings$minusGENERATED$package$, "shared.headings$minusGENERATED$package$", ({
   hJ: 1
@@ -5901,7 +5901,7 @@ function $h_Lshared_lang$package$() {
 }
 $h_Lshared_lang$package$.prototype = $p;
 $p.fN = (function() {
-  return ($m_Lshared_Lang$().iq() ? $m_Lshared_data$minusen$package$().qW() : $m_Lshared_data$minussv$package$().qX());
+  return ($m_Lshared_Lang$().iq() ? $m_Lshared_data$minusen$package$().qY() : $m_Lshared_data$minussv$package$().qZ());
 });
 var $d_Lshared_lang$package$ = new $TypeData().i($c_Lshared_lang$package$, "shared.lang$package$", ({
   hK: 1
@@ -5925,8 +5925,8 @@ $p.constructor = $c_Lshared_model$package$;
 function $h_Lshared_model$package$() {
 }
 $h_Lshared_model$package$.prototype = $p;
-$p.qC = (function(a) {
-  $m_Lshared_model$package$().fx.o9(a, ((1 + ($m_Lshared_model$package$().fx.f(a) | 0)) | 0));
+$p.qD = (function(a) {
+  $m_Lshared_model$package$().fx.oa(a, ((1 + ($m_Lshared_model$package$().fx.f(a) | 0)) | 0));
 });
 var $d_Lshared_model$package$ = new $TypeData().i($c_Lshared_model$package$, "shared.model$package$", ({
   hL: 1
@@ -5950,13 +5950,13 @@ $p.constructor = $c_jl_Character$;
 function $h_jl_Character$() {
 }
 $h_jl_Character$.prototype = $p;
-$p.ko = (function(codePoint) {
+$p.kp = (function(codePoint) {
   if (((codePoint >>> 0) > 1114111)) {
     throw $ct_jl_IllegalArgumentException__(new $c_jl_IllegalArgumentException());
   }
   return String.fromCodePoint(codePoint);
 });
-$p.jM = (function(codePoint, radix) {
+$p.jN = (function(codePoint, radix) {
   if ((codePoint < 256)) {
     var value = (((((codePoint - 48) | 0) >>> 0) <= 9) ? ((codePoint - 48) | 0) : (((((codePoint - 65) | 0) >>> 0) <= 25) ? ((codePoint - 55) | 0) : (((((codePoint - 97) | 0) >>> 0) <= 25) ? ((codePoint - 87) | 0) : (-1))));
   } else if (((((codePoint - 65313) | 0) >>> 0) <= 25)) {
@@ -5964,7 +5964,7 @@ $p.jM = (function(codePoint, radix) {
   } else if (((((codePoint - 65345) | 0) >>> 0) <= 25)) {
     var value = ((codePoint - 65335) | 0);
   } else {
-    var p = $m_ju_Arrays$().p9(this.iG, codePoint);
+    var p = $m_ju_Arrays$().pa(this.iG, codePoint);
     var zeroCodePointIndex = ((p < 0) ? (((-2) - p) | 0) : p);
     if ((zeroCodePointIndex < 0)) {
       var value = (-1);
@@ -6017,7 +6017,7 @@ $p.is = (function(s, radix, overflowBarrier) {
   var java$lang$IntFloatBits$Int32Box$$value = 0;
   java$lang$IntFloatBits$Int32Box$$value = 0;
   while ((i !== len)) {
-    var x = character.jM(s.charCodeAt(i), radix);
+    var x = character.jN(s.charCodeAt(i), radix);
     if (((x < 0) || ((java$lang$IntFloatBits$Int32Box$$value >>> 0) > (overflowBarrier >>> 0)))) {
       $m_jl_Integer$().hm(s);
     }
@@ -6057,7 +6057,7 @@ $p.constructor = $c_jl_Long$;
 function $h_jl_Long$() {
 }
 $h_jl_Long$.prototype = $p;
-$p.nz = (function(lo, hi) {
+$p.nA = (function(lo, hi) {
   if ((hi !== 0)) {
     var $x_1 = (hi >>> 0.0).toString(16);
     var s = (lo >>> 0.0).toString(16);
@@ -6067,7 +6067,7 @@ $p.nz = (function(lo, hi) {
     return (lo >>> 0.0).toString(16);
   }
 });
-$p.q4 = (function(lo, hi) {
+$p.q5 = (function(lo, hi) {
   var lp = (1073741823 & lo);
   var mp = (1073741823 & ((((lo >>> 30) | 0) + (hi << 2)) | 0));
   var hp = ((hi >>> 28) | 0);
@@ -6123,7 +6123,7 @@ $p.constructor = $c_jl_String$;
 function $h_jl_String$() {
 }
 $h_jl_String$.prototype = $p;
-$p.qn = (function(value, offset, count) {
+$p.qo = (function(value, offset, count) {
   var endOffset = ((offset + count) | 0);
   var result = "";
   var i = offset;
@@ -6133,8 +6133,8 @@ $p.qn = (function(value, offset, count) {
   }
   return result;
 });
-$p.pH = (function(format, args) {
-  return $ct_ju_Formatter__(new $c_ju_Formatter()).pI(format, args).u();
+$p.pI = (function(format, args) {
+  return $ct_ju_Formatter__(new $c_ju_Formatter()).pJ(format, args).u();
 });
 var $d_jl_String$ = new $TypeData().i($c_jl_String$, "java.lang.String$", ({
   cN: 1,
@@ -6148,22 +6148,22 @@ function $m_jl_String$() {
   return $n_jl_String$;
 }
 function $ct_jl_Throwable__T__jl_Throwable__Z__Z__($thiz, s, e, enableSuppression, writableStackTrace) {
-  $thiz.kt = s;
+  $thiz.ku = s;
   if (writableStackTrace) {
-    $thiz.py();
+    $thiz.pz();
   }
   return $thiz;
 }
 class $c_jl_Throwable extends Error {
   constructor() {
     super();
-    this.kt = null;
+    this.ku = null;
   }
   bF() {
-    return this.kt;
+    return this.ku;
   }
-  py() {
-    var reference = (false ? this.r6 : this);
+  pz() {
+    var reference = (false ? this.r8 : this);
     if ((Object.prototype.toString.call(reference) !== "[object Error]")) {
       if (((Error.captureStackTrace === (void 0)) || (!(!Object.isSealed(this))))) {
         new Error();
@@ -6231,7 +6231,7 @@ $p.constructor = $c_ju_Random$;
 function $h_ju_Random$() {
 }
 $h_ju_Random$.prototype = $p;
-$p.q7 = (function() {
+$p.q8 = (function() {
   var value = $p_ju_Random$__randomInt__I(this);
   var value$1 = $p_ju_Random$__randomInt__I(this);
   return $bL(value$1, value);
@@ -6318,9 +6318,9 @@ var $d_ju_regex_IndicesBuilder$BackReferenceNode = new $TypeData().i($c_ju_regex
 /** @constructor */
 function $c_ju_regex_IndicesBuilder$GroupNode(number, inner) {
   this.c9 = 0;
-  this.kQ = 0;
+  this.kR = 0;
   this.hx = null;
-  this.kQ = number;
+  this.kR = number;
   this.hx = inner;
 }
 $p = $c_ju_regex_IndicesBuilder$GroupNode.prototype = new $h_ju_regex_IndicesBuilder$Node();
@@ -6337,7 +6337,7 @@ $p.cr = (function(groupNodeMap) {
 });
 $p.cJ = (function(matchResult, indices, start, end) {
   if ((matchResult[this.c9] !== (void 0))) {
-    indices[this.kQ] = [start, end];
+    indices[this.kR] = [start, end];
   }
   this.hx.cJ(matchResult, indices, start, end);
 });
@@ -6372,11 +6372,11 @@ var $d_ju_regex_IndicesBuilder$LeafRegexNode = new $TypeData().i($c_ju_regex_Ind
 /** @constructor */
 function $c_ju_regex_IndicesBuilder$LookAroundNode(isLookBehind, indicator, inner) {
   this.c9 = 0;
-  this.kS = false;
-  this.kR = null;
+  this.kT = false;
+  this.kS = null;
   this.fT = null;
-  this.kS = isLookBehind;
-  this.kR = indicator;
+  this.kT = isLookBehind;
+  this.kS = indicator;
   this.fT = inner;
 }
 $p = $c_ju_regex_IndicesBuilder$LookAroundNode.prototype = new $h_ju_regex_IndicesBuilder$Node();
@@ -6389,13 +6389,13 @@ $p.bv = (function(newGroupIndex) {
   return this.fT.bv($c_ju_regex_IndicesBuilder$Node.prototype.bv.call(this, newGroupIndex));
 });
 $p.cr = (function(groupNodeMap) {
-  return ((("((" + this.kR) + this.fT.cr(groupNodeMap)) + "))");
+  return ((("((" + this.kS) + this.fT.cr(groupNodeMap)) + "))");
 });
 $p.cJ = (function(matchResult, indices, start, end) {
-  if (this.kS) {
-    this.fT.nM(matchResult, indices, end);
+  if (this.kT) {
+    this.fT.nN(matchResult, indices, end);
   } else {
-    this.fT.nN(matchResult, indices, start);
+    this.fT.nO(matchResult, indices, start);
   }
 });
 var $d_ju_regex_IndicesBuilder$LookAroundNode = new $TypeData().i($c_ju_regex_IndicesBuilder$LookAroundNode, "java.util.regex.IndicesBuilder$LookAroundNode", ({
@@ -6406,9 +6406,9 @@ var $d_ju_regex_IndicesBuilder$LookAroundNode = new $TypeData().i($c_ju_regex_In
 function $c_ju_regex_IndicesBuilder$RepeatedNode(inner, repeater) {
   this.c9 = 0;
   this.hz = null;
-  this.kT = null;
+  this.kU = null;
   this.hz = inner;
-  this.kT = repeater;
+  this.kU = repeater;
 }
 $p = $c_ju_regex_IndicesBuilder$RepeatedNode.prototype = new $h_ju_regex_IndicesBuilder$Node();
 $p.constructor = $c_ju_regex_IndicesBuilder$RepeatedNode;
@@ -6420,10 +6420,10 @@ $p.bv = (function(newGroupIndex) {
   return this.hz.bv($c_ju_regex_IndicesBuilder$Node.prototype.bv.call(this, newGroupIndex));
 });
 $p.cr = (function(groupNodeMap) {
-  return ((("(" + this.hz.cr(groupNodeMap)) + this.kT) + ")");
+  return ((("(" + this.hz.cr(groupNodeMap)) + this.kU) + ")");
 });
 $p.cJ = (function(matchResult, indices, start, end) {
-  this.hz.nM(matchResult, indices, end);
+  this.hz.nN(matchResult, indices, end);
 });
 var $d_ju_regex_IndicesBuilder$RepeatedNode = new $TypeData().i($c_ju_regex_IndicesBuilder$RepeatedNode, "java.util.regex.IndicesBuilder$RepeatedNode", ({
   dr: 1,
@@ -6466,7 +6466,7 @@ $p.cJ = (function(matchResult, indices, start, end) {
   var i = 0;
   var nextStart = start;
   while ((i !== len)) {
-    nextStart = this.ep[i].nN(matchResult, indices, nextStart);
+    nextStart = this.ep[i].nO(matchResult, indices, nextStart);
     i = ((1 + i) | 0);
   }
 });
@@ -6481,17 +6481,17 @@ function $p_ju_regex_Matcher__ensureLastMatch__O($thiz) {
   return $thiz.hA;
 }
 function $p_ju_regex_Matcher__startInternal__I__I($thiz, compiledGroup) {
-  var x = $thiz.de.np($p_ju_regex_Matcher__ensureLastMatch__O($thiz), $thiz.hB)[compiledGroup];
+  var x = $thiz.de.nq($p_ju_regex_Matcher__ensureLastMatch__O($thiz), $thiz.hB)[compiledGroup];
   return ((x !== (void 0)) ? (((x[0] | 0) + $thiz.hC) | 0) : (-1));
 }
 function $p_ju_regex_Matcher__endInternal__I__I($thiz, compiledGroup) {
-  var x = $thiz.de.np($p_ju_regex_Matcher__ensureLastMatch__O($thiz), $thiz.hB)[compiledGroup];
+  var x = $thiz.de.nq($p_ju_regex_Matcher__ensureLastMatch__O($thiz), $thiz.hB)[compiledGroup];
   return ((x !== (void 0)) ? (((x[1] | 0) + $thiz.hC) | 0) : (-1));
 }
 /** @constructor */
 function $c_ju_regex_Matcher(pattern0, input0) {
   this.de = null;
-  this.kU = null;
+  this.kV = null;
   this.hC = 0;
   this.eU = null;
   this.iK = 0;
@@ -6499,9 +6499,9 @@ function $c_ju_regex_Matcher(pattern0, input0) {
   this.hB = false;
   this.fU = 0;
   this.de = pattern0;
-  this.kU = input0;
+  this.kV = input0;
   this.hC = 0;
-  this.eU = this.kU;
+  this.eU = this.kV;
   this.iK = 0;
   this.hA = null;
   this.hB = false;
@@ -6513,18 +6513,18 @@ $p.constructor = $c_ju_regex_Matcher;
 function $h_ju_regex_Matcher() {
 }
 $h_ju_regex_Matcher.prototype = $p;
-$p.nd = (function() {
+$p.ne = (function() {
   var this$1 = this.de;
   var input = this.eU;
   var start = this.iK;
-  var mtch = this$1.q8(input, start);
+  var mtch = this$1.q9(input, start);
   var end = (this$1.fW.lastIndex | 0);
   this.iK = ((mtch !== null) ? ((end === (mtch.index | 0)) ? ((1 + end) | 0) : end) : ((1 + this.eU.length) | 0));
   this.hA = mtch;
   this.hB = false;
   return (mtch !== null);
 });
-$p.p2 = (function(sb, replacement) {
+$p.p3 = (function(sb, replacement) {
   var this$1 = this.eU;
   var beginIndex = this.fU;
   var endIndex = this.dF();
@@ -6545,7 +6545,7 @@ $p.p2 = (function(sb, replacement) {
         var $x_1 = $m_jl_Integer$();
         var endIndex$1 = i;
         var group = $x_1.is(replacement.substring(j, endIndex$1), 10, 214748364);
-        var replaced = this.pT(group);
+        var replaced = this.pU(group);
         if ((replaced !== null)) {
           sb.n = (("" + sb.n) + replaced);
         }
@@ -6572,7 +6572,7 @@ $p.p2 = (function(sb, replacement) {
   this.fU = this.ek();
   return this;
 });
-$p.p3 = (function(sb) {
+$p.p4 = (function(sb) {
   var this$1 = this.eU;
   var beginIndex = this.fU;
   var str = this$1.substring(beginIndex);
@@ -6584,19 +6584,19 @@ $p.dF = (function() {
   return ((($p_ju_regex_Matcher__ensureLastMatch__O(this).index | 0) + this.hC) | 0);
 });
 $p.ek = (function() {
-  return ((this.dF() + this.nr().length) | 0);
+  return ((this.dF() + this.ns().length) | 0);
 });
-$p.nr = (function() {
+$p.ns = (function() {
   return $p_ju_regex_Matcher__ensureLastMatch__O(this)[0];
 });
 $p.fM = (function(group) {
-  return $p_ju_regex_Matcher__startInternal__I__I(this, this.de.kd(group));
+  return $p_ju_regex_Matcher__startInternal__I__I(this, this.de.ke(group));
 });
 $p.he = (function(group) {
-  return $p_ju_regex_Matcher__endInternal__I__I(this, this.de.kd(group));
+  return $p_ju_regex_Matcher__endInternal__I__I(this, this.de.ke(group));
 });
-$p.pT = (function(group) {
-  var x = $p_ju_regex_Matcher__ensureLastMatch__O(this)[this.de.kd(group)];
+$p.pU = (function(group) {
+  var x = $p_ju_regex_Matcher__ensureLastMatch__O(this)[this.de.ke(group)];
   return ((x !== (void 0)) ? x : null);
 });
 var $d_ju_regex_Matcher = new $TypeData().i($c_ju_regex_Matcher, "java.util.regex.Matcher", ({
@@ -6605,7 +6605,7 @@ var $d_ju_regex_Matcher = new $TypeData().i($c_ju_regex_Matcher, "java.util.rege
 }));
 function $p_ju_regex_Pattern__indicesBuilder$lzycompute__ju_regex_IndicesBuilder($thiz) {
   if ((!$thiz.iM)) {
-    $thiz.iO = $m_ju_regex_IndicesBuilder$().p6($thiz.hE, $thiz.fV);
+    $thiz.iO = $m_ju_regex_IndicesBuilder$().p7($thiz.hE, $thiz.fV);
     $thiz.iM = true;
   }
   return $thiz.iO;
@@ -6621,7 +6621,7 @@ function $c_ju_regex_Pattern(_pattern, _flags, jsPattern, jsFlags, sticky, group
   this.fV = null;
   this.iP = false;
   this.hD = 0;
-  this.kV = null;
+  this.kW = null;
   this.iN = false;
   this.fW = null;
   this.iQ = null;
@@ -6631,7 +6631,7 @@ function $c_ju_regex_Pattern(_pattern, _flags, jsPattern, jsFlags, sticky, group
   this.fV = jsFlags;
   this.iP = sticky;
   this.hD = groupCount;
-  this.kV = groupNumberMap;
+  this.kW = groupNumberMap;
   this.iN = false;
   this.fW = new RegExp(jsPattern, (this.fV + (this.iP ? "gy" : "g")));
   this.iQ = new RegExp((("^(?:" + jsPattern) + ")$"), jsFlags);
@@ -6642,21 +6642,21 @@ $p.constructor = $c_ju_regex_Pattern;
 function $h_ju_regex_Pattern() {
 }
 $h_ju_regex_Pattern.prototype = $p;
-$p.q8 = (function(input, start) {
+$p.q9 = (function(input, start) {
   var regexp = this.fW;
   regexp.lastIndex = start;
   return regexp.exec(input);
 });
-$p.kd = (function(group) {
+$p.ke = (function(group) {
   var length = this.hD;
   if (((group >>> 0) > (length >>> 0))) {
-    $m_jl_BoundsChecks$().q3(group, length);
+    $m_jl_BoundsChecks$().q4(group, length);
   }
-  return (this.kV[group] | 0);
+  return (this.kW[group] | 0);
 });
-$p.np = (function(lastMatch, forMatches) {
+$p.nq = (function(lastMatch, forMatches) {
   if ((lastMatch.indices === (void 0))) {
-    if ($m_ju_regex_PatternCompiler$().l1) {
+    if ($m_ju_regex_PatternCompiler$().l2) {
       if ((!this.iN)) {
         this.fW = new RegExp(this.hE, ((this.fV + (this.iP ? "gy" : "g")) + "d"));
         this.iQ = new RegExp((("^(?:" + this.hE) + ")$"), (this.fV + "d"));
@@ -6666,7 +6666,7 @@ $p.np = (function(lastMatch, forMatches) {
       regexp.lastIndex = (lastMatch.index | 0);
       lastMatch.indices = regexp.exec(lastMatch.input).indices;
     } else {
-      lastMatch.indices = $p_ju_regex_Pattern__indicesBuilder__ju_regex_IndicesBuilder(this).p4(forMatches, lastMatch.input, (lastMatch.index | 0));
+      lastMatch.indices = $p_ju_regex_Pattern__indicesBuilder__ju_regex_IndicesBuilder(this).p5(forMatches, lastMatch.input, (lastMatch.index | 0));
     }
   }
   return lastMatch.indices;
@@ -6674,7 +6674,7 @@ $p.np = (function(lastMatch, forMatches) {
 $p.u = (function() {
   return this.iL;
 });
-$p.q9 = (function(inputStr, limit) {
+$p.qa = (function(inputStr, limit) {
   if ((inputStr === "")) {
     return new ($d_T.r().C)([""]);
   } else {
@@ -6682,7 +6682,7 @@ $p.q9 = (function(inputStr, limit) {
     var matcher = new $c_ju_regex_Matcher(this, inputStr);
     var result = [];
     var prevEnd = 0;
-    while ((((result.length | 0) < ((lim - 1) | 0)) && matcher.nd())) {
+    while ((((result.length | 0) < ((lim - 1) | 0)) && matcher.ne())) {
       if ((matcher.ek() !== 0)) {
         var beginIndex = prevEnd;
         var endIndex = matcher.dF();
@@ -6759,7 +6759,7 @@ function $p_Lmuntabot_Muntabot$__renderQuestion$1__Lorg_scalajs_dom_HTMLPreEleme
       showText$1.innerHTML = (((((("<b>" + $m_Lshared_Markup$().d5(qt.ho())) + ":</b>\n") + $m_Lshared_Markup$().hq(desc)) + "\n\n") + ("<em>" + $m_Lshared_Markup$().d5(qt.ip()))) + "</em>");
       matchResult2: {
         var \u03b42$;
-        var x4 = $m_Lshared_Compendium$().qa(url);
+        var x4 = $m_Lshared_Compendium$().qb(url);
         if ((x4 !== null)) {
           var \u03b42$ = x4;
           break matchResult2;
@@ -6774,7 +6774,7 @@ function $p_Lmuntabot_Muntabot$__renderQuestion$1__Lorg_scalajs_dom_HTMLPreEleme
     }
   } else {
     matchResult4: {
-      var x11 = $m_Lshared_Compendium$().qc(q);
+      var x11 = $m_Lshared_Compendium$().qd(q);
       if ((x11 instanceof $c_s_Some)) {
         var x13 = x11.dJ;
         if ((x13 !== null)) {
@@ -6790,26 +6790,26 @@ function $p_Lmuntabot_Muntabot$__renderQuestion$1__Lorg_scalajs_dom_HTMLPreEleme
       }
       throw new $c_s_MatchError(x11);
     }
-    showText$1.innerHTML = ((((((((("<b>" + $m_Lshared_Markup$().d5(qt.cw())) + ":</b> ") + $m_Lshared_Markup$().d5(qt.ho())) + "\n") + $m_Lshared_Markup$().hq(qt.hs(q))) + $cToS(qt.kf())) + "\n\n") + ("<em>" + $m_Lshared_Markup$().d5(qt.ip()))) + "</em>");
+    showText$1.innerHTML = ((((((((("<b>" + $m_Lshared_Markup$().d5(qt.cw())) + ":</b> ") + $m_Lshared_Markup$().d5(qt.ho())) + "\n") + $m_Lshared_Markup$().hq(qt.hs(q))) + $cToS(qt.kg())) + "\n\n") + ("<em>" + $m_Lshared_Markup$().d5(qt.ip()))) + "</em>");
   }
 }
 /** @constructor */
 function $c_Lmuntabot_Muntabot$() {
-  this.om = null;
   this.on = null;
+  this.oo = null;
+  this.l9 = 0;
   this.l8 = 0;
-  this.l7 = 0;
   this.eV = 0;
   this.eW = 0;
   this.hH = null;
   this.fZ = 0;
   $n_Lmuntabot_Muntabot$ = this;
-  this.om = "#muntabot";
-  this.on = "muntabot";
-  this.l8 = 1;
-  this.l7 = 10;
-  this.eV = this.l8;
-  this.eW = this.l7;
+  this.on = "#muntabot";
+  this.oo = "muntabot";
+  this.l9 = 1;
+  this.l8 = 10;
+  this.eV = this.l9;
+  this.eW = this.l8;
   this.hH = $m_s_None$();
   this.fZ = (-1);
 }
@@ -6819,13 +6819,13 @@ $p.constructor = $c_Lmuntabot_Muntabot$;
 function $h_Lmuntabot_Muntabot$() {
 }
 $h_Lmuntabot_Muntabot$.prototype = $p;
-$p.ke = (function() {
+$p.kf = (function() {
   return "#muntabot";
 });
 $p.cw = (function() {
   return "muntabot";
 });
-$p.nO = (function(reRender) {
+$p.nP = (function(reRender) {
   var slot = document.getElementById("lang-slot");
   if ((slot !== null)) {
     slot.innerHTML = "";
@@ -6851,7 +6851,7 @@ $p.nO = (function(reRender) {
       these = these.M();
     }
     sel.onchange = ((e$2) => {
-      $m_Lshared_Lang$().T = ((sel.value === "En") ? $s_Lshared_Lang$__En__Lshared_Lang() : $s_Lshared_Lang$__Sv__Lshared_Lang());
+      $m_Lshared_Lang$().qR(((sel.value === "En") ? $s_Lshared_Lang$__En__Lshared_Lang() : $s_Lshared_Lang$__Sv__Lshared_Lang()));
       reRender.an();
     });
     slot.appendChild(sel);
@@ -6859,20 +6859,20 @@ $p.nO = (function(reRender) {
 });
 $p.iE = (function() {
   var t = $m_Lshared_Texts$().aa($m_Lshared_Lang$().T);
-  var containerElement = $m_Lshared_Document$().fz("container", $m_Lshared_Document$().jF());
+  var containerElement = $m_Lshared_Document$().fz("container", $m_Lshared_Document$().jG());
   var fromSelect = document.createElement("select");
   var toSelect = document.createElement("select");
   fromSelect.onchange = ((e$2) => {
     $m_sc_StringOps$();
     var x = fromSelect.value;
-    var this$5 = $m_sc_StringParsers$().nI(x);
+    var this$5 = $m_sc_StringParsers$().nJ(x);
     this.eV = ((this$5.m() ? 1 : this$5.cs()) | 0);
     $p_Lmuntabot_Muntabot$__refreshWeekRange$1__Lorg_scalajs_dom_HTMLSelectElement__Lorg_scalajs_dom_HTMLSelectElement__V(this, fromSelect, toSelect);
   });
   toSelect.onchange = ((e$2$1) => {
     $m_sc_StringOps$();
     var x$1 = toSelect.value;
-    var this$9 = $m_sc_StringParsers$().nI(x$1);
+    var this$9 = $m_sc_StringParsers$().nJ(x$1);
     this.eW = ((this$9.m() ? 10 : this$9.cs()) | 0);
     $p_Lmuntabot_Muntabot$__refreshWeekRange$1__Lorg_scalajs_dom_HTMLSelectElement__Lorg_scalajs_dom_HTMLSelectElement__V(this, fromSelect, toSelect);
   });
@@ -6884,19 +6884,19 @@ $p.iE = (function() {
   $p_Lmuntabot_Muntabot$__addLabel$1__Lorg_scalajs_dom_Element__T__V(this, weekGrid, $f_T__trim__T(t.gX));
   weekGrid.appendChild(toSelect);
   containerElement.appendChild(weekGrid);
-  this.nO(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => {
+  this.nP(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => {
     this.iE();
   })));
   var showText = document.createElement("pre");
   showText.textContent = t.gF;
   var showHelp = document.createElement("p");
-  $m_Lshared_Questions$().ju.cE(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((questionType$3) => {
-    var button = $m_Lshared_Document$().jE(containerElement, questionType$3.cw(), false, new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c(((questionType$2) => (() => {
-      var idx = questionType$2.qy(this.eV, this.eW);
+  $m_Lshared_Questions$().jv.cE(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((questionType$3) => {
+    var button = $m_Lshared_Document$().jF(containerElement, questionType$3.cw(), false, new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c(((questionType$2) => (() => {
+      var idx = questionType$2.qz(this.eV, this.eW);
       if ((idx >= 0)) {
         this.hH = new $c_s_Some(questionType$2);
         this.fZ = idx;
-        $p_Lmuntabot_Muntabot$__renderQuestion$1__Lorg_scalajs_dom_HTMLPreElement__Lorg_scalajs_dom_Element__Lshared_Questions__Ljava_io_Serializable__V(this, showText, showHelp, questionType$2, questionType$2.nx(idx));
+        $p_Lmuntabot_Muntabot$__renderQuestion$1__Lorg_scalajs_dom_HTMLPreElement__Lorg_scalajs_dom_Element__Lshared_Questions__Ljava_io_Serializable__V(this, showText, showHelp, questionType$2, questionType$2.ny(idx));
       } else {
         this.hH = $m_s_None$();
         showText.textContent = $m_Lshared_Texts$().aa($m_Lshared_Lang$().T).gW.cp(this.eV, this.eW);
@@ -6911,12 +6911,12 @@ $p.iE = (function() {
   if ((!this$14.m())) {
     var x0 = this$14.cs();
     if (((this.fZ >= 0) && (this.fZ < x0.ir().j()))) {
-      $p_Lmuntabot_Muntabot$__renderQuestion$1__Lorg_scalajs_dom_HTMLPreElement__Lorg_scalajs_dom_Element__Lshared_Questions__Ljava_io_Serializable__V(this, showText, showHelp, x0, x0.nx(this.fZ));
+      $p_Lmuntabot_Muntabot$__renderQuestion$1__Lorg_scalajs_dom_HTMLPreElement__Lorg_scalajs_dom_Element__Lshared_Questions__Ljava_io_Serializable__V(this, showText, showHelp, x0, x0.ny(this.fZ));
     }
   }
   $m_Lshared_Document$().h0(containerElement, "p", t.gP);
   $m_Lshared_Document$().h0(containerElement, "p", t.gC);
-  $m_Lshared_Document$().jG(containerElement, $m_Lrehearsal_Rehearsal$(), t.gR);
+  $m_Lshared_Document$().jH(containerElement, $m_Lrehearsal_Rehearsal$(), t.gR);
 });
 var $d_Lmuntabot_Muntabot$ = new $TypeData().i($c_Lmuntabot_Muntabot$, "muntabot.Muntabot$", ({
   dC: 1,
@@ -6932,14 +6932,14 @@ function $m_Lmuntabot_Muntabot$() {
 /** @constructor */
 function $c_Lrehearsal_Rehearsal$() {
   this.iX = null;
-  this.l9 = null;
+  this.la = null;
   this.g0 = null;
   this.eq = null;
   this.g1 = null;
   this.dI = null;
   $n_Lrehearsal_Rehearsal$ = this;
   this.iX = "#rehearsal";
-  this.l9 = "Alla fr\u00e5gor fr\u00e5n muntabot";
+  this.la = "Alla fr\u00e5gor fr\u00e5n muntabot";
   this.g0 = null;
   this.eq = "";
   this.g1 = $m_scm_Buffer$().fA(new $c_sjsr_WrappedVarArgs([]));
@@ -6951,16 +6951,16 @@ $p.constructor = $c_Lrehearsal_Rehearsal$;
 function $h_Lrehearsal_Rehearsal$() {
 }
 $h_Lrehearsal_Rehearsal$.prototype = $p;
-$p.ke = (function() {
+$p.kf = (function() {
   return this.iX;
 });
 $p.cw = (function() {
-  return this.l9;
+  return this.la;
 });
-$p.n3 = (function() {
+$p.n4 = (function() {
   return this.dI;
 });
-$p.o3 = (function(subpage) {
+$p.o4 = (function(subpage) {
   document.location.hash = ((this.iX + "/") + subpage);
   this.dI = subpage;
 });
@@ -6969,51 +6969,51 @@ $p.iE = (function() {
     this.dI = $f_T__split__T__I__AT(document.location.hash, "/", 0).a[1];
   } catch (e) {
   }
-  this.g0 = this.qS();
-  this.nV();
+  this.g0 = this.qU();
+  this.nW();
 });
-$p.nV = (function() {
+$p.nW = (function() {
   if ((this.dI === "week")) {
-    this.nK();
+    this.nL();
   } else if ((this.dI === "category")) {
-    this.nJ();
+    this.nK();
   }
 });
-$p.o1 = (function() {
+$p.o2 = (function() {
   return document.getElementById("search-input");
 });
-$p.qS = (function() {
+$p.qU = (function() {
   var t = $m_Lshared_Texts$().aa($m_Lshared_Lang$().T);
-  var containerElement = $m_Lshared_Document$().fz("container", $m_Lshared_Document$().jF());
-  $m_Lshared_Document$().jG(containerElement, $m_Lmuntabot_Muntabot$(), t.gO);
+  var containerElement = $m_Lshared_Document$().fz("container", $m_Lshared_Document$().jG());
+  $m_Lshared_Document$().jH(containerElement, $m_Lmuntabot_Muntabot$(), t.gO);
   $m_Lshared_Document$().ej(containerElement, "h1", t.gD);
-  $m_Lmuntabot_Muntabot$().nO(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => {
+  $m_Lmuntabot_Muntabot$().nP(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => {
     this.iE();
   })));
-  $m_Lshared_Document$().p1(containerElement, t.gS, "search-input", false, new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => {
-    this.eq = this.o1().value;
+  $m_Lshared_Document$().p2(containerElement, t.gS, "search-input", false, new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => {
+    this.eq = this.o2().value;
     if ((this.eq.length > 0)) {
-      this.qO();
-      this.o1().value = this.eq;
+      this.qP();
+      this.o2().value = this.eq;
     } else {
       this.g1.ha();
-      this.nV();
+      this.nW();
     }
   })));
-  $m_Lshared_Document$().jE(containerElement, t.gM, (this.dI === "week"), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => {
+  $m_Lshared_Document$().jF(containerElement, t.gM, (this.dI === "week"), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => {
     this.eq = "";
-    this.o3("week");
-    this.nK();
+    this.o4("week");
+    this.nL();
   })));
-  $m_Lshared_Document$().jE(containerElement, t.ft, (this.dI === "category"), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => {
+  $m_Lshared_Document$().jF(containerElement, t.ft, (this.dI === "category"), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => {
     this.eq = "";
-    this.o3("category");
-    this.nJ();
+    this.o4("category");
+    this.nK();
   })));
   $m_Lshared_Document$().ej(containerElement, "p", t.gQ);
   return containerElement;
 });
-$p.qO = (function() {
+$p.qP = (function() {
   var contentElement = $m_Lshared_Document$().fz("content", this.g0);
   $m_Lshared_Document$().ej(contentElement, "h2", $m_Lshared_Texts$().aa($m_Lshared_Lang$().T).gT);
   var this$2 = this.g1;
@@ -7028,20 +7028,20 @@ $p.qO = (function() {
     }
   }
 });
-$p.nJ = (function() {
+$p.nK = (function() {
   var contentElement = $m_Lshared_Document$().fz("content", this.g0);
   $m_Lshared_Document$().ej(contentElement, "h2", $m_Lshared_Texts$().aa($m_Lshared_Lang$().T).ft);
   var number = new $c_sr_IntRef(1);
-  $m_Lshared_Questions$().ju.cE(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((questionType$3) => {
+  $m_Lshared_Questions$().jv.cE(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((questionType$3) => {
     $m_Lshared_Document$().ej(contentElement, "h3", questionType$3.cw());
-    questionType$3.jD().cE(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((questionType$2) => ((question$3) => {
+    questionType$3.jE().cE(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((questionType$2) => ((question$3) => {
       this.g1.N(((number.co + ". ") + questionType$2.dA(question$3)));
       $m_Lshared_Document$().h0(contentElement, "p", $m_Lshared_Markup$().hq(((number.co + ". ") + questionType$2.eP(question$3))));
       number.co = ((1 + number.co) | 0);
     }))(questionType$3)));
   })));
 });
-$p.nK = (function() {
+$p.nL = (function() {
   var t = $m_Lshared_Texts$().aa($m_Lshared_Lang$().T);
   var contentElement = $m_Lshared_Document$().fz("content", this.g0);
   var weeks = $m_Lshared_lang$package$().fN().x(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((_$1$2) => _$1$2.H))).ih();
@@ -7052,10 +7052,10 @@ $p.nK = (function() {
       return ((x === null) ? (week$1 === null) : $dp_equals__O__Z(x, week$1));
     }))(week$3)));
     var w = thisWeek.p(0).H.eh;
-    $m_Lshared_Document$().ej(contentElement, "h2", ((((t.gY + " ") + w) + ": ") + $m_Lshared_Week$().qY(thisWeek.p(0).H)));
+    $m_Lshared_Document$().ej(contentElement, "h2", ((((t.gY + " ") + w) + ": ") + $m_Lshared_Week$().r0(thisWeek.p(0).H)));
     thisWeek.cE(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((term$3) => {
       $m_Lshared_Document$().ej(contentElement, "h3", term$3.y.cw());
-      term$3.y.pG().f(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((term$1) => ((question$2) => {
+      term$3.y.pH().f(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((term$1) => ((question$2) => {
         this.g1.N(((number.co + ". ") + term$1.y.dA(question$2)));
         $m_Lshared_Document$().h0(contentElement, "p", $m_Lshared_Markup$().hq(((number.co + ". ") + term$1.y.eP(question$2))));
         number.co = ((1 + number.co) | 0);
@@ -7076,9 +7076,9 @@ function $m_Lrehearsal_Rehearsal$() {
 }
 /** @constructor */
 function $c_s_Console$() {
-  this.la = null;
+  this.lb = null;
   $n_s_Console$ = this;
-  this.la = new $c_s_util_DynamicVariable($m_jl_System$Streams$().kr);
+  this.lb = new $c_s_util_DynamicVariable($m_jl_System$Streams$().ks);
 }
 $p = $c_s_Console$.prototype = new $h_O();
 $p.constructor = $c_s_Console$;
@@ -7086,8 +7086,8 @@ $p.constructor = $c_s_Console$;
 function $h_s_Console$() {
 }
 $h_s_Console$.prototype = $p;
-$p.qv = (function() {
-  return this.la.jq;
+$p.qw = (function() {
+  return this.lb.jq;
 });
 var $d_s_Console$ = new $TypeData().i($c_s_Console$, "scala.Console$", ({
   dL: 1,
@@ -7109,13 +7109,13 @@ $p.constructor = $c_s_LowPriorityImplicits;
 function $h_s_LowPriorityImplicits() {
 }
 $h_s_LowPriorityImplicits.prototype = $p;
-$p.r1 = (function(xs) {
+$p.r3 = (function(xs) {
   if ((xs === null)) {
     return null;
   } else if ((xs.a.length === 0)) {
     var this$2 = $m_scm_ArraySeq$();
     $m_s_reflect_ManifestFactory$ObjectManifest$();
-    return this$2.lW;
+    return this$2.lX;
   } else {
     return new $c_scm_ArraySeq$ofRef(xs);
   }
@@ -7335,12 +7335,12 @@ function $h_s_util_hashing_MurmurHash3$() {
 }
 $h_s_util_hashing_MurmurHash3$.prototype = $p;
 $p.cx = (function(x, y) {
-  return this.o8($m_sr_Statics$().C(x), $m_sr_Statics$().C(y), (-889275714));
+  return this.o9($m_sr_Statics$().C(x), $m_sr_Statics$().C(y), (-889275714));
 });
-$p.o2 = (function(xs) {
-  return ($is_sc_IndexedSeq(xs) ? this.pZ(xs, this.au) : ((xs instanceof $c_sci_List) ? this.qd(xs, this.au) : this.qu(xs, this.au)));
+$p.o3 = (function(xs) {
+  return ($is_sc_IndexedSeq(xs) ? this.q0(xs, this.au) : ((xs instanceof $c_sci_List) ? this.qe(xs, this.au) : this.qv(xs, this.au)));
 });
-$p.qj = (function(xs) {
+$p.qk = (function(xs) {
   if (xs.m()) {
     return this.hZ;
   } else {
@@ -7384,7 +7384,7 @@ $h_s_util_hashing_MurmurHash3$accum$1.prototype = $p;
 $p.u = (function() {
   return "<function2>";
 });
-$p.p5 = (function(k, v) {
+$p.p6 = (function(k, v) {
   var h = $m_s_util_hashing_MurmurHash3$().cx(k, v);
   this.i1 = ((this.i1 + h) | 0);
   this.i2 = (this.i2 ^ h);
@@ -7392,7 +7392,7 @@ $p.p5 = (function(k, v) {
   this.i4 = ((1 + this.i4) | 0);
 });
 $p.cp = (function(v1, v2) {
-  this.p5(v1, v2);
+  this.p6(v1, v2);
 });
 var $d_s_util_hashing_MurmurHash3$accum$1 = new $TypeData().i($c_s_util_hashing_MurmurHash3$accum$1, "scala.util.hashing.MurmurHash3$accum$1", ({
   hg: 1,
@@ -7400,17 +7400,17 @@ var $d_s_util_hashing_MurmurHash3$accum$1 = new $TypeData().i($c_s_util_hashing_
 }));
 function $ct_s_util_matching_Regex__ju_regex_Pattern__sci_Seq__($thiz, pattern, groupNames) {
   $thiz.js = pattern;
-  $thiz.mb = groupNames;
+  $thiz.mc = groupNames;
   return $thiz;
 }
 function $ct_s_util_matching_Regex__T__sci_Seq__($thiz, regex, groupNames) {
-  $ct_s_util_matching_Regex__ju_regex_Pattern__sci_Seq__($thiz, $m_ju_regex_PatternCompiler$().mY(regex, 0), groupNames);
+  $ct_s_util_matching_Regex__ju_regex_Pattern__sci_Seq__($thiz, $m_ju_regex_PatternCompiler$().mZ(regex, 0), groupNames);
   return $thiz;
 }
 /** @constructor */
 function $c_s_util_matching_Regex() {
   this.js = null;
-  this.mb = null;
+  this.mc = null;
 }
 $p = $c_s_util_matching_Regex.prototype = new $h_O();
 $p.constructor = $c_s_util_matching_Regex;
@@ -7426,7 +7426,7 @@ var $d_s_util_matching_Regex = new $TypeData().i($c_s_util_matching_Regex, "scal
   a: 1
 }));
 function $p_s_util_matching_Regex$Match__starts__AI($thiz) {
-  if ((!$thiz.mi)) {
+  if ((!$thiz.mj)) {
     var n = ((1 + $thiz.gz.de.hD) | 0);
     $m_s_reflect_ManifestFactory$IntManifest$();
     if ((n <= 0)) {
@@ -7442,13 +7442,13 @@ function $p_s_util_matching_Regex$Match__starts__AI($thiz) {
       }
       var $x_1 = array;
     }
-    $thiz.mh = $x_1;
-    $thiz.mi = true;
+    $thiz.mi = $x_1;
+    $thiz.mj = true;
   }
-  return $thiz.mh;
+  return $thiz.mi;
 }
 function $p_s_util_matching_Regex$Match__ends__AI($thiz) {
-  if ((!$thiz.me)) {
+  if ((!$thiz.mf)) {
     var n = ((1 + $thiz.gz.de.hD) | 0);
     $m_s_reflect_ManifestFactory$IntManifest$();
     if ((n <= 0)) {
@@ -7464,25 +7464,25 @@ function $p_s_util_matching_Regex$Match__ends__AI($thiz) {
       }
       var $x_1 = array;
     }
-    $thiz.md = $x_1;
-    $thiz.me = true;
+    $thiz.me = $x_1;
+    $thiz.mf = true;
   }
-  return $thiz.md;
+  return $thiz.me;
 }
 /** @constructor */
 function $c_s_util_matching_Regex$Match(source, matcher, _groupNames) {
-  this.mf = null;
+  this.mg = null;
   this.gz = null;
-  this.mg = 0;
-  this.mc = 0;
-  this.mh = null;
-  this.mi = false;
-  this.md = null;
-  this.me = false;
-  this.mf = source;
+  this.mh = 0;
+  this.md = 0;
+  this.mi = null;
+  this.mj = false;
+  this.me = null;
+  this.mf = false;
+  this.mg = source;
   this.gz = matcher;
-  this.mg = matcher.dF();
-  this.mc = matcher.ek();
+  this.mh = matcher.dF();
+  this.md = matcher.ek();
 }
 $p = $c_s_util_matching_Regex$Match.prototype = new $h_O();
 $p.constructor = $c_s_util_matching_Regex$Match;
@@ -7493,14 +7493,14 @@ $h_s_util_matching_Regex$Match.prototype = $p;
 $p.u = (function() {
   return $f_s_util_matching_Regex$MatchData__toString__T(this);
 });
-$p.kk = (function() {
-  return this.mf;
-});
-$p.dF = (function() {
+$p.kl = (function() {
   return this.mg;
 });
+$p.dF = (function() {
+  return this.mh;
+});
 $p.ek = (function() {
-  return this.mc;
+  return this.md;
 });
 $p.fM = (function(i) {
   return $p_s_util_matching_Regex$Match__starts__AI(this).a[i];
@@ -7508,7 +7508,7 @@ $p.fM = (function(i) {
 $p.he = (function(i) {
   return $p_s_util_matching_Regex$Match__ends__AI(this).a[i];
 });
-$p.pF = (function() {
+$p.pG = (function() {
   $p_s_util_matching_Regex$Match__starts__AI(this);
   $p_s_util_matching_Regex$Match__ends__AI(this);
   return this;
@@ -7541,7 +7541,7 @@ class $c_jl_Exception extends $c_jl_Throwable {
 }
 function $p_ju_Random__loop$1__I__I($thiz, n$1) {
   while (true) {
-    var bits = $thiz.nF(31);
+    var bits = $thiz.nG(31);
     var value = ((bits % $checkIntDivisor(n$1)) | 0);
     if ((((((bits - value) | 0) + ((n$1 - 1) | 0)) | 0) < 0)) {
     } else {
@@ -7550,18 +7550,18 @@ function $p_ju_Random__loop$1__I__I($thiz, n$1) {
   }
 }
 function $ct_ju_Random__J__($thiz, seed_in_$_lo, seed_in_$_hi) {
-  $thiz.qR(seed_in_$_lo, seed_in_$_hi);
+  $thiz.qT(seed_in_$_lo, seed_in_$_hi);
   return $thiz;
 }
 function $ct_ju_Random__($thiz) {
-  var $x_1 = $m_ju_Random$().q7();
+  var $x_1 = $m_ju_Random$().q8();
   $ct_ju_Random__J__($thiz, $x_1.l, $x_1.h);
   return $thiz;
 }
 /** @constructor */
 function $c_ju_Random() {
-  this.jz = 0;
   this.jA = 0;
+  this.jB = 0;
 }
 $p = $c_ju_Random.prototype = new $h_O();
 $p.constructor = $c_ju_Random;
@@ -7569,16 +7569,16 @@ $p.constructor = $c_ju_Random;
 function $h_ju_Random() {
 }
 $h_ju_Random.prototype = $p;
-$p.qR = (function(seed_in_$_lo, seed_in_$_hi) {
+$p.qT = (function(seed_in_$_lo, seed_in_$_hi) {
   var lo = ((-554899859) ^ seed_in_$_lo);
   var hi = (5 ^ seed_in_$_hi);
   var hi$1 = (65535 & hi);
-  this.jz = lo;
-  this.jA = hi$1;
+  this.jA = lo;
+  this.jB = hi$1;
 });
-$p.nF = (function(bits) {
-  var x_$_lo = this.jz;
-  var x_$_hi = this.jA;
+$p.nG = (function(bits) {
+  var x_$_lo = this.jA;
+  var x_$_hi = this.jB;
   var b0 = (65535 & x_$_lo);
   var b1 = ((x_$_lo >>> 16) | 0);
   var a1b0 = Math.imul(58989, b0);
@@ -7588,15 +7588,15 @@ $p.nF = (function(bits) {
   var hi$1 = ((hi + (((lo$1 >>> 0) < 720896) | 0)) | 0);
   var lo$2 = (((lo$1 >>> 16) | 0) | (hi$1 << 16));
   var hi$2 = ((hi$1 >>> 16) | 0);
-  this.jz = lo$2;
-  this.jA = hi$2;
+  this.jA = lo$2;
+  this.jB = hi$2;
   return ((hi$1 >>> ((-bits) | 0)) | 0);
 });
-$p.qs = (function(n) {
+$p.qt = (function(n) {
   if ((n <= 0)) {
     throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "n must be positive");
   } else {
-    return (((n & ((-n) | 0)) === n) ? (this.nF(31) >> Math.clz32(n)) : $p_ju_Random__loop$1__I__I(this, n));
+    return (((n & ((-n) | 0)) === n) ? (this.nG(31) >> Math.clz32(n)) : $p_ju_Random__loop$1__I__I(this, n));
   }
 });
 var $d_ju_Random = new $TypeData().i($c_ju_Random, "java.util.Random", ({
@@ -7615,12 +7615,12 @@ function $h_s_$less$colon$less() {
 $h_s_$less$colon$less.prototype = $p;
 /** @constructor */
 function $c_s_Predef$() {
-  this.op = null;
   this.oq = null;
+  this.or = null;
   $n_s_Predef$ = this;
   $m_sci_List$();
-  this.op = $m_sci_Map$();
-  this.oq = $m_sci_Set$();
+  this.oq = $m_sci_Map$();
+  this.or = $m_sci_Set$();
 }
 $p = $c_s_Predef$.prototype = new $h_s_LowPriorityImplicits();
 $p.constructor = $c_s_Predef$;
@@ -7628,7 +7628,7 @@ $p.constructor = $c_s_Predef$;
 function $h_s_Predef$() {
 }
 $h_s_Predef$.prototype = $p;
-$p.nP = (function(requirement) {
+$p.nQ = (function(requirement) {
   if ((!requirement)) {
     throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed");
   }
@@ -7717,13 +7717,13 @@ function $h_sc_ClassTagIterableFactory$AnyIterableDelegate() {
 }
 $h_sc_ClassTagIterableFactory$AnyIterableDelegate.prototype = $p;
 $p.P = (function(it) {
-  return this.g5.jU(it, $m_s_reflect_ManifestFactory$AnyManifest$());
+  return this.g5.jV(it, $m_s_reflect_ManifestFactory$AnyManifest$());
 });
 $p.V = (function() {
   return this.g5.ix($m_s_reflect_ManifestFactory$AnyManifest$());
 });
 $p.dz = (function(elems) {
-  return this.g5.jU(elems, $m_s_reflect_ManifestFactory$AnyManifest$());
+  return this.g5.jV(elems, $m_s_reflect_ManifestFactory$AnyManifest$());
 });
 function $ct_sc_IterableFactory$Delegate__sc_IterableFactory__($thiz, delegate) {
   $thiz.g6 = delegate;
@@ -7778,9 +7778,9 @@ function $f_sc_IterableOps__collect__s_PartialFunction__O($thiz, pf) {
 /** @constructor */
 function $c_sc_IterableOps$WithFilter(self, p) {
   this.j1 = null;
-  this.li = null;
+  this.lj = null;
   this.j1 = self;
-  this.li = p;
+  this.lj = p;
 }
 $p = $c_sc_IterableOps$WithFilter.prototype = new $h_sc_WithFilter();
 $p.constructor = $c_sc_IterableOps$WithFilter;
@@ -7788,11 +7788,11 @@ $p.constructor = $c_sc_IterableOps$WithFilter;
 function $h_sc_IterableOps$WithFilter() {
 }
 $h_sc_IterableOps$WithFilter.prototype = $p;
-$p.pA = (function() {
-  return new $c_sc_View$Filter(this.j1, this.li, false);
+$p.pB = (function() {
+  return new $c_sc_View$Filter(this.j1, this.lj, false);
 });
 $p.x = (function(f) {
-  return this.j1.a8().P($ct_sc_View$Map__sc_IterableOps__F1__(new $c_sc_View$Map(), this.pA(), f));
+  return this.j1.a8().P($ct_sc_View$Map__sc_IterableOps__F1__(new $c_sc_View$Map(), this.pB(), f));
 });
 var $d_sc_IterableOps$WithFilter = new $TypeData().i($c_sc_IterableOps$WithFilter, "scala.collection.IterableOps$WithFilter", ({
   e6: 1,
@@ -7811,7 +7811,7 @@ function $f_sc_Iterator__indexWhere__F1__I__I($thiz, p, from) {
   return (-1);
 }
 function $f_sc_Iterator__concat__F0__sc_Iterator($thiz, xs) {
-  return new $c_sc_Iterator$ConcatIterator($thiz).jK(xs);
+  return new $c_sc_Iterator$ConcatIterator($thiz).jL(xs);
 }
 function $f_sc_Iterator__sliceIterator__I__I__sc_Iterator($thiz, from, until) {
   var lo = ((from > 0) ? from : 0);
@@ -7892,14 +7892,14 @@ $p.constructor = $c_sc_View$;
 function $h_sc_View$() {
 }
 $h_sc_View$.prototype = $p;
-$p.ni = (function(it) {
-  return ($is_sc_View(it) ? it : ($is_sc_Iterable(it) ? new $c_sc_View$$anon$1(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c(((it$2) => (() => it$2.d()))(it))) : $ct_sc_SeqView$Id__sc_SeqOps__(new $c_sc_SeqView$Id(), $m_sci_LazyList$().jW(it))));
+$p.nj = (function(it) {
+  return ($is_sc_View(it) ? it : ($is_sc_Iterable(it) ? new $c_sc_View$$anon$1(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c(((it$2) => (() => it$2.d()))(it))) : $ct_sc_SeqView$Id__sc_SeqOps__(new $c_sc_SeqView$Id(), $m_sci_LazyList$().jX(it))));
 });
 $p.V = (function() {
-  return new $c_scm_Builder$$anon$1(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((it$2) => this.ni(it$2))), ($m_scm_ArrayBuffer$(), new $c_scm_ArrayBuffer$$anon$1()));
+  return new $c_scm_Builder$$anon$1(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((it$2) => this.nj(it$2))), ($m_scm_ArrayBuffer$(), new $c_scm_ArrayBuffer$$anon$1()));
 });
 $p.P = (function(source) {
-  return this.ni(source);
+  return this.nj(source);
 });
 var $d_sc_View$ = new $TypeData().i($c_sc_View$, "scala.collection.View$", ({
   en: 1,
@@ -7946,7 +7946,7 @@ $p.d8 = (function(index) {
 $p.cH = (function(index) {
   return this.ax.a[((1 + (index << 1)) | 0)];
 });
-$p.nq = (function(index) {
+$p.nr = (function(index) {
   return new $c_T2(this.ax.a[(index << 1)], this.ax.a[((1 + (index << 1)) | 0)]);
 });
 $p.bT = (function(index) {
@@ -7955,7 +7955,7 @@ $p.bT = (function(index) {
 $p.cG = (function(index) {
   return this.ax.a[((((this.ax.a.length - 1) | 0) - index) | 0)];
 });
-$p.jI = (function(key, originalHash, keyHash, shift) {
+$p.jJ = (function(key, originalHash, keyHash, shift) {
   var mask = $m_sci_Node$().c6(keyHash, shift);
   var bitpos = $m_sci_Node$().bs(mask);
   if (((this.U & bitpos) !== 0)) {
@@ -7966,7 +7966,7 @@ $p.jI = (function(key, originalHash, keyHash, shift) {
       throw $ct_ju_NoSuchElementException__T__(new $c_ju_NoSuchElementException(), ("key not found: " + key));
     }
   } else if (((this.a1 & bitpos) !== 0)) {
-    return this.cG($m_sci_Node$().bl(this.a1, mask, bitpos)).jI(key, originalHash, keyHash, ((5 + shift) | 0));
+    return this.cG($m_sci_Node$().bl(this.a1, mask, bitpos)).jJ(key, originalHash, keyHash, ((5 + shift) | 0));
   } else {
     throw $ct_ju_NoSuchElementException__T__(new $c_ju_NoSuchElementException(), ("key not found: " + key));
   }
@@ -7981,27 +7981,27 @@ $p.io = (function(key, originalHash, keyHash, shift) {
     return (((this.a1 & bitpos) !== 0) ? this.cG($m_sci_Node$().bl(this.a1, mask, bitpos)).io(key, originalHash, keyHash, ((5 + shift) | 0)) : $m_s_None$());
   }
 });
-$p.jY = (function(key, originalHash, keyHash, shift, f) {
+$p.jZ = (function(key, originalHash, keyHash, shift, f) {
   var mask = $m_sci_Node$().c6(keyHash, shift);
   var bitpos = $m_sci_Node$().bs(mask);
   if (((this.U & bitpos) !== 0)) {
     var index = $m_sci_Node$().bl(this.U, mask, bitpos);
     return ($m_sr_BoxesRunTime$().i(key, this.d8(index)) ? this.cH(index) : f.an());
   } else {
-    return (((this.a1 & bitpos) !== 0) ? this.cG($m_sci_Node$().bl(this.a1, mask, bitpos)).jY(key, originalHash, keyHash, ((5 + shift) | 0), f) : f.an());
+    return (((this.a1 & bitpos) !== 0) ? this.cG($m_sci_Node$().bl(this.a1, mask, bitpos)).jZ(key, originalHash, keyHash, ((5 + shift) | 0), f) : f.an());
   }
 });
-$p.jL = (function(key, originalHash, keyHash, shift) {
+$p.jM = (function(key, originalHash, keyHash, shift) {
   var mask = $m_sci_Node$().c6(keyHash, shift);
   var bitpos = $m_sci_Node$().bs(mask);
   if (((this.U & bitpos) !== 0)) {
     var index = $m_sci_Node$().bl(this.U, mask, bitpos);
     return ((this.bL.a[index] === originalHash) && $m_sr_BoxesRunTime$().i(key, this.d8(index)));
   } else {
-    return (((this.a1 & bitpos) !== 0) && this.cG($m_sci_Node$().bl(this.a1, mask, bitpos)).jL(key, originalHash, keyHash, ((5 + shift) | 0)));
+    return (((this.a1 & bitpos) !== 0) && this.cG($m_sci_Node$().bl(this.a1, mask, bitpos)).jM(key, originalHash, keyHash, ((5 + shift) | 0)));
   }
 });
-$p.oc = (function(key, value, originalHash, keyHash, shift, replaceValue) {
+$p.od = (function(key, value, originalHash, keyHash, shift, replaceValue) {
   var mask = $m_sci_Node$().c6(keyHash, shift);
   var bitpos = $m_sci_Node$().bs(mask);
   if (((this.U & bitpos) !== 0)) {
@@ -8011,25 +8011,25 @@ $p.oc = (function(key, value, originalHash, keyHash, shift, replaceValue) {
     if (((key0UnimprovedHash === originalHash) && $m_sr_BoxesRunTime$().i(key0, key))) {
       if (replaceValue) {
         var value0 = this.cH(index);
-        return ((Object.is(key0, key) && Object.is(value0, value)) ? this : this.pp(bitpos, key, value));
+        return ((Object.is(key0, key) && Object.is(value0, value)) ? this : this.pq(bitpos, key, value));
       } else {
         return this;
       }
     } else {
       var value0$2 = this.cH(index);
       var key0Hash = $m_sc_Hashing$().be(key0UnimprovedHash);
-      return this.pl(bitpos, key0Hash, this.kb(key0, value0$2, key0UnimprovedHash, key0Hash, key, value, originalHash, keyHash, ((5 + shift) | 0)));
+      return this.pm(bitpos, key0Hash, this.kc(key0, value0$2, key0UnimprovedHash, key0Hash, key, value, originalHash, keyHash, ((5 + shift) | 0)));
     }
   } else if (((this.a1 & bitpos) !== 0)) {
     var index$2 = $m_sci_Node$().bl(this.a1, mask, bitpos);
     var subNode = this.cG(index$2);
-    var subNodeNew$2 = subNode.od(key, value, originalHash, keyHash, ((5 + shift) | 0), replaceValue);
-    return ((subNodeNew$2 === subNode) ? this : this.pn(bitpos, subNode, subNodeNew$2));
+    var subNodeNew$2 = subNode.oe(key, value, originalHash, keyHash, ((5 + shift) | 0), replaceValue);
+    return ((subNodeNew$2 === subNode) ? this : this.po(bitpos, subNode, subNodeNew$2));
   } else {
-    return this.pj(bitpos, key, originalHash, keyHash, value);
+    return this.pk(bitpos, key, originalHash, keyHash, value);
   }
 });
-$p.kb = (function(key0, value0, originalHash0, keyHash0, key1, value1, originalHash1, keyHash1, shift) {
+$p.kc = (function(key0, value0, originalHash0, keyHash0, key1, value1, originalHash1, keyHash1, shift) {
   if ((shift >= 32)) {
     return new $c_sci_HashCollisionMapNode(originalHash0, keyHash0, $m_sci_Vector$().eI(new $c_sjsr_WrappedVarArgs([new $c_T2(key0, value0), new $c_T2(key1, value1)])));
   } else {
@@ -8061,7 +8061,7 @@ $p.kb = (function(key0, value0, originalHash0, keyHash0, key1, value1, originalH
       }
     } else {
       var nodeMap = $m_sci_Node$().bs(mask0);
-      var node = this.kb(key0, value0, originalHash0, keyHash0, key1, value1, originalHash1, keyHash1, ((5 + shift) | 0));
+      var node = this.kc(key0, value0, originalHash0, keyHash0, key1, value1, originalHash1, keyHash1, ((5 + shift) | 0));
       var xs$2 = new $c_sjsr_WrappedVarArgs([node]);
       var array$6 = new $ac_O(xs$2.j());
       var iterator$2 = $ct_sc_IndexedSeqView$IndexedSeqViewIterator__sc_IndexedSeqView__(new $c_sc_IndexedSeqView$IndexedSeqViewIterator(), new $c_sc_IndexedSeqView$Id(xs$2));
@@ -8092,7 +8092,7 @@ $p.cC = (function(bitpos) {
 $p.eO = (function(bitpos) {
   return $m_jl_Integer$().bk((this.a1 & ((bitpos - 1) | 0)));
 });
-$p.pp = (function(bitpos, newKey, newValue) {
+$p.pq = (function(bitpos, newKey, newValue) {
   var dataIx = this.cC(bitpos);
   var idx = (dataIx << 1);
   var src = this.ax;
@@ -8102,7 +8102,7 @@ $p.pp = (function(bitpos, newKey, newValue) {
   dst.a[((1 + idx) | 0)] = newValue;
   return new $c_sci_BitmapIndexedMapNode(this.U, this.a1, dst, this.bL, this.b6, this.bw);
 });
-$p.pn = (function(bitpos, oldNode, newNode) {
+$p.po = (function(bitpos, oldNode, newNode) {
   var idx = ((((this.ax.a.length - 1) | 0) - this.eO(bitpos)) | 0);
   var src = this.ax;
   var dst = new $ac_O(src.a.length);
@@ -8111,7 +8111,7 @@ $p.pn = (function(bitpos, oldNode, newNode) {
   dst.a[idx] = newNode;
   return new $c_sci_BitmapIndexedMapNode(this.U, this.a1, dst, this.bL, ((((this.b6 - oldNode.I()) | 0) + newNode.I()) | 0), ((((this.bw - oldNode.bq()) | 0) + newNode.bq()) | 0));
 });
-$p.pj = (function(bitpos, key, originalHash, keyHash, value) {
+$p.pk = (function(bitpos, key, originalHash, keyHash, value) {
   var dataIx = this.cC(bitpos);
   var idx = (dataIx << 1);
   var src = this.ax;
@@ -8122,10 +8122,10 @@ $p.pj = (function(bitpos, key, originalHash, keyHash, value) {
   var destPos = ((2 + idx) | 0);
   var length = ((src.a.length - idx) | 0);
   src.q(idx, dst, destPos, length);
-  var dstHashes = this.nv(this.bL, dataIx, originalHash);
+  var dstHashes = this.nw(this.bL, dataIx, originalHash);
   return new $c_sci_BitmapIndexedMapNode((this.U | bitpos), this.a1, dst, dstHashes, ((1 + this.b6) | 0), ((this.bw + keyHash) | 0));
 });
-$p.qk = (function(bitpos, keyHash, node) {
+$p.ql = (function(bitpos, keyHash, node) {
   var dataIx = this.cC(bitpos);
   var idxOld = (dataIx << 1);
   var idxNew = ((((this.ax.a.length - 2) | 0) - this.eO(bitpos)) | 0);
@@ -8149,7 +8149,7 @@ $p.qk = (function(bitpos, keyHash, node) {
   this.bw = ((((this.bw - keyHash) | 0) + node.bq()) | 0);
   return this;
 });
-$p.pl = (function(bitpos, keyHash, node) {
+$p.pm = (function(bitpos, keyHash, node) {
   var dataIx = this.cC(bitpos);
   var idxOld = (dataIx << 1);
   var idxNew = ((((this.ax.a.length - 2) | 0) - this.eO(bitpos)) | 0);
@@ -8181,17 +8181,17 @@ $p.cF = (function(f) {
     j = ((1 + j) | 0);
   }
 });
-$p.jT = (function(f) {
+$p.jU = (function(f) {
   var i = 0;
   var iN = $m_jl_Integer$().bk(this.U);
   while ((i < iN)) {
-    f.mV(this.d8(i), this.cH(i), this.bT(i));
+    f.mW(this.d8(i), this.cH(i), this.bT(i));
     i = ((1 + i) | 0);
   }
   var jN = $m_jl_Integer$().bk(this.a1);
   var j = 0;
   while ((j < jN)) {
-    this.cG(j).jT(f);
+    this.cG(j).jU(f);
     j = ((1 + j) | 0);
   }
 });
@@ -8228,13 +8228,13 @@ $p.u = (function() {
   var i = $systemIdentityHashCode(this);
   return (($objectClassName(this) + "@") + (i >>> 0.0).toString(16));
 });
-$p.mZ = (function() {
+$p.n0 = (function() {
   var this$1 = this.ax;
   var contentClone = this$1.h();
   var contentLength = contentClone.a.length;
   var i$1 = ($m_jl_Integer$().bk(this.U) << 1);
   while ((i$1 < contentLength)) {
-    contentClone.a[i$1] = contentClone.a[i$1].n1();
+    contentClone.a[i$1] = contentClone.a[i$1].n2();
     i$1 = ((1 + i$1) | 0);
   }
   return new $c_sci_BitmapIndexedMapNode(this.U, this.a1, contentClone, this.bL.h(), this.b6, this.bw);
@@ -8242,11 +8242,11 @@ $p.mZ = (function() {
 $p.hg = (function(index) {
   return this.cG(index);
 });
-$p.od = (function(key, value, originalHash, hash, shift, replaceValue) {
-  return this.oc(key, value, originalHash, hash, shift, replaceValue);
+$p.oe = (function(key, value, originalHash, hash, shift, replaceValue) {
+  return this.od(key, value, originalHash, hash, shift, replaceValue);
 });
-$p.n1 = (function() {
-  return this.mZ();
+$p.n2 = (function() {
+  return this.n0();
 });
 function $isArrayOf_sci_BitmapIndexedMapNode(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.D === depth)) && obj.$classData.B.n.bH)));
@@ -8304,7 +8304,7 @@ $p.hb = (function(element, originalHash, elementHash, shift) {
   }
   return false;
 });
-$p.oa = (function(element, originalHash, elementHash, shift) {
+$p.ob = (function(element, originalHash, elementHash, shift) {
   var mask = $m_sci_Node$().c6(elementHash, shift);
   var bitpos = $m_sci_Node$().bs(mask);
   if (((this.R & bitpos) !== 0)) {
@@ -8318,23 +8318,23 @@ $p.oa = (function(element, originalHash, elementHash, shift) {
       if (((originalHash === element0UnimprovedHash) && $m_sr_BoxesRunTime$().i(element0, element))) {
         return this;
       } else {
-        return this.pm(bitpos, element0Hash, this.ka(element0, element0UnimprovedHash, element0Hash, element, originalHash, elementHash, ((5 + shift) | 0)));
+        return this.pn(bitpos, element0Hash, this.kb(element0, element0UnimprovedHash, element0Hash, element, originalHash, elementHash, ((5 + shift) | 0)));
       }
     }
   }
   if (((this.ad & bitpos) !== 0)) {
     var index$2 = $m_sci_Node$().bl(this.ad, mask, bitpos);
     var subNode = this.d9(index$2);
-    var subNodeNew$2 = subNode.ob(element, originalHash, elementHash, ((5 + shift) | 0));
+    var subNodeNew$2 = subNode.oc(element, originalHash, elementHash, ((5 + shift) | 0));
     if ((subNode === subNodeNew$2)) {
       return this;
     } else {
-      return this.po(bitpos, subNode, subNodeNew$2);
+      return this.pp(bitpos, subNode, subNodeNew$2);
     }
   }
-  return this.pk(bitpos, element, originalHash, elementHash);
+  return this.pl(bitpos, element, originalHash, elementHash);
 });
-$p.ka = (function(key0, originalKeyHash0, keyHash0, key1, originalKeyHash1, keyHash1, shift) {
+$p.kb = (function(key0, originalKeyHash0, keyHash0, key1, originalKeyHash1, keyHash1, shift) {
   if ((shift >= 32)) {
     return new $c_sci_HashCollisionSetNode(originalKeyHash0, keyHash0, $m_sci_Vector$().eI(new $c_sjsr_WrappedVarArgs([key0, key1])));
   } else {
@@ -8366,7 +8366,7 @@ $p.ka = (function(key0, originalKeyHash0, keyHash0, key1, originalKeyHash1, keyH
       }
     } else {
       var nodeMap = $m_sci_Node$().bs(mask0);
-      var node = this.ka(key0, originalKeyHash0, keyHash0, key1, originalKeyHash1, keyHash1, ((5 + shift) | 0));
+      var node = this.kb(key0, originalKeyHash0, keyHash0, key1, originalKeyHash1, keyHash1, ((5 + shift) | 0));
       var xs$2 = new $c_sjsr_WrappedVarArgs([node]);
       var array$6 = new $ac_O(xs$2.j());
       var iterator$2 = $ct_sc_IndexedSeqView$IndexedSeqViewIterator__sc_IndexedSeqView__(new $c_sc_IndexedSeqView$IndexedSeqViewIterator(), new $c_sc_IndexedSeqView$Id(xs$2));
@@ -8397,7 +8397,7 @@ $p.cC = (function(bitpos) {
 $p.eO = (function(bitpos) {
   return $m_jl_Integer$().bk((this.ad & ((bitpos - 1) | 0)));
 });
-$p.po = (function(bitpos, oldNode, newNode) {
+$p.pp = (function(bitpos, oldNode, newNode) {
   var idx = ((((this.aX.a.length - 1) | 0) - this.eO(bitpos)) | 0);
   var src = this.aX;
   var dst = new $ac_O(src.a.length);
@@ -8406,7 +8406,7 @@ $p.po = (function(bitpos, oldNode, newNode) {
   dst.a[idx] = newNode;
   return new $c_sci_BitmapIndexedSetNode(this.R, this.ad, dst, this.bX, ((((this.b7 - oldNode.I()) | 0) + newNode.I()) | 0), ((((this.bM - oldNode.bq()) | 0) + newNode.bq()) | 0));
 });
-$p.pk = (function(bitpos, key, originalHash, elementHash) {
+$p.pl = (function(bitpos, key, originalHash, elementHash) {
   var dataIx = this.cC(bitpos);
   var src = this.aX;
   var dst = new $ac_O(((1 + src.a.length) | 0));
@@ -8415,10 +8415,10 @@ $p.pk = (function(bitpos, key, originalHash, elementHash) {
   var destPos = ((1 + dataIx) | 0);
   var length = ((src.a.length - dataIx) | 0);
   src.q(dataIx, dst, destPos, length);
-  var dstHashes = this.nv(this.bX, dataIx, originalHash);
+  var dstHashes = this.nw(this.bX, dataIx, originalHash);
   return new $c_sci_BitmapIndexedSetNode((this.R | bitpos), this.ad, dst, dstHashes, ((1 + this.b7) | 0), ((this.bM + elementHash) | 0));
 });
-$p.pm = (function(bitpos, elementHash, node) {
+$p.pn = (function(bitpos, elementHash, node) {
   var dataIx = this.cC(bitpos);
   var idxNew = ((((this.aX.a.length - 1) | 0) - this.eO(bitpos)) | 0);
   var src = this.aX;
@@ -8435,7 +8435,7 @@ $p.pm = (function(bitpos, elementHash, node) {
   var dstHashes = this.iz(this.bX, dataIx);
   return new $c_sci_BitmapIndexedSetNode((this.R ^ bitpos), (this.ad | bitpos), dst, dstHashes, ((((this.b7 - 1) | 0) + node.I()) | 0), ((((this.bM - elementHash) | 0) + node.bq()) | 0));
 });
-$p.ql = (function(bitpos, keyHash, node) {
+$p.qm = (function(bitpos, keyHash, node) {
   var dataIx = this.cC(bitpos);
   var idxNew = ((((this.aX.a.length - 1) | 0) - this.eO(bitpos)) | 0);
   var src = this.aX;
@@ -8451,7 +8451,7 @@ $p.ql = (function(bitpos, keyHash, node) {
   this.bM = ((((this.bM - keyHash) | 0) + node.bq()) | 0);
   return this;
 });
-$p.km = (function(that, shift) {
+$p.kn = (function(that, shift) {
   if ((this === that)) {
     return true;
   } else {
@@ -8484,7 +8484,7 @@ $p.km = (function(that, shift) {
         } else if (((that.R & bitpos) === 0)) {
           var subNode0 = this.d9($m_sci_Node$().eK(this.ad, bitpos));
           var subNode1 = that.d9($m_sci_Node$().eK(that.ad, bitpos));
-          isValidSubset = subNode0.km(subNode1, ((5 + shift) | 0));
+          isValidSubset = subNode0.kn(subNode1, ((5 + shift) | 0));
         } else {
           isValidSubset = false;
         }
@@ -8527,20 +8527,20 @@ $p.t = (function() {
   throw new $c_jl_UnsupportedOperationException("Trie nodes do not support hashing.");
 });
 $p.u = (function() {
-  return $m_sc_StringOps$().pJ("BitmapIndexedSetNode(size=%s, dataMap=%x, nodeMap=%x)", $m_sr_ScalaRunTime$().pR(new $ac_O([this.b7, this.R, this.ad])));
+  return $m_sc_StringOps$().pK("BitmapIndexedSetNode(size=%s, dataMap=%x, nodeMap=%x)", $m_sr_ScalaRunTime$().pS(new $ac_O([this.b7, this.R, this.ad])));
 });
-$p.n0 = (function() {
+$p.n1 = (function() {
   var this$1 = this.aX;
   var contentClone = this$1.h();
   var contentLength = contentClone.a.length;
   var i$1 = $m_jl_Integer$().bk(this.R);
   while ((i$1 < contentLength)) {
-    contentClone.a[i$1] = contentClone.a[i$1].n2();
+    contentClone.a[i$1] = contentClone.a[i$1].n3();
     i$1 = ((1 + i$1) | 0);
   }
   return new $c_sci_BitmapIndexedSetNode(this.R, this.ad, contentClone, this.bX.h(), this.b7, this.bM);
 });
-$p.jS = (function(f) {
+$p.jT = (function(f) {
   var iN = $m_jl_Integer$().bk(this.R);
   var i$1 = 0;
   while ((i$1 < iN)) {
@@ -8550,18 +8550,18 @@ $p.jS = (function(f) {
   var jN = $m_jl_Integer$().bk(this.ad);
   var j = 0;
   while ((j < jN)) {
-    this.d9(j).jS(f);
+    this.d9(j).jT(f);
     j = ((1 + j) | 0);
   }
 });
 $p.hg = (function(index) {
   return this.d9(index);
 });
-$p.ob = (function(element, originalHash, hash, shift) {
-  return this.oa(element, originalHash, hash, shift);
+$p.oc = (function(element, originalHash, hash, shift) {
+  return this.ob(element, originalHash, hash, shift);
 });
-$p.n2 = (function() {
-  return this.n0();
+$p.n3 = (function() {
+  return this.n1();
 });
 function $isArrayOf_sci_BitmapIndexedSetNode(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.D === depth)) && obj.$classData.B.n.bI)));
@@ -8579,7 +8579,7 @@ function $c_sci_HashCollisionMapNode(originalHash, hash, content) {
   this.hR = originalHash;
   this.dX = hash;
   this.ae = content;
-  $m_s_Predef$().nP((this.ae.j() >= 2));
+  $m_s_Predef$().nQ((this.ae.j() >= 2));
 }
 $p = $c_sci_HashCollisionMapNode.prototype = new $h_sci_MapNode();
 $p.constructor = $c_sci_HashCollisionMapNode;
@@ -8601,7 +8601,7 @@ $p.fI = (function(key) {
 $p.I = (function() {
   return this.ae.j();
 });
-$p.jI = (function(key, originalHash, hash, shift) {
+$p.jJ = (function(key, originalHash, hash, shift) {
   var this$1 = this.io(key, originalHash, hash, shift);
   return (this$1.m() ? $m_sc_Iterator$().B.c() : this$1.cs());
 });
@@ -8613,7 +8613,7 @@ $p.io = (function(key, originalHash, hash, shift) {
     return $m_s_None$();
   }
 });
-$p.jY = (function(key, originalHash, hash, shift, f) {
+$p.jZ = (function(key, originalHash, hash, shift, f) {
   if ((this.dX === hash)) {
     var x36 = this.fI(key);
     if ((x36 === (-1))) {
@@ -8624,10 +8624,10 @@ $p.jY = (function(key, originalHash, hash, shift, f) {
     return f.an();
   }
 });
-$p.jL = (function(key, originalHash, hash, shift) {
+$p.jM = (function(key, originalHash, hash, shift) {
   return ((this.dX === hash) && (this.fI(key) >= 0));
 });
-$p.od = (function(key, value, originalHash, hash, shift, replaceValue) {
+$p.oe = (function(key, value, originalHash, hash, shift, replaceValue) {
   var index = this.fI(key);
   return ((index >= 0) ? (replaceValue ? (Object.is(this.ae.p(index).y, value) ? this : new $c_sci_HashCollisionMapNode(originalHash, hash, this.ae.dG(index, new $c_T2(key, value)))) : this) : new $c_sci_HashCollisionMapNode(originalHash, hash, this.ae.d1(new $c_T2(key, value))));
 });
@@ -8652,7 +8652,7 @@ $p.d8 = (function(index) {
 $p.cH = (function(index) {
   return this.ae.p(index).y;
 });
-$p.nq = (function(index) {
+$p.nr = (function(index) {
   return this.ae.p(index);
 });
 $p.bT = (function(index) {
@@ -8665,11 +8665,11 @@ $p.cF = (function(f) {
     return f.cp(k, v);
   })));
 });
-$p.jT = (function(f) {
+$p.jU = (function(f) {
   var iter = this.ae.d();
   while (iter.e()) {
     var next = iter.c();
-    f.mV(next.H, next.y, this.hR);
+    f.mW(next.H, next.y, this.hR);
   }
 });
 $p.r = (function(that) {
@@ -8709,7 +8709,7 @@ $p.bq = (function() {
 $p.hg = (function(index) {
   return this.cG(index);
 });
-$p.n1 = (function() {
+$p.n2 = (function() {
   return new $c_sci_HashCollisionMapNode(this.hR, this.dX, this.ae);
 });
 function $isArrayOf_sci_HashCollisionMapNode(obj, depth) {
@@ -8728,7 +8728,7 @@ function $c_sci_HashCollisionSetNode(originalHash, hash, content) {
   this.hS = originalHash;
   this.f6 = hash;
   this.ay = content;
-  $m_s_Predef$().nP((this.ay.j() >= 2));
+  $m_s_Predef$().nQ((this.ay.j() >= 2));
 }
 $p = $c_sci_HashCollisionSetNode.prototype = new $h_sci_SetNode();
 $p.constructor = $c_sci_HashCollisionSetNode;
@@ -8739,7 +8739,7 @@ $h_sci_HashCollisionSetNode.prototype = $p;
 $p.hb = (function(element, originalHash, hash, shift) {
   return ((this.f6 === hash) && $f_sc_SeqOps__contains__O__Z(this.ay, element));
 });
-$p.ob = (function(element, originalHash, hash, shift) {
+$p.oc = (function(element, originalHash, hash, shift) {
   return (this.hb(element, originalHash, hash, shift) ? this : new $c_sci_HashCollisionSetNode(originalHash, hash, this.ay.d1(element)));
 });
 $p.hh = (function() {
@@ -8769,7 +8769,7 @@ $p.I = (function() {
 $p.bq = (function() {
   return Math.imul(this.ay.j(), this.f6);
 });
-$p.km = (function(that, shift) {
+$p.kn = (function(that, shift) {
   if ((this === that)) {
     return true;
   } else if ((that instanceof $c_sci_HashCollisionSetNode)) {
@@ -8812,7 +8812,7 @@ $p.r = (function(that) {
 $p.t = (function() {
   throw new $c_jl_UnsupportedOperationException("Trie nodes do not support hashing.");
 });
-$p.jS = (function(f) {
+$p.jT = (function(f) {
   var iter = this.ay.d();
   while (iter.e()) {
     var next = iter.c();
@@ -8822,7 +8822,7 @@ $p.jS = (function(f) {
 $p.hg = (function(index) {
   return this.d9(index);
 });
-$p.n2 = (function() {
+$p.n3 = (function() {
   return new $c_sci_HashCollisionSetNode(this.hS, this.f6, this.ay);
 });
 function $isArrayOf_sci_HashCollisionSetNode(obj, depth) {
@@ -8837,7 +8837,7 @@ var $d_sci_HashCollisionSetNode = new $TypeData().i($c_sci_HashCollisionSetNode,
 function $c_sci_HashMap$() {
   this.hT = null;
   $n_sci_HashMap$ = this;
-  this.hT = new $c_sci_HashMap($m_sci_MapNode$().lK);
+  this.hT = new $c_sci_HashMap($m_sci_MapNode$().lL);
 }
 $p = $c_sci_HashMap$.prototype = new $h_O();
 $p.constructor = $c_sci_HashMap$;
@@ -8845,14 +8845,14 @@ $p.constructor = $c_sci_HashMap$;
 function $h_sci_HashMap$() {
 }
 $h_sci_HashMap$.prototype = $p;
-$p.pL = (function(source) {
-  return ((source instanceof $c_sci_HashMap) ? source : new $c_sci_HashMapBuilder().jB(source).kg());
+$p.pM = (function(source) {
+  return ((source instanceof $c_sci_HashMap) ? source : new $c_sci_HashMapBuilder().jC(source).kh());
 });
 $p.hd = (function() {
   return this.hT;
 });
 $p.P = (function(it) {
-  return this.pL(it);
+  return this.pM(it);
 });
 $p.V = (function() {
   return new $c_sci_HashMapBuilder();
@@ -8873,7 +8873,7 @@ function $m_sci_HashMap$() {
 function $c_sci_HashSet$() {
   this.hU = null;
   $n_sci_HashSet$ = this;
-  this.hU = new $c_sci_HashSet($m_sci_SetNode$().lP);
+  this.hU = new $c_sci_HashSet($m_sci_SetNode$().lQ);
 }
 $p = $c_sci_HashSet$.prototype = new $h_O();
 $p.constructor = $c_sci_HashSet$;
@@ -8881,11 +8881,11 @@ $p.constructor = $c_sci_HashSet$;
 function $h_sci_HashSet$() {
 }
 $h_sci_HashSet$.prototype = $p;
-$p.pM = (function(source) {
-  return ((source instanceof $c_sci_HashSet) ? source : ((source.o() === 0) ? this.hU : new $c_sci_HashSetBuilder().jC(source).kh()));
+$p.pN = (function(source) {
+  return ((source instanceof $c_sci_HashSet) ? source : ((source.o() === 0) ? this.hU : new $c_sci_HashSetBuilder().jD(source).ki()));
 });
 $p.P = (function(source) {
-  return this.pM(source);
+  return this.pN(source);
 });
 $p.V = (function() {
   return new $c_sci_HashSetBuilder();
@@ -8904,8 +8904,8 @@ function $m_sci_HashSet$() {
 }
 /** @constructor */
 function $c_sci_LazyList$WithFilter(lazyList, p) {
-  this.lI = null;
-  this.lI = lazyList.nc(p);
+  this.lJ = null;
+  this.lJ = lazyList.nd(p);
 }
 $p = $c_sci_LazyList$WithFilter.prototype = new $h_sc_WithFilter();
 $p.constructor = $c_sci_LazyList$WithFilter;
@@ -8914,7 +8914,7 @@ function $h_sci_LazyList$WithFilter() {
 }
 $h_sci_LazyList$WithFilter.prototype = $p;
 $p.iv = (function(f) {
-  return this.lI.iv(f);
+  return this.lJ.iv(f);
 });
 $p.x = (function(f) {
   return this.iv(f);
@@ -8975,7 +8975,7 @@ $p.d7 = (function(it) {
   if (false) {
     return it;
   }
-  return new $c_sci_MapBuilderImpl().mJ(it).nQ();
+  return new $c_sci_MapBuilderImpl().mK(it).nR();
 });
 $p.V = (function() {
   return new $c_sci_MapBuilderImpl();
@@ -9007,14 +9007,14 @@ $p.constructor = $c_sci_Set$;
 function $h_sci_Set$() {
 }
 $h_sci_Set$.prototype = $p;
-$p.nk = (function(it) {
-  return ((it.o() === 0) ? $m_sci_Set$EmptySet$() : ((it instanceof $c_sci_HashSet) ? it : (false ? it : ((it instanceof $c_sci_Set$Set1) ? it : ((it instanceof $c_sci_Set$Set2) ? it : ((it instanceof $c_sci_Set$Set3) ? it : ((it instanceof $c_sci_Set$Set4) ? it : (false ? it : (false ? it : new $c_sci_SetBuilderImpl().mK(it).nR())))))))));
+$p.nl = (function(it) {
+  return ((it.o() === 0) ? $m_sci_Set$EmptySet$() : ((it instanceof $c_sci_HashSet) ? it : (false ? it : ((it instanceof $c_sci_Set$Set1) ? it : ((it instanceof $c_sci_Set$Set2) ? it : ((it instanceof $c_sci_Set$Set3) ? it : ((it instanceof $c_sci_Set$Set4) ? it : (false ? it : (false ? it : new $c_sci_SetBuilderImpl().mL(it).nS())))))))));
 });
 $p.V = (function() {
   return new $c_sci_SetBuilderImpl();
 });
 $p.P = (function(source) {
-  return this.nk(source);
+  return this.nl(source);
 });
 var $d_sci_Set$ = new $TypeData().i($c_sci_Set$, "scala.collection.immutable.Set$", ({
   fd: 1,
@@ -9045,9 +9045,9 @@ $p.constructor = $c_scm_HashMap$;
 function $h_scm_HashMap$() {
 }
 $h_scm_HashMap$.prototype = $p;
-$p.pO = (function(it) {
+$p.pP = (function(it) {
   var k = it.o();
-  return $ct_scm_HashMap__I__D__(new $c_scm_HashMap(), ((k > 0) ? $doubleToInt((((1 + k) | 0) / 0.75)) : 16), 0.75).mN(it);
+  return $ct_scm_HashMap__I__D__(new $c_scm_HashMap(), ((k > 0) ? $doubleToInt((((1 + k) | 0) / 0.75)) : 16), 0.75).mO(it);
 });
 $p.V = (function() {
   return new $c_scm_HashMap$$anon$6(16, 0.75);
@@ -9056,7 +9056,7 @@ $p.hd = (function() {
   return $ct_scm_HashMap__(new $c_scm_HashMap());
 });
 $p.P = (function(it) {
-  return this.pO(it);
+  return this.pP(it);
 });
 var $d_scm_HashMap$ = new $TypeData().i($c_scm_HashMap$, "scala.collection.mutable.HashMap$", ({
   fO: 1,
@@ -9079,15 +9079,15 @@ $p.constructor = $c_scm_HashSet$;
 function $h_scm_HashSet$() {
 }
 $h_scm_HashSet$.prototype = $p;
-$p.pP = (function(it) {
+$p.pQ = (function(it) {
   var k = it.o();
-  return $ct_scm_HashSet__I__D__(new $c_scm_HashSet(), ((k > 0) ? $doubleToInt((((1 + k) | 0) / 0.75)) : 16), 0.75).mO(it);
+  return $ct_scm_HashSet__I__D__(new $c_scm_HashSet(), ((k > 0) ? $doubleToInt((((1 + k) | 0) / 0.75)) : 16), 0.75).mP(it);
 });
 $p.V = (function() {
   return new $c_scm_HashSet$$anon$4(16, 0.75);
 });
 $p.P = (function(source) {
-  return this.pP(source);
+  return this.pQ(source);
 });
 var $d_scm_HashSet$ = new $TypeData().i($c_scm_HashSet$, "scala.collection.mutable.HashSet$", ({
   fU: 1,
@@ -9106,8 +9106,8 @@ function $isArrayOf_s_math_ScalaNumber(obj, depth) {
 }
 /** @constructor */
 function $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c(f) {
-  this.m5 = null;
-  this.m5 = f;
+  this.m6 = null;
+  this.m6 = f;
 }
 $p = $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c.prototype = new $h_sr_AbstractFunction0();
 $p.constructor = $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c;
@@ -9116,7 +9116,7 @@ function $h_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad17
 }
 $h_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c.prototype = $p;
 $p.an = (function() {
-  return (0, this.m5)();
+  return (0, this.m6)();
 });
 var $d_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c = new $TypeData().i($c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c, "scala.runtime.AbstractFunction0.$$Lambda$07eded5776954a9c145e92c329afd52873ad179c", ({
   gJ: 1,
@@ -9125,8 +9125,8 @@ var $d_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c = 
 }));
 /** @constructor */
 function $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(f) {
-  this.m6 = null;
-  this.m6 = f;
+  this.m7 = null;
+  this.m7 = f;
 }
 $p = $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919.prototype = new $h_sr_AbstractFunction1();
 $p.constructor = $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919;
@@ -9135,7 +9135,7 @@ function $h_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa9
 }
 $h_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919.prototype = $p;
 $p.f = (function(x0) {
-  return (0, this.m6)(x0);
+  return (0, this.m7)(x0);
 });
 var $d_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919 = new $TypeData().i($c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919, "scala.runtime.AbstractFunction1.$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919", ({
   gL: 1,
@@ -9144,8 +9144,8 @@ var $d_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919 = 
 }));
 /** @constructor */
 function $c_sr_AbstractFunction2_$$Lambda$b4228bd32034ae3b2f0c5fc896319aa4b79b55f8(f) {
-  this.m7 = null;
-  this.m7 = f;
+  this.m8 = null;
+  this.m8 = f;
 }
 $p = $c_sr_AbstractFunction2_$$Lambda$b4228bd32034ae3b2f0c5fc896319aa4b79b55f8.prototype = new $h_sr_AbstractFunction2();
 $p.constructor = $c_sr_AbstractFunction2_$$Lambda$b4228bd32034ae3b2f0c5fc896319aa4b79b55f8;
@@ -9154,7 +9154,7 @@ function $h_sr_AbstractFunction2_$$Lambda$b4228bd32034ae3b2f0c5fc896319aa4b79b55
 }
 $h_sr_AbstractFunction2_$$Lambda$b4228bd32034ae3b2f0c5fc896319aa4b79b55f8.prototype = $p;
 $p.cp = (function(x0, x1) {
-  return (0, this.m7)(x0, x1);
+  return (0, this.m8)(x0, x1);
 });
 var $d_sr_AbstractFunction2_$$Lambda$b4228bd32034ae3b2f0c5fc896319aa4b79b55f8 = new $TypeData().i($c_sr_AbstractFunction2_$$Lambda$b4228bd32034ae3b2f0c5fc896319aa4b79b55f8, "scala.runtime.AbstractFunction2.$$Lambda$b4228bd32034ae3b2f0c5fc896319aa4b79b55f8", ({
   gN: 1,
@@ -9163,8 +9163,8 @@ var $d_sr_AbstractFunction2_$$Lambda$b4228bd32034ae3b2f0c5fc896319aa4b79b55f8 = 
 }));
 /** @constructor */
 function $c_sr_AbstractFunction3_$$Lambda$d1e06cbab540de4f9f09e7182f18ea80659b9825(f) {
-  this.m8 = null;
-  this.m8 = f;
+  this.m9 = null;
+  this.m9 = f;
 }
 $p = $c_sr_AbstractFunction3_$$Lambda$d1e06cbab540de4f9f09e7182f18ea80659b9825.prototype = new $h_sr_AbstractFunction3();
 $p.constructor = $c_sr_AbstractFunction3_$$Lambda$d1e06cbab540de4f9f09e7182f18ea80659b9825;
@@ -9172,8 +9172,8 @@ $p.constructor = $c_sr_AbstractFunction3_$$Lambda$d1e06cbab540de4f9f09e7182f18ea
 function $h_sr_AbstractFunction3_$$Lambda$d1e06cbab540de4f9f09e7182f18ea80659b9825() {
 }
 $h_sr_AbstractFunction3_$$Lambda$d1e06cbab540de4f9f09e7182f18ea80659b9825.prototype = $p;
-$p.mV = (function(x0, x1, x2) {
-  return (0, this.m8)(x0, x1, x2);
+$p.mW = (function(x0, x1, x2) {
+  return (0, this.m9)(x0, x1, x2);
 });
 var $d_sr_AbstractFunction3_$$Lambda$d1e06cbab540de4f9f09e7182f18ea80659b9825 = new $TypeData().i($c_sr_AbstractFunction3_$$Lambda$d1e06cbab540de4f9f09e7182f18ea80659b9825, "scala.runtime.AbstractFunction3.$$Lambda$d1e06cbab540de4f9f09e7182f18ea80659b9825", ({
   gP: 1,
@@ -9193,7 +9193,7 @@ $p.u = (function() {
   return "<function1>";
 });
 $p.f = (function(x) {
-  return this.fB(x, $m_s_PartialFunction$().ld);
+  return this.fB(x, $m_s_PartialFunction$().le);
 });
 var $d_sr_Nothing$ = new $TypeData().i(0, "scala.runtime.Nothing$", ({
   gV: 1,
@@ -9223,6 +9223,26 @@ function $m_s_util_Random$() {
   }
   return $n_s_util_Random$;
 }
+function $p_Lshared_Lang$__load__Lshared_Lang($thiz) {
+  try {
+    return ((window.localStorage.getItem($thiz.ju) === "En") ? $s_Lshared_Lang$__En__Lshared_Lang() : $s_Lshared_Lang$__Sv__Lshared_Lang());
+  } catch (e) {
+    return $s_Lshared_Lang$__Sv__Lshared_Lang();
+  }
+}
+function $p_Lshared_Lang$__save__Lshared_Lang__V($thiz, l) {
+  try {
+    window.localStorage.setItem($thiz.ju, l.u());
+  } catch (e) {
+  }
+}
+function $p_Lshared_Lang$__applyHtmlLang__Lshared_Lang__V($thiz, l) {
+  var root = document.documentElement;
+  if ((root !== null)) {
+    var x$2 = $s_Lshared_Lang$__En__Lshared_Lang();
+    root.setAttribute("lang", (((l === null) ? (x$2 === null) : (l === x$2)) ? "en" : "sv"));
+  }
+}
 function $s_Lshared_Lang$__Sv__Lshared_Lang() {
   $m_Lshared_Lang$();
   return $t_Lshared_Lang$__Sv;
@@ -9233,13 +9253,17 @@ function $s_Lshared_Lang$__En__Lshared_Lang() {
 }
 /** @constructor */
 function $c_Lshared_Lang$() {
+  this.ju = null;
   this.T = null;
   $n_Lshared_Lang$ = this;
   $t_Lshared_Lang$__Sv = new $c_Lshared_Lang$$anon$1("Sv", 0);
   $t_Lshared_Lang$__En = new $c_Lshared_Lang$$anon$1("En", 1);
   $s_Lshared_Lang$__Sv__Lshared_Lang();
   $s_Lshared_Lang$__En__Lshared_Lang();
-  this.T = $s_Lshared_Lang$__Sv__Lshared_Lang();
+  this.ju = "muntabot.lang";
+  var l = $p_Lshared_Lang$__load__Lshared_Lang(this);
+  $p_Lshared_Lang$__applyHtmlLang__Lshared_Lang__V(this, l);
+  this.T = l;
 }
 $p = $c_Lshared_Lang$.prototype = new $h_O();
 $p.constructor = $c_Lshared_Lang$;
@@ -9247,6 +9271,11 @@ $p.constructor = $c_Lshared_Lang$;
 function $h_Lshared_Lang$() {
 }
 $h_Lshared_Lang$.prototype = $p;
+$p.qR = (function(l) {
+  this.T = l;
+  $p_Lshared_Lang$__save__Lshared_Lang__V(this, l);
+  $p_Lshared_Lang$__applyHtmlLang__Lshared_Lang__V(this, l);
+});
 $p.iq = (function() {
   var x = this.T;
   var x$2 = $s_Lshared_Lang$__En__Lshared_Lang();
@@ -9267,22 +9296,22 @@ function $m_Lshared_Lang$() {
 /** @constructor */
 function $c_Lshared_Texts$() {
   this.fw = null;
+  this.ms = null;
+  this.mt = false;
+  this.mu = null;
   this.mr = null;
-  this.ms = false;
-  this.mt = null;
-  this.mq = null;
   $n_Lshared_Texts$ = this;
   this.fw = "https://github.com/lunduniversity/introprog/releases/latest/download";
-  this.mt = ($m_Lshared_Texts$(), new $c_Lshared_Texts("Slumpa en fr\u00e5ga i taget fr\u00e5n l\u00e4svecka ", " till och med l\u00e4svecka ", "Klicka p\u00e5 knapparna ovan s\u00e5 f\u00e5r du en uppgift.", "L\u00e4s i kompendiet om: ", "Visa information fr\u00e5n kursboken", " \u2013 visa i kursboken", "s.", "och", new $c_sr_AbstractFunction2_$$Lambda$b4228bd32034ae3b2f0c5fc896319aa4b79b55f8(((a$3, b$3) => {
+  this.mu = ($m_Lshared_Texts$(), new $c_Lshared_Texts("Slumpa en fr\u00e5ga i taget fr\u00e5n l\u00e4svecka ", " till och med l\u00e4svecka ", "Klicka p\u00e5 knapparna ovan s\u00e5 f\u00e5r du en uppgift.", "L\u00e4s i kompendiet om: ", "Visa information fr\u00e5n kursboken", " \u2013 visa i kursboken", "s.", "och", new $c_sr_AbstractFunction2_$$Lambda$b4228bd32034ae3b2f0c5fc896319aa4b79b55f8(((a$3, b$3) => {
     var a$2 = (a$3 | 0);
     var b$2 = (b$3 | 0);
     return ((("SORRY: Muntabotten har ingen s\u00e5dan fr\u00e5ga f\u00f6r l\u00e4svecka " + a$2) + "\u2013") + b$2);
   })), "Spojla alla fr\u00e5gor", (((("L\u00e4s om muntan i " + ("<a href=\"" + this.fw)) + "/compendium.pdf\">kompendiet;-1.7:anvisningar;muntligt prov</a> OCH ") + ("<a href=\"" + this.fw)) + "/lect-w12.pdf\">f\u00f6rel\u00e4sn. w12</a>"), (("Hj\u00e4lpmedel vid skarp munta: papper, penna, " + ("<a href=\"" + this.fw)) + "/quickref.pdf\">snabbreferensen</a>."), "F\u00f6rklara koncept", "Vad menas med", "Ge exempel p\u00e5 normal och felaktig/konstig anv\u00e4ndning. F\u00f6rklara varf\u00f6r/n\u00e4r konceptet \u00e4r bra att ha.", "J\u00e4mf\u00f6r koncept", "Vad finns det f\u00f6r skillnader och likheter mellan", "Ge exempel p\u00e5 normal eller felaktig/konstig anv\u00e4ndning som belyser skillnader/likheter. F\u00f6rklara varf\u00f6r koncepten finns och vad de ska vara bra till.", "Skriv kod", "Skriv kod p\u00e5 papper med", "Skriv testfall som testar din kod.", $m_sci_Map$().d7(new $c_sjsr_WrappedVarArgs([new $c_T2(1, "Introduktion"), new $c_T2(2, "Program, kontrollstrukturer"), new $c_T2(3, "Funktioner, abstraktion"), new $c_T2(4, "Objekt, inkapsling"), new $c_T2(5, "Klasser, datamodellering"), new $c_T2(6, "M\u00f6nster, felhantering"), new $c_T2(7, "Sekvenser, enumerationer"), new $c_T2(8, "Matriser, typparametrar"), new $c_T2(9, "M\u00e4ngder, tabeller"), new $c_T2(10, "Arv, komposition")])), "Slumpa en fr\u00e5ga i taget", "Alla fr\u00e5gor fr\u00e5n muntabot", "S\u00f6k", "Per vecka", "Per kategori", "Svara p\u00e5 fr\u00e5gor och g\u00f6r koduppdrag nedan. Ge \u00e4ven exempel p\u00e5 normal och felaktig/konstig anv\u00e4ndning. F\u00f6r varje koduppdrag: skriv \u00e4ven testfall som testar din kod. Hj\u00e4lpmedel vid skarp munta: papper, penna, snabbreferens.", "S\u00f6kresultat:", "Vecka", "Tillbaka hem"));
-  this.mq = ($m_Lshared_Texts$(), new $c_Lshared_Texts("Pick a random question from study week ", " up to and including study week ", "Click the buttons above to get a task.", "Read in the compendium about: ", "Show information from the course book", " \u2013 show in the course book", "p.", "and", new $c_sr_AbstractFunction2_$$Lambda$b4228bd32034ae3b2f0c5fc896319aa4b79b55f8(((a$3$1, b$3$1) => {
+  this.mr = ($m_Lshared_Texts$(), new $c_Lshared_Texts("Pick a random question from study week ", " up to and including study week ", "Click the buttons above to get a task.", "Read in the compendium about: ", "Show information from the course book", " \u2013 show in the course book", "p.", "and", new $c_sr_AbstractFunction2_$$Lambda$b4228bd32034ae3b2f0c5fc896319aa4b79b55f8(((a$3$1, b$3$1) => {
     var a$2$1 = (a$3$1 | 0);
     var b$2$1 = (b$3$1 | 0);
     return ((("SORRY: muntabot has no such question for study week " + a$2$1) + "\u2013") + b$2$1);
-  })), "Reveal all questions", (((("Read about the oral exam in " + ("<a href=\"" + this.qt())) + "\">the study guide, section -1.7 (Instructions: Oral exam)</a> and in ") + ("<a href=\"" + this.fw)) + "/lect-w12-en.pdf\">lecture w12</a>."), (("Aids during the real oral exam: paper, pen, " + ("<a href=\"" + this.fw)) + "/quickref.pdf\">the quick reference</a>."), "Explain concept", "What is meant by", "Give examples of normal and incorrect/odd usage. Explain why/when the concept is good to have.", "Compare concepts", "What are the differences and similarities between", "Give examples of normal or incorrect/odd usage that highlight differences/similarities. Explain why the concepts exist and what they are good for.", "Write code", "Write code on paper with", "Write test cases that test your code.", $m_sci_Map$().d7(new $c_sjsr_WrappedVarArgs([new $c_T2(1, "Introduction"), new $c_T2(2, "Programs, control structures"), new $c_T2(3, "Functions, abstraction"), new $c_T2(4, "Objects, encapsulation"), new $c_T2(5, "Classes, data modelling"), new $c_T2(6, "Patterns, error handling"), new $c_T2(7, "Sequences, enumerations"), new $c_T2(8, "Matrices, type parameters"), new $c_T2(9, "Sets, tables"), new $c_T2(10, "Inheritance, composition")])), "Pick one question at a time", "All questions from muntabot", "Search", "By week", "By category", "Answer the questions and do the coding tasks below. Also give examples of normal and incorrect/odd usage. For each coding task: also write test cases that test your code. Aids during the real oral exam: paper, pen, quick reference.", "Search results:", "Week", "Back home"));
+  })), "Reveal all questions", (((("Read about the oral exam in " + ("<a href=\"" + this.qu())) + "\">the study guide, section -1.7 (Instructions: Oral exam)</a> and in ") + ("<a href=\"" + this.fw)) + "/lect-w12-en.pdf\">lecture w12</a>."), (("Aids during the real oral exam: paper, pen, " + ("<a href=\"" + this.fw)) + "/quickref.pdf\">the quick reference</a>."), "Explain concept", "What is meant by", "Give examples of normal and incorrect/odd usage. Explain why/when the concept is good to have.", "Compare concepts", "What are the differences and similarities between", "Give examples of normal or incorrect/odd usage that highlight differences/similarities. Explain why the concepts exist and what they are good for.", "Write code", "Write code on paper with", "Write test cases that test your code.", $m_sci_Map$().d7(new $c_sjsr_WrappedVarArgs([new $c_T2(1, "Introduction"), new $c_T2(2, "Programs, control structures"), new $c_T2(3, "Functions, abstraction"), new $c_T2(4, "Objects, encapsulation"), new $c_T2(5, "Classes, data modelling"), new $c_T2(6, "Patterns, error handling"), new $c_T2(7, "Sequences, enumerations"), new $c_T2(8, "Matrices, type parameters"), new $c_T2(9, "Sets, tables"), new $c_T2(10, "Inheritance, composition")])), "Pick one question at a time", "All questions from muntabot", "Search", "By week", "By category", "Answer the questions and do the coding tasks below. Also give examples of normal and incorrect/odd usage. For each coding task: also write test cases that test your code. Aids during the real oral exam: paper, pen, quick reference.", "Search results:", "Week", "Back home"));
 }
 $p = $c_Lshared_Texts$.prototype = new $h_O();
 $p.constructor = $c_Lshared_Texts$;
@@ -9293,17 +9322,17 @@ $h_Lshared_Texts$.prototype = $p;
 $p.aa = (function(lang) {
   var x = $s_Lshared_Lang$__Sv__Lshared_Lang();
   if (((x === null) ? (lang === null) : (x === lang))) {
-    return this.mt;
+    return this.mu;
   }
   var x$3 = $s_Lshared_Lang$__En__Lshared_Lang();
   if (((x$3 === null) ? (lang === null) : (x$3 === lang))) {
-    return this.mq;
+    return this.mr;
   }
   throw new $c_s_MatchError(lang);
 });
-$p.qt = (function() {
-  if ((!this.ms)) {
-    var this$1 = $m_Lshared_Compendium$().nT().bS("Muntligt prov");
+$p.qu = (function() {
+  if ((!this.mt)) {
+    var this$1 = $m_Lshared_Compendium$().nU().bS("Muntligt prov");
     var this$3 = ((this$1.m() || ((this$1.cs() | 0) < $m_Lshared_Compendium$().gA.j())) ? this$1 : $m_s_None$());
     if (this$3.m()) {
       var $x_1 = $m_Lshared_Compendium$().i6;
@@ -9312,10 +9341,10 @@ $p.qt = (function() {
       var i$2 = (x0$1 | 0);
       var $x_1 = (($m_Lshared_Compendium$().i6 + "#page=") + $m_Lshared_Compendium$().gA.p(i$2).dK);
     }
-    this.mr = $x_1;
-    this.ms = true;
+    this.ms = $x_1;
+    this.mt = true;
   }
-  return this.mr;
+  return this.ms;
 });
 var $d_Lshared_Texts$ = new $TypeData().i($c_Lshared_Texts$, "shared.Texts$", ({
   hA: 1,
@@ -9338,7 +9367,7 @@ $p.constructor = $c_Lshared_Week$;
 function $h_Lshared_Week$() {
 }
 $h_Lshared_Week$.prototype = $p;
-$p.qY = (function(week) {
+$p.r0 = (function(week) {
   return $m_Lshared_Texts$().aa($m_Lshared_Lang$().T).fv.ct(week.eh, new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => "")));
 });
 var $d_Lshared_Week$ = new $TypeData().i($c_Lshared_Week$, "shared.Week$", ({
@@ -9441,8 +9470,8 @@ $p.constructor = $c_jl_StringBuilder;
 function $h_jl_StringBuilder() {
 }
 $h_jl_StringBuilder.prototype = $p;
-$p.mS = (function(str) {
-  var str$1 = $m_jl_String$().qn(str, 0, str.a.length);
+$p.mT = (function(str) {
+  var str$1 = $m_jl_String$().qo(str, 0, str.a.length);
   this.n = (("" + this.n) + str$1);
   return this;
 });
@@ -9452,17 +9481,17 @@ $p.u = (function() {
 $p.j = (function() {
   return this.n.length;
 });
-$p.mW = (function(index) {
+$p.mX = (function(index) {
   return this.n.charCodeAt(index);
 });
-$p.o5 = (function(start, end) {
-  return this.o6(start, end);
-});
 $p.o6 = (function(start, end) {
+  return this.o7(start, end);
+});
+$p.o7 = (function(start, end) {
   var this$1 = this.n;
   return this$1.substring(start, end);
 });
-$p.mR = (function(csq) {
+$p.mS = (function(csq) {
   this.n = (("" + this.n) + csq);
   return this;
 });
@@ -9505,7 +9534,7 @@ function $p_ju_Formatter__sendToDestSlowPath__O__V($thiz, ss) {
     var i = 0;
     while ((i !== len)) {
       var t = ss[i];
-      $thiz.en.mR(t);
+      $thiz.en.mS(t);
       i = ((1 + i) | 0);
     }
   } catch (e) {
@@ -9533,7 +9562,7 @@ function $p_ju_Formatter__format__ju_Formatter$LocaleInfo__T__AO__ju_Formatter($
     var beginIndex$1 = fmtIndex;
     $p_ju_Formatter__sendToDest__T__V($thiz, format.substring(beginIndex$1, nextPercentIndex));
     var formatSpecifierIndex = ((1 + nextPercentIndex) | 0);
-    var re = $m_ju_Formatter$().kz;
+    var re = $m_ju_Formatter$().kA;
     re.lastIndex = formatSpecifierIndex;
     var execResult = re.exec(format);
     if (((execResult === null) || ((execResult.index | 0) !== formatSpecifierIndex))) {
@@ -9559,7 +9588,7 @@ function $p_ju_Formatter__format__ju_Formatter$LocaleInfo__T__AO__ju_Formatter($
         $p_ju_Formatter__throwIllegalFormatWidthException__I__E($thiz, width);
       }
       if ((flags !== 0)) {
-        $thiz.k5(flags);
+        $thiz.k6(flags);
       }
       $p_ju_Formatter__sendToDest__T__V($thiz, "\n");
     } else if ((conversion$2 === 37)) {
@@ -9567,7 +9596,7 @@ function $p_ju_Formatter__format__ju_Formatter$LocaleInfo__T__AO__ju_Formatter($
         $p_ju_Formatter__throwIllegalFormatPrecisionException__I__E($thiz, precision);
       }
       if ((((17 & flags) === 17) || ((12 & flags) === 12))) {
-        $thiz.k5(flags);
+        $thiz.k6(flags);
       }
       if ((((1 & flags) !== 0) && (width === (-1)))) {
         $p_ju_Formatter__throwMissingFormatWidthException__T__E($thiz, $ps_ju_Formatter__fullFormatSpecifier$1__O__T(execResult));
@@ -9578,7 +9607,7 @@ function $p_ju_Formatter__format__ju_Formatter$LocaleInfo__T__AO__ju_Formatter($
       $p_ju_Formatter__padAndSendToDestNoZeroPad__I__I__T__V($thiz, flags, width, "%");
     } else {
       var conversionLower = (((256 & flags) !== 0) ? (65535 & ((32 + conversion$2) | 0)) : conversion$2);
-      var illegalFlags = $m_ju_Formatter$().ky.a[((conversionLower - 97) | 0)];
+      var illegalFlags = $m_ju_Formatter$().kz.a[((conversionLower - 97) | 0)];
       if (((illegalFlags === (-1)) || (((256 & flags) & illegalFlags) !== 0))) {
         $p_ju_Formatter__throwUnknownFormatConversionException__C__E($thiz, conversion$2);
       }
@@ -9586,7 +9615,7 @@ function $p_ju_Formatter__format__ju_Formatter$LocaleInfo__T__AO__ju_Formatter($
         $p_ju_Formatter__throwMissingFormatWidthException__T__E($thiz, $ps_ju_Formatter__fullFormatSpecifier$1__O__T(execResult));
       }
       if ((((17 & flags) === 17) || ((12 & flags) === 12))) {
-        $thiz.k5(flags);
+        $thiz.k6(flags);
       }
       if (((precision !== (-1)) && ((512 & illegalFlags) !== 0))) {
         $p_ju_Formatter__throwIllegalFormatPrecisionException__I__E($thiz, precision);
@@ -9698,7 +9727,7 @@ function $p_ju_Formatter__formatArg__ju_Formatter$LocaleInfo__O__C__I__I__I__V($
     case 115: {
       if ($is_ju_Formattable(arg)) {
         var formattableFlags = (((((1 & flags) !== 0) | 0) | (((2 & flags) !== 0) ? 4 : 0)) | (((256 & flags) !== 0) ? 2 : 0));
-        arg.r8($thiz, formattableFlags, width, precision);
+        arg.ra($thiz, formattableFlags, width, precision);
       } else {
         if (((2 & flags) !== 0)) {
           $thiz.it(conversionLower, flags, 2);
@@ -9718,7 +9747,7 @@ function $p_ju_Formatter__formatArg__ju_Formatter$LocaleInfo__O__C__I__I__I__V($
         if (((x3 >>> 0) > 1114111)) {
           $p_ju_Formatter__throwIllegalFormatCodePointException__I__E($thiz, x3);
         }
-        var $x_2 = $m_jl_Character$().ko(x3);
+        var $x_2 = $m_jl_Character$().kp(x3);
       }
       $p_ju_Formatter__formatNonNumericString__ju_Formatter$LocaleInfo__I__I__I__T__V($thiz, localeInfo, flags, width, (-1), $x_2);
       break;
@@ -9730,7 +9759,7 @@ function $p_ju_Formatter__formatArg__ju_Formatter$LocaleInfo__O__C__I__I__I__V($
         var $x_4 = $uJ(arg);
         var x3$2_$_lo = $x_4.l;
         var x3$2_$_hi = $x_4.h;
-        var $x_3 = $m_RTLong$().kn(x3$2_$_lo, x3$2_$_hi);
+        var $x_3 = $m_RTLong$().ko(x3$2_$_lo, x3$2_$_hi);
       } else {
         if ((!false)) {
           $thiz.hj(conversionLower, arg);
@@ -9746,7 +9775,7 @@ function $p_ju_Formatter__formatArg__ju_Formatter$LocaleInfo__O__C__I__I__I__V($
       var prefix = (((2 & flags) === 0) ? "" : (isOctal ? "0" : (((256 & flags) !== 0) ? "0X" : "0x")));
       if (false) {
         var radix = (isOctal ? 8 : 16);
-        $p_ju_Formatter__formatNumericString__ju_Formatter$LocaleInfo__I__I__T__T__V($thiz, $m_ju_Formatter$RootLocaleInfo$(), flags, width, arg.ko(radix), prefix);
+        $p_ju_Formatter__formatNumericString__ju_Formatter$LocaleInfo__I__I__T__T__V($thiz, $m_ju_Formatter$RootLocaleInfo$(), flags, width, arg.kp(radix), prefix);
       } else {
         if ($isInt(arg)) {
           var x2$5 = (arg | 0);
@@ -9758,7 +9787,7 @@ function $p_ju_Formatter__formatArg__ju_Formatter$LocaleInfo__O__C__I__I__I__V($
           var $x_5 = $uJ(arg);
           var x3$3_$_lo = $x_5.l;
           var x3$3_$_hi = $x_5.h;
-          var str$6 = (isOctal ? $m_jl_Long$().q4(x3$3_$_lo, x3$3_$_hi) : $m_jl_Long$().nz(x3$3_$_lo, x3$3_$_hi));
+          var str$6 = (isOctal ? $m_jl_Long$().q5(x3$3_$_lo, x3$3_$_hi) : $m_jl_Long$().nA(x3$3_$_lo, x3$3_$_hi));
         }
         if (((76 & flags) !== 0)) {
           $thiz.it(conversionLower, flags, 76);
@@ -9775,10 +9804,10 @@ function $p_ju_Formatter__formatArg__ju_Formatter$LocaleInfo__O__C__I__I__I__V($
         if (((x2$6 !== x2$6) || ((x2$6 === Infinity) || (x2$6 === (-Infinity))))) {
           $p_ju_Formatter__formatNaNOrInfinite__I__I__D__V($thiz, flags, width, x2$6);
         } else {
-          $p_ju_Formatter__formatDecimal$1__ju_Formatter$Decimal__I__I__C__ju_Formatter$LocaleInfo__I__V($thiz, $m_ju_Formatter$().q6(x2$6), flags, precision, conversionLower, localeInfo, width);
+          $p_ju_Formatter__formatDecimal$1__ju_Formatter$Decimal__I__I__C__ju_Formatter$LocaleInfo__I__V($thiz, $m_ju_Formatter$().q7(x2$6), flags, precision, conversionLower, localeInfo, width);
         }
       } else if (false) {
-        $p_ju_Formatter__formatDecimal$1__ju_Formatter$Decimal__I__I__C__ju_Formatter$LocaleInfo__I__V($thiz, $m_ju_Formatter$().q5(arg), flags, precision, conversionLower, localeInfo, width);
+        $p_ju_Formatter__formatDecimal$1__ju_Formatter$Decimal__I__I__C__ju_Formatter$LocaleInfo__I__V($thiz, $m_ju_Formatter$().q6(arg), flags, precision, conversionLower, localeInfo, width);
       } else {
         $thiz.hj(conversionLower, arg);
       }
@@ -9801,13 +9830,13 @@ function $p_ju_Formatter__flagsToString__I__T($thiz, flags) {
   return ((((((((((1 & flags) !== 0) ? "-" : "") + (((2 & flags) !== 0) ? "#" : "")) + (((4 & flags) !== 0) ? "+" : "")) + (((8 & flags) !== 0) ? " " : "")) + (((16 & flags) !== 0) ? "0" : "")) + (((32 & flags) !== 0) ? "," : "")) + (((64 & flags) !== 0) ? "(" : "")) + (((128 & flags) !== 0) ? "<" : ""));
 }
 function $p_ju_Formatter__computerizedScientificNotation__ju_Formatter$Decimal__I__Z__T($thiz, x, digitsAfterDot, forceDecimalSep) {
-  var rounded = x.nS(((1 + digitsAfterDot) | 0));
+  var rounded = x.nT(((1 + digitsAfterDot) | 0));
   var signStr = (rounded.dc ? "-" : "");
   var intStr = rounded.dd;
   var fractionalDigitCount = ((intStr.length - 1) | 0);
   var missingZeros = ((digitsAfterDot - fractionalDigitCount) | 0);
   var integerPart = intStr.substring(0, 1);
-  var fractionalPart = (("" + intStr.substring(1)) + $m_ju_Formatter$().k4(missingZeros));
+  var fractionalPart = (("" + intStr.substring(1)) + $m_ju_Formatter$().k5(missingZeros));
   var significandStr = (((fractionalPart === "") && (!forceDecimalSep)) ? integerPart : ((integerPart + ".") + fractionalPart));
   var exponent = ((fractionalDigitCount - rounded.cN) | 0);
   var exponentSign = ((exponent < 0) ? "-" : "+");
@@ -9818,19 +9847,19 @@ function $p_ju_Formatter__computerizedScientificNotation__ju_Formatter$Decimal__
   return ((((signStr + significandStr) + "e") + exponentSign) + exponentAbsStr);
 }
 function $p_ju_Formatter__decimalNotation__ju_Formatter$Decimal__I__Z__T($thiz, x, scale, forceDecimalSep) {
-  var rounded = x.qQ(scale);
+  var rounded = x.qS(scale);
   var signStr = (rounded.dc ? "-" : "");
   var intStr = rounded.dd;
   var intStrLen = intStr.length;
   var minDigits = ((1 + scale) | 0);
-  var expandedIntStr = ((intStrLen >= minDigits) ? intStr : (("" + $m_ju_Formatter$().k4(((minDigits - intStrLen) | 0))) + intStr));
+  var expandedIntStr = ((intStrLen >= minDigits) ? intStr : (("" + $m_ju_Formatter$().k5(((minDigits - intStrLen) | 0))) + intStr));
   var dotPos = ((expandedIntStr.length - scale) | 0);
   var integerPart = (signStr + expandedIntStr.substring(0, dotPos));
   return (((scale === 0) && (!forceDecimalSep)) ? integerPart : ((integerPart + ".") + expandedIntStr.substring(dotPos)));
 }
 function $p_ju_Formatter__generalScientificNotation__ju_Formatter$Decimal__I__Z__T($thiz, x, precision, forceDecimalSep) {
   var p = ((precision === 0) ? 1 : precision);
-  var rounded = x.nS(p);
+  var rounded = x.nT(p);
   var orderOfMagnitude = ((((rounded.dd.length - 1) | 0) - rounded.cN) | 0);
   if (((orderOfMagnitude >= (-4)) && (orderOfMagnitude < p))) {
     var b = ((((p - orderOfMagnitude) | 0) - 1) | 0);
@@ -9918,7 +9947,7 @@ function $p_ju_Formatter__formatHexFloatingPoint__I__I__I__D__V($thiz, flags, wi
         var roundedMantissa_$_hi = hi$12;
       }
     }
-    var baseStr = $m_jl_Long$().nz(roundedMantissa_$_lo, roundedMantissa_$_hi);
+    var baseStr = $m_jl_Long$().nA(roundedMantissa_$_lo, roundedMantissa_$_hi);
     var beginIndex = baseStr.length;
     var padded = (("" + "0000000000000".substring(beginIndex)) + baseStr);
     $m_ju_Formatter$();
@@ -10077,7 +10106,7 @@ function $p_ju_Formatter__formatDecimal$1__ju_Formatter$Decimal__I__I__C__ju_For
 }
 function $ct_ju_Formatter__jl_Appendable__ju_Formatter$LocaleInfo__($thiz, dest, formatterLocaleInfo) {
   $thiz.en = dest;
-  $thiz.kx = formatterLocaleInfo;
+  $thiz.ky = formatterLocaleInfo;
   $thiz.dH = "";
   $thiz.iI = false;
   return $thiz;
@@ -10089,7 +10118,7 @@ function $ct_ju_Formatter__($thiz) {
 /** @constructor */
 function $c_ju_Formatter() {
   this.en = null;
-  this.kx = null;
+  this.ky = null;
   this.dH = null;
   this.iI = false;
 }
@@ -10099,8 +10128,8 @@ $p.constructor = $c_ju_Formatter;
 function $h_ju_Formatter() {
 }
 $h_ju_Formatter.prototype = $p;
-$p.pI = (function(format, args) {
-  return $p_ju_Formatter__format__ju_Formatter$LocaleInfo__T__AO__ju_Formatter(this, this.kx, format, args);
+$p.pJ = (function(format, args) {
+  return $p_ju_Formatter__format__ju_Formatter$LocaleInfo__T__AO__ju_Formatter(this, this.ky, format, args);
 });
 $p.u = (function() {
   if (this.iI) {
@@ -10108,7 +10137,7 @@ $p.u = (function() {
   }
   return ((this.en === null) ? this.dH : this.en.u());
 });
-$p.k5 = (function(flags) {
+$p.k6 = (function(flags) {
   throw new $c_ju_IllegalFormatFlagsException($p_ju_Formatter__flagsToString__I__T(this, flags));
 });
 $p.it = (function(conversionLower, flags, illegalFlags) {
@@ -10150,11 +10179,11 @@ $p.cB = (function(x, default$1) {
 $p.dB = (function(x) {
   return false;
 });
-$p.jJ = (function(x) {
+$p.jK = (function(x) {
   throw new $c_s_MatchError(x);
 });
 $p.f = (function(v1) {
-  this.jJ(v1);
+  this.jK(v1);
 });
 var $d_s_PartialFunction$$anon$1 = new $TypeData().i($c_s_PartialFunction$$anon$1, "scala.PartialFunction$$anon$1", ({
   dT: 1,
@@ -10180,7 +10209,7 @@ $p.hp = (function(op) {
 $p.bR = (function(dest, start, n) {
   return $f_sc_IterableOnceOps__copyToArray__O__I__I__I(this, dest, start, n);
 });
-$p.kc = (function(ord) {
+$p.kd = (function(ord) {
   return $f_sc_IterableOnceOps__min__s_math_Ordering__O(this, ord);
 });
 $p.ei = (function(b, start, sep, end) {
@@ -10192,7 +10221,7 @@ $p.iF = (function(ev) {
 $p.d = (function() {
   return this;
 });
-$p.jK = (function(xs) {
+$p.jL = (function(xs) {
   return $f_sc_Iterator__concat__F0__sc_Iterator(this, xs);
 });
 $p.d4 = (function(n) {
@@ -10207,12 +10236,12 @@ $p.u = (function() {
 /** @constructor */
 function $c_sc_Map$() {
   this.f4 = null;
-  this.lu = null;
   this.lv = null;
+  this.lw = null;
   $ct_sc_MapFactory$Delegate__sc_MapFactory__(this, $m_sci_Map$());
   $n_sc_Map$ = this;
-  this.lu = $ct_O__(new $c_O());
-  this.lv = new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => this.lu));
+  this.lv = $ct_O__(new $c_O());
+  this.lw = new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => this.lv));
 }
 $p = $c_sc_Map$.prototype = new $h_sc_MapFactory$Delegate();
 $p.constructor = $c_sc_Map$;
@@ -10364,11 +10393,11 @@ $p.constructor = $c_sci_Iterable$;
 function $h_sci_Iterable$() {
 }
 $h_sci_Iterable$.prototype = $p;
-$p.pN = (function(it) {
+$p.pO = (function(it) {
   return ($is_sci_Iterable(it) ? it : $c_sc_IterableFactory$Delegate.prototype.P.call(this, it));
 });
 $p.P = (function(it) {
-  return this.pN(it);
+  return this.pO(it);
 });
 var $d_sci_Iterable$ = new $TypeData().i($c_sci_Iterable$, "scala.collection.immutable.Iterable$", ({
   eF: 1,
@@ -10386,10 +10415,10 @@ function $m_sci_Iterable$() {
 /** @constructor */
 function $c_sci_LazyList$() {
   this.z = null;
-  this.lG = null;
+  this.lH = null;
   $n_sci_LazyList$ = this;
   this.z = $ct_sci_LazyList__O__(new $c_sci_LazyList(), $m_sci_LazyList$EmptyMarker$());
-  this.lG = new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((_$9$2) => $m_sr_Statics$PFMarker$()));
+  this.lH = new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((_$9$2) => $m_sr_Statics$PFMarker$()));
 }
 $p = $c_sci_LazyList$.prototype = new $h_O();
 $p.constructor = $c_sci_LazyList$;
@@ -10398,9 +10427,9 @@ function $h_sci_LazyList$() {
 }
 $h_sci_LazyList$.prototype = $p;
 $p.dz = (function(elems) {
-  return this.jW(elems);
+  return this.jX(elems);
 });
-$p.nY = (function(ll, p, isFlipped) {
+$p.nZ = (function(ll, p, isFlipped) {
   return $ct_sci_LazyList__O__(new $c_sci_LazyList(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c(((restRef) => (() => {
     var elem = null;
     var found = false;
@@ -10411,13 +10440,13 @@ $p.nY = (function(ll, p, isFlipped) {
       rest = rest.ar();
       restRef.at = rest;
     }
-    return (found ? $ct_sci_LazyList__O__sci_LazyList__(new $c_sci_LazyList(), elem, this.nY(rest, p, isFlipped)) : this.z);
+    return (found ? $ct_sci_LazyList__O__sci_LazyList__(new $c_sci_LazyList(), elem, this.nZ(rest, p, isFlipped)) : this.z);
   }))(new $c_sr_ObjectRef(ll))));
 });
-$p.nW = (function(ll, pf) {
+$p.nX = (function(ll, pf) {
   return $ct_sci_LazyList__O__(new $c_sci_LazyList(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c(((restRef) => (() => {
     var marker = $m_sr_Statics$PFMarker$();
-    var toMarker = this.lG;
+    var toMarker = this.lH;
     var res = marker;
     var rest = restRef.at;
     while (((res === marker) && (!($p_sci_LazyList__evaluated__sci_LazyList(rest) === $m_sci_LazyList$().z)))) {
@@ -10425,10 +10454,10 @@ $p.nW = (function(ll, pf) {
       rest = rest.ar();
       restRef.at = rest;
     }
-    return ((res === marker) ? this.z : $ct_sci_LazyList__O__sci_LazyList__(new $c_sci_LazyList(), res, this.nW(rest, pf)));
+    return ((res === marker) ? this.z : $ct_sci_LazyList__O__sci_LazyList__(new $c_sci_LazyList(), res, this.nX(rest, pf)));
   }))(new $c_sr_ObjectRef(ll))));
 });
-$p.nZ = (function(ll, f) {
+$p.o0 = (function(ll, f) {
   return $ct_sci_LazyList__O__(new $c_sci_LazyList(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c(((restRef) => (() => {
     var it = new $c_sr_ObjectRef(null);
     var itHasNext = false;
@@ -10454,14 +10483,14 @@ $p.nZ = (function(ll, f) {
         if ((x$proxy3 === null)) {
           $m_sr_Scala3RunTime$().c7();
         }
-        return this.kj(x$proxy3, new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => this.nZ(rest.at, f))));
+        return this.kk(x$proxy3, new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => this.o0(rest.at, f))));
       }))));
     } else {
       return this.z;
     }
   }))(new $c_sr_ObjectRef(ll))));
 });
-$p.qK = (function(ll, n) {
+$p.qL = (function(ll, n) {
   return $ct_sci_LazyList__O__(new $c_sci_LazyList(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c(((restRef, iRef) => (() => {
     var rest = restRef.at;
     var i = iRef.co;
@@ -10474,23 +10503,23 @@ $p.qK = (function(ll, n) {
     return rest;
   }))(new $c_sr_ObjectRef(ll), new $c_sr_IntRef(n))));
 });
-$p.jW = (function(coll) {
-  return ((coll instanceof $c_sci_LazyList) ? coll : ((coll.o() === 0) ? this.z : $ct_sci_LazyList__O__(new $c_sci_LazyList(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => this.nX(coll.d()))))));
+$p.jX = (function(coll) {
+  return ((coll instanceof $c_sci_LazyList) ? coll : ((coll.o() === 0) ? this.z : $ct_sci_LazyList__O__(new $c_sci_LazyList(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => this.nY(coll.d()))))));
 });
-$p.kj = (function(it, suffix) {
-  return (it.e() ? $ct_sci_LazyList__O__sci_LazyList__(new $c_sci_LazyList(), it.c(), $ct_sci_LazyList__O__(new $c_sci_LazyList(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => this.kj(it, suffix))))) : suffix.an());
+$p.kk = (function(it, suffix) {
+  return (it.e() ? $ct_sci_LazyList__O__sci_LazyList__(new $c_sci_LazyList(), it.c(), $ct_sci_LazyList__O__(new $c_sci_LazyList(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => this.kk(it, suffix))))) : suffix.an());
 });
-$p.nX = (function(it) {
-  return (it.e() ? $ct_sci_LazyList__O__sci_LazyList__(new $c_sci_LazyList(), it.c(), $ct_sci_LazyList__O__(new $c_sci_LazyList(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => this.nX(it))))) : this.z);
+$p.nY = (function(it) {
+  return (it.e() ? $ct_sci_LazyList__O__sci_LazyList__(new $c_sci_LazyList(), it.c(), $ct_sci_LazyList__O__(new $c_sci_LazyList(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => this.nY(it))))) : this.z);
 });
-$p.ng = (function(start, step) {
-  return $ct_sci_LazyList__O__(new $c_sci_LazyList(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => $ct_sci_LazyList__O__sci_LazyList__(new $c_sci_LazyList(), start, this.ng(((start + step) | 0), step)))));
+$p.nh = (function(start, step) {
+  return $ct_sci_LazyList__O__(new $c_sci_LazyList(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => $ct_sci_LazyList__O__sci_LazyList__(new $c_sci_LazyList(), start, this.nh(((start + step) | 0), step)))));
 });
 $p.V = (function() {
   return new $c_sci_LazyList$LazyBuilder();
 });
 $p.P = (function(source) {
-  return this.jW(source);
+  return this.jX(source);
 });
 var $d_sci_LazyList$ = new $TypeData().i($c_sci_LazyList$, "scala.collection.immutable.LazyList$", ({
   eG: 1,
@@ -10507,9 +10536,9 @@ function $m_sci_LazyList$() {
 }
 /** @constructor */
 function $c_scm_Builder$$anon$1(f$2, outer) {
-  this.lY = null;
+  this.lZ = null;
   this.gq = null;
-  this.lY = f$2;
+  this.lZ = f$2;
   if ((outer === null)) {
     throw $ct_jl_NullPointerException__(new $c_jl_NullPointerException());
   }
@@ -10521,11 +10550,11 @@ $p.constructor = $c_scm_Builder$$anon$1;
 function $h_scm_Builder$$anon$1() {
 }
 $h_scm_Builder$$anon$1.prototype = $p;
-$p.oV = (function(x) {
+$p.oW = (function(x) {
   this.gq.N(x);
   return this;
 });
-$p.oJ = (function(xs) {
+$p.oK = (function(xs) {
   this.gq.aN(xs);
   return this;
 });
@@ -10533,13 +10562,13 @@ $p.aw = (function(size) {
   this.gq.aw(size);
 });
 $p.aq = (function() {
-  return this.lY.f(this.gq.aq());
+  return this.lZ.f(this.gq.aq());
 });
 $p.N = (function(elem) {
-  return this.oV(elem);
+  return this.oW(elem);
 });
 $p.aN = (function(elems) {
-  return this.oJ(elems);
+  return this.oK(elems);
 });
 var $d_scm_Builder$$anon$1 = new $TypeData().i($c_scm_Builder$$anon$1, "scala.collection.mutable.Builder$$anon$1", ({
   fK: 1,
@@ -10563,11 +10592,11 @@ function $h_scm_GrowableBuilder() {
 $h_scm_GrowableBuilder.prototype = $p;
 $p.aw = (function(size) {
 });
-$p.oW = (function(elem) {
+$p.oX = (function(elem) {
   this.cY.N(elem);
   return this;
 });
-$p.oK = (function(xs) {
+$p.oL = (function(xs) {
   this.cY.aN(xs);
   return this;
 });
@@ -10575,10 +10604,10 @@ $p.aq = (function() {
   return this.cY;
 });
 $p.N = (function(elem) {
-  return this.oW(elem);
+  return this.oX(elem);
 });
 $p.aN = (function(elems) {
-  return this.oK(elems);
+  return this.oL(elems);
 });
 var $d_scm_GrowableBuilder = new $TypeData().i($c_scm_GrowableBuilder, "scala.collection.mutable.GrowableBuilder", ({
   aC: 1,
@@ -10661,10 +10690,10 @@ $p.ho = (function() {
 $p.ip = (function() {
   return $m_Lshared_Texts$().aa($m_Lshared_Lang$().T).gG;
 });
-$p.kf = (function() {
+$p.kg = (function() {
   return 46;
 });
-$p.jD = (function() {
+$p.jE = (function() {
   return $m_Lshared_lang$package$().fN().hv(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$1$2) => {
     if ((x$1$2 !== null)) {
       if ((x$1$2.y instanceof $c_Lshared_Code)) {
@@ -10722,7 +10751,7 @@ $p.ho = (function() {
 $p.ip = (function() {
   return $m_Lshared_Texts$().aa($m_Lshared_Lang$().T).gI;
 });
-$p.jD = (function() {
+$p.jE = (function() {
   return $m_Lshared_lang$package$().fN().hv(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$1$2) => {
     if ((x$1$2 !== null)) {
       if ((x$1$2.y instanceof $c_Lshared_Concepts)) {
@@ -10774,7 +10803,7 @@ $p.ho = (function() {
 $p.ip = (function() {
   return $m_Lshared_Texts$().aa($m_Lshared_Lang$().T).gK;
 });
-$p.jD = (function() {
+$p.jE = (function() {
   return $m_Lshared_lang$package$().fN().hv(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$1$2) => {
     if ((x$1$2 !== null)) {
       if ((x$1$2.y instanceof $c_Lshared_Contrasts)) {
@@ -11314,7 +11343,7 @@ var $d_s_$less$colon$less$$anon$1 = new $TypeData().i($c_s_$less$colon$less$$ano
   a: 1
 }));
 function $p_s_MatchError__objString__T($thiz) {
-  if ((!$thiz.lc)) {
+  if ((!$thiz.ld)) {
     if (($thiz.hI === null)) {
       var $x_1 = "null";
     } else {
@@ -11327,17 +11356,17 @@ function $p_s_MatchError__objString__T($thiz) {
         var $x_1 = ("an instance " + ofClass);
       }
     }
-    $thiz.lb = $x_1;
-    $thiz.lc = true;
+    $thiz.lc = $x_1;
+    $thiz.ld = true;
   }
-  return $thiz.lb;
+  return $thiz.lc;
 }
 class $c_s_MatchError extends $c_jl_RuntimeException {
   constructor(obj) {
     super();
     this.hI = null;
-    this.lb = null;
-    this.lc = false;
+    this.lc = null;
+    this.ld = false;
     this.hI = obj;
     $ct_jl_Throwable__T__jl_Throwable__Z__Z__(this, null, null, true, true);
   }
@@ -11376,14 +11405,14 @@ $p.d = (function() {
 /** @constructor */
 function $c_s_Product$$anon$1(outer) {
   this.g3 = 0;
-  this.lg = 0;
-  this.lf = null;
+  this.lh = 0;
+  this.lg = null;
   if ((outer === null)) {
     throw $ct_jl_NullPointerException__(new $c_jl_NullPointerException());
   }
-  this.lf = outer;
+  this.lg = outer;
   this.g3 = 0;
-  this.lg = outer.bG();
+  this.lh = outer.bG();
 }
 $p = $c_s_Product$$anon$1.prototype = new $h_sc_AbstractIterator();
 $p.constructor = $c_s_Product$$anon$1;
@@ -11392,10 +11421,10 @@ function $h_s_Product$$anon$1() {
 }
 $h_s_Product$$anon$1.prototype = $p;
 $p.e = (function() {
-  return (this.g3 < this.lg);
+  return (this.g3 < this.lh);
 });
 $p.c = (function() {
-  var result = this.lf.bH(this.g3);
+  var result = this.lg.bH(this.g3);
   this.g3 = ((1 + this.g3) | 0);
   return result;
 });
@@ -11579,11 +11608,11 @@ function $isArrayOf_sc_Iterable(obj, depth) {
 }
 /** @constructor */
 function $c_sc_Iterator$$anon$10(f$10, outer) {
-  this.lj = null;
+  this.lk = null;
   this.f2 = null;
   this.et = 0;
   this.j2 = null;
-  this.lj = f$10;
+  this.lk = f$10;
   if ((outer === null)) {
     throw $ct_jl_NullPointerException__(new $c_jl_NullPointerException());
   }
@@ -11597,9 +11626,9 @@ $p.constructor = $c_sc_Iterator$$anon$10;
 function $h_sc_Iterator$$anon$10() {
 }
 $h_sc_Iterator$$anon$10.prototype = $p;
-$p.qr = (function() {
+$p.qs = (function() {
   this.f2 = $m_sc_Iterator$().B;
-  this.f2 = this.lj.f(this.j2.c()).d();
+  this.f2 = this.lk.f(this.j2.c()).d();
   this.et = (-1);
 });
 $p.e = (function() {
@@ -11610,7 +11639,7 @@ $p.e = (function() {
         this.f2 = $m_sc_Iterator$().B;
         return false;
       }
-      this.qr();
+      this.qs();
     }
     this.et = 1;
     return true;
@@ -11643,14 +11672,14 @@ $h_sc_Iterator$$anon$19.prototype = $p;
 $p.e = (function() {
   return false;
 });
-$p.qo = (function() {
+$p.qp = (function() {
   throw $ct_ju_NoSuchElementException__T__(new $c_ju_NoSuchElementException(), "next on empty iterator");
 });
 $p.o = (function() {
   return 0;
 });
 $p.c = (function() {
-  this.qo();
+  this.qp();
 });
 $p.ht = (function(from, until) {
   return this;
@@ -11664,9 +11693,9 @@ var $d_sc_Iterator$$anon$19 = new $TypeData().i($c_sc_Iterator$$anon$19, "scala.
 }));
 /** @constructor */
 function $c_sc_Iterator$$anon$20(a$2) {
-  this.lk = null;
+  this.ll = null;
   this.g7 = false;
-  this.lk = a$2;
+  this.ll = a$2;
   this.g7 = false;
 }
 $p = $c_sc_Iterator$$anon$20.prototype = new $h_sc_AbstractIterator();
@@ -11683,7 +11712,7 @@ $p.c = (function() {
     return $m_sc_Iterator$().B.c();
   } else {
     this.g7 = true;
-    return this.lk;
+    return this.ll;
   }
 });
 $p.ht = (function(from, until) {
@@ -11698,13 +11727,13 @@ var $d_sc_Iterator$$anon$20 = new $TypeData().i($c_sc_Iterator$$anon$20, "scala.
 }));
 /** @constructor */
 function $c_sc_Iterator$$anon$6(p$5, isFlipped$2, outer) {
-  this.lm = null;
-  this.ll = false;
+  this.ln = null;
+  this.lm = false;
   this.hK = null;
   this.hL = false;
   this.g8 = null;
-  this.lm = p$5;
-  this.ll = isFlipped$2;
+  this.ln = p$5;
+  this.lm = isFlipped$2;
   if ((outer === null)) {
     throw $ct_jl_NullPointerException__(new $c_jl_NullPointerException());
   }
@@ -11725,7 +11754,7 @@ $p.e = (function() {
       return false;
     }
     this.hK = this.g8.c();
-    while (((!(!this.lm.f(this.hK))) === this.ll)) {
+    while (((!(!this.ln.f(this.hK))) === this.lm)) {
       if ((!this.g8.e())) {
         return false;
       }
@@ -11752,17 +11781,17 @@ var $d_sc_Iterator$$anon$6 = new $TypeData().i($c_sc_Iterator$$anon$6, "scala.co
 }));
 /** @constructor */
 function $c_sc_Iterator$$anon$8(f$8, outer) {
-  this.lp = null;
-  this.lr = null;
-  this.hM = false;
   this.lq = null;
+  this.ls = null;
+  this.hM = false;
+  this.lr = null;
   this.j4 = null;
-  this.lp = f$8;
+  this.lq = f$8;
   if ((outer === null)) {
     throw $ct_jl_NullPointerException__(new $c_jl_NullPointerException());
   }
   this.j4 = outer;
-  this.lr = $ct_scm_HashSet__(new $c_scm_HashSet());
+  this.ls = $ct_scm_HashSet__(new $c_scm_HashSet());
   this.hM = false;
 }
 $p = $c_sc_Iterator$$anon$8.prototype = new $h_sc_AbstractIterator();
@@ -11777,10 +11806,10 @@ $p.e = (function() {
       return true;
     } else if (this.j4.e()) {
       var a = this.j4.c();
-      if ((!this.lr.ia(this.lp.f(a)))) {
+      if ((!this.ls.ia(this.lq.f(a)))) {
         continue;
       }
-      this.lq = a;
+      this.lr = a;
       this.hM = true;
       return true;
     } else {
@@ -11791,7 +11820,7 @@ $p.e = (function() {
 $p.c = (function() {
   if (this.e()) {
     this.hM = false;
-    return this.lq;
+    return this.lr;
   } else {
     return $m_sc_Iterator$().B.c();
   }
@@ -11805,9 +11834,9 @@ var $d_sc_Iterator$$anon$8 = new $TypeData().i($c_sc_Iterator$$anon$8, "scala.co
 }));
 /** @constructor */
 function $c_sc_Iterator$$anon$9(f$9, outer) {
-  this.ls = null;
+  this.lt = null;
   this.hN = null;
-  this.ls = f$9;
+  this.lt = f$9;
   if ((outer === null)) {
     throw $ct_jl_NullPointerException__(new $c_jl_NullPointerException());
   }
@@ -11826,7 +11855,7 @@ $p.e = (function() {
   return this.hN.e();
 });
 $p.c = (function() {
-  return this.ls.f(this.hN.c());
+  return this.lt.f(this.hN.c());
 });
 var $d_sc_Iterator$$anon$9 = new $TypeData().i($c_sc_Iterator$$anon$9, "scala.collection.Iterator$$anon$9", ({
   ef: 1,
@@ -11864,7 +11893,7 @@ function $p_sc_Iterator$ConcatIterator__advance$1__Z($thiz) {
       $thiz.cb = null;
       return false;
     } else {
-      $thiz.bJ = $thiz.cc.pV();
+      $thiz.bJ = $thiz.cc.pW();
       if (($thiz.cb === $thiz.cc)) {
         var x$proxy12 = $thiz.cb;
         if ((x$proxy12 === null)) {
@@ -11929,7 +11958,7 @@ $p.c = (function() {
     return $m_sc_Iterator$().B.c();
   }
 });
-$p.jK = (function(that) {
+$p.jL = (function(that) {
   var c = new $c_sc_Iterator$ConcatIteratorCell(that, null);
   if ((this.cc === null)) {
     this.cc = c;
@@ -12070,7 +12099,7 @@ function $f_sc_LinearSeqOps__apply__I__O($thiz, n) {
   if ((n < 0)) {
     throw $ct_jl_IndexOutOfBoundsException__T__(new $c_jl_IndexOutOfBoundsException(), ("" + n));
   }
-  var skipped = $thiz.jN(n);
+  var skipped = $thiz.jO(n);
   if (skipped.m()) {
     throw $ct_jl_IndexOutOfBoundsException__T__(new $c_jl_IndexOutOfBoundsException(), ("" + n));
   }
@@ -12091,7 +12120,7 @@ function $f_sc_LinearSeqOps__sameElements__sc_IterableOnce__Z($thiz, that) {
 }
 function $f_sc_LinearSeqOps__indexWhere__F1__I__I($thiz, p, from) {
   var i = ((from > 0) ? from : 0);
-  var these = $thiz.jN(from);
+  var these = $thiz.jO(from);
   while ((!these.m())) {
     if ((!(!p.f(these.G())))) {
       return i;
@@ -12347,7 +12376,7 @@ function $p_sci_HashMapBuilder__ensureUnaliased__V($thiz) {
   $thiz.f7 = null;
 }
 function $p_sci_HashMapBuilder__copyElems__V($thiz) {
-  $thiz.cQ = $thiz.cQ.mZ();
+  $thiz.cQ = $thiz.cQ.n0();
 }
 /** @constructor */
 function $c_sci_HashMapBuilder() {
@@ -12377,8 +12406,8 @@ $p.fP = (function(mapNode, key, value, originalHash, keyHash, shift) {
       } else {
         var value0 = mapNode.cH(index);
         var key0Hash = $m_sc_Hashing$().be(key0UnimprovedHash);
-        var subNodeNew = mapNode.kb(key0, value0, key0UnimprovedHash, key0Hash, key, value, originalHash, keyHash, ((5 + shift) | 0));
-        mapNode.qk(bitpos, key0Hash, subNodeNew);
+        var subNodeNew = mapNode.kc(key0, value0, key0UnimprovedHash, key0Hash, key, value, originalHash, keyHash, ((5 + shift) | 0));
+        mapNode.ql(bitpos, key0Hash, subNodeNew);
         return (void 0);
       }
     } else if (((mapNode.a1 & bitpos) !== 0)) {
@@ -12407,7 +12436,7 @@ $p.fP = (function(mapNode, key, value, originalHash, keyHash, shift) {
   }
   throw new $c_s_MatchError(mapNode);
 });
-$p.kg = (function() {
+$p.kh = (function() {
   if ((this.cQ.b6 === 0)) {
     return $m_sci_HashMap$().hT;
   } else if ((this.f7 !== null)) {
@@ -12417,7 +12446,7 @@ $p.kg = (function() {
     return this.f7;
   }
 });
-$p.mQ = (function(elem) {
+$p.mR = (function(elem) {
   $p_sci_HashMapBuilder__ensureUnaliased__V(this);
   var h = $m_sr_Statics$().C(elem.H);
   var im = $m_sc_Hashing$().be(h);
@@ -12430,12 +12459,12 @@ $p.eH = (function(key, value) {
   this.fP(this.cQ, key, value, originalHash, $m_sc_Hashing$().be(originalHash), 0);
   return this;
 });
-$p.jB = (function(xs) {
+$p.jC = (function(xs) {
   $p_sci_HashMapBuilder__ensureUnaliased__V(this);
   if ((xs instanceof $c_sci_HashMap)) {
     new $c_sci_HashMapBuilder$$anon$1(xs, this);
   } else if ((xs instanceof $c_scm_HashMap)) {
-    var iter = xs.nH();
+    var iter = xs.nI();
     while (iter.e()) {
       var next = iter.c();
       var improvedHash = next.cZ;
@@ -12444,31 +12473,31 @@ $p.jB = (function(xs) {
       this.fP(this.cQ, next.ec, next.cn, originalHash, hash, 0);
     }
   } else if (false) {
-    var iter$2 = xs.n5();
+    var iter$2 = xs.n6();
     while (iter$2.e()) {
       var next$2 = iter$2.c();
-      var originalHash$2 = xs.rh(next$2.ns());
+      var originalHash$2 = xs.rj(next$2.nt());
       var hash$2 = $m_sc_Hashing$().be(originalHash$2);
-      this.fP(this.cQ, next$2.nB(), next$2.qZ(), originalHash$2, hash$2, 0);
+      this.fP(this.cQ, next$2.nC(), next$2.r1(), originalHash$2, hash$2, 0);
     }
   } else if ($is_sci_Map(xs)) {
     xs.cF(new $c_sr_AbstractFunction2_$$Lambda$b4228bd32034ae3b2f0c5fc896319aa4b79b55f8(((key$2, value$2) => this.eH(key$2, value$2))));
   } else {
     var it = xs.d();
     while (it.e()) {
-      this.mQ(it.c());
+      this.mR(it.c());
     }
   }
   return this;
 });
 $p.aq = (function() {
-  return this.kg();
+  return this.kh();
 });
 $p.N = (function(elem) {
-  return this.mQ(elem);
+  return this.mR(elem);
 });
 $p.aN = (function(elems) {
-  return this.jB(elems);
+  return this.jC(elems);
 });
 var $d_sci_HashMapBuilder = new $TypeData().i($c_sci_HashMapBuilder, "scala.collection.immutable.HashMapBuilder", ({
   ez: 1,
@@ -12522,7 +12551,7 @@ function $p_sci_HashSetBuilder__ensureUnaliased__V($thiz) {
   $thiz.ey = null;
 }
 function $p_sci_HashSetBuilder__copyElems__V($thiz) {
-  $thiz.ez = $thiz.ez.n0();
+  $thiz.ez = $thiz.ez.n1();
 }
 /** @constructor */
 function $c_sci_HashSetBuilder() {
@@ -12539,7 +12568,7 @@ function $h_sci_HashSetBuilder() {
 $h_sci_HashSetBuilder.prototype = $p;
 $p.aw = (function(size) {
 });
-$p.kp = (function(setNode, element, originalHash, elementHash, shift) {
+$p.kq = (function(setNode, element, originalHash, elementHash, shift) {
   if ((setNode instanceof $c_sci_BitmapIndexedSetNode)) {
     var mask = $m_sci_Node$().c6(elementHash, shift);
     var bitpos = $m_sci_Node$().bs(mask);
@@ -12552,8 +12581,8 @@ $p.kp = (function(setNode, element, originalHash, elementHash, shift) {
         return (void 0);
       } else {
         var element0Hash = $m_sc_Hashing$().be(element0UnimprovedHash);
-        var subNodeNew = setNode.ka(element0, element0UnimprovedHash, element0Hash, element, originalHash, elementHash, ((5 + shift) | 0));
-        setNode.ql(bitpos, element0Hash, subNodeNew);
+        var subNodeNew = setNode.kb(element0, element0UnimprovedHash, element0Hash, element, originalHash, elementHash, ((5 + shift) | 0));
+        setNode.qm(bitpos, element0Hash, subNodeNew);
         return (void 0);
       }
     } else if (((setNode.ad & bitpos) !== 0)) {
@@ -12561,7 +12590,7 @@ $p.kp = (function(setNode, element, originalHash, elementHash, shift) {
       var subNode = setNode.d9(index$2);
       var beforeSize = subNode.I();
       var beforeHashCode = subNode.bq();
-      this.kp(subNode, element, originalHash, elementHash, ((5 + shift) | 0));
+      this.kq(subNode, element, originalHash, elementHash, ((5 + shift) | 0));
       setNode.b7 = ((setNode.b7 + ((subNode.I() - beforeSize) | 0)) | 0);
       setNode.bM = ((setNode.bM + ((subNode.bq() - beforeHashCode) | 0)) | 0);
       return (void 0);
@@ -12582,7 +12611,7 @@ $p.kp = (function(setNode, element, originalHash, elementHash, shift) {
   }
   throw new $c_s_MatchError(setNode);
 });
-$p.kh = (function() {
+$p.ki = (function() {
   if ((this.ez.b7 === 0)) {
     return $m_sci_HashSet$().hU;
   } else if ((this.ey !== null)) {
@@ -12596,10 +12625,10 @@ $p.ib = (function(elem) {
   $p_sci_HashSetBuilder__ensureUnaliased__V(this);
   var h = $m_sr_Statics$().C(elem);
   var im = $m_sc_Hashing$().be(h);
-  this.kp(this.ez, elem, h, im, 0);
+  this.kq(this.ez, elem, h, im, 0);
   return this;
 });
-$p.jC = (function(xs) {
+$p.jD = (function(xs) {
   $p_sci_HashSetBuilder__ensureUnaliased__V(this);
   if ((xs instanceof $c_sci_HashSet)) {
     new $c_sci_HashSetBuilder$$anon$1(xs, this);
@@ -12612,13 +12641,13 @@ $p.jC = (function(xs) {
   return this;
 });
 $p.aq = (function() {
-  return this.kh();
+  return this.ki();
 });
 $p.N = (function(elem) {
   return this.ib(elem);
 });
 $p.aN = (function(elems) {
-  return this.jC(elems);
+  return this.jD(elems);
 });
 var $d_sci_HashSetBuilder = new $TypeData().i($c_sci_HashSetBuilder, "scala.collection.immutable.HashSetBuilder", ({
   eC: 1,
@@ -12630,7 +12659,7 @@ var $d_sci_HashSetBuilder = new $TypeData().i($c_sci_HashSetBuilder, "scala.coll
 /** @constructor */
 function $c_sci_LazyList$LazyBuilder() {
   this.f8 = null;
-  this.lH = null;
+  this.lI = null;
   this.ha();
 }
 $p = $c_sci_LazyList$LazyBuilder.prototype = new $h_O();
@@ -12643,38 +12672,38 @@ $p.aw = (function(size) {
 });
 $p.ha = (function() {
   var deferred = new $c_sci_LazyList$LazyBuilder$DeferredState();
-  this.lH = ($m_sci_LazyList$(), $ct_sci_LazyList__O__(new $c_sci_LazyList(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => deferred.jP()))));
+  this.lI = ($m_sci_LazyList$(), $ct_sci_LazyList__O__(new $c_sci_LazyList(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => deferred.jQ()))));
   this.f8 = deferred;
 });
-$p.qH = (function() {
-  this.f8.k2(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => $m_sci_LazyList$().z)));
-  return this.lH;
+$p.qI = (function() {
+  this.f8.k3(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => $m_sci_LazyList$().z)));
+  return this.lI;
 });
-$p.oS = (function(elem) {
+$p.oT = (function(elem) {
   var deferred = new $c_sci_LazyList$LazyBuilder$DeferredState();
-  this.f8.k2(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => {
+  this.f8.k3(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => {
     $m_sci_LazyList$();
-    return $ct_sci_LazyList__O__sci_LazyList__(new $c_sci_LazyList(), elem, ($m_sci_LazyList$(), $ct_sci_LazyList__O__(new $c_sci_LazyList(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => deferred.jP())))));
+    return $ct_sci_LazyList__O__sci_LazyList__(new $c_sci_LazyList(), elem, ($m_sci_LazyList$(), $ct_sci_LazyList__O__(new $c_sci_LazyList(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => deferred.jQ())))));
   })));
   this.f8 = deferred;
   return this;
 });
-$p.oH = (function(xs) {
+$p.oI = (function(xs) {
   if ((xs.o() !== 0)) {
     var deferred = new $c_sci_LazyList$LazyBuilder$DeferredState();
-    this.f8.k2(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => $m_sci_LazyList$().kj(xs.d(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => deferred.jP()))))));
+    this.f8.k3(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => $m_sci_LazyList$().kk(xs.d(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => deferred.jQ()))))));
     this.f8 = deferred;
   }
   return this;
 });
 $p.aq = (function() {
-  return this.qH();
+  return this.qI();
 });
 $p.N = (function(elem) {
-  return this.oS(elem);
+  return this.oT(elem);
 });
 $p.aN = (function(elems) {
-  return this.oH(elems);
+  return this.oI(elems);
 });
 var $d_sci_LazyList$LazyBuilder = new $TypeData().i($c_sci_LazyList$LazyBuilder, "scala.collection.immutable.LazyList$LazyBuilder", ({
   eI: 1,
@@ -12728,13 +12757,13 @@ function $h_sci_List$() {
 }
 $h_sci_List$.prototype = $p;
 $p.dz = (function(elems) {
-  return $m_sci_Nil$().nL(elems);
+  return $m_sci_Nil$().nM(elems);
 });
 $p.V = (function() {
   return new $c_scm_ListBuffer();
 });
 $p.P = (function(source) {
-  return $m_sci_Nil$().nL(source);
+  return $m_sci_Nil$().nM(source);
 });
 var $d_sci_List$ = new $TypeData().i($c_sci_List$, "scala.collection.immutable.List$", ({
   eO: 1,
@@ -12909,10 +12938,10 @@ function $h_sci_MapBuilderImpl() {
 $h_sci_MapBuilderImpl.prototype = $p;
 $p.aw = (function(size) {
 });
-$p.nQ = (function() {
-  return (this.gg ? this.eA.kg() : this.dl);
+$p.nR = (function() {
+  return (this.gg ? this.eA.kh() : this.dl);
 });
-$p.oQ = (function(key, value) {
+$p.oR = (function(key, value) {
   if (this.gg) {
     this.eA.eH(key, value);
   } else if ((this.dl.I() < 4)) {
@@ -12924,22 +12953,22 @@ $p.oQ = (function(key, value) {
     if ((this.eA === null)) {
       this.eA = new $c_sci_HashMapBuilder();
     }
-    this.dl.pb(this.eA);
+    this.dl.pc(this.eA);
     this.eA.eH(key, value);
   }
   return this;
 });
-$p.mJ = (function(xs) {
-  return (this.gg ? (this.eA.jB(xs), this) : $f_scm_Growable__addAll__sc_IterableOnce__scm_Growable(this, xs));
+$p.mK = (function(xs) {
+  return (this.gg ? (this.eA.jC(xs), this) : $f_scm_Growable__addAll__sc_IterableOnce__scm_Growable(this, xs));
 });
 $p.aq = (function() {
-  return this.nQ();
+  return this.nR();
 });
 $p.N = (function(elem) {
-  return this.oQ(elem.H, elem.y);
+  return this.oR(elem.H, elem.y);
 });
 $p.aN = (function(elems) {
-  return this.mJ(elems);
+  return this.mK(elems);
 });
 var $d_sci_MapBuilderImpl = new $TypeData().i($c_sci_MapBuilderImpl, "scala.collection.immutable.MapBuilderImpl", ({
   f0: 1,
@@ -12959,14 +12988,14 @@ $p.constructor = $c_sci_Seq$;
 function $h_sci_Seq$() {
 }
 $h_sci_Seq$.prototype = $p;
-$p.nj = (function(it) {
+$p.nk = (function(it) {
   return ($is_sci_Seq(it) ? it : $c_sc_SeqFactory$Delegate.prototype.im.call(this, it));
 });
 $p.im = (function(it) {
-  return this.nj(it);
+  return this.nk(it);
 });
 $p.P = (function(source) {
-  return this.nj(source);
+  return this.nk(source);
 });
 var $d_sci_Seq$ = new $TypeData().i($c_sci_Seq$, "scala.collection.immutable.Seq$", ({
   f8: 1,
@@ -12998,10 +13027,10 @@ function $h_sci_SetBuilderImpl() {
 $h_sci_SetBuilderImpl.prototype = $p;
 $p.aw = (function(size) {
 });
-$p.nR = (function() {
-  return (this.gp ? this.eE.kh() : this.eD);
+$p.nS = (function() {
+  return (this.gp ? this.eE.ki() : this.eD);
 });
-$p.oT = (function(elem) {
+$p.oU = (function(elem) {
   if (this.gp) {
     this.eE.ib(elem);
   } else if ((this.eD.I() < 4)) {
@@ -13011,22 +13040,22 @@ $p.oT = (function(elem) {
     if ((this.eE === null)) {
       this.eE = new $c_sci_HashSetBuilder();
     }
-    this.eD.pc(this.eE);
+    this.eD.pd(this.eE);
     this.eE.ib(elem);
   }
   return this;
 });
-$p.mK = (function(xs) {
-  return (this.gp ? (this.eE.jC(xs), this) : $f_scm_Growable__addAll__sc_IterableOnce__scm_Growable(this, xs));
+$p.mL = (function(xs) {
+  return (this.gp ? (this.eE.jD(xs), this) : $f_scm_Growable__addAll__sc_IterableOnce__scm_Growable(this, xs));
 });
 $p.aq = (function() {
-  return this.nR();
+  return this.nS();
 });
 $p.N = (function(elem) {
-  return this.oT(elem);
+  return this.oU(elem);
 });
 $p.aN = (function(elems) {
-  return this.mK(elems);
+  return this.mL(elems);
 });
 var $d_sci_SetBuilderImpl = new $TypeData().i($c_sci_SetBuilderImpl, "scala.collection.immutable.SetBuilderImpl", ({
   fi: 1,
@@ -13037,12 +13066,12 @@ var $d_sci_SetBuilderImpl = new $TypeData().i($c_sci_SetBuilderImpl, "scala.coll
 }));
 /** @constructor */
 function $c_sci_Vector$() {
-  this.lQ = 0;
-  this.lR = null;
+  this.lR = 0;
+  this.lS = null;
   $n_sci_Vector$ = this;
   try {
     $m_sc_StringOps$();
-    var $x_1 = $m_jl_Integer$().is($m_jl_System$SystemProperties$().jZ("scala.collection.immutable.Vector.defaultApplyPreferredMaxLength", "250"), 10, 214748364);
+    var $x_1 = $m_jl_Integer$().is($m_jl_System$SystemProperties$().k0("scala.collection.immutable.Vector.defaultApplyPreferredMaxLength", "250"), 10, 214748364);
   } catch (e) {
     if (false) {
       var $x_1 = 250;
@@ -13051,8 +13080,8 @@ function $c_sci_Vector$() {
       throw e;
     }
   }
-  this.lQ = $x_1;
-  this.lR = new $c_sci_NewVectorIterator($m_sci_Vector0$(), 0, 0);
+  this.lR = $x_1;
+  this.lS = new $c_sci_NewVectorIterator($m_sci_Vector0$(), 0, 0);
 }
 $p = $c_sci_Vector$.prototype = new $h_O();
 $p.constructor = $c_sci_Vector$;
@@ -13092,7 +13121,7 @@ $p.eI = (function(it) {
       }
       return new $c_sci_Vector1($x_1);
     } else {
-      return new $c_sci_VectorBuilder().mL(it).iA();
+      return new $c_sci_VectorBuilder().mM(it).iA();
     }
   }
 });
@@ -13804,7 +13833,7 @@ function $h_sci_VectorBuilder() {
 $h_sci_VectorBuilder.prototype = $p;
 $p.aw = (function(size) {
 });
-$p.q2 = (function(prefix1) {
+$p.q3 = (function(prefix1) {
   this.L = 1;
   var i = prefix1.a.length;
   this.F = (31 & i);
@@ -13815,7 +13844,7 @@ $p.q2 = (function(prefix1) {
     this.w = ((this.w - 32) | 0);
   }
 });
-$p.q1 = (function(v) {
+$p.q2 = (function(v) {
   var x28 = v.cM();
   switch (x28) {
     case 0: {
@@ -13963,8 +13992,8 @@ $p.gZ = (function(elem) {
   this.F = ((1 + this.F) | 0);
   return this;
 });
-$p.mL = (function(xs) {
-  return ((xs instanceof $c_sci_Vector) ? ((((this.F === 0) && (this.w === 0)) && (!this.hV)) ? this.q1(xs) : $p_sci_VectorBuilder__addVector__sci_Vector__sci_VectorBuilder(this, xs)) : $f_scm_Growable__addAll__sc_IterableOnce__scm_Growable(this, xs));
+$p.mM = (function(xs) {
+  return ((xs instanceof $c_sci_Vector) ? ((((this.F === 0) && (this.w === 0)) && (!this.hV)) ? this.q2(xs) : $p_sci_VectorBuilder__addVector__sci_Vector__sci_VectorBuilder(this, xs)) : $f_scm_Growable__addAll__sc_IterableOnce__scm_Growable(this, xs));
 });
 $p.iA = (function() {
   if (this.hV) {
@@ -14084,7 +14113,7 @@ $p.N = (function(elem) {
   return this.gZ(elem);
 });
 $p.aN = (function(elems) {
-  return this.mL(elems);
+  return this.mM(elems);
 });
 $p.aq = (function() {
   return this.iA();
@@ -14098,9 +14127,9 @@ var $d_sci_VectorBuilder = new $TypeData().i($c_sci_VectorBuilder, "scala.collec
 }));
 /** @constructor */
 function $c_scm_ArrayBuffer$() {
-  this.lT = null;
+  this.lU = null;
   $n_scm_ArrayBuffer$ = this;
-  this.lT = new $ac_O(0);
+  this.lU = new $ac_O(0);
 }
 $p = $c_scm_ArrayBuffer$.prototype = new $h_O();
 $p.constructor = $c_scm_ArrayBuffer$;
@@ -14109,25 +14138,25 @@ function $h_scm_ArrayBuffer$() {
 }
 $h_scm_ArrayBuffer$.prototype = $p;
 $p.dz = (function(elems) {
-  return this.nl(elems);
+  return this.nm(elems);
 });
-$p.nl = (function(coll) {
+$p.nm = (function(coll) {
   var k = coll.o();
   if ((k >= 0)) {
-    var array = this.o0(this.lT, 0, k);
+    var array = this.o1(this.lU, 0, k);
     var actual = ($is_sc_Iterable(coll) ? coll.bR(array, 0, 2147483647) : coll.d().bR(array, 0, 2147483647));
     if ((actual !== k)) {
       throw $ct_jl_IllegalStateException__T__(new $c_jl_IllegalStateException(), ((("Copied " + actual) + " of ") + k));
     }
     return $ct_scm_ArrayBuffer__AO__I__(new $c_scm_ArrayBuffer(), array, k);
   } else {
-    return $ct_scm_ArrayBuffer__(new $c_scm_ArrayBuffer()).mM(coll);
+    return $ct_scm_ArrayBuffer__(new $c_scm_ArrayBuffer()).mN(coll);
   }
 });
 $p.V = (function() {
   return new $c_scm_ArrayBuffer$$anon$1();
 });
-$p.qG = (function(arrayLen, targetLen) {
+$p.qH = (function(arrayLen, targetLen) {
   if ((targetLen < 0)) {
     throw $ct_jl_RuntimeException__T__(new $c_jl_RuntimeException(), ((((("Overflow while resizing array of array-backed collection. Requested length: " + targetLen) + "; current length: ") + arrayLen) + "; increase: ") + ((targetLen - arrayLen) | 0)));
   } else if ((targetLen <= arrayLen)) {
@@ -14145,8 +14174,8 @@ $p.qG = (function(arrayLen, targetLen) {
     }
   }
 });
-$p.o0 = (function(array, curSize, targetSize) {
-  var newLen = this.qG(array.a.length, targetSize);
+$p.o1 = (function(array, curSize, targetSize) {
+  var newLen = this.qH(array.a.length, targetSize);
   if ((newLen < 0)) {
     return array;
   } else {
@@ -14156,7 +14185,7 @@ $p.o0 = (function(array, curSize, targetSize) {
   }
 });
 $p.P = (function(source) {
-  return this.nl(source);
+  return this.nm(source);
 });
 var $d_scm_ArrayBuffer$ = new $TypeData().i($c_scm_ArrayBuffer$, "scala.collection.mutable.ArrayBuffer$", ({
   fC: 1,
@@ -14285,7 +14314,7 @@ $p.c = (function() {
     if ((x$proxy14 === null)) {
       $m_sr_Scala3RunTime$().c7();
     }
-    var r = this.jQ(x$proxy14);
+    var r = this.jR(x$proxy14);
     var x$proxy15 = this.dr;
     if ((x$proxy15 === null)) {
       $m_sr_Scala3RunTime$().c7();
@@ -14361,7 +14390,7 @@ $p.c = (function() {
     if ((x$proxy10 === null)) {
       $m_sr_Scala3RunTime$().c7();
     }
-    var r = this.jR(x$proxy10);
+    var r = this.jS(x$proxy10);
     var x$proxy11 = this.ds;
     if ((x$proxy11 === null)) {
       $m_sr_Scala3RunTime$().c7();
@@ -14452,11 +14481,11 @@ function $m_scm_ListBuffer$() {
 /** @constructor */
 function $c_scm_MutationTracker$CheckedIterator(underlying, mutationCount) {
   this.jo = null;
-  this.m4 = null;
-  this.m3 = 0;
+  this.m5 = null;
+  this.m4 = 0;
   this.jo = underlying;
-  this.m4 = mutationCount;
-  this.m3 = (mutationCount.an() | 0);
+  this.m5 = mutationCount;
+  this.m4 = (mutationCount.an() | 0);
 }
 $p = $c_scm_MutationTracker$CheckedIterator.prototype = new $h_sc_AbstractIterator();
 $p.constructor = $c_scm_MutationTracker$CheckedIterator;
@@ -14465,7 +14494,7 @@ function $h_scm_MutationTracker$CheckedIterator() {
 }
 $h_scm_MutationTracker$CheckedIterator.prototype = $p;
 $p.e = (function() {
-  $m_scm_MutationTracker$().mX(this.m3, (this.m4.an() | 0), "mutation occurred during iteration");
+  $m_scm_MutationTracker$().mY(this.m4, (this.m5.an() | 0), "mutation occurred during iteration");
   return this.jo.e();
 });
 $p.c = (function() {
@@ -14485,10 +14514,10 @@ function $f_s_math_Ordering__gteq__O__O__Z($thiz, x, y) {
   return ($thiz.ig(x, y) >= 0);
 }
 function $f_s_math_Ordering__max__O__O__O($thiz, x, y) {
-  return ($thiz.k0(x, y) ? x : y);
+  return ($thiz.k1(x, y) ? x : y);
 }
 function $f_s_math_Ordering__min__O__O__O($thiz, x, y) {
-  return ($thiz.k7(x, y) ? x : y);
+  return ($thiz.k8(x, y) ? x : y);
 }
 function $f_s_reflect_ClassTag__equals__O__Z($thiz, x) {
   if ($is_s_reflect_ClassTag(x)) {
@@ -14510,12 +14539,12 @@ function $isArrayOf_s_reflect_ClassTag(obj, depth) {
 }
 /** @constructor */
 function $c_sr_ScalaRunTime$$anon$1(x$1) {
-  this.ma = null;
+  this.mb = null;
   this.gy = 0;
-  this.m9 = 0;
-  this.ma = x$1;
+  this.ma = 0;
+  this.mb = x$1;
   this.gy = 0;
-  this.m9 = x$1.bG();
+  this.ma = x$1.bG();
 }
 $p = $c_sr_ScalaRunTime$$anon$1.prototype = new $h_sc_AbstractIterator();
 $p.constructor = $c_sr_ScalaRunTime$$anon$1;
@@ -14524,10 +14553,10 @@ function $h_sr_ScalaRunTime$$anon$1() {
 }
 $h_sr_ScalaRunTime$$anon$1.prototype = $p;
 $p.e = (function() {
-  return (this.gy < this.m9);
+  return (this.gy < this.ma);
 });
 $p.c = (function() {
-  var result = this.ma.bH(this.gy);
+  var result = this.mb.bH(this.gy);
   this.gy = ((1 + this.gy) | 0);
   return result;
 });
@@ -14548,16 +14577,16 @@ function $h_sjs_js_WrappedArray$() {
 }
 $h_sjs_js_WrappedArray$.prototype = $p;
 $p.dz = (function(elems) {
-  return this.nm(elems);
+  return this.nn(elems);
 });
 $p.V = (function() {
   return $ct_sjs_js_WrappedArray__(new $c_sjs_js_WrappedArray());
 });
-$p.nm = (function(source) {
+$p.nn = (function(source) {
   return $f_scm_Growable__addAll__sc_IterableOnce__scm_Growable($ct_sjs_js_WrappedArray__(new $c_sjs_js_WrappedArray()), source).aq();
 });
 $p.P = (function(source) {
-  return this.nm(source);
+  return this.nn(source);
 });
 var $d_sjs_js_WrappedArray$ = new $TypeData().i($c_sjs_js_WrappedArray$, "scala.scalajs.js.WrappedArray$", ({
   h5: 1,
@@ -14583,16 +14612,16 @@ function $h_sjsr_WrappedVarArgs$() {
 }
 $h_sjsr_WrappedVarArgs$.prototype = $p;
 $p.dz = (function(elems) {
-  return this.jX(elems);
+  return this.jY(elems);
 });
-$p.jX = (function(source) {
+$p.jY = (function(source) {
   return this.V().aN(source).aq();
 });
 $p.V = (function() {
   return new $c_scm_Builder$$anon$1(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$1$2$2) => new $c_sjsr_WrappedVarArgs(x$1$2$2.dw))), $ct_sjs_js_WrappedArray__sjs_js_Array__(new $c_sjs_js_WrappedArray(), []));
 });
 $p.P = (function(source) {
-  return this.jX(source);
+  return this.jY(source);
 });
 var $d_sjsr_WrappedVarArgs$ = new $TypeData().i($c_sjsr_WrappedVarArgs$, "scala.scalajs.runtime.WrappedVarArgs$", ({
   h7: 1,
@@ -14823,11 +14852,11 @@ $p.cv = (function() {
 });
 /** @constructor */
 function $c_Lshared_Questions$$anon$1(outer) {
-  this.jv = null;
+  this.jw = null;
   if ((outer === null)) {
     throw $ct_jl_NullPointerException__(new $c_jl_NullPointerException());
   }
-  this.jv = outer;
+  this.jw = outer;
 }
 $p = $c_Lshared_Questions$$anon$1.prototype = new $h_sr_AbstractPartialFunction();
 $p.constructor = $c_Lshared_Questions$$anon$1;
@@ -14839,7 +14868,7 @@ $p.hi = (function(x) {
   if ((x !== null)) {
     var x6 = x.H;
     if ((x6 !== null)) {
-      if ((x.y.dC() === this.jv.dC())) {
+      if ((x.y.dC() === this.jw.dC())) {
         return true;
       }
     }
@@ -14852,7 +14881,7 @@ $p.fB = (function(x, default$1) {
     if ((x15 !== null)) {
       var x18 = x15.eh;
       var q = x.y;
-      if ((q.dC() === this.jv.dC())) {
+      if ((q.dC() === this.jw.dC())) {
         matchResult5: {
           var $x_1;
           if ((q instanceof $c_Lshared_Concepts)) {
@@ -14890,10 +14919,10 @@ var $d_Lshared_Questions$$anon$1 = new $TypeData().i($c_Lshared_Questions$$anon$
 }));
 /** @constructor */
 function $c_Lshared_Questions$$anon$2(fromWeek$2, toWeek$2) {
-  this.jw = 0;
   this.jx = 0;
-  this.jw = fromWeek$2;
-  this.jx = toWeek$2;
+  this.jy = 0;
+  this.jx = fromWeek$2;
+  this.jy = toWeek$2;
 }
 $p = $c_Lshared_Questions$$anon$2.prototype = new $h_sr_AbstractPartialFunction();
 $p.constructor = $c_Lshared_Questions$$anon$2;
@@ -14906,7 +14935,7 @@ $p.hi = (function(x) {
     var x20 = x.H;
     if ((x20 !== null)) {
       var w = (x20.H | 0);
-      if (((w >= this.jw) && (w <= this.jx))) {
+      if (((w >= this.jx) && (w <= this.jy))) {
         return true;
       }
     }
@@ -14920,7 +14949,7 @@ $p.fB = (function(x, default$1) {
       var w = (x25.H | 0);
       var item = x25.y;
       var i = (x.y | 0);
-      if (((w >= this.jw) && (w <= this.jx))) {
+      if (((w >= this.jx) && (w <= this.jy))) {
         return new $c_T2(i, item);
       }
     }
@@ -14942,8 +14971,8 @@ var $d_Lshared_Questions$$anon$2 = new $TypeData().i($c_Lshared_Questions$$anon$
 }));
 /** @constructor */
 function $c_Lshared_Questions$$anon$3(minCount$2) {
-  this.jy = 0;
-  this.jy = minCount$2;
+  this.jz = 0;
+  this.jz = minCount$2;
 }
 $p = $c_Lshared_Questions$$anon$3.prototype = new $h_sr_AbstractPartialFunction();
 $p.constructor = $c_Lshared_Questions$$anon$3;
@@ -14954,7 +14983,7 @@ $h_Lshared_Questions$$anon$3.prototype = $p;
 $p.hi = (function(x) {
   if ((x !== null)) {
     var item = x.y;
-    if ((($m_Lshared_model$package$().fx.f(item) | 0) === this.jy)) {
+    if ((($m_Lshared_model$package$().fx.f(item) | 0) === this.jz)) {
       return true;
     }
   }
@@ -14964,7 +14993,7 @@ $p.fB = (function(x, default$1) {
   if ((x !== null)) {
     var i = (x.H | 0);
     var item = x.y;
-    if ((($m_Lshared_model$package$().fx.f(item) | 0) === this.jy)) {
+    if ((($m_Lshared_model$package$().fx.f(item) | 0) === this.jz)) {
       return i;
     }
   }
@@ -15091,7 +15120,7 @@ function $f_jl_Long__hashCode__I($thiz, $thizhi) {
   return ($thiz ^ $thizhi);
 }
 function $f_jl_Long__toString__T($thiz, $thizhi) {
-  return $m_RTLong$().kn($thiz, $thizhi);
+  return $m_RTLong$().ko($thiz, $thizhi);
 }
 function $isArrayOf_jl_Long(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.D === depth)) && obj.$classData.B.n.b6)));
@@ -15135,7 +15164,7 @@ function $f_T__equals__O__Z($thiz, that) {
   return ($thiz === that);
 }
 function $f_T__indexOf__I__I($thiz, ch) {
-  var str = $m_jl_Character$().ko(ch);
+  var str = $m_jl_Character$().kp(ch);
   return ($thiz.indexOf(str) | 0);
 }
 function $f_T__repeat__I__T($thiz, count) {
@@ -15146,7 +15175,7 @@ function $f_T__repeat__I__T($thiz, count) {
   }
 }
 function $f_T__split__T__I__AT($thiz, regex, limit) {
-  return $m_ju_regex_PatternCompiler$().mY(regex, 0).q9($thiz, limit);
+  return $m_ju_regex_PatternCompiler$().mZ(regex, 0).qa($thiz, limit);
 }
 function $f_T__subSequence__I__I__jl_CharSequence($thiz, beginIndex, endIndex) {
   return $thiz.substring(beginIndex, endIndex);
@@ -15206,19 +15235,19 @@ class $c_ju_IllegalFormatException extends $c_jl_IllegalArgumentException {
 class $c_ju_regex_PatternSyntaxException extends $c_jl_IllegalArgumentException {
   constructor(desc, regex, index) {
     super();
-    this.l4 = null;
-    this.l6 = null;
-    this.l5 = 0;
-    this.l4 = desc;
-    this.l6 = regex;
-    this.l5 = index;
+    this.l5 = null;
+    this.l7 = null;
+    this.l6 = 0;
+    this.l5 = desc;
+    this.l7 = regex;
+    this.l6 = index;
     $ct_jl_Throwable__T__jl_Throwable__Z__Z__(this, null, null, true, true);
   }
   bF() {
-    var idx = this.l5;
-    var re = this.l6;
+    var idx = this.l6;
+    var re = this.l7;
     var indexHint = ((idx < 0) ? "" : (" near index " + idx));
-    var base = (((this.l4 + indexHint) + "\n") + re);
+    var base = (((this.l5 + indexHint) + "\n") + re);
     return ((((idx >= 0) && (re !== null)) && (idx < re.length)) ? (((base + "\n") + $f_T__repeat__I__T(" ", idx)) + "^") : base);
   }
 }
@@ -15254,11 +15283,11 @@ $p.bI = (function() {
 $p.bH = (function(n) {
   throw $ct_jl_IndexOutOfBoundsException__T__(new $c_jl_IndexOutOfBoundsException(), ("" + n));
 });
-$p.pS = (function() {
+$p.pT = (function() {
   throw $ct_ju_NoSuchElementException__T__(new $c_ju_NoSuchElementException(), "None.get");
 });
 $p.cs = (function() {
-  this.pS();
+  this.pT();
 });
 var $d_s_None$ = new $TypeData().i($c_s_None$, "scala.None$", ({
   dR: 1,
@@ -15354,7 +15383,7 @@ $p.I = (function() {
 $p.bR = (function(dest, start, n) {
   return $f_sc_IterableOnceOps__copyToArray__O__I__I__I(this, dest, start, n);
 });
-$p.kc = (function(ord) {
+$p.kd = (function(ord) {
   return $f_sc_IterableOnceOps__min__s_math_Ordering__O(this, ord);
 });
 $p.ei = (function(b, start, sep, end) {
@@ -15515,12 +15544,12 @@ $p.constructor = $c_sc_Iterator$$anon$21;
 function $h_sc_Iterator$$anon$21() {
 }
 $h_sc_Iterator$$anon$21.prototype = $p;
-$p.oR = (function(elem) {
-  this.gv = this.gv.jK(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => new $c_sc_Iterator$$anon$20(elem))));
+$p.oS = (function(elem) {
+  this.gv = this.gv.jL(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => new $c_sc_Iterator$$anon$20(elem))));
   return this;
 });
 $p.N = (function(elem) {
-  return this.oR(elem);
+  return this.oS(elem);
 });
 var $d_sc_Iterator$$anon$21 = new $TypeData().i($c_sc_Iterator$$anon$21, "scala.collection.Iterator$$anon$21", ({
   eb: 1,
@@ -15532,11 +15561,11 @@ var $d_sc_Iterator$$anon$21 = new $TypeData().i($c_sc_Iterator$$anon$21, "scala.
 }));
 /** @constructor */
 function $c_sc_Iterator$$anon$7(pf$2, outer) {
+  this.lp = null;
   this.lo = null;
-  this.ln = null;
   this.f3 = 0;
   this.j3 = null;
-  this.lo = pf$2;
+  this.lp = pf$2;
   if ((outer === null)) {
     throw $ct_jl_NullPointerException__(new $c_jl_NullPointerException());
   }
@@ -15560,9 +15589,9 @@ $p.e = (function() {
   while ((this.f3 === 0)) {
     if (this.j3.e()) {
       var x = this.j3.c();
-      var v = this.lo.cB(x, this);
+      var v = this.lp.cB(x, this);
       if ((marker !== v)) {
-        this.ln = v;
+        this.lo = v;
         this.f3 = 1;
       }
     } else {
@@ -15574,7 +15603,7 @@ $p.e = (function() {
 $p.c = (function() {
   if (this.e()) {
     this.f3 = 0;
-    return this.ln;
+    return this.lo;
   } else {
     return $m_sc_Iterator$().B.c();
   }
@@ -15600,7 +15629,7 @@ function $f_sc_MapOps__getOrElse__O__F0__O($thiz, key, default$1) {
 function $f_sc_MapOps__apply__O__O($thiz, key) {
   var x8 = $thiz.bS(key);
   if (($m_s_None$() === x8)) {
-    return $thiz.n4(key);
+    return $thiz.n5(key);
   }
   if ((x8 instanceof $c_s_Some)) {
     return x8.dJ;
@@ -15644,9 +15673,9 @@ function $f_sc_StrictOptimizedSeqOps__distinctBy__F1__O($thiz, f) {
 }
 /** @constructor */
 function $c_sci_ArraySeq$() {
-  this.lE = null;
+  this.lF = null;
   $n_sci_ArraySeq$ = this;
-  this.lE = new $c_sc_ClassTagSeqFactory$AnySeqDelegate(this);
+  this.lF = new $c_sc_ClassTagSeqFactory$AnySeqDelegate(this);
 }
 $p = $c_sci_ArraySeq$.prototype = new $h_O();
 $p.constructor = $c_sci_ArraySeq$;
@@ -15654,8 +15683,8 @@ $p.constructor = $c_sci_ArraySeq$;
 function $h_sci_ArraySeq$() {
 }
 $h_sci_ArraySeq$.prototype = $p;
-$p.jV = (function(it, tag) {
-  return ((it instanceof $c_sci_ArraySeq) ? it : this.hu($m_s_Array$().nh(it, tag)));
+$p.jW = (function(it, tag) {
+  return ((it instanceof $c_sci_ArraySeq) ? it : this.hu($m_s_Array$().ni(it, tag)));
 });
 $p.ix = (function(evidence$1) {
   return new $c_scm_Builder$$anon$1(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((b$2) => this.hu($f_sc_IterableOnceOps__toArray__s_reflect_ClassTag__O(b$2, evidence$1)))), ($m_scm_ArrayBuffer$(), new $c_scm_ArrayBuffer$$anon$1()));
@@ -15696,8 +15725,8 @@ $p.hu = (function(x) {
   }
   throw new $c_s_MatchError(x);
 });
-$p.jU = (function(it, evidence$1) {
-  return this.jV(it, evidence$1);
+$p.jV = (function(it, evidence$1) {
+  return this.jW(it, evidence$1);
 });
 var $d_sci_ArraySeq$ = new $TypeData().i($c_sci_ArraySeq$, "scala.collection.immutable.ArraySeq$", ({
   ev: 1,
@@ -15763,7 +15792,7 @@ function $c_sci_HashSetBuilder$$anon$1(hm$1, outer) {
   $ct_sci_ChampBaseIterator__sci_Node__(this, hm$1.bx);
   while (this.e()) {
     var originalHash = this.bN.bT(this.ab);
-    outer.kp(outer.ez, this.bN.da(this.ab), originalHash, $m_sc_Hashing$().be(originalHash), 0);
+    outer.kq(outer.ez, this.bN.da(this.ab), originalHash, $m_sc_Hashing$().be(originalHash), 0);
     this.ab = ((1 + this.ab) | 0);
   }
 }
@@ -15867,7 +15896,7 @@ function $c_sci_MapKeyValueTupleHashIterator(rootNode) {
   this.gd = null;
   this.ge = null;
   this.j9 = 0;
-  this.lJ = null;
+  this.lK = null;
   $ct_sci_ChampBaseReverseIterator__sci_Node__(this, rootNode);
   this.j9 = 0;
 }
@@ -15878,19 +15907,19 @@ function $h_sci_MapKeyValueTupleHashIterator() {
 }
 $h_sci_MapKeyValueTupleHashIterator.prototype = $p;
 $p.t = (function() {
-  return $m_s_util_hashing_MurmurHash3$().o8(this.j9, $m_sr_Statics$().C(this.lJ), (-889275714));
+  return $m_s_util_hashing_MurmurHash3$().o9(this.j9, $m_sr_Statics$().C(this.lK), (-889275714));
 });
-$p.qq = (function() {
+$p.qr = (function() {
   if ((!this.e())) {
     $m_sc_Iterator$().B.c();
   }
   this.j9 = this.hQ.bT(this.dW);
-  this.lJ = this.hQ.cH(this.dW);
+  this.lK = this.hQ.cH(this.dW);
   this.dW = ((this.dW - 1) | 0);
   return this;
 });
 $p.c = (function() {
-  return this.qq();
+  return this.qr();
 });
 var $d_sci_MapKeyValueTupleHashIterator = new $TypeData().i($c_sci_MapKeyValueTupleHashIterator, "scala.collection.immutable.MapKeyValueTupleHashIterator", ({
   f1: 1,
@@ -15916,16 +15945,16 @@ $p.constructor = $c_sci_MapKeyValueTupleIterator;
 function $h_sci_MapKeyValueTupleIterator() {
 }
 $h_sci_MapKeyValueTupleIterator.prototype = $p;
-$p.qp = (function() {
+$p.qq = (function() {
   if ((!this.e())) {
     $m_sc_Iterator$().B.c();
   }
-  var payload = this.bN.nq(this.ab);
+  var payload = this.bN.nr(this.ab);
   this.ab = ((1 + this.ab) | 0);
   return payload;
 });
 $p.c = (function() {
-  return this.qp();
+  return this.qq();
 });
 var $d_sci_MapKeyValueTupleIterator = new $TypeData().i($c_sci_MapKeyValueTupleIterator, "scala.collection.immutable.MapKeyValueTupleIterator", ({
   f2: 1,
@@ -15946,7 +15975,7 @@ function $p_sci_NewVectorIterator__advanceSlice__V($thiz) {
     slice = $thiz.jb.cL($thiz.e4);
   }
   $thiz.gh = $thiz.eC;
-  var count = $thiz.lL;
+  var count = $thiz.lM;
   var idx = $thiz.e4;
   var c = (((count + ((count >>> 31) | 0)) | 0) >> 1);
   var a = ((idx - c) | 0);
@@ -16056,7 +16085,7 @@ function $p_sci_NewVectorIterator__setA__I__I__V($thiz, io, xor) {
 function $c_sci_NewVectorIterator(v, totalLength, sliceCount) {
   this.jb = null;
   this.dn = 0;
-  this.lL = 0;
+  this.lM = 0;
   this.b8 = null;
   this.b9 = null;
   this.bC = null;
@@ -16073,7 +16102,7 @@ function $c_sci_NewVectorIterator(v, totalLength, sliceCount) {
   this.eC = 0;
   this.jb = v;
   this.dn = totalLength;
-  this.lL = sliceCount;
+  this.lM = sliceCount;
   this.b8 = v.g;
   this.dm = this.b8.a.length;
   this.aI = 0;
@@ -16281,13 +16310,13 @@ var $d_sci_SetIterator = new $TypeData().i($c_sci_SetIterator, "scala.collection
 }));
 function $ct_scm_ArrayBuilder__($thiz) {
   $thiz.jg = 0;
-  $thiz.lU = 0;
+  $thiz.lV = 0;
   return $thiz;
 }
 /** @constructor */
 function $c_scm_ArrayBuilder() {
   this.jg = 0;
-  this.lU = 0;
+  this.lV = 0;
 }
 $p = $c_scm_ArrayBuilder.prototype = new $h_O();
 $p.constructor = $c_scm_ArrayBuilder;
@@ -16297,16 +16326,16 @@ function $h_scm_ArrayBuilder() {
 $h_scm_ArrayBuilder.prototype = $p;
 $p.aw = (function(size) {
   if ((this.jg < size)) {
-    this.qF(size);
+    this.qG(size);
   }
 });
 /** @constructor */
 function $c_scm_ArraySeq$() {
+  this.lY = null;
   this.lX = null;
-  this.lW = null;
   $n_scm_ArraySeq$ = this;
-  this.lX = new $c_sc_ClassTagSeqFactory$AnySeqDelegate(this);
-  this.lW = new $c_scm_ArraySeq$ofRef(new $ac_O(0));
+  this.lY = new $c_sc_ClassTagSeqFactory$AnySeqDelegate(this);
+  this.lX = new $c_scm_ArraySeq$ofRef(new $ac_O(0));
 }
 $p = $c_scm_ArraySeq$.prototype = new $h_O();
 $p.constructor = $c_scm_ArraySeq$;
@@ -16314,13 +16343,13 @@ $p.constructor = $c_scm_ArraySeq$;
 function $h_scm_ArraySeq$() {
 }
 $h_scm_ArraySeq$.prototype = $p;
-$p.pK = (function(it, evidence$1) {
-  return this.k8($m_s_Array$().nh(it, evidence$1));
+$p.pL = (function(it, evidence$1) {
+  return this.k9($m_s_Array$().ni(it, evidence$1));
 });
 $p.ix = (function(evidence$1) {
-  return new $c_scm_Builder$$anon$1(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$2) => this.k8(x$2))), new $c_scm_ArrayBuilder$generic(evidence$1.b4()));
+  return new $c_scm_Builder$$anon$1(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$2) => this.k9(x$2))), new $c_scm_ArrayBuilder$generic(evidence$1.b4()));
 });
-$p.k8 = (function(x) {
+$p.k9 = (function(x) {
   if ((x === null)) {
     return null;
   }
@@ -16356,8 +16385,8 @@ $p.k8 = (function(x) {
   }
   throw new $c_s_MatchError(x);
 });
-$p.jU = (function(it, evidence$1) {
-  return this.pK(it, evidence$1);
+$p.jV = (function(it, evidence$1) {
+  return this.pL(it, evidence$1);
 });
 var $d_scm_ArraySeq$ = new $TypeData().i($c_scm_ArraySeq$, "scala.collection.mutable.ArraySeq$", ({
   fI: 1,
@@ -16391,7 +16420,7 @@ $p.constructor = $c_scm_HashMap$$anon$1;
 function $h_scm_HashMap$$anon$1() {
 }
 $h_scm_HashMap$$anon$1.prototype = $p;
-$p.jQ = (function(nd) {
+$p.jR = (function(nd) {
   return new $c_T2(nd.ec, nd.cn);
 });
 var $d_scm_HashMap$$anon$1 = new $TypeData().i($c_scm_HashMap$$anon$1, "scala.collection.mutable.HashMap$$anon$1", ({
@@ -16419,7 +16448,7 @@ $p.constructor = $c_scm_HashMap$$anon$4;
 function $h_scm_HashMap$$anon$4() {
 }
 $h_scm_HashMap$$anon$4.prototype = $p;
-$p.jQ = (function(nd) {
+$p.jR = (function(nd) {
   return nd;
 });
 var $d_scm_HashMap$$anon$4 = new $TypeData().i($c_scm_HashMap$$anon$4, "scala.collection.mutable.HashMap$$anon$4", ({
@@ -16437,11 +16466,11 @@ function $c_scm_HashMap$$anon$5(outer) {
   this.gs = 0;
   this.gr = null;
   this.jj = 0;
-  this.or = null;
+  this.os = null;
   if ((outer === null)) {
     throw $ct_jl_NullPointerException__(new $c_jl_NullPointerException());
   }
-  this.or = outer;
+  this.os = outer;
   $ct_scm_HashMap$HashMapIterator__scm_HashMap__(this, outer);
   this.jj = 0;
 }
@@ -16454,7 +16483,7 @@ $h_scm_HashMap$$anon$5.prototype = $p;
 $p.t = (function() {
   return this.jj;
 });
-$p.jQ = (function(nd) {
+$p.jR = (function(nd) {
   var $x_1 = $m_s_util_hashing_MurmurHash3$();
   var improvedHash = nd.cZ;
   this.jj = $x_1.cx((improvedHash ^ ((improvedHash >>> 16) | 0)), $m_sr_Statics$().C(nd.cn));
@@ -16485,7 +16514,7 @@ $p.constructor = $c_scm_HashSet$$anon$1;
 function $h_scm_HashSet$$anon$1() {
 }
 $h_scm_HashSet$$anon$1.prototype = $p;
-$p.jR = (function(nd) {
+$p.jS = (function(nd) {
   return nd.fj;
 });
 var $d_scm_HashSet$$anon$1 = new $TypeData().i($c_scm_HashSet$$anon$1, "scala.collection.mutable.HashSet$$anon$1", ({
@@ -16513,7 +16542,7 @@ $p.constructor = $c_scm_HashSet$$anon$2;
 function $h_scm_HashSet$$anon$2() {
 }
 $h_scm_HashSet$$anon$2.prototype = $p;
-$p.jR = (function(nd) {
+$p.jS = (function(nd) {
   return nd;
 });
 var $d_scm_HashSet$$anon$2 = new $TypeData().i($c_scm_HashSet$$anon$2, "scala.collection.mutable.HashSet$$anon$2", ({
@@ -16531,11 +16560,11 @@ function $c_scm_HashSet$$anon$3(outer) {
   this.gu = 0;
   this.gt = null;
   this.jm = 0;
-  this.m2 = null;
+  this.m3 = null;
   if ((outer === null)) {
     throw $ct_jl_NullPointerException__(new $c_jl_NullPointerException());
   }
-  this.m2 = outer;
+  this.m3 = outer;
   $ct_scm_HashSet$HashSetIterator__scm_HashSet__(this, outer);
   this.jm = 0;
 }
@@ -16548,8 +16577,8 @@ $h_scm_HashSet$$anon$3.prototype = $p;
 $p.t = (function() {
   return this.jm;
 });
-$p.jR = (function(nd) {
-  this.jm = $p_scm_HashSet__improveHash__I__I(this.m2, nd.dt);
+$p.jS = (function(nd) {
+  this.jm = $p_scm_HashSet__improveHash__I__I(this.m3, nd.dt);
   return this;
 });
 var $d_scm_HashSet$$anon$3 = new $TypeData().i($c_scm_HashSet$$anon$3, "scala.collection.mutable.HashSet$$anon$3", ({
@@ -16574,17 +16603,17 @@ $h_s_math_Ordering$Reverse.prototype = $p;
 $p.ig = (function(x, y) {
   return this.du.ig(y, x);
 });
-$p.k7 = (function(x, y) {
-  return this.du.k7(y, x);
+$p.k8 = (function(x, y) {
+  return this.du.k8(y, x);
 });
-$p.k0 = (function(x, y) {
-  return this.du.k0(y, x);
+$p.k1 = (function(x, y) {
+  return this.du.k1(y, x);
 });
-$p.nD = (function(x, y) {
+$p.nE = (function(x, y) {
   return this.du.iw(x, y);
 });
 $p.iw = (function(x, y) {
-  return this.du.nD(x, y);
+  return this.du.nE(x, y);
 });
 $p.r = (function(obj) {
   if ((obj !== null)) {
@@ -16678,11 +16707,11 @@ function $p_s_util_matching_Regex$MatchIterator__ensure__V($thiz) {
 /** @constructor */
 function $c_s_util_matching_Regex$MatchIterator(source, regex, _groupNames) {
   this.jt = null;
-  this.mj = null;
+  this.mk = null;
   this.eg = null;
   this.dy = 0;
   this.jt = source;
-  this.mj = _groupNames;
+  this.mk = _groupNames;
   this.eg = new $c_ju_regex_Matcher(regex.js, $dp_toString__T(source));
   this.dy = 0;
 }
@@ -16692,14 +16721,14 @@ $p.constructor = $c_s_util_matching_Regex$MatchIterator;
 function $h_s_util_matching_Regex$MatchIterator() {
 }
 $h_s_util_matching_Regex$MatchIterator.prototype = $p;
-$p.kk = (function() {
+$p.kl = (function() {
   return this.jt;
 });
 $p.e = (function() {
   var x4 = this.dy;
   switch (x4) {
     case 0: {
-      this.dy = (this.eg.nd() ? 1 : 3);
+      this.dy = (this.eg.ne() ? 1 : 3);
       break;
     }
     case 1: {
@@ -16746,7 +16775,7 @@ $p.iy = (function() {
       throw new $c_s_MatchError(x5);
     }
   }
-  return this.eg.nr();
+  return this.eg.ns();
 });
 $p.u = (function() {
   return "<iterator>";
@@ -16794,18 +16823,18 @@ $p.constructor = $c_s_util_matching_Regex$MatchIterator$$anon$4;
 function $h_s_util_matching_Regex$MatchIterator$$anon$4() {
 }
 $h_s_util_matching_Regex$MatchIterator$$anon$4.prototype = $p;
-$p.k9 = (function() {
+$p.ka = (function() {
   return this.fl.eg;
 });
 $p.e = (function() {
   return this.fl.e();
 });
-$p.nG = (function() {
+$p.nH = (function() {
   this.fl.iy();
-  return new $c_s_util_matching_Regex$Match(this.fl.jt, this.k9(), this.fl.mj).pF();
+  return new $c_s_util_matching_Regex$Match(this.fl.jt, this.ka(), this.fl.mk).pG();
 });
 $p.c = (function() {
-  return this.nG();
+  return this.nH();
 });
 var $d_s_util_matching_Regex$MatchIterator$$anon$4 = new $TypeData().i($c_s_util_matching_Regex$MatchIterator$$anon$4, "scala.util.matching.Regex$MatchIterator$$anon$4", ({
   hk: 1,
@@ -16828,22 +16857,22 @@ $p.constructor = $c_Ljava_io_PrintStream;
 function $h_Ljava_io_PrintStream() {
 }
 $h_Ljava_io_PrintStream.prototype = $p;
-$p.p0 = (function(csq) {
-  this.qz(((csq === null) ? "null" : $dp_toString__T(csq)));
+$p.p1 = (function(csq) {
+  this.qA(((csq === null) ? "null" : $dp_toString__T(csq)));
   return this;
 });
-$p.mR = (function(csq) {
-  return this.p0(csq);
+$p.mS = (function(csq) {
+  return this.p1(csq);
 });
 class $c_ju_DuplicateFormatFlagsException extends $c_ju_IllegalFormatException {
   constructor(f) {
     super();
-    this.ku = null;
-    this.ku = f;
+    this.kv = null;
+    this.kv = f;
     $ct_jl_Throwable__T__jl_Throwable__Z__Z__(this, null, null, true, true);
   }
   bF() {
-    return (("Flags = '" + this.ku) + "'");
+    return (("Flags = '" + this.kv) + "'");
   }
 }
 var $d_ju_DuplicateFormatFlagsException = new $TypeData().i($c_ju_DuplicateFormatFlagsException, "java.util.DuplicateFormatFlagsException", ({
@@ -16858,14 +16887,14 @@ var $d_ju_DuplicateFormatFlagsException = new $TypeData().i($c_ju_DuplicateForma
 class $c_ju_FormatFlagsConversionMismatchException extends $c_ju_IllegalFormatException {
   constructor(f, c) {
     super();
-    this.kw = null;
-    this.kv = 0;
-    this.kw = f;
-    this.kv = c;
+    this.kx = null;
+    this.kw = 0;
+    this.kx = f;
+    this.kw = c;
     $ct_jl_Throwable__T__jl_Throwable__Z__Z__(this, null, null, true, true);
   }
   bF() {
-    return ((("Conversion = " + $cToS(this.kv)) + ", Flags = ") + this.kw);
+    return ((("Conversion = " + $cToS(this.kw)) + ", Flags = ") + this.kx);
   }
 }
 var $d_ju_FormatFlagsConversionMismatchException = new $TypeData().i($c_ju_FormatFlagsConversionMismatchException, "java.util.FormatFlagsConversionMismatchException", ({
@@ -16880,12 +16909,12 @@ var $d_ju_FormatFlagsConversionMismatchException = new $TypeData().i($c_ju_Forma
 class $c_ju_IllegalFormatArgumentIndexException extends $c_ju_IllegalFormatException {
   constructor(msg) {
     super();
-    this.kA = null;
-    this.kA = msg;
+    this.kB = null;
+    this.kB = msg;
     $ct_jl_Throwable__T__jl_Throwable__Z__Z__(this, null, null, true, true);
   }
   bF() {
-    return this.kA;
+    return this.kB;
   }
 }
 var $d_ju_IllegalFormatArgumentIndexException = new $TypeData().i($c_ju_IllegalFormatArgumentIndexException, "java.util.IllegalFormatArgumentIndexException", ({
@@ -16900,12 +16929,12 @@ var $d_ju_IllegalFormatArgumentIndexException = new $TypeData().i($c_ju_IllegalF
 class $c_ju_IllegalFormatCodePointException extends $c_ju_IllegalFormatException {
   constructor(c) {
     super();
-    this.kB = 0;
-    this.kB = c;
+    this.kC = 0;
+    this.kC = c;
     $ct_jl_Throwable__T__jl_Throwable__Z__Z__(this, null, null, true, true);
   }
   bF() {
-    var i = this.kB;
+    var i = this.kC;
     return ("Code point = 0x" + (i >>> 0.0).toString(16));
   }
 }
@@ -16921,14 +16950,14 @@ var $d_ju_IllegalFormatCodePointException = new $TypeData().i($c_ju_IllegalForma
 class $c_ju_IllegalFormatConversionException extends $c_ju_IllegalFormatException {
   constructor(c, arg) {
     super();
-    this.kD = 0;
-    this.kC = null;
-    this.kD = c;
-    this.kC = arg;
+    this.kE = 0;
+    this.kD = null;
+    this.kE = c;
+    this.kD = arg;
     $ct_jl_Throwable__T__jl_Throwable__Z__Z__(this, null, null, true, true);
   }
   bF() {
-    return ((("" + $cToS(this.kD)) + " != ") + this.kC.ac.N);
+    return ((("" + $cToS(this.kE)) + " != ") + this.kD.ac.N);
   }
 }
 var $d_ju_IllegalFormatConversionException = new $TypeData().i($c_ju_IllegalFormatConversionException, "java.util.IllegalFormatConversionException", ({
@@ -16943,12 +16972,12 @@ var $d_ju_IllegalFormatConversionException = new $TypeData().i($c_ju_IllegalForm
 class $c_ju_IllegalFormatFlagsException extends $c_ju_IllegalFormatException {
   constructor(f) {
     super();
-    this.kE = null;
-    this.kE = f;
+    this.kF = null;
+    this.kF = f;
     $ct_jl_Throwable__T__jl_Throwable__Z__Z__(this, null, null, true, true);
   }
   bF() {
-    return (("Flags = '" + this.kE) + "'");
+    return (("Flags = '" + this.kF) + "'");
   }
 }
 var $d_ju_IllegalFormatFlagsException = new $TypeData().i($c_ju_IllegalFormatFlagsException, "java.util.IllegalFormatFlagsException", ({
@@ -16963,12 +16992,12 @@ var $d_ju_IllegalFormatFlagsException = new $TypeData().i($c_ju_IllegalFormatFla
 class $c_ju_IllegalFormatPrecisionException extends $c_ju_IllegalFormatException {
   constructor(p) {
     super();
-    this.kF = 0;
-    this.kF = p;
+    this.kG = 0;
+    this.kG = p;
     $ct_jl_Throwable__T__jl_Throwable__Z__Z__(this, null, null, true, true);
   }
   bF() {
-    return ("" + this.kF);
+    return ("" + this.kG);
   }
 }
 var $d_ju_IllegalFormatPrecisionException = new $TypeData().i($c_ju_IllegalFormatPrecisionException, "java.util.IllegalFormatPrecisionException", ({
@@ -16983,12 +17012,12 @@ var $d_ju_IllegalFormatPrecisionException = new $TypeData().i($c_ju_IllegalForma
 class $c_ju_IllegalFormatWidthException extends $c_ju_IllegalFormatException {
   constructor(w) {
     super();
-    this.kG = 0;
-    this.kG = w;
+    this.kH = 0;
+    this.kH = w;
     $ct_jl_Throwable__T__jl_Throwable__Z__Z__(this, null, null, true, true);
   }
   bF() {
-    return ("" + this.kG);
+    return ("" + this.kH);
   }
 }
 var $d_ju_IllegalFormatWidthException = new $TypeData().i($c_ju_IllegalFormatWidthException, "java.util.IllegalFormatWidthException", ({
@@ -17003,12 +17032,12 @@ var $d_ju_IllegalFormatWidthException = new $TypeData().i($c_ju_IllegalFormatWid
 class $c_ju_MissingFormatArgumentException extends $c_ju_IllegalFormatException {
   constructor(s) {
     super();
-    this.kH = null;
-    this.kH = s;
+    this.kI = null;
+    this.kI = s;
     $ct_jl_Throwable__T__jl_Throwable__Z__Z__(this, null, null, true, true);
   }
   bF() {
-    return (("Format specifier '" + this.kH) + "'");
+    return (("Format specifier '" + this.kI) + "'");
   }
 }
 var $d_ju_MissingFormatArgumentException = new $TypeData().i($c_ju_MissingFormatArgumentException, "java.util.MissingFormatArgumentException", ({
@@ -17023,12 +17052,12 @@ var $d_ju_MissingFormatArgumentException = new $TypeData().i($c_ju_MissingFormat
 class $c_ju_MissingFormatWidthException extends $c_ju_IllegalFormatException {
   constructor(s) {
     super();
-    this.kI = null;
-    this.kI = s;
+    this.kJ = null;
+    this.kJ = s;
     $ct_jl_Throwable__T__jl_Throwable__Z__Z__(this, null, null, true, true);
   }
   bF() {
-    return this.kI;
+    return this.kJ;
   }
 }
 var $d_ju_MissingFormatWidthException = new $TypeData().i($c_ju_MissingFormatWidthException, "java.util.MissingFormatWidthException", ({
@@ -17043,12 +17072,12 @@ var $d_ju_MissingFormatWidthException = new $TypeData().i($c_ju_MissingFormatWid
 class $c_ju_UnknownFormatConversionException extends $c_ju_IllegalFormatException {
   constructor(s) {
     super();
-    this.kJ = null;
-    this.kJ = s;
+    this.kK = null;
+    this.kK = s;
     $ct_jl_Throwable__T__jl_Throwable__Z__Z__(this, null, null, true, true);
   }
   bF() {
-    return (("Conversion = '" + this.kJ) + "'");
+    return (("Conversion = '" + this.kK) + "'");
   }
 }
 var $d_ju_UnknownFormatConversionException = new $TypeData().i($c_ju_UnknownFormatConversionException, "java.util.UnknownFormatConversionException", ({
@@ -17073,11 +17102,11 @@ function $isArrayOf_sc_View(obj, depth) {
 function $c_sci_Set$Set2$$anon$1(outer) {
   this.dp = 0;
   this.cW = 0;
-  this.lM = null;
+  this.lN = null;
   if ((outer === null)) {
     throw $ct_jl_NullPointerException__(new $c_jl_NullPointerException());
   }
-  this.lM = outer;
+  this.lN = outer;
   $ct_sci_Set$SetNIterator__I__(this, 2);
 }
 $p = $c_sci_Set$Set2$$anon$1.prototype = new $h_sci_Set$SetNIterator();
@@ -17087,7 +17116,7 @@ function $h_sci_Set$Set2$$anon$1() {
 }
 $h_sci_Set$Set2$$anon$1.prototype = $p;
 $p.p = (function(i) {
-  return this.lM.qL(i);
+  return this.lN.qM(i);
 });
 var $d_sci_Set$Set2$$anon$1 = new $TypeData().i($c_sci_Set$Set2$$anon$1, "scala.collection.immutable.Set$Set2$$anon$1", ({
   ff: 1,
@@ -17102,11 +17131,11 @@ var $d_sci_Set$Set2$$anon$1 = new $TypeData().i($c_sci_Set$Set2$$anon$1, "scala.
 function $c_sci_Set$Set3$$anon$2(outer) {
   this.dp = 0;
   this.cW = 0;
-  this.lN = null;
+  this.lO = null;
   if ((outer === null)) {
     throw $ct_jl_NullPointerException__(new $c_jl_NullPointerException());
   }
-  this.lN = outer;
+  this.lO = outer;
   $ct_sci_Set$SetNIterator__I__(this, 3);
 }
 $p = $c_sci_Set$Set3$$anon$2.prototype = new $h_sci_Set$SetNIterator();
@@ -17116,7 +17145,7 @@ function $h_sci_Set$Set3$$anon$2() {
 }
 $h_sci_Set$Set3$$anon$2.prototype = $p;
 $p.p = (function(i) {
-  return this.lN.qM(i);
+  return this.lO.qN(i);
 });
 var $d_sci_Set$Set3$$anon$2 = new $TypeData().i($c_sci_Set$Set3$$anon$2, "scala.collection.immutable.Set$Set3$$anon$2", ({
   fg: 1,
@@ -17131,11 +17160,11 @@ var $d_sci_Set$Set3$$anon$2 = new $TypeData().i($c_sci_Set$Set3$$anon$2, "scala.
 function $c_sci_Set$Set4$$anon$3(outer) {
   this.dp = 0;
   this.cW = 0;
-  this.lO = null;
+  this.lP = null;
   if ((outer === null)) {
     throw $ct_jl_NullPointerException__(new $c_jl_NullPointerException());
   }
-  this.lO = outer;
+  this.lP = outer;
   $ct_sci_Set$SetNIterator__I__(this, 4);
 }
 $p = $c_sci_Set$Set4$$anon$3.prototype = new $h_sci_Set$SetNIterator();
@@ -17145,7 +17174,7 @@ function $h_sci_Set$Set4$$anon$3() {
 }
 $h_sci_Set$Set4$$anon$3.prototype = $p;
 $p.p = (function(i) {
-  return this.lO.qN(i);
+  return this.lP.qO(i);
 });
 var $d_sci_Set$Set4$$anon$3 = new $TypeData().i($c_sci_Set$Set4$$anon$3, "scala.collection.immutable.Set$Set4$$anon$3", ({
   fh: 1,
@@ -17159,13 +17188,13 @@ var $d_sci_Set$Set4$$anon$3 = new $TypeData().i($c_sci_Set$Set4$$anon$3, "scala.
 /** @constructor */
 function $c_scm_ArrayBuilder$generic(elementClass) {
   this.jg = 0;
-  this.lU = 0;
+  this.lV = 0;
   this.fh = null;
-  this.lV = false;
+  this.lW = false;
   this.jh = null;
   this.fh = elementClass;
   $ct_scm_ArrayBuilder__(this);
-  this.lV = (elementClass === $d_C.l());
+  this.lW = (elementClass === $d_C.l());
   this.jh = [];
 }
 $p = $c_scm_ArrayBuilder$generic.prototype = new $h_scm_ArrayBuilder();
@@ -17174,19 +17203,19 @@ $p.constructor = $c_scm_ArrayBuilder$generic;
 function $h_scm_ArrayBuilder$generic() {
 }
 $h_scm_ArrayBuilder$generic.prototype = $p;
-$p.mP = (function(elem) {
-  var unboxedElem = (this.lV ? $uC(elem) : ((elem === null) ? $m_scm_ArrayBuilder$().iC(this.fh) : elem));
+$p.mQ = (function(elem) {
+  var unboxedElem = (this.lW ? $uC(elem) : ((elem === null) ? $m_scm_ArrayBuilder$().iC(this.fh) : elem));
   this.jh.push(unboxedElem);
   return this;
 });
-$p.oI = (function(xs) {
+$p.oJ = (function(xs) {
   var it = xs.d();
   while (it.e()) {
-    this.mP(it.c());
+    this.mQ(it.c());
   }
   return this;
 });
-$p.qF = (function(size) {
+$p.qG = (function(size) {
 });
 $p.aq = (function() {
   return $m_scm_ArrayBuilder$().iB(((this.fh === $d_V.l()) ? $d_jl_Void.l() : (((this.fh === $d_sr_Null$.l()) || (this.fh === $d_sr_Nothing$.l())) ? $d_O.l() : this.fh)), this.jh);
@@ -17195,10 +17224,10 @@ $p.u = (function() {
   return "ArrayBuilder.generic";
 });
 $p.N = (function(elem) {
-  return this.mP(elem);
+  return this.mQ(elem);
 });
 $p.aN = (function(elems) {
-  return this.oI(elems);
+  return this.oJ(elems);
 });
 var $d_scm_ArrayBuilder$generic = new $TypeData().i($c_scm_ArrayBuilder$generic, "scala.collection.mutable.ArrayBuilder$generic", ({
   fH: 1,
@@ -17214,11 +17243,11 @@ function $c_scm_CheckedIndexedSeqView$CheckedIterator(self, mutationCount) {
   this.iZ = null;
   this.dg = 0;
   this.b5 = 0;
-  this.m0 = null;
-  this.lZ = 0;
-  this.m0 = mutationCount;
+  this.m1 = null;
+  this.m0 = 0;
+  this.m1 = mutationCount;
   $ct_sc_IndexedSeqView$IndexedSeqViewIterator__sc_IndexedSeqView__(this, self);
-  this.lZ = (mutationCount.an() | 0);
+  this.m0 = (mutationCount.an() | 0);
 }
 $p = $c_scm_CheckedIndexedSeqView$CheckedIterator.prototype = new $h_sc_IndexedSeqView$IndexedSeqViewIterator();
 $p.constructor = $c_scm_CheckedIndexedSeqView$CheckedIterator;
@@ -17227,7 +17256,7 @@ function $h_scm_CheckedIndexedSeqView$CheckedIterator() {
 }
 $h_scm_CheckedIndexedSeqView$CheckedIterator.prototype = $p;
 $p.e = (function() {
-  $m_scm_MutationTracker$().mX(this.lZ, (this.m0.an() | 0), "mutation occurred during iteration");
+  $m_scm_MutationTracker$().mY(this.m0, (this.m1.an() | 0), "mutation occurred during iteration");
   return (this.b5 > 0);
 });
 var $d_scm_CheckedIndexedSeqView$CheckedIterator = new $TypeData().i($c_scm_CheckedIndexedSeqView$CheckedIterator, "scala.collection.mutable.CheckedIndexedSeqView$CheckedIterator", ({
@@ -17272,7 +17301,7 @@ function $isArrayOf_sjs_js_JavaScriptException(obj, depth) {
 }
 function $p_jl_JSConsoleBasedPrintStream__doWriteLine__T__V($thiz, line) {
   if (((typeof console) !== "undefined")) {
-    if (($thiz.kq && (!(!(!(!console.error)))))) {
+    if (($thiz.kr && (!(!(!(!console.error)))))) {
       console.error(line);
     } else {
       console.log(line);
@@ -17281,9 +17310,9 @@ function $p_jl_JSConsoleBasedPrintStream__doWriteLine__T__V($thiz, line) {
 }
 /** @constructor */
 function $c_jl_JSConsoleBasedPrintStream(isErr) {
-  this.kq = false;
+  this.kr = false;
   this.fR = null;
-  this.kq = isErr;
+  this.kr = isErr;
   $ct_Ljava_io_PrintStream__Ljava_io_OutputStream__Z__Ljava_nio_charset_Charset__(this, new $c_jl_JSConsoleBasedPrintStream$DummyOutputStream(), false, null);
   this.fR = "";
 }
@@ -17293,10 +17322,10 @@ $p.constructor = $c_jl_JSConsoleBasedPrintStream;
 function $h_jl_JSConsoleBasedPrintStream() {
 }
 $h_jl_JSConsoleBasedPrintStream.prototype = $p;
-$p.qz = (function(s) {
-  this.ny(((s === null) ? "null" : s));
+$p.qA = (function(s) {
+  this.nz(((s === null) ? "null" : s));
 });
-$p.ny = (function(s) {
+$p.nz = (function(s) {
   var rest = s;
   while ((rest !== "")) {
     var this$1 = rest;
@@ -17360,9 +17389,9 @@ function $f_sci_StrictOptimizedSeqOps__distinctBy__F1__O($thiz, f) {
 }
 /** @constructor */
 function $c_s_math_Ordering$Int$() {
-  this.os = null;
+  this.ot = null;
   $n_s_math_Ordering$Int$ = this;
-  this.os = new $c_s_math_Ordering$Reverse(this);
+  this.ot = new $c_s_math_Ordering$Reverse(this);
 }
 $p = $c_s_math_Ordering$Int$.prototype = new $h_O();
 $p.constructor = $c_s_math_Ordering$Int$;
@@ -17370,13 +17399,13 @@ $p.constructor = $c_s_math_Ordering$Int$;
 function $h_s_math_Ordering$Int$() {
 }
 $h_s_math_Ordering$Int$.prototype = $p;
-$p.k7 = (function(x, y) {
+$p.k8 = (function(x, y) {
   return $f_s_math_Ordering__lteq__O__O__Z(this, x, y);
 });
-$p.k0 = (function(x, y) {
+$p.k1 = (function(x, y) {
   return $f_s_math_Ordering__gteq__O__O__Z(this, x, y);
 });
-$p.nD = (function(x, y) {
+$p.nE = (function(x, y) {
   return $f_s_math_Ordering__max__O__O__O(this, x, y);
 });
 $p.iw = (function(x, y) {
@@ -17591,7 +17620,7 @@ function $f_sc_Set__equals__O__Z($thiz, that) {
   } else if ($is_sc_Set(that)) {
     if (($thiz.I() === that.I())) {
       try {
-        return $thiz.kl(that);
+        return $thiz.km(that);
       } catch (e) {
         if (false) {
           return false;
@@ -18037,8 +18066,8 @@ function $isArrayOf_sc_Seq(obj, depth) {
 }
 /** @constructor */
 function $c_sc_View$$anon$1(it$3) {
-  this.lx = null;
-  this.lx = it$3;
+  this.ly = null;
+  this.ly = it$3;
 }
 $p = $c_sc_View$$anon$1.prototype = new $h_sc_AbstractView();
 $p.constructor = $c_sc_View$$anon$1;
@@ -18047,7 +18076,7 @@ function $h_sc_View$$anon$1() {
 }
 $h_sc_View$$anon$1.prototype = $p;
 $p.d = (function() {
-  return this.lx.an();
+  return this.ly.an();
 });
 var $d_sc_View$$anon$1 = new $TypeData().i($c_sc_View$$anon$1, "scala.collection.View$$anon$1", ({
   eo: 1,
@@ -18063,10 +18092,10 @@ var $d_sc_View$$anon$1 = new $TypeData().i($c_sc_View$$anon$1, "scala.collection
 }));
 /** @constructor */
 function $c_sc_View$Collect(underlying, pf) {
+  this.lA = null;
   this.lz = null;
-  this.ly = null;
-  this.lz = underlying;
-  this.ly = pf;
+  this.lA = underlying;
+  this.lz = pf;
 }
 $p = $c_sc_View$Collect.prototype = new $h_sc_AbstractView();
 $p.constructor = $c_sc_View$Collect;
@@ -18075,8 +18104,8 @@ function $h_sc_View$Collect() {
 }
 $h_sc_View$Collect.prototype = $p;
 $p.d = (function() {
-  var this$1 = this.lz.d();
-  return new $c_sc_Iterator$$anon$7(this.ly, this$1);
+  var this$1 = this.lA.d();
+  return new $c_sc_Iterator$$anon$7(this.lz, this$1);
 });
 var $d_sc_View$Collect = new $TypeData().i($c_sc_View$Collect, "scala.collection.View$Collect", ({
   ep: 1,
@@ -18093,9 +18122,9 @@ var $d_sc_View$Collect = new $TypeData().i($c_sc_View$Collect, "scala.collection
 /** @constructor */
 function $c_sc_View$DistinctBy(underlying, f) {
   this.hP = null;
-  this.lA = null;
+  this.lB = null;
   this.hP = underlying;
-  this.lA = f;
+  this.lB = f;
 }
 $p = $c_sc_View$DistinctBy.prototype = new $h_sc_AbstractView();
 $p.constructor = $c_sc_View$DistinctBy;
@@ -18105,7 +18134,7 @@ function $h_sc_View$DistinctBy() {
 $h_sc_View$DistinctBy.prototype = $p;
 $p.d = (function() {
   var this$1 = this.hP.d();
-  return new $c_sc_Iterator$$anon$8(this.lA, this$1);
+  return new $c_sc_Iterator$$anon$8(this.lB, this$1);
 });
 $p.o = (function() {
   return ((this.hP.o() === 0) ? 0 : (-1));
@@ -18128,11 +18157,11 @@ var $d_sc_View$DistinctBy = new $TypeData().i($c_sc_View$DistinctBy, "scala.coll
 /** @constructor */
 function $c_sc_View$Filter(underlying, p, isFlipped) {
   this.j5 = null;
-  this.lC = null;
-  this.lB = false;
+  this.lD = null;
+  this.lC = false;
   this.j5 = underlying;
-  this.lC = p;
-  this.lB = isFlipped;
+  this.lD = p;
+  this.lC = isFlipped;
 }
 $p = $c_sc_View$Filter.prototype = new $h_sc_AbstractView();
 $p.constructor = $c_sc_View$Filter;
@@ -18142,7 +18171,7 @@ function $h_sc_View$Filter() {
 $h_sc_View$Filter.prototype = $p;
 $p.d = (function() {
   var this$1 = this.j5.d();
-  return new $c_sc_Iterator$$anon$6(this.lC, this.lB, this$1);
+  return new $c_sc_Iterator$$anon$6(this.lD, this.lC, this$1);
 });
 $p.o = (function() {
   return ((this.j5.o() === 0) ? 0 : (-1));
@@ -18165,9 +18194,9 @@ var $d_sc_View$Filter = new $TypeData().i($c_sc_View$Filter, "scala.collection.V
 /** @constructor */
 function $c_sc_View$FlatMap(underlying, f) {
   this.j6 = null;
-  this.lD = null;
+  this.lE = null;
   this.j6 = underlying;
-  this.lD = f;
+  this.lE = f;
 }
 $p = $c_sc_View$FlatMap.prototype = new $h_sc_AbstractView();
 $p.constructor = $c_sc_View$FlatMap;
@@ -18177,7 +18206,7 @@ function $h_sc_View$FlatMap() {
 $h_sc_View$FlatMap.prototype = $p;
 $p.d = (function() {
   var this$1 = this.j6.d();
-  return new $c_sc_Iterator$$anon$10(this.lD, this$1);
+  return new $c_sc_Iterator$$anon$10(this.lE, this$1);
 });
 $p.o = (function() {
   return ((this.j6.o() === 0) ? 0 : (-1));
@@ -18282,7 +18311,7 @@ $p.constructor = $c_sc_AbstractSet;
 function $h_sc_AbstractSet() {
 }
 $h_sc_AbstractSet.prototype = $p;
-$p.kl = (function(that) {
+$p.km = (function(that) {
   return this.d6(that);
 });
 $p.r = (function(that) {
@@ -18313,7 +18342,7 @@ function $f_sc_Map__equals__O__Z($thiz, o) {
   } else if ($is_sc_Map(o)) {
     if (($thiz.I() === o.I())) {
       try {
-        return $thiz.d6(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((map$1) => ((kv$2) => $m_sr_BoxesRunTime$().i(map$1.ct(kv$2.H, new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => $m_sc_Map$().lv.an()))), kv$2.y)))(o)));
+        return $thiz.d6(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((map$1) => ((kv$2) => $m_sr_BoxesRunTime$().i(map$1.ct(kv$2.H, new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => $m_sc_Map$().lw.an()))), kv$2.y)))(o)));
       } catch (e) {
         if (false) {
           return false;
@@ -18352,7 +18381,7 @@ $p.ih = (function() {
 $p.cD = (function(f) {
   return $f_sc_SeqOps__distinctBy__F1__O(this, f);
 });
-$p.k3 = (function(idx) {
+$p.k4 = (function(idx) {
   return $f_sc_SeqOps__isDefinedAt__I__Z(this, idx);
 });
 $p.fJ = (function(p, from) {
@@ -18374,13 +18403,13 @@ $p.r = (function(o) {
   return $f_sc_Seq__equals__O__Z(this, o);
 });
 $p.t = (function() {
-  return $m_s_util_hashing_MurmurHash3$().o2(this);
+  return $m_s_util_hashing_MurmurHash3$().o3(this);
 });
 $p.u = (function() {
   return $f_sc_Iterable__toString__T(this);
 });
 $p.dB = (function(x) {
-  return this.k3((x | 0));
+  return this.k4((x | 0));
 });
 /** @constructor */
 function $c_sc_AbstractSeqView() {
@@ -18428,7 +18457,7 @@ function $isArrayOf_sc_LinearSeq(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.D === depth)) && obj.$classData.B.n.ax)));
 }
 function $f_scm_CheckedIndexedSeqView__iterator__sc_Iterator($thiz) {
-  return new $c_scm_CheckedIndexedSeqView$CheckedIterator($thiz, new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => ($thiz.nE().an() | 0))));
+  return new $c_scm_CheckedIndexedSeqView$CheckedIterator($thiz, new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => ($thiz.nF().an() | 0))));
 }
 /** @constructor */
 function $c_sc_AbstractMap() {
@@ -18451,7 +18480,7 @@ $p.cB = (function(x, default$1) {
 $p.cF = (function(f) {
   $f_sc_MapOps__foreachEntry__F2__V(this, f);
 });
-$p.n4 = (function(key) {
+$p.n5 = (function(key) {
   return $f_sc_MapOps__default__O__O(this, key);
 });
 $p.aH = (function(key) {
@@ -18473,7 +18502,7 @@ $p.r = (function(o) {
   return $f_sc_Map__equals__O__Z(this, o);
 });
 $p.t = (function() {
-  return $m_s_util_hashing_MurmurHash3$().qj(this);
+  return $m_s_util_hashing_MurmurHash3$().qk(this);
 });
 $p.bg = (function() {
   return "Map";
@@ -18989,7 +19018,7 @@ $p.m = (function() {
 $p.o = (function() {
   return 0;
 });
-$p.kl = (function(that) {
+$p.km = (function(that) {
   return true;
 });
 $p.aH = (function(elem) {
@@ -19155,7 +19184,7 @@ $p.eJ = (function(elem) {
 $p.d = (function() {
   return new $c_sci_Set$Set2$$anon$1(this);
 });
-$p.qL = (function(i) {
+$p.qM = (function(i) {
   if ((i === 0)) {
     return this.gk;
   }
@@ -19238,7 +19267,7 @@ $p.eJ = (function(elem) {
 $p.d = (function() {
   return new $c_sci_Set$Set3$$anon$2(this);
 });
-$p.qM = (function(i) {
+$p.qN = (function(i) {
   switch (i) {
     case 0: {
       return this.gm;
@@ -19333,7 +19362,7 @@ $p.eJ = (function(elem) {
 $p.d = (function() {
   return new $c_sci_Set$Set4$$anon$3(this);
 });
-$p.qN = (function(i) {
+$p.qO = (function(i) {
   switch (i) {
     case 0: {
       return this.fc;
@@ -19359,7 +19388,7 @@ $p.qN = (function(i) {
 $p.d6 = (function(p) {
   return ((((!(!p.f(this.fc))) && (!(!p.f(this.fd)))) && (!(!p.f(this.fe)))) && (!(!p.f(this.ff))));
 });
-$p.pc = (function(builder) {
+$p.pd = (function(builder) {
   return builder.N(this.fc).N(this.fd).N(this.fe).N(this.ff);
 });
 $p.fH = (function(elem) {
@@ -19422,7 +19451,7 @@ $p.db = (function(f) {
 $p.em = (function() {
   return new $c_scm_CheckedIndexedSeqView$Reverse(this, this.eG);
 });
-$p.nE = (function() {
+$p.nF = (function() {
   return this.eG;
 });
 $p.x = (function(f) {
@@ -19458,9 +19487,9 @@ var $d_scm_CheckedIndexedSeqView$Map = new $TypeData().i($c_scm_CheckedIndexedSe
 function $c_scm_CheckedIndexedSeqView$Reverse(underlying, mutationCount) {
   this.f5 = null;
   this.j0 = null;
-  this.m1 = null;
+  this.m2 = null;
   this.fi = null;
-  this.m1 = underlying;
+  this.m2 = underlying;
   this.fi = mutationCount;
   $ct_sc_IndexedSeqView$Reverse__sc_IndexedSeqOps__(this, underlying);
 }
@@ -19476,11 +19505,11 @@ $p.d = (function() {
 $p.db = (function(f) {
   return new $c_scm_CheckedIndexedSeqView$Map(this, f, this.fi);
 });
-$p.nE = (function() {
+$p.nF = (function() {
   return this.fi;
 });
 $p.em = (function() {
-  var x1 = this.m1;
+  var x1 = this.m2;
   if ($is_sc_IndexedSeqView(x1)) {
     return x1;
   }
@@ -19536,7 +19565,7 @@ $p.o = (function() {
 $p.m = (function() {
   return true;
 });
-$p.jJ = (function(key) {
+$p.jK = (function(key) {
   throw $ct_ju_NoSuchElementException__T__(new $c_ju_NoSuchElementException(), ("key not found: " + key));
 });
 $p.aH = (function(key) {
@@ -19552,7 +19581,7 @@ $p.d = (function() {
   return $m_sc_Iterator$().B;
 });
 $p.f = (function(key) {
-  this.jJ(key);
+  this.jK(key);
 });
 $p.eS = (function(key, value) {
   return new $c_sci_Map$Map1(key, value);
@@ -19995,7 +20024,7 @@ $p.eR = (function(key, value) {
 $p.d6 = (function(p) {
   return ((((!(!p.f(new $c_T2(this.by, this.cg)))) && (!(!p.f(new $c_T2(this.bz, this.ch))))) && (!(!p.f(new $c_T2(this.bA, this.ci))))) && (!(!p.f(new $c_T2(this.bB, this.cj)))));
 });
-$p.pb = (function(builder) {
+$p.pc = (function(builder) {
   return builder.eH(this.by, this.cg).eH(this.bz, this.ch).eH(this.bA, this.ci).eH(this.bB, this.cj);
 });
 $p.t = (function() {
@@ -20110,10 +20139,10 @@ $p.aH = (function(element) {
 $p.fG = (function(element) {
   var elementUnimprovedHash = $m_sr_Statics$().C(element);
   var elementHash = $m_sc_Hashing$().be(elementUnimprovedHash);
-  return $p_sci_HashSet__newHashSetOrThis__sci_BitmapIndexedSetNode__sci_HashSet(this, this.bx.oa(element, elementUnimprovedHash, elementHash, 0));
+  return $p_sci_HashSet__newHashSetOrThis__sci_BitmapIndexedSetNode__sci_HashSet(this, this.bx.ob(element, elementUnimprovedHash, elementHash, 0));
 });
-$p.kl = (function(that) {
-  return (this.m() || ((!that.m()) && ((that instanceof $c_sci_HashSet) ? this.bx.km(that.bx, 0) : $f_sc_IterableOnceOps__forall__F1__Z(this, that))));
+$p.km = (function(that) {
+  return (this.m() || ((!that.m()) && ((that instanceof $c_sci_HashSet) ? this.bx.kn(that.bx, 0) : $f_sc_IterableOnceOps__forall__F1__Z(this, that))));
 });
 $p.r = (function(that) {
   if ((that instanceof $c_sci_HashSet)) {
@@ -20319,7 +20348,7 @@ $p.j = (function() {
 $p.bf = (function(len) {
   return $f_sc_LinearSeqOps__lengthCompare__I__I(this, len);
 });
-$p.k3 = (function(x) {
+$p.k4 = (function(x) {
   return $f_sc_LinearSeqOps__isDefinedAt__I__Z(this, x);
 });
 $p.p = (function(n) {
@@ -20357,7 +20386,7 @@ $p.ar = (function() {
     return this.cR;
   }
 });
-$p.pE = (function() {
+$p.pF = (function() {
   var these = this;
   var those = this;
   if ((!($p_sci_LazyList__evaluated__sci_LazyList(these) === $m_sci_LazyList$().z))) {
@@ -20409,8 +20438,8 @@ $p.hp = (function(f) {
     return reducedRes;
   }
 });
-$p.nc = (function(pred) {
-  return (((this.aP !== $m_sci_LazyList$Uninitialized$()) && ($p_sci_LazyList__evaluated__sci_LazyList(this) === $m_sci_LazyList$().z)) ? $m_sci_LazyList$().z : $m_sci_LazyList$().nY(this, pred, false));
+$p.nd = (function(pred) {
+  return (((this.aP !== $m_sci_LazyList$Uninitialized$()) && ($p_sci_LazyList__evaluated__sci_LazyList(this) === $m_sci_LazyList$().z)) ? $m_sci_LazyList$().z : $m_sci_LazyList$().nZ(this, pred, false));
 });
 $p.hv = (function(p) {
   return new $c_sci_LazyList$WithFilter(this, p);
@@ -20418,23 +20447,23 @@ $p.hv = (function(p) {
 $p.iv = (function(f) {
   return (((this.aP !== $m_sci_LazyList$Uninitialized$()) && ($p_sci_LazyList__evaluated__sci_LazyList(this) === $m_sci_LazyList$().z)) ? $m_sci_LazyList$().z : $p_sci_LazyList__mapImpl__F1__sci_LazyList(this, f));
 });
-$p.pd = (function(pf) {
-  return (((this.aP !== $m_sci_LazyList$Uninitialized$()) && ($p_sci_LazyList__evaluated__sci_LazyList(this) === $m_sci_LazyList$().z)) ? $m_sci_LazyList$().z : $m_sci_LazyList$().nW(this, pf));
+$p.pe = (function(pf) {
+  return (((this.aP !== $m_sci_LazyList$Uninitialized$()) && ($p_sci_LazyList__evaluated__sci_LazyList(this) === $m_sci_LazyList$().z)) ? $m_sci_LazyList$().z : $m_sci_LazyList$().nX(this, pf));
 });
-$p.ne = (function(f) {
-  return (((this.aP !== $m_sci_LazyList$Uninitialized$()) && ($p_sci_LazyList__evaluated__sci_LazyList(this) === $m_sci_LazyList$().z)) ? $m_sci_LazyList$().z : $m_sci_LazyList$().nZ(this, f));
+$p.nf = (function(f) {
+  return (((this.aP !== $m_sci_LazyList$Uninitialized$()) && ($p_sci_LazyList__evaluated__sci_LazyList(this) === $m_sci_LazyList$().z)) ? $m_sci_LazyList$().z : $m_sci_LazyList$().o0(this, f));
 });
-$p.r2 = (function(that) {
+$p.r4 = (function(that) {
   return ((((this.aP !== $m_sci_LazyList$Uninitialized$()) && ($p_sci_LazyList__evaluated__sci_LazyList(this) === $m_sci_LazyList$().z)) || (that.o() === 0)) ? $m_sci_LazyList$().z : ($m_sci_LazyList$(), $ct_sci_LazyList__O__(new $c_sci_LazyList(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => $p_sci_LazyList__eagerHeadZipImpl__sc_Iterator__sci_LazyList(this, that.d()))))));
 });
-$p.r3 = (function() {
-  return this.r2($m_sci_LazyList$().ng(0, 1));
+$p.r5 = (function() {
+  return this.r4($m_sci_LazyList$().nh(0, 1));
 });
-$p.pt = (function(n) {
-  return ((n <= 0) ? this : (((this.aP !== $m_sci_LazyList$Uninitialized$()) && ($p_sci_LazyList__evaluated__sci_LazyList(this) === $m_sci_LazyList$().z)) ? $m_sci_LazyList$().z : $m_sci_LazyList$().qK(this, n)));
+$p.pu = (function(n) {
+  return ((n <= 0) ? this : (((this.aP !== $m_sci_LazyList$Uninitialized$()) && ($p_sci_LazyList__evaluated__sci_LazyList(this) === $m_sci_LazyList$().z)) ? $m_sci_LazyList$().z : $m_sci_LazyList$().qL(this, n)));
 });
 $p.ei = (function(sb, start, sep, end) {
-  this.pE();
+  this.pF();
   $p_sci_LazyList__addStringNoForce__jl_StringBuilder__T__T__T__jl_StringBuilder(this, sb.b1, start, sep, end);
   return sb;
 });
@@ -20448,25 +20477,25 @@ $p.M = (function() {
   return this.ar();
 });
 $p.hf = (function(pred) {
-  return this.nc(pred);
+  return this.nd(pred);
 });
 $p.x = (function(f) {
   return this.iv(f);
 });
 $p.av = (function(pf) {
-  return this.pd(pf);
+  return this.pe(pf);
 });
 $p.aV = (function(f) {
-  return this.ne(f);
+  return this.nf(f);
 });
 $p.ap = (function(asIterable) {
-  return this.ne(asIterable);
+  return this.nf(asIterable);
 });
 $p.hw = (function() {
-  return this.r3();
+  return this.r5();
 });
-$p.jN = (function(n) {
-  return this.pt(n);
+$p.jO = (function(n) {
+  return this.pu(n);
 });
 $p.dB = (function(x) {
   return $f_sc_LinearSeqOps__isDefinedAt__I__Z(this, (x | 0));
@@ -20540,7 +20569,7 @@ $p.fL = (function(o) {
   return $f_sci_IndexedSeq__sameElements__sc_IterableOnce__Z(this, o);
 });
 $p.id = (function() {
-  return $m_sci_IndexedSeqDefaults$().lF;
+  return $m_sci_IndexedSeqDefaults$().lG;
 });
 $p.d = (function() {
   return $ct_sc_IndexedSeqView$IndexedSeqViewIterator__sc_IndexedSeqView__(new $c_sc_IndexedSeqView$IndexedSeqViewIterator(), new $c_sc_IndexedSeqView$Id(this));
@@ -20559,7 +20588,7 @@ $p.r = (function(o) {
   return $f_sc_Seq__equals__O__Z(this, o);
 });
 $p.t = (function() {
-  return $m_s_util_hashing_MurmurHash3$().o2(this);
+  return $m_s_util_hashing_MurmurHash3$().o3(this);
 });
 $p.u = (function() {
   return $f_sc_Iterable__toString__T(this);
@@ -20594,7 +20623,7 @@ $p.hp = (function(op) {
 $p.bR = (function(dest, start, n) {
   return $f_sc_IterableOnceOps__copyToArray__O__I__I__I(this, dest, start, n);
 });
-$p.kc = (function(ord) {
+$p.kd = (function(ord) {
   return $f_sc_IterableOnceOps__min__s_math_Ordering__O(this, ord);
 });
 $p.ei = (function(b, start, sep, end) {
@@ -20616,7 +20645,7 @@ $p.c5 = (function() {
   return "WrappedVarArgs";
 });
 $p.fD = (function(coll) {
-  return $m_sjsr_WrappedVarArgs$().jX(coll);
+  return $m_sjsr_WrappedVarArgs$().jY(coll);
 });
 $p.dB = (function(x) {
   return $f_sc_SeqOps__isDefinedAt__I__Z(this, (x | 0));
@@ -20692,12 +20721,12 @@ $p.d = (function() {
 $p.aH = (function(key) {
   var keyUnimprovedHash = $m_sr_Statics$().C(key);
   var keyHash = $m_sc_Hashing$().be(keyUnimprovedHash);
-  return this.bn.jL(key, keyUnimprovedHash, keyHash, 0);
+  return this.bn.jM(key, keyUnimprovedHash, keyHash, 0);
 });
 $p.f = (function(key) {
   var keyUnimprovedHash = $m_sr_Statics$().C(key);
   var keyHash = $m_sc_Hashing$().be(keyUnimprovedHash);
-  return this.bn.jI(key, keyUnimprovedHash, keyHash, 0);
+  return this.bn.jJ(key, keyUnimprovedHash, keyHash, 0);
 });
 $p.bS = (function(key) {
   var keyUnimprovedHash = $m_sr_Statics$().C(key);
@@ -20707,11 +20736,11 @@ $p.bS = (function(key) {
 $p.ct = (function(key, default$1) {
   var keyUnimprovedHash = $m_sr_Statics$().C(key);
   var keyHash = $m_sc_Hashing$().be(keyUnimprovedHash);
-  return this.bn.jY(key, keyUnimprovedHash, keyHash, 0, default$1);
+  return this.bn.jZ(key, keyUnimprovedHash, keyHash, 0, default$1);
 });
 $p.fQ = (function(key, value) {
   var keyUnimprovedHash = $m_sr_Statics$().C(key);
-  var newRootNode = this.bn.oc(key, value, keyUnimprovedHash, $m_sc_Hashing$().be(keyUnimprovedHash), 0, true);
+  var newRootNode = this.bn.od(key, value, keyUnimprovedHash, $m_sc_Hashing$().be(keyUnimprovedHash), 0, true);
   return ((newRootNode === this.bn) ? this : new $c_sci_HashMap(newRootNode));
 });
 $p.cF = (function(f) {
@@ -20807,7 +20836,7 @@ $p.aN = (function(elems) {
 });
 $p.aw = (function(size) {
 });
-$p.o9 = (function(key, value) {
+$p.oa = (function(key, value) {
   $f_scm_MapOps__update__O__O__V(this, key, value);
 });
 $p.aq = (function() {
@@ -20952,7 +20981,7 @@ $p.aH = (function(elem) {
       var $x_1 = null;
       break matchResult1;
     }
-    var $x_1 = x1.pB(elem, hash);
+    var $x_1 = x1.pC(elem, hash);
   }
   return ($x_1 !== null);
 });
@@ -20968,13 +20997,13 @@ $p.ia = (function(elem) {
   }
   return $p_scm_HashSet__addElem__O__I__Z(this, elem, $p_scm_HashSet__improveHash__I__I(this, $m_sr_Statics$().C(elem)));
 });
-$p.mO = (function(xs) {
+$p.mP = (function(xs) {
   $f_scm_Builder__sizeHint__sc_IterableOnce__I__V(this, xs, 0);
   if ((xs instanceof $c_sci_HashSet)) {
     var f = new $c_sr_AbstractFunction2_$$Lambda$b4228bd32034ae3b2f0c5fc896319aa4b79b55f8(((v1$2, v2$2) => {
       $p_scm_HashSet__addElem__O__I__Z(this, v1$2, $p_scm_HashSet__improveHash__I__I(this, (v2$2 | 0)));
     }));
-    xs.bx.jS(f);
+    xs.bx.jT(f);
     return this;
   } else if ((xs instanceof $c_scm_HashSet)) {
     var iter = new $c_scm_HashSet$$anon$2(xs);
@@ -20984,10 +21013,10 @@ $p.mO = (function(xs) {
     }
     return this;
   } else if (false) {
-    var iter$2 = xs.n5();
+    var iter$2 = xs.n6();
     while (iter$2.e()) {
       var next$2 = iter$2.c();
-      $p_scm_HashSet__addElem__O__I__Z(this, next$2.nB(), next$2.ns());
+      $p_scm_HashSet__addElem__O__I__Z(this, next$2.nC(), next$2.nt());
     }
     return this;
   } else {
@@ -21015,7 +21044,7 @@ $p.t = (function() {
   return $m_s_util_hashing_MurmurHash3$().fO(hashIterator, $m_s_util_hashing_MurmurHash3$().i0);
 });
 $p.aN = (function(elems) {
-  return this.mO(elems);
+  return this.mP(elems);
 });
 $p.N = (function(elem) {
   this.ia(elem);
@@ -21069,7 +21098,7 @@ $p.constructor = $c_scm_Map$WithDefault;
 function $h_scm_Map$WithDefault() {
 }
 $h_scm_Map$WithDefault.prototype = $p;
-$p.n4 = (function(key) {
+$p.n5 = (function(key) {
   return this.jn.f(key);
 });
 $p.d = (function() {
@@ -21087,18 +21116,18 @@ $p.eM = (function() {
 $p.bS = (function(key) {
   return this.ef.bS(key);
 });
-$p.oZ = (function(elem) {
+$p.p0 = (function(elem) {
   this.ef.N(elem);
   return this;
 });
-$p.pQ = (function(coll) {
+$p.pR = (function(coll) {
   return new $c_scm_Map$WithDefault(this.ef.eM().P(coll), this.jn);
 });
 $p.N = (function(elem) {
-  return this.oZ(elem);
+  return this.p0(elem);
 });
 $p.fE = (function(coll) {
-  return this.pQ(coll);
+  return this.pR(coll);
 });
 var $d_scm_Map$WithDefault = new $TypeData().i($c_scm_Map$WithDefault, "scala.collection.mutable.Map$WithDefault", ({
   g7: 1,
@@ -21171,12 +21200,12 @@ $p.cD = (function(f) {
   return $f_sci_StrictOptimizedSeqOps__distinctBy__F1__O(this, f);
 });
 $p.fE = (function(coll) {
-  return $m_sci_ArraySeq$().jV(coll, this.ao());
+  return $m_sci_ArraySeq$().jW(coll, this.ao());
 });
 $p.eN = (function() {
   return $m_sci_ArraySeq$().ix(this.ao());
 });
-$p.qf = (function(f) {
+$p.qg = (function(f) {
   var a = new $ac_O(this.j());
   var i = 0;
   while ((i < a.a.length)) {
@@ -21185,11 +21214,11 @@ $p.qf = (function(f) {
   }
   return $m_sci_ArraySeq$().hu(a);
 });
-$p.qI = (function() {
+$p.qJ = (function() {
   var $x_1 = $m_sci_ArraySeq$();
   var ev$9 = this.cK();
   var len = $m_jl_reflect_Array$().bt(ev$9);
-  var res = $m_s_reflect_ClassTag$().jH($objectGetClass(ev$9).ac.Q()).bu(len);
+  var res = $m_s_reflect_ClassTag$().jI($objectGetClass(ev$9).ac.Q()).bu(len);
   var i = 0;
   while ((i < len)) {
     $m_sr_ScalaRunTime$().bQ(res, ((((len - i) | 0) - 1) | 0), $m_sr_ScalaRunTime$().d2(ev$9, i));
@@ -21216,16 +21245,16 @@ $p.id = (function() {
   return 2147483647;
 });
 $p.a8 = (function() {
-  return $m_sci_ArraySeq$().lE;
+  return $m_sci_ArraySeq$().lF;
 });
 $p.x = (function(f) {
-  return this.qf(f);
+  return this.qg(f);
 });
 $p.c8 = (function() {
-  return this.qI();
+  return this.qJ();
 });
 $p.fD = (function(coll) {
-  return $m_sci_ArraySeq$().jV(coll, this.ao());
+  return $m_sci_ArraySeq$().jW(coll, this.ao());
 });
 function $isArrayOf_sci_ArraySeq(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.D === depth)) && obj.$classData.B.n.a0)));
@@ -21276,7 +21305,7 @@ $p.hw = (function() {
   return $f_sc_StrictOptimizedIterableOps__zipWithIndex__O(this);
 });
 $p.hf = (function(pred) {
-  return this.pz(pred, false);
+  return this.pA(pred, false);
 });
 $p.cD = (function(f) {
   return $f_sci_StrictOptimizedSeqOps__distinctBy__F1__O(this, f);
@@ -21285,9 +21314,9 @@ $p.j = (function() {
   return ((this instanceof $c_sci_BigVector) ? this.l : this.g.a.length);
 });
 $p.d = (function() {
-  return ((this === $m_sci_Vector0$()) ? $m_sci_Vector$().lR : new $c_sci_NewVectorIterator(this, this.j(), this.cM()));
+  return ((this === $m_sci_Vector0$()) ? $m_sci_Vector$().lS : new $c_sci_NewVectorIterator(this, this.j(), this.cM()));
 });
-$p.pz = (function(pred, isFlipped) {
+$p.pA = (function(pred, isFlipped) {
   var i = 0;
   var len = this.g.a.length;
   while ((i !== len)) {
@@ -21316,7 +21345,7 @@ $p.pz = (function(pred, isFlipped) {
           }
           k = ((1 + k) | 0);
         }
-        this.nf(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((pred, isFlipped, b) => ((v$3) => {
+        this.ng(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((pred, isFlipped, b) => ((v$3) => {
           if (((!(!pred.f(v$3))) !== isFlipped)) {
             b.gZ(v$3);
           }
@@ -21345,8 +21374,8 @@ $p.pz = (function(pred, isFlipped) {
   }
   if ((this instanceof $c_sci_BigVector)) {
     var b$2 = new $c_sci_VectorBuilder();
-    b$2.q2(this.g);
-    this.nf(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((v$3$1) => {
+    b$2.q3(this.g);
+    this.ng(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((v$3$1) => {
       if (((!(!pred.f(v$3$1))) !== isFlipped)) {
         b$2.gZ(v$3$1);
       }
@@ -21366,10 +21395,10 @@ $p.eQ = (function() {
   return this;
 });
 $p.id = (function() {
-  return $m_sci_Vector$().lQ;
+  return $m_sci_Vector$().lR;
 });
 $p.aW = (function(index) {
-  return $m_scg_CommonErrors$().k1(index, ((this.j() - 1) | 0));
+  return $m_scg_CommonErrors$().k2(index, ((this.j() - 1) | 0));
 });
 $p.cE = (function(f) {
   var c = this.cM();
@@ -21427,7 +21456,7 @@ $p.ap = (function(toIterableOnce) {
 $p.cD = (function(f) {
   return $f_sc_StrictOptimizedSeqOps__distinctBy__F1__O(this, f);
 });
-$p.no = (function(coll) {
+$p.np = (function(coll) {
   var evidence$1 = this.ao();
   var capacity = 0;
   var size = 0;
@@ -21444,7 +21473,7 @@ $p.no = (function(coll) {
     var unboxedElem = (isCharArrayBuilder ? $uC(elem) : ((elem === null) ? $m_scm_ArrayBuilder$().iC(elementClass) : elem));
     jsElems.push(unboxedElem);
   }
-  return $m_scm_ArraySeq$().k8($m_scm_ArrayBuilder$().iB(((elementClass === $d_V.l()) ? $d_jl_Void.l() : (((elementClass === $d_sr_Null$.l()) || (elementClass === $d_sr_Nothing$.l())) ? $d_O.l() : elementClass)), jsElems));
+  return $m_scm_ArraySeq$().k9($m_scm_ArrayBuilder$().iB(((elementClass === $d_V.l()) ? $d_jl_Void.l() : (((elementClass === $d_sr_Null$.l()) || (elementClass === $d_sr_Nothing$.l())) ? $d_O.l() : elementClass)), jsElems));
 });
 $p.eN = (function() {
   return $m_scm_ArraySeq$().ix(this.ao());
@@ -21473,13 +21502,13 @@ $p.r = (function(other) {
   return $f_sc_Seq__equals__O__Z(this, other);
 });
 $p.a8 = (function() {
-  return $m_scm_ArraySeq$().lX;
+  return $m_scm_ArraySeq$().lY;
 });
 $p.fE = (function(coll) {
-  return this.no(coll);
+  return this.np(coll);
 });
 $p.fD = (function(coll) {
-  return this.no(coll);
+  return this.np(coll);
 });
 function $isArrayOf_scm_ArraySeq(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.D === depth)) && obj.$classData.B.n.a1)));
@@ -21506,7 +21535,7 @@ $p.t = (function() {
   return this$1.b2(this.dN, this$1.au);
 });
 $p.r = (function(that) {
-  return ((that instanceof $c_sci_ArraySeq$ofBoolean) ? $m_ju_Arrays$().na(this.dN, that.dN) : $f_sc_Seq__equals__O__Z(this, that));
+  return ((that instanceof $c_sci_ArraySeq$ofBoolean) ? $m_ju_Arrays$().nb(this.dN, that.dN) : $f_sc_Seq__equals__O__Z(this, that));
 });
 $p.d = (function() {
   return new $c_sc_ArrayOps$ArrayIterator(this.dN);
@@ -21577,7 +21606,7 @@ $p.t = (function() {
   return this$1.b2(this.dO, this$1.au);
 });
 $p.r = (function(that) {
-  return ((that instanceof $c_sci_ArraySeq$ofByte) ? $m_ju_Arrays$().n6(this.dO, that.dO) : $f_sc_Seq__equals__O__Z(this, that));
+  return ((that instanceof $c_sci_ArraySeq$ofByte) ? $m_ju_Arrays$().n7(this.dO, that.dO) : $f_sc_Seq__equals__O__Z(this, that));
 });
 $p.d = (function() {
   return new $c_sc_ArrayOps$ArrayIterator(this.dO);
@@ -21648,7 +21677,7 @@ $p.t = (function() {
   return this$1.b2(this.di, this$1.au);
 });
 $p.r = (function(that) {
-  return ((that instanceof $c_sci_ArraySeq$ofChar) ? $m_ju_Arrays$().n7(this.di, that.di) : $f_sc_Seq__equals__O__Z(this, that));
+  return ((that instanceof $c_sci_ArraySeq$ofChar) ? $m_ju_Arrays$().n8(this.di, that.di) : $f_sc_Seq__equals__O__Z(this, that));
 });
 $p.d = (function() {
   return new $c_sc_ArrayOps$ArrayIterator(this.di);
@@ -21969,7 +21998,7 @@ $p.t = (function() {
   return this$1.b2(this.dS, this$1.au);
 });
 $p.r = (function(that) {
-  return ((that instanceof $c_sci_ArraySeq$ofLong) ? $m_ju_Arrays$().n8(this.dS, that.dS) : $f_sc_Seq__equals__O__Z(this, that));
+  return ((that instanceof $c_sci_ArraySeq$ofLong) ? $m_ju_Arrays$().n9(this.dS, that.dS) : $f_sc_Seq__equals__O__Z(this, that));
 });
 $p.d = (function() {
   return new $c_sc_ArrayOps$ArrayIterator(this.dS);
@@ -22030,7 +22059,7 @@ function $h_sci_ArraySeq$ofRef() {
 }
 $h_sci_ArraySeq$ofRef.prototype = $p;
 $p.ao = (function() {
-  return $m_s_reflect_ClassTag$().jH($objectGetClass(this.cP).ac.Q());
+  return $m_s_reflect_ClassTag$().jI($objectGetClass(this.cP).ac.Q());
 });
 $p.j = (function() {
   return this.cP.a.length;
@@ -22043,7 +22072,7 @@ $p.t = (function() {
   return this$1.b2(this.cP, this$1.au);
 });
 $p.r = (function(that) {
-  return ((that instanceof $c_sci_ArraySeq$ofRef) ? $m_s_Array$().nb(this.cP, that.cP) : $f_sc_Seq__equals__O__Z(this, that));
+  return ((that instanceof $c_sci_ArraySeq$ofRef) ? $m_s_Array$().nc(this.cP, that.cP) : $f_sc_Seq__equals__O__Z(this, that));
 });
 $p.d = (function() {
   return new $c_sc_ArrayOps$ArrayIterator(this.cP);
@@ -22108,7 +22137,7 @@ $p.t = (function() {
   return this$1.b2(this.dT, this$1.au);
 });
 $p.r = (function(that) {
-  return ((that instanceof $c_sci_ArraySeq$ofShort) ? $m_ju_Arrays$().n9(this.dT, that.dT) : $f_sc_Seq__equals__O__Z(this, that));
+  return ((that instanceof $c_sci_ArraySeq$ofShort) ? $m_ju_Arrays$().na(this.dT, that.dT) : $f_sc_Seq__equals__O__Z(this, that));
 });
 $p.d = (function() {
   return new $c_sc_ArrayOps$ArrayIterator(this.dT);
@@ -22340,7 +22369,7 @@ $p.constructor = $c_sci_List;
 function $h_sci_List() {
 }
 $h_sci_List.prototype = $p;
-$p.k3 = (function(x) {
+$p.k4 = (function(x) {
   return $f_sc_LinearSeqOps__isDefinedAt__I__Z(this, x);
 });
 $p.p = (function(n) {
@@ -22367,7 +22396,7 @@ $p.d = (function() {
 $p.cD = (function(f) {
   return $f_sci_StrictOptimizedSeqOps__distinctBy__F1__O(this, f);
 });
-$p.oG = (function(prefix) {
+$p.oH = (function(prefix) {
   if (this.m()) {
     return prefix;
   } else if (prefix.m()) {
@@ -22388,16 +22417,16 @@ $p.oG = (function(prefix) {
 $p.m = (function() {
   return (this === $m_sci_Nil$());
 });
-$p.nL = (function(prefix) {
+$p.nM = (function(prefix) {
   if ((prefix instanceof $c_sci_List)) {
-    return this.oG(prefix);
+    return this.oH(prefix);
   }
   if ((prefix.o() === 0)) {
     return this;
   }
   if ((prefix instanceof $c_scm_ListBuffer)) {
     if (this.m()) {
-      return prefix.o7();
+      return prefix.o8();
     }
   }
   var iter = prefix.d();
@@ -22414,7 +22443,7 @@ $p.nL = (function(prefix) {
     return this;
   }
 });
-$p.qg = (function(f) {
+$p.qh = (function(f) {
   if ((this === $m_sci_Nil$())) {
     var $x_1 = $m_sci_Nil$();
   } else {
@@ -22431,7 +22460,7 @@ $p.qg = (function(f) {
   }
   return $x_1;
 });
-$p.pe = (function(pf) {
+$p.pf = (function(pf) {
   if ((this === $m_sci_Nil$())) {
     var $x_1 = $m_sci_Nil$();
   } else {
@@ -22462,7 +22491,7 @@ $p.pe = (function(pf) {
   }
   return $x_1;
 });
-$p.pD = (function(f) {
+$p.pE = (function(f) {
   var rest = this;
   var h = null;
   var t = null;
@@ -22520,18 +22549,18 @@ $p.a8 = (function() {
   return $m_sci_List$();
 });
 $p.x = (function(f) {
-  return this.qg(f);
+  return this.qh(f);
 });
 $p.av = (function(pf) {
-  return this.pe(pf);
+  return this.pf(pf);
 });
 $p.aV = (function(f) {
-  return this.pD(f);
+  return this.pE(f);
 });
 $p.hf = (function(pred) {
   return $p_sci_List__filterCommon__F1__Z__sci_List(this, pred, false);
 });
-$p.jN = (function(n) {
+$p.jO = (function(n) {
   return $p_sc_StrictOptimizedLinearSeqOps__loop$2__I__sc_LinearSeq__sc_LinearSeq(this, n, this);
 });
 $p.dB = (function(x) {
@@ -22575,7 +22604,7 @@ $p.t = (function() {
   return this$1.b2(this.e6, this$1.au);
 });
 $p.r = (function(that) {
-  return ((that instanceof $c_scm_ArraySeq$ofBoolean) ? $m_ju_Arrays$().na(this.e6, that.e6) : $c_scm_ArraySeq.prototype.r.call(this, that));
+  return ((that instanceof $c_scm_ArraySeq$ofBoolean) ? $m_ju_Arrays$().nb(this.e6, that.e6) : $c_scm_ArraySeq.prototype.r.call(this, that));
 });
 $p.d = (function() {
   return new $c_sc_ArrayOps$ArrayIterator(this.e6);
@@ -22646,7 +22675,7 @@ $p.t = (function() {
   return this$1.b2(this.e7, this$1.au);
 });
 $p.r = (function(that) {
-  return ((that instanceof $c_scm_ArraySeq$ofByte) ? $m_ju_Arrays$().n6(this.e7, that.e7) : $c_scm_ArraySeq.prototype.r.call(this, that));
+  return ((that instanceof $c_scm_ArraySeq$ofByte) ? $m_ju_Arrays$().n7(this.e7, that.e7) : $c_scm_ArraySeq.prototype.r.call(this, that));
 });
 $p.d = (function() {
   return new $c_sc_ArrayOps$ArrayIterator(this.e7);
@@ -22717,7 +22746,7 @@ $p.t = (function() {
   return this$1.b2(this.c2, this$1.au);
 });
 $p.r = (function(that) {
-  return ((that instanceof $c_scm_ArraySeq$ofChar) ? $m_ju_Arrays$().n7(this.c2, that.c2) : $c_scm_ArraySeq.prototype.r.call(this, that));
+  return ((that instanceof $c_scm_ArraySeq$ofChar) ? $m_ju_Arrays$().n8(this.c2, that.c2) : $c_scm_ArraySeq.prototype.r.call(this, that));
 });
 $p.d = (function() {
   return new $c_sc_ArrayOps$ArrayIterator(this.c2);
@@ -22730,7 +22759,7 @@ $p.ei = (function(sb, start, sep, end) {
   var len = this.c2.a.length;
   if ((len !== 0)) {
     if ((sep === "")) {
-      jsb.mS(this.c2);
+      jsb.mT(this.c2);
     } else {
       jsb.j();
       var c = this.c2.a[0];
@@ -23062,7 +23091,7 @@ $p.t = (function() {
   return this$1.b2(this.e9, this$1.au);
 });
 $p.r = (function(that) {
-  return ((that instanceof $c_scm_ArraySeq$ofLong) ? $m_ju_Arrays$().n8(this.e9, that.e9) : $c_scm_ArraySeq.prototype.r.call(this, that));
+  return ((that instanceof $c_scm_ArraySeq$ofLong) ? $m_ju_Arrays$().n9(this.e9, that.e9) : $c_scm_ArraySeq.prototype.r.call(this, that));
 });
 $p.d = (function() {
   return new $c_sc_ArrayOps$ArrayIterator(this.e9);
@@ -23123,7 +23152,7 @@ function $h_scm_ArraySeq$ofRef() {
 }
 $h_scm_ArraySeq$ofRef.prototype = $p;
 $p.ao = (function() {
-  return $m_s_reflect_ClassTag$().jH($objectGetClass(this.dq).ac.Q());
+  return $m_s_reflect_ClassTag$().jI($objectGetClass(this.dq).ac.Q());
 });
 $p.j = (function() {
   return this.dq.a.length;
@@ -23136,7 +23165,7 @@ $p.t = (function() {
   return this$1.b2(this.dq, this$1.au);
 });
 $p.r = (function(that) {
-  return ((that instanceof $c_scm_ArraySeq$ofRef) ? $m_s_Array$().nb(this.dq, that.dq) : $c_scm_ArraySeq.prototype.r.call(this, that));
+  return ((that instanceof $c_scm_ArraySeq$ofRef) ? $m_s_Array$().nc(this.dq, that.dq) : $c_scm_ArraySeq.prototype.r.call(this, that));
 });
 $p.d = (function() {
   return new $c_sc_ArrayOps$ArrayIterator(this.dq);
@@ -23201,7 +23230,7 @@ $p.t = (function() {
   return this$1.b2(this.ea, this$1.au);
 });
 $p.r = (function(that) {
-  return ((that instanceof $c_scm_ArraySeq$ofShort) ? $m_ju_Arrays$().n9(this.ea, that.ea) : $c_scm_ArraySeq.prototype.r.call(this, that));
+  return ((that instanceof $c_scm_ArraySeq$ofShort) ? $m_ju_Arrays$().na(this.ea, that.ea) : $c_scm_ArraySeq.prototype.r.call(this, that));
 });
 $p.d = (function() {
   return new $c_sc_ArrayOps$ArrayIterator(this.ea);
@@ -23486,27 +23515,27 @@ $p.aw = (function(size) {
     $p_scm_HashMap__growTable__I__V(this, target);
   }
 });
-$p.mN = (function(xs) {
+$p.mO = (function(xs) {
   $f_scm_Builder__sizeHint__sc_IterableOnce__I__V(this, xs, 0);
   if ((xs instanceof $c_sci_HashMap)) {
     var f = new $c_sr_AbstractFunction3_$$Lambda$d1e06cbab540de4f9f09e7182f18ea80659b9825(((v1$2, v2$2, v3$2) => {
       var h = (v3$2 | 0);
       $p_scm_HashMap__put0__O__O__I__Z__s_Some(this, v1$2, v2$2, (h ^ ((h >>> 16) | 0)), false);
     }));
-    xs.bn.jT(f);
+    xs.bn.jU(f);
     return this;
   } else if ((xs instanceof $c_scm_HashMap)) {
-    var iter = xs.nH();
+    var iter = xs.nI();
     while (iter.e()) {
       var next = iter.c();
       $p_scm_HashMap__put0__O__O__I__Z__s_Some(this, next.ec, next.cn, next.cZ, false);
     }
     return this;
   } else if (false) {
-    var iter$2 = xs.n5();
+    var iter$2 = xs.n6();
     while (iter$2.e()) {
       var entry = iter$2.c();
-      $p_scm_HashMap__put0__O__O__I__Z__s_Some(this, entry.nB(), entry.qZ(), entry.ns(), false);
+      $p_scm_HashMap__put0__O__O__I__Z__s_Some(this, entry.nC(), entry.r1(), entry.nt(), false);
     }
     return this;
   } else {
@@ -23519,7 +23548,7 @@ $p.mN = (function(xs) {
 $p.d = (function() {
   return ((this.cA === 0) ? $m_sc_Iterator$().B : new $c_scm_HashMap$$anon$1(this));
 });
-$p.nH = (function() {
+$p.nI = (function() {
   return ((this.cA === 0) ? $m_sc_Iterator$().B : new $c_scm_HashMap$$anon$4(this));
 });
 $p.bS = (function(key) {
@@ -23574,10 +23603,10 @@ $p.ct = (function(key, default$1) {
     return ((nd === null) ? default$1.an() : nd.cn);
   }
 });
-$p.o9 = (function(key, value) {
+$p.oa = (function(key, value) {
   $p_scm_HashMap__put0__O__O__Z__s_Some(this, key, value, false);
 });
-$p.oY = (function(elem) {
+$p.oZ = (function(elem) {
   $p_scm_HashMap__put0__O__O__Z__s_Some(this, elem.H, elem.y, false);
   return this;
 });
@@ -23613,10 +23642,10 @@ $p.t = (function() {
   }
 });
 $p.aN = (function(elems) {
-  return this.mN(elems);
+  return this.mO(elems);
 });
 $p.N = (function(elem) {
-  return this.oY(elem);
+  return this.oZ(elem);
 });
 function $isArrayOf_scm_HashMap(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.D === depth)) && obj.$classData.B.n.cb)));
@@ -23668,7 +23697,7 @@ $p.constructor = $c_sci_BigVector;
 function $h_sci_BigVector() {
 }
 $h_sci_BigVector.prototype = $p;
-$p.nf = (function(f) {
+$p.ng = (function(f) {
   var c = this.cM();
   var i = 1;
   while ((i < c)) {
@@ -23865,10 +23894,10 @@ $p.bI = (function() {
 $p.bH = (function(n) {
   throw $ct_jl_IndexOutOfBoundsException__T__(new $c_jl_IndexOutOfBoundsException(), ("" + n));
 });
-$p.pU = (function() {
+$p.pV = (function() {
   throw $ct_ju_NoSuchElementException__T__(new $c_ju_NoSuchElementException(), "head of empty list");
 });
-$p.qV = (function() {
+$p.qX = (function() {
   throw new $c_jl_UnsupportedOperationException("tail of empty list");
 });
 $p.o = (function() {
@@ -23878,10 +23907,10 @@ $p.d = (function() {
   return $m_sc_Iterator$().B;
 });
 $p.G = (function() {
-  this.pU();
+  this.pV();
 });
 $p.M = (function() {
-  this.qV();
+  this.qX();
 });
 var $d_sci_Nil$ = new $TypeData().i($c_sci_Nil$, "scala.collection.immutable.Nil$", ({
   f6: 1,
@@ -23934,7 +23963,7 @@ $p.constructor = $c_sci_Vector0$;
 function $h_sci_Vector0$() {
 }
 $h_sci_Vector0$.prototype = $p;
-$p.mU = (function(index) {
+$p.mV = (function(index) {
   throw this.aW(index);
 });
 $p.dG = (function(index, elem) {
@@ -23958,10 +23987,10 @@ $p.aW = (function(index) {
   return $ct_jl_IndexOutOfBoundsException__T__(new $c_jl_IndexOutOfBoundsException(), (index + " is out of bounds (empty vector)"));
 });
 $p.p = (function(i) {
-  this.mU(i);
+  this.mV(i);
 });
 $p.f = (function(v1) {
-  this.mU((v1 | 0));
+  this.mV((v1 | 0));
 });
 $p.x = (function(f) {
   return this;
@@ -24889,7 +24918,7 @@ $p.d1 = (function(elem) {
     var $x_7 = this.aC;
     var $x_6 = this.af;
     var $x_5 = this.aC;
-    var $x_4 = $m_sci_VectorStatics$().lS;
+    var $x_4 = $m_sci_VectorStatics$().lT;
     var x = $m_sci_VectorStatics$().D(this.ai, $m_sci_VectorStatics$().D(this.ah, $m_sci_VectorStatics$().D(this.ag, this.k)));
     var a$4 = new ($d_O.r().r().r().r().r().C)(1);
     a$4.a[0] = x;
@@ -25472,7 +25501,7 @@ $p.j = (function() {
 $p.o = (function() {
   return this.b1.j();
 });
-$p.oP = (function(x) {
+$p.oQ = (function(x) {
   var this$1 = this.b1;
   var str = ("" + $cToS(x));
   this$1.n = (this$1.n + str);
@@ -25481,13 +25510,13 @@ $p.oP = (function(x) {
 $p.u = (function() {
   return this.b1.n;
 });
-$p.mT = (function(xs) {
+$p.mU = (function(xs) {
   if (false) {
     var this$3 = this.b1;
-    var str = xs.r5;
+    var str = xs.r7;
     this$3.n = (("" + this$3.n) + str);
   } else if ((xs instanceof $c_scm_ArraySeq$ofChar)) {
-    this.b1.mS(xs.c2);
+    this.b1.mT(xs.c2);
   } else if ((xs instanceof $c_scm_StringBuilder)) {
     var this$4 = this.b1;
     var s = xs.b1;
@@ -25509,27 +25538,27 @@ $p.mT = (function(xs) {
   }
   return this;
 });
-$p.o5 = (function(start, end) {
-  return this.b1.o6(start, end);
+$p.o6 = (function(start, end) {
+  return this.b1.o7(start, end);
 });
 $p.m = (function() {
   return (this.b1.j() === 0);
 });
 $p.p = (function(i) {
-  return $bC(this.b1.mW(i));
+  return $bC(this.b1.mX(i));
 });
 $p.f = (function(v1) {
   var i = (v1 | 0);
-  return $bC(this.b1.mW(i));
+  return $bC(this.b1.mX(i));
 });
 $p.fE = (function(coll) {
-  return $ct_scm_StringBuilder__(new $c_scm_StringBuilder()).mT(coll);
+  return $ct_scm_StringBuilder__(new $c_scm_StringBuilder()).mU(coll);
 });
 $p.fD = (function(coll) {
-  return $ct_scm_StringBuilder__(new $c_scm_StringBuilder()).mT(coll);
+  return $ct_scm_StringBuilder__(new $c_scm_StringBuilder()).mU(coll);
 });
 $p.N = (function(elem) {
-  return this.oP($uC(elem));
+  return this.oQ($uC(elem));
 });
 $p.aq = (function() {
   return this.b1.n;
@@ -25637,7 +25666,7 @@ $p.o = (function() {
 $p.m = (function() {
   return (this.c4 === 0);
 });
-$p.o7 = (function() {
+$p.o8 = (function() {
   this.gw = (!this.m());
   return this.c3;
 });
@@ -25648,7 +25677,7 @@ $p.ha = (function() {
   this.d0 = null;
   this.gw = false;
 });
-$p.oX = (function(elem) {
+$p.oY = (function(elem) {
   $p_scm_ListBuffer__ensureUnaliased__V(this);
   var last1 = new $c_sci_$colon$colon(elem, $m_sci_Nil$());
   if ((this.c4 === 0)) {
@@ -25681,7 +25710,7 @@ $p.iD = (function(xs) {
   }
   return this;
 });
-$p.oL = (function(xs) {
+$p.oM = (function(xs) {
   var it = xs.d();
   if (it.e()) {
     var fresh = new $c_scm_ListBuffer().iD(it);
@@ -25711,13 +25740,13 @@ $p.f = (function(v1) {
   return $f_sc_LinearSeqOps__apply__I__O(this.c3, i);
 });
 $p.aq = (function() {
-  return this.o7();
+  return this.o8();
 });
 $p.N = (function(elem) {
-  return this.oX(elem);
+  return this.oY(elem);
 });
 $p.aN = (function(elems) {
-  return this.oL(elems);
+  return this.oM(elems);
 });
 function $isArrayOf_scm_ListBuffer(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.D === depth)) && obj.$classData.B.n.ce)));
@@ -25766,7 +25795,7 @@ function $ct_scm_ArrayBuffer__($thiz) {
 }
 function $p_scm_ArrayBuffer__reduceToSize__I__V($thiz, n) {
   $thiz.e5 = ((1 + $thiz.e5) | 0);
-  $m_ju_Arrays$().px($thiz.ck, n, $thiz.aM, null);
+  $m_ju_Arrays$().py($thiz.ck, n, $thiz.aM, null);
   $thiz.aM = n;
 }
 function $p_scm_ArrayBuffer__foldl__I__I__O__F2__O($thiz, start, end, z, op) {
@@ -25796,7 +25825,7 @@ function $h_scm_ArrayBuffer() {
 }
 $h_scm_ArrayBuffer.prototype = $p;
 $p.d = (function() {
-  return this.r0().d();
+  return this.r2().d();
 });
 $p.c8 = (function() {
   return $f_sc_IndexedSeqOps__reverse__O(this);
@@ -25823,49 +25852,49 @@ $p.cD = (function(f) {
 $p.o = (function() {
   return this.aM;
 });
-$p.jO = (function(n) {
-  this.ck = $m_scm_ArrayBuffer$().o0(this.ck, this.aM, n);
+$p.jP = (function(n) {
+  this.ck = $m_scm_ArrayBuffer$().o1(this.ck, this.aM, n);
 });
 $p.aw = (function(size) {
   if (((size > this.aM) && (size >= 1))) {
-    this.jO(size);
+    this.jP(size);
   }
 });
 $p.p = (function(n) {
   var hi = ((1 + n) | 0);
   if ((n < 0)) {
-    throw $m_scg_CommonErrors$().k1(n, ((this.aM - 1) | 0));
+    throw $m_scg_CommonErrors$().k2(n, ((this.aM - 1) | 0));
   }
   if ((hi > this.aM)) {
-    throw $m_scg_CommonErrors$().k1(((hi - 1) | 0), ((this.aM - 1) | 0));
+    throw $m_scg_CommonErrors$().k2(((hi - 1) | 0), ((this.aM - 1) | 0));
   }
   return this.ck.a[n];
 });
 $p.j = (function() {
   return this.aM;
 });
-$p.r0 = (function() {
+$p.r2 = (function() {
   return new $c_scm_ArrayBufferView(this, new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => this.e5)));
 });
 $p.ha = (function() {
   $p_scm_ArrayBuffer__reduceToSize__I__V(this, 0);
 });
-$p.oU = (function(elem) {
+$p.oV = (function(elem) {
   this.e5 = ((1 + this.e5) | 0);
   var newSize = ((1 + this.aM) | 0);
   if ((this.ck.a.length <= ((newSize - 1) | 0))) {
-    this.jO(newSize);
+    this.jP(newSize);
   }
   this.aM = newSize;
   this.ck.a[((newSize - 1) | 0)] = elem;
   return this;
 });
-$p.mM = (function(elems) {
+$p.mN = (function(elems) {
   if ((elems instanceof $c_scm_ArrayBuffer)) {
     var elemsLength = elems.aM;
     if ((elemsLength > 0)) {
       this.e5 = ((1 + this.e5) | 0);
-      this.jO(((this.aM + elemsLength) | 0));
+      this.jP(((this.aM + elemsLength) | 0));
       $m_s_Array$().hc(elems.ck, 0, this.ck, this.aM, elemsLength);
       this.aM = ((this.aM + elemsLength) | 0);
     }
@@ -25899,10 +25928,10 @@ $p.a8 = (function() {
   return $m_scm_ArrayBuffer$();
 });
 $p.N = (function(elem) {
-  return this.oU(elem);
+  return this.oV(elem);
 });
 $p.aN = (function(elems) {
-  return this.mM(elems);
+  return this.mN(elems);
 });
 function $isArrayOf_scm_ArrayBuffer(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.D === depth)) && obj.$classData.B.n.bZ)));
