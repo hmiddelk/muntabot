@@ -352,7 +352,7 @@ lazy val termsEn = Seq[(Week, Concepts | Contrasts | Code)](
     "a function `readPersonSet` that reads in lines with comma-separated last names and first names from a text file\nand creates a set of instances of the case class `Person` and throws an exception if there are duplicates" -> "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4sa%20text%20fr%C3%A5n%20fil%20och%20webbsida",
     "a function `readPersonMap` that reads in lines with comma-separated last names and first names and personal identity numbers from a text file\nand creates a key-value table with the personal identity number of type `Long` as key and instances of the case class `Person` as value" -> "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=L%C3%A4sa%20text%20fr%C3%A5n%20fil%20och%20webbsida",
     "a function that groups a sequence of words into a key-value table\nby word length using `groupBy`" -> "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Metoderna%20zipWithIndex,%20groupBy",
-    "a function that uses a sliding window (`sliding`) to compute the average of each pair\nof adjacent numbers in a sequence of numbers" -> "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Metoden%20sliding",
+    "a function that uses `sliding` to compute the average of each pair\nof adjacent numbers in a sequence of numbers" -> "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Metoden%20sliding",
     "a key-value table that is created from a sequence of pairs (name, age)\nusing `toMap`" -> "https://lunduniversity.github.io/pgk/compendium.pdf#nameddest=Fr%C3%A5n%20sekvens%20av%20par%20till%20tabell"
   ),
   Week(10) -> Concepts(
