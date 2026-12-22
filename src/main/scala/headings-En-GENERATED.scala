@@ -595,7 +595,7 @@ package shared
     ("Exercise: Mutable Local, Return Immutable", "9.1.25", 367, 396),
     ("Exercise: Mutable Local, Return Immutable", "9.1.26", 367, 396),
     ("Solution: Mutable local, return immutable", "9.1.27", 367, 396),
-    ("Method sliding", "9.1.28", 368, 397),
+    ("The method sliding", "9.1.28", 368, 397),
     ("The methods zipWithIndex and groupBy", "9.1.29", 368, 397),
     ("More Useful Collection Methods", "9.1.30", 368, 397),
     ("Serialization and Deserialization", "9.1.31", 369, 398),

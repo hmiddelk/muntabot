@@ -5,8 +5,9 @@ go to my own copies of the Swedish and English study guide (`compendium.pdf`, `c
 copies are built locally from a "consolidated" introprog branch (master plus my open PRs). The process
 is manual and has several traps, so follow the steps in order.
 
-Last refresh: 2026-12-21. introprog master 25d975ab + PRs #1103, #1104; muntabot = BR's 9c481e8 +
-branch `pages-src-2026-12-21` (c5c71ec); site = `gh-pages` (88d6cf6).
+Last refresh: 2026-12-22. introprog master 25d975ab + PRs #1103-#1109; muntabot = BR's 9c481e8 +
+branch `pages-src-2026-12-22` (started from `pages-src-2026-12-21`, since BR's master had not moved);
+site = `gh-pages`. Only the English heading table changed (9.1.28 "The method sliding"); 973 = 973 rows.
 
 ## The pieces
 
@@ -129,7 +130,7 @@ translation script): keep BR's version.
 
 Checks:
 
-- Both heading tables have the same number of rows (973 = 973 on 2026-12-21). English mode pairs them
+- Both heading tables have the same number of rows (973 = 973 on 2026-12-22). English mode pairs them
   row by row; if the counts differ, muntabot silently falls back to the Swedish PDF.
 - `git diff` against BR's last sync shows only changes you can explain.
 

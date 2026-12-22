@@ -463,7 +463,7 @@ package shared
     "Merge-situationer" -> "Merging situations",
     "Mergekonflikt" -> "Merge conflict",
     "Metoden iterator ger en engångs-iterator" -> "The method iterator gives a ``single-use iterator",
-    "Metoden sliding" -> "Method sliding",
+    "Metoden sliding" -> "The method sliding",
     "Metoderna zipWithIndex, groupBy" -> "The methods zipWithIndex and groupBy",
     "Minne i datorer" -> "Memory in computers",
     "Modul" -> "Module",
