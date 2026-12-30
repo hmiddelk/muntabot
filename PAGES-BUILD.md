@@ -5,9 +5,11 @@ go to my own copies of the Swedish and English study guide (`compendium.pdf`, `c
 copies are built locally from a "consolidated" introprog branch (master plus my open PRs). The process
 is manual and has several traps, so follow the steps in order.
 
-Last refresh: 2026-12-22. introprog master 25d975ab + PRs #1103-#1109; muntabot = BR's 9c481e8 +
-branch `pages-src-2026-12-22` (started from `pages-src-2026-12-21`, since BR's master had not moved);
-site = `gh-pages`. Only the English heading table changed (9.1.28 "The method sliding"); 973 = 973 rows.
+Last refresh: 2026-12-30. introprog master d8b68ddb + PRs #1110-#1118; muntabot = BR's 9c481e8 +
+branch `pages-src-2026-12-30` (started from `pages-src-2026-12-22`, since BR's master had not moved);
+site = `gh-pages`. All four tables came out byte-identical to 2026-12-22 (same headings, same pages;
+973 = 973 rows), so only the two PDFs changed. If a PR drops a section from one edition only, the
+section numbers shift and `sbt gen` falls under its floor: keep the heading in both editions.
 
 ## The pieces
 
