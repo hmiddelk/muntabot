@@ -5,11 +5,12 @@ go to my own copies of the Swedish and English study guide (`compendium.pdf`, `c
 copies are built locally from a "consolidated" introprog branch (master plus my open PRs). The process
 is manual and has several traps, so follow the steps in order.
 
-Last refresh: 2026-12-30. introprog master d8b68ddb + PRs #1110-#1118; muntabot = BR's 9c481e8 +
-branch `pages-src-2026-12-30` (started from `pages-src-2026-12-22`, since BR's master had not moved);
-site = `gh-pages`. All four tables came out byte-identical to 2026-12-22 (same headings, same pages;
-973 = 973 rows), so only the two PDFs changed. If a PR drops a section from one edition only, the
-section numbers shift and `sbt gen` falls under its floor: keep the heading in both editions.
+Last refresh: 2027-01-01. introprog master 53b8af56 + PRs #1112, #1114, #1116-#1120; muntabot = BR's
+9c481e8 + branch `pages-src-2027-01-01` (started from `pages-src-2026-12-30`, since BR's master had not
+moved); site = `gh-pages`. Two English titles changed in the tables, 2.1.14 "What is an Array?" and 2.1.15
+"Comparing Vector and Array"; all page numbers are the same (973 = 973 rows). If a PR drops a section from
+one edition only, the section numbers shift and `sbt gen` falls under its floor: keep the heading in both
+editions.
 
 ## The pieces
 

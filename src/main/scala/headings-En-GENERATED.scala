@@ -129,8 +129,8 @@ package shared
     ("Loop with Range", "2.1.11", 82, 111),
     ("Loop with a Range created with to", "2.1.12", 82, 111),
     ("Loop through a collection with a while statement", "2.1.13", 82, 111),
-    ("What is a Array?", "2.1.14", 83, 112),
-    ("Some similarities & differences between Vector and Array", "", 112, 112),
+    ("What is an Array?", "2.1.14", 83, 112),
+    ("Comparing Vector and Array", "2.1.15", 83, 112),
     ("A minimal standalone program in Scala", "2.1.16", 84, 113),
     ("Type-safe arguments to a program with @main", "2.1.17", 84, 113),
     ("What is an algorithm?", "2.1.18", 84, 113),
@@ -983,4 +983,4 @@ package shared
   /** Fingerprint of the edition this table came from. Compare it against the copy in
     * a muntabot clone to tell whether that clone still links into THIS pagination:
     * `sbt checkMuntabot`. Same numbers, same pages, same stamp. */
-  lazy val headingsEnStamp: String = "rows=973 maxPage=798 h=704e7bc6"
+  lazy val headingsEnStamp: String = "rows=973 maxPage=798 h=d82ca729"

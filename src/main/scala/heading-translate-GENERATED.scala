@@ -695,7 +695,7 @@ package shared
     "Vad är classpath?" -> "What is classpath ?",
     "Vad är debugging?" -> "What is debugging?",
     "Vad är egentligen ett kommando?" -> "What is a command actually?",
-    "Vad är en Array?" -> "What is a Array?",
+    "Vad är en Array?" -> "What is an Array?",
     "Vad är en Commit?" -> "What is a Commit?",
     "Vad är en algebraisk datatyp?" -> "What is an algebraic data type?",
     "Vad är en algoritm?" -> "What is an algorithm?",
