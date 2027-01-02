@@ -195,7 +195,7 @@ package shared
     ("Apply functions to elements in collections with map", "3.1.16", 121, 150),
     ("Pure functions", "3.1.17", 122, 151),
     ("Examples of impure functions: random numbers", "3.1.18", 122, 151),
-    ("Random seed: get the same random numbers every time", "3.1.19", 123, 152),
+    ("Random seed: same random numbers every time", "3.1.19", 123, 152),
     ("Anonymous functions", "3.1.20", 123, 152),
     ("Apply anonymous functions to elements in collections", "3.1.21", 124, 153),
     ("Placeholder syntax for anonymous functions", "3.1.22", 124, 153),

@@ -613,7 +613,7 @@ package shared
     "Skapa ny sekvenssamling eller ändra på plats?" -> "Create a new sequence collection or modify in place?",
     "Skapa webb-appar med ScalaJS" -> "Create web apps with ScalaJS",
     "Skriva dokumentationskommentarer" -> "Writing documentation comments",
-    "Slumptalsfrö: få samma slumptal varje gång" -> "Random seed: get the same random numbers every time",
+    "Slumptalsfrö: få samma slumptal varje gång" -> "Random seed: same random numbers every time",
     "Sortera samlingar med given ordning" -> "Sort collections with the given ordering",
     "Sortera samlingar med ännu smidigare given ordning" -> "Sort collections with even more convenient given ordering",
     "Sortera till ny samling med godtyckligt ordningspredikat" -> "Sort a new collection with any ordering predicate",
